@@ -32,14 +32,17 @@ cd public && python3 -m http.server 8765
 
 ## Deploy (free)
 
-1. Create a GitHub repo and push this folder.
-2. Go to **Settings → Pages → Source: GitHub Actions**.
-3. The workflow in `.github/workflows/deploy.yml` builds the data and publishes the site.
-   It runs on every push and again every night.
-4. Optional: add a custom domain in the Pages settings (about $12/yr).
+Hosted on **Cloudflare Pages** (free, unlimited bandwidth, works with a private repo).
 
-Cloudflare Pages, Netlify, and Vercel also work. Set the build command to `python3 scripts/build_data.py`
-and the output directory to `public`.
+1. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** → pick `fqhc-finder`.
+2. Build settings: Framework preset **None** · Build command `bash scripts/cf_build.sh` · Output directory `public`.
+3. Deploy. Every push to `main` rebuilds the site.
+4. Nightly data refresh: in the Pages project go to **Settings → Builds → Deploy hooks**, create a hook, and
+   save its URL as the GitHub repo secret `CF_DEPLOY_HOOK`. `.github/workflows/nightly-rebuild.yml` pings it daily.
+5. Optional: add a custom domain under **Custom domains**.
+
+The build refuses to publish if HRSA's file has fewer than 15,000 sites, so a broken upstream file
+leaves yesterday's site live.
 
 ## Known limits / next ideas
 

@@ -1,0 +1,23 @@
+# Cloudflare Pages builds the site on every push, but it has no built-in schedule.
+# This job pings a Cloudflare "deploy hook" each night so the HRSA data stays fresh.
+# Setup once: Cloudflare Pages → your project → Settings → Builds → Deploy hooks → create one,
+# then save its URL here as a GitHub secret: Settings → Secrets → Actions → CF_DEPLOY_HOOK.
+name: Nightly data refresh
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # daily, 09:17 UTC (HRSA refreshes its file daily)
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare Pages rebuild
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "CF_DEPLOY_HOOK secret not set yet; skipping."; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Rebuild triggered."
