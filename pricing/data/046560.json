@@ -1,0 +1,117 @@
+{
+  "oid": "046560",
+  "organization": "Hardin County Regional Health Center (Lifespan Health)",
+  "status": "verified",
+  "effective": "2026-07-22",
+  "fpg_year": 2026,
+  "source_url": "https://www.lifespanhealth.com/wp-content/uploads/2026/08/FM-M-102-Sliding-Fee-Signage-2026-updated-7.22.26-1-1-1.pdf",
+  "source_page": 1,
+  "retrieved": "2026-12-08",
+  "extracted_by": "model:claude-opus-5-5",
+  "tiers": [
+    {
+      "max_fpg": 100,
+      "label": "0%-100% FPG (nominal)"
+    },
+    {
+      "max_fpg": 133,
+      "label": ">100%-133% FPG"
+    },
+    {
+      "max_fpg": 167,
+      "label": ">133%-167% FPG"
+    },
+    {
+      "max_fpg": 200,
+      "label": ">167%-200% FPG"
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical, Behavioral",
+      "primary": true,
+      "type": "flat",
+      "amounts": [
+        36,
+        48,
+        60,
+        72
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical, Behavioral",
+      "primary": true,
+      "type": "flat",
+      "amounts": [
+        36,
+        48,
+        60,
+        72
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Initial Dental, Optometry",
+      "primary": true,
+      "type": "flat",
+      "amounts": [
+        25,
+        31,
+        47,
+        59
+      ]
+    },
+    {
+      "service": "vision",
+      "item": "Initial Dental, Optometry",
+      "primary": true,
+      "type": "flat",
+      "amounts": [
+        25,
+        31,
+        47,
+        59
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Comprehensive Dental, Optometry",
+      "type": "flat",
+      "amounts": [
+        45,
+        56,
+        70,
+        88
+      ]
+    },
+    {
+      "service": "vision",
+      "item": "Comprehensive Dental, Optometry",
+      "type": "flat",
+      "amounts": [
+        45,
+        56,
+        70,
+        88
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Chronic Care Management",
+      "type": "flat",
+      "amounts": [
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "notes": "Above 200% FPG: full charge. The nominal fee does not include the cost of supplies. Effective date taken from the file name ('updated 7.22.26'); an earlier 2026 version (March) also exists on the site.",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-08"
+}

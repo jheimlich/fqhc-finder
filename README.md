@@ -11,9 +11,10 @@ in English and Spanish. It has no accounts, no tracking, no API keys, and no ser
  Census ZIP      ┘    (Python stdlib)      ├─ public/data/cities.json             ("City, ST" → lat/lon)
  centroids                                 └─ public/data/meta.json
                                                      │
-                     GitHub Action (nightly) ────────┴──► GitHub Pages (static hosting, free)
-                                                                 │
-                     Browser: index.html + app.js ◄──────────────┘
+   push to main, or nightly GitHub Action ──► Cloudflare Pages build (scripts/cf_build.sh)
+     (pings a deploy hook)                           │  static hosting, free
+                                                     │
+                     Browser: index.html + app.js ◄──┘
                        • looks up the ZIP or city locally (no geocoding API)
                        • loads only the 1–9 grid cells near the user (~20–150 KB)
                        • sorts by distance, then shows the list (map is optional and lazy-loaded)
