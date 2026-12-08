@@ -56,3 +56,10 @@ leaves yesterday's site live.
 ## Phase 2: sliding fee (pricing) data
 
 See `pricing/README.md`.
+
+## License
+
+- **Code:** MIT (see `LICENSE`).
+- **Sliding fee schedule records** (`pricing/data/`): CC BY 4.0 (see `pricing/LICENSE.md`).
+- **Source data:** the HRSA health center sites file and Census ZIP centroids are U.S. government works in the
+  public domain.
