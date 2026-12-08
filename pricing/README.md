@@ -1,53 +1,55 @@
-# Phase 2: Sliding Fee Discount Schedules (SFDS)
+# Sliding Fee Discount Schedules (SFDS)
 
-## The opportunity
+Every FQHC must offer a sliding fee discount. Patients at or below 100% of the federal poverty guidelines (FPG)
+pay a nominal fee or nothing, and there are discounts up to 200% FPG. **No national dataset of these schedules exists.**
+Building one is this project's original contribution.
 
-Every FQHC is required to have a sliding fee discount schedule (SFDS). Patients at or below 100% of the
-federal poverty guidelines (FPG) pay nothing or a nominal fee, and there are discounts up to 200% FPG.
-**There is no national dataset of these schedules.** Each center publishes its own PDF, or doesn't publish one.
-Collecting them is the original contribution this project can make.
+## What the site does with it
 
-## What users get
+- **Calculator** ("What would I pay?"): household size + income → % of FPG, computed in the browser and kept only in
+  the current tab. This works for every center, even without schedule data.
+- **Per-center prices**: if a center has a *verified* schedule, each result card shows the headline prices for that
+  person's tier, plus the source link and a "confirm with the center" note. Otherwise it shows general guidance.
 
-1. A **"What would I pay?"** calculator: enter household size + yearly income, get your % of FPG (computed in the browser, never sent anywhere).
-2. On each result card, the center's tier for you, e.g. *"Medical visit: $20 · Dental: $35 · 2026 schedule · source PDF"*.
-3. Centers without data show *"Ask about the sliding fee scale"*, plus a link to submit a schedule.
+## Pipeline: nothing is published without a human check
 
-## Data model
-
-Schedules belong to the **organization** (`oid` = BHCMIS Organization ID in the HRSA file), not to each site.
-One file per org: `pricing/data/<oid>.json`, validated against a JSON Schema (to be written in Phase 2).
-
-```json
-// ILLUSTRATIVE ONLY: dollar amounts are made up
-{
-  "oid": "044110",
-  "organization": "United Neighborhood Health Services, Inc.",
-  "effective": "2026-03-01",
-  "fpg_year": 2026,
-  "source_url": "https://example.org/sliding-fee-2026.pdf",
-  "retrieved": "2026-12-08",
-  "verified_by": "github-username",
-  "tiers": [
-    { "max_fpg": 100, "medical": { "type": "flat", "amount": 20 }, "dental": { "type": "flat", "amount": 30 } },
-    { "max_fpg": 150, "medical": { "type": "flat", "amount": 35 }, "dental": { "type": "percent_discount", "amount": 60 } },
-    { "max_fpg": 200, "medical": { "type": "flat", "amount": 50 }, "dental": { "type": "percent_discount", "amount": 40 } }
-  ],
-  "notes": "Proof of income required; nominal fee waived for homeless patients."
-}
+```
+discover.py ──► .cache/pricing/candidates + PDFs ──► draft (pricing/drafts/<oid>.json) ──► review.py --approve ──► pricing/data/<oid>.json ──► site
+ (crawler)                                            (model or human transcribes)        (a person checks every number)                 (build publishes only these)
 ```
 
-## How to collect it (cheapest first)
+```bash
+python3 scripts/build_data.py --cache                     # once, so .cache/sites.csv exists
+python3 scripts/pricing/discover.py --state TN            # find sliding-fee docs for one state
+python3 scripts/pricing/validate.py                       # check all drafts + published records
+python3 scripts/pricing/review.py                         # list drafts
+python3 scripts/pricing/review.py 046560                  # view a draft as a table next to its PDF
+python3 scripts/pricing/review.py 046560 --approve --by <github-name>
+git add pricing && git commit -m "Verify <org> fee schedule" && git push   # site rebuilds with it
+```
 
-1. **Crawl:** for each org website in the HRSA file (~1,500 orgs), fetch the homepage plus a few likely paths and
-   look for links that match `sliding|fee|discount|escala`. Save candidate PDFs and pages.
-2. **Extract:** have an LLM read each candidate into the JSON above, with `source_url` and page number.
-3. **Human review (required):** a volunteer compares the JSON with the PDF before it is published.
-   Pricing shown to vulnerable patients must never be unverified model output.
-4. **Crowdsource:** a "Submit a schedule" form or a GitHub PR template. Centers can submit their own schedules too.
-5. **Freshness:** the FPG changes every January and schedules get updated. Flag any record older than 15 months as stale.
+## Record format
+
+`schema.json` is the reference. A record is shaped like the table in the document: **tiers are the columns,
+fees are the rows**. Each row has one amount per tier, so a reviewer can check it line by line.
+
+- `tiers`: `[{max_fpg: 100, label: "Nominal"}, {max_fpg: 138}, …]`. Above the last tier means full charge.
+- `fees`: `[{service, item, primary, type, amounts: [..one per tier..], unit, note}]`
+  - `type`: `flat` ($), `percent_discount` (% off full charge), or `cost_plus` (cost + $, common for pharmacy)
+  - `primary: true` marks the one row per service shown as the headline price on the site
+- `oid` is the HRSA BHCMIS Organization ID (6–8 characters). Schedules belong to the organization, not the site.
+
+## Pilot results (Tennessee, Dec 2026)
+
+30 organizations → 2 machine-readable schedules found and drafted, 7 more with a sliding-fee page but no PDF,
+21 with nothing found automatically (no website listed, the site blocks bots, or the menus are built with JavaScript).
+**Expect automated discovery to find roughly 1 in 4.** The rest will need a person to look, a phone call, or the
+center to submit its own schedule.
 
 ## Guardrails
 
-- Always show the source document link and its date. Always say "confirm with the center".
+- Drafts never reach the site. The build refuses to run if any published record fails validation.
+- Always show the source link and the schedule year. Always say "confirm with the center".
+- Records older than ~15 months are flagged "may be out of date". The FPG changes every January.
 - Never imply someone will be turned away. FQHCs must serve everyone regardless of ability to pay.
+- The crawler honors robots.txt, waits between requests, and identifies itself.
