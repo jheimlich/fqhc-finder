@@ -1,0 +1,76 @@
+"""
+Model backends for the pricing pipeline.
+
+claude-code (default): runs `claude -p` on the owner's Claude Code subscription.
+api: the Claude API, added in a later plan once the subscription is the bottleneck.
+"""
+import json
+import re
+import subprocess
+from pathlib import Path
+from typing import TypedDict
+
+ROOT = Path(__file__).resolve().parents[2]
+TIMEOUT_S = 600
+# A short system prompt and only the Read tool keep each call ~12x cheaper than a default session
+# (measured: $0.38 -> $0.03 equivalent for a trivial call), which stretches the subscription's limits.
+SYSTEM_PROMPT = ("You transcribe health center sliding fee schedules into JSON exactly as instructed. "
+                 "Use the Read tool to open the files you are given. Never guess a number.")
+_LIMIT = re.compile(r"usage limit|rate limit|limit will reset", re.I)
+
+
+class BackendError(Exception):
+    """The model call failed; this organization can be retried later."""
+
+
+class UsageLimitReached(BackendError):
+    """The subscription's usage limit was hit; stop the batch and resume after the reset."""
+
+
+class PassResult(TypedDict):
+    output: dict
+    cost_usd: float
+
+
+class ClaudeCodeBackend:
+    def __init__(self, model: str = "opus", runner=subprocess.run):
+        self.model = model
+        self.runner = runner
+
+    def run(self, prompt: str, schema: dict) -> PassResult:
+        argv = ["claude", "-p", prompt, "--output-format", "json", "--json-schema", json.dumps(schema),
+                "--allowedTools", "Read", "--tools", "Read", "--strict-mcp-config", "--disable-slash-commands",
+                "--system-prompt", SYSTEM_PROMPT, "--no-session-persistence", "--model", self.model]
+        try:
+            proc = self.runner(argv, capture_output=True, text=True, timeout=TIMEOUT_S, cwd=ROOT)
+        except subprocess.TimeoutExpired as e:
+            raise BackendError(f"claude timed out after {TIMEOUT_S}s") from e
+        try:
+            res = json.loads(proc.stdout)
+        except json.JSONDecodeError:
+            res = None
+        if not isinstance(res, dict):
+            text = (proc.stdout or proc.stderr or "").strip()[:300]
+            if _LIMIT.search(text):
+                raise UsageLimitReached(text)
+            raise BackendError(f"claude exited {proc.returncode} without JSON: {text}")
+        if res.get("is_error") or proc.returncode != 0:
+            text = str(res.get("result", ""))[:300]
+            if _LIMIT.search(text):
+                raise UsageLimitReached(text)
+            raise BackendError(f"claude error (exit {proc.returncode}): {text}")
+        output = res.get("structured_output")
+        if output is None:
+            try:
+                output = json.loads(res.get("result", ""))
+            except (TypeError, json.JSONDecodeError) as e:
+                raise BackendError("claude returned no structured output") from e
+        if not isinstance(output, dict):
+            raise BackendError("claude output is not a JSON object")
+        return {"output": output, "cost_usd": float(res.get("total_cost_usd") or 0)}
+
+
+def get_backend(name: str, model: str) -> ClaudeCodeBackend:
+    if name == "claude-code":
+        return ClaudeCodeBackend(model=model)
+    raise ValueError(f"backend {name!r} is not available yet; the API backend comes in a later plan")
