@@ -48,14 +48,24 @@ collected anywhere.
 - Hosting stays free: Cloudflare Pages (+ Pages Functions / KV / Turnstile free tiers for part C only).
 - Pipeline scripts are Python. The site build stays standard-library only; pipeline-only dependencies
   (Playwright, Anthropic SDK) are allowed but must not be needed by `scripts/build_data.py` or `cf_build.sh`.
-- Claude API key lives only in GitHub Actions secrets / the owner's local env, never in the site.
-- Spend cap: the pipeline must stop when a configured dollar budget per run is reached (default $50/run).
+- **Subscription first, API second** (owner decision): model work (discovery, both transcription passes)
+  runs through the owner's Claude Code subscription — headless `claude -p` driven by the pipeline on the
+  owner's Mac — until its usage limits are the bottleneck. Only then switch to the Claude API. The model
+  step therefore sits behind one small interface with two backends (`claude-code`, `api`), chosen by flag.
+- Batches are sized to fit one subscription usage window (one state, or ~30–50 organizations) and must be
+  resumable: a batch that hits a usage limit stops cleanly and continues after the reset, skipping work
+  already done.
+- API backend (later): key lives only in GitHub Actions secrets / the owner's local env, never in the site.
+  Budget about **$100/month**; the pipeline stops when a configured per-run dollar cap is reached. Use batch
+  pricing where latency doesn't matter.
+- The repo is public (free GitHub Actions minutes). Non-model jobs (monthly source-hash checks, builds) run in
+  Actions; model work runs locally on the subscription until the API backend is turned on.
 
 ## Approaches considered
 
 | | What | Trade-off | Decision |
 |---|---|---|---|
-| A | Agent-driven discovery + double transcription + rule checks | Fast (days), likely 50–70% coverage (unproven), costs API money | **Build first** |
+| A | Agent-driven discovery + double transcription + rule checks | Fast (days–weeks), likely 50–70% coverage (unproven); runs on the owner's subscription first, then ~$100/mo API | **Build first** |
 | B | FOIA request to HRSA for all Attachment 10s | Near-total coverage, but months to arrive, some copies up to 3 years old, possible redactions | **File now, ingest when it arrives** |
 | C | Center/user submissions with employee verification | Freshest data, slow to accumulate, needs a small backend | **Build after A** |
 | — | Fully automatic publishing when agents agree | Removes the human entirely; owner chose to keep one-click approval | Rejected |
@@ -120,8 +130,9 @@ discover (agent)  ──► candidate docs (.cache)  ──► transcribe pass 1
 
 ### 3. Approval flow (the owner's minute)
 
-- The pipeline runs in GitHub Actions (manual dispatch per state, plus scheduled refresh runs) and opens one
-  PR per batch with drafts and the report.
+- The owner starts a batch locally (`scripts/pricing/run_batch.py --state XX`, name left to the builder); it
+  runs discovery and transcription on the subscription, then opens one PR per batch with drafts and the
+  report. Scheduled non-model jobs (hash checks) run in GitHub Actions and open their own PRs/issues.
 - Owner comments `/approve clean` to approve every draft with zero concerns, or `/approve <oid> …` for
   specific ones after reading their concerns. A workflow (only acting on comments from the repo owner)
   stamps `status: verified`, `verified_by: <commenter>`, `verified_on`, moves files to `pricing/data/`,
@@ -196,8 +207,8 @@ Add to `schema.json` and `validate.py`:
 
 ## Left to the builder
 
-- Exact prompts, the model for each pass (default: latest Opus for both passes; consult the `claude-api`
-  skill for model IDs, PDF input and tool use), and batching/concurrency.
+- Exact prompts, the model for each pass (default: latest Opus for both passes; on the API backend consult the
+  `claude-api` skill for model IDs, PDF input, batches and tool use), and concurrency within a batch.
 - How the discovery agent is structured (Claude tool-use loop vs. a fixed search-then-browse script).
 - The confirmation-email sender for part C (any free-tier transactional sender or Cloudflare Email).
 - Report formatting and PR wording.
