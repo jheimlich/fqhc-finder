@@ -163,3 +163,39 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ---------- "What would I pay?" calculator ---------- */
+.calc {
+  max-width: 720px; margin-top: 1.25rem; background: var(--card);
+  border: 1.5px solid var(--line); border-radius: var(--radius);
+}
+.calc summary {
+  cursor: pointer; padding: .85rem 1.1rem; font-weight: 700; color: var(--teal);
+  list-style: none; display: flex; align-items: center; gap: .5rem;
+}
+.calc summary::-webkit-details-marker { display: none; }
+.calc summary::before { content: "+"; font-size: 1.2rem; width: 1rem; text-align: center; }
+.calc[open] summary::before { content: "\2212"; }
+.calc-form { padding: 0 1.1rem 1.1rem; }
+.calc-help { margin: 0 0 .9rem; color: var(--ink-soft); font-size: .93rem; }
+.calc-row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: flex-end; }
+.calc-row label { display: grid; gap: .3rem; font-size: .9rem; font-weight: 600; }
+.calc-row select, .money-input {
+  font: inherit; font-weight: 400; border: 1.5px solid var(--line); border-radius: 10px;
+  background: #fff; padding: .55rem .6rem; color: var(--ink);
+}
+.money-input { display: inline-flex; align-items: center; gap: .25rem; padding: 0 .6rem; }
+.money-input input { font: inherit; border: 0; outline: none; width: 8.5rem; padding: .55rem 0; background: transparent; }
+.money-input:focus-within { border-color: var(--teal-2); }
+.calc-result { margin: .9rem 0 0; font-weight: 600; }
+.calc-result:empty { display: none; }
+.calc-result .pct { color: var(--accent); }
+
+.price {
+  margin-top: .7rem; padding: .65rem .8rem; border-radius: 10px;
+  background: #f3efe6; border-left: 4px solid var(--accent); font-size: .93rem;
+}
+.price.known { background: #e8f0ee; border-left-color: var(--teal); }
+.price strong { display: block; margin-bottom: .15rem; }
+.price ul { list-style: none; margin: .2rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
+.price .fine { color: var(--ink-soft); font-size: .82rem; margin: .25rem 0 0; }

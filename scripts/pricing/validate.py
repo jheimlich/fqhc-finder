@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""
+Validate sliding-fee records against pricing/schema.json rules (stdlib only, no jsonschema dependency).
+
+  python3 scripts/pricing/validate.py              # checks pricing/data/ and pricing/drafts/
+  python3 scripts/pricing/validate.py FILE...      # checks specific files
+
+Exit code 1 if any record is invalid. Published records (pricing/data/) must be status=verified
+with verified_by and verified_on set.
+"""
+import json
+import re
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+SERVICES = {"medical", "dental", "behavioral", "vision", "pharmacy", "lab", "other"}
+TOP_KEYS = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "source_page", "retrieved",
+            "extracted_by", "verified_by", "verified_on", "tiers", "fees", "notes"}
+FEE_KEYS = {"service", "item", "primary", "type", "amounts", "unit", "note"}
+FEE_TYPES = {"flat", "percent_discount", "cost_plus"}
+REQUIRED = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "retrieved", "tiers", "fees"}
+
+
+def is_date(s):
+    try:
+        date.fromisoformat(s)
+        return True
+    except (TypeError, ValueError):
+        return False
+
+
+def check(rec: dict, published: bool) -> list[str]:
+    errs = []
+    if not isinstance(rec, dict):
+        return ["record is not a JSON object"]
+    missing = REQUIRED - rec.keys()
+    if missing:
+        errs.append(f"missing fields: {sorted(missing)}")
+    extra = rec.keys() - TOP_KEYS
+    if extra:
+        errs.append(f"unknown fields: {sorted(extra)}")
+    if not re.fullmatch(r"[0-9A-Z]{6,8}", str(rec.get("oid", ""))):
+        errs.append("oid must be 6-8 characters, digits or capital letters")
+    if rec.get("status") not in {"draft", "verified"}:
+        errs.append("status must be 'draft' or 'verified'")
+    for k in ("effective", "retrieved", "verified_on"):
+        if k in rec and not is_date(rec[k]):
+            errs.append(f"{k} must be YYYY-MM-DD")
+    if not str(rec.get("source_url", "")).startswith(("http://", "https://")):
+        errs.append("source_url must be an http(s) URL")
+    if not isinstance(rec.get("fpg_year"), int) or rec.get("fpg_year", 0) < 2020:
+        errs.append("fpg_year must be an integer >= 2020")
+
+    tiers = rec.get("tiers")
+    if not isinstance(tiers, list) or not tiers:
+        errs.append("tiers must be a non-empty list")
+        tiers = []
+    last = 0
+    for i, t in enumerate(tiers):
+        where = f"tiers[{i}]"
+        if not isinstance(t, dict):
+            errs.append(f"{where} is not an object")
+            continue
+        if t.keys() - {"max_fpg", "label"}:
+            errs.append(f"{where} unknown fields: {sorted(t.keys() - {'max_fpg', 'label'})}")
+        m = t.get("max_fpg")
+        if not isinstance(m, (int, float)) or m <= 0:
+            errs.append(f"{where}.max_fpg must be a positive number")
+        elif m <= last:
+            errs.append(f"{where}.max_fpg must increase (got {m} after {last})")
+        else:
+            last = m
+    if tiers and isinstance(tiers[0], dict) and isinstance(tiers[0].get("max_fpg"), (int, float)) \
+            and tiers[0]["max_fpg"] < 100:
+        errs.append("first tier must cover incomes up to at least 100% FPG (HRSA requirement)")
+
+    fees = rec.get("fees")
+    if not isinstance(fees, list) or not fees:
+        errs.append("fees must be a non-empty list")
+        fees = []
+    primaries = Counter()
+    for i, f in enumerate(fees):
+        where = f"fees[{i}]"
+        if not isinstance(f, dict):
+            errs.append(f"{where} is not an object")
+            continue
+        extra = f.keys() - FEE_KEYS
+        if extra:
+            errs.append(f"{where} unknown fields: {sorted(extra)}")
+        for k in ("service", "item", "type", "amounts"):
+            if k not in f:
+                errs.append(f"{where} missing {k}")
+        if f.get("service") not in SERVICES:
+            errs.append(f"{where}.service must be one of {sorted(SERVICES)}")
+        if f.get("type") not in FEE_TYPES:
+            errs.append(f"{where}.type must be one of {sorted(FEE_TYPES)}")
+        if f.get("primary"):
+            primaries[f.get("service")] += 1
+        amts = f.get("amounts")
+        if not isinstance(amts, list) or not amts:
+            errs.append(f"{where}.amounts must be a non-empty list")
+            continue
+        if len(amts) != len(tiers):
+            errs.append(f"{where}.amounts has {len(amts)} values but there are {len(tiers)} tiers")
+        for j, a in enumerate(amts):
+            if a is None:
+                continue
+            if not isinstance(a, (int, float)) or a < 0:
+                errs.append(f"{where}.amounts[{j}] must be a number >= 0 or null")
+            elif f.get("type") == "percent_discount" and a > 100:
+                errs.append(f"{where}.amounts[{j}] is a percent and must be <= 100")
+    for svc, n in primaries.items():
+        if n > 1:
+            errs.append(f"only one fee per service may be primary ({svc} has {n})")
+
+    if published:
+        if rec.get("status") != "verified":
+            errs.append("records in pricing/data/ must have status 'verified'")
+        if not rec.get("verified_by") or not rec.get("verified_on"):
+            errs.append("records in pricing/data/ need verified_by and verified_on")
+    return errs
+
+
+def main(argv):
+    if argv:
+        files = [Path(a) for a in argv]
+    else:
+        files = sorted((ROOT / "pricing" / "data").glob("*.json")) + sorted((ROOT / "pricing" / "drafts").glob("*.json"))
+    bad = 0
+    for f in files:
+        published = f.parent.name == "data"
+        try:
+            rec = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            print(f"✗ {f}: invalid JSON ({e})")
+            bad += 1
+            continue
+        errs = check(rec, published)
+        if errs or rec.get("oid") != f.stem:
+            if rec.get("oid") != f.stem:
+                errs.append(f"file name must be <oid>.json ({rec.get('oid')}.json)")
+            bad += 1
+            print(f"✗ {f.relative_to(ROOT) if f.is_relative_to(ROOT) else f}")
+            for e in errs:
+                print(f"    - {e}")
+    print(f"{len(files) - bad}/{len(files)} records valid")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

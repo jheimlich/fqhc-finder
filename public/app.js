@@ -32,6 +32,21 @@ const STRINGS = {
     b_hospital: "Inside a hospital", b_shelter: "At a shelter", b_colocated: "Shared location",
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} hrs/week`,
     langSwitch: "Español", langSwitchLang: "es",
+    calcTitle: "What would I pay? (optional)",
+    calcHelp: "Fees at community health centers depend on your household size and income. This stays on your device; it is never sent anywhere.",
+    hhSize: "People in household", income: "Household income before taxes", per: "Per", month: "month", year: "year",
+    calcGo: "See my costs", calcBad: "Enter your income as a number, like 24000.",
+    pctLine: (p) => `Your income is about ${p}% of the federal poverty guideline.`,
+    g_nominal: "You likely qualify for the lowest fee: a small set fee, or free.",
+    g_slide: "You likely qualify for a sliding-fee discount.",
+    g_full: "You may pay the full fee, but you can't be turned away. Ask about payment plans.",
+    yourCost: "Your estimated cost here", fullCharge: "full charge", na: "not offered",
+    svc_medical: "Doctor visit", svc_dental: "Dental", svc_behavioral: "Mental health", svc_vision: "Eye care",
+    svc_pharmacy: "Pharmacy", svc_lab: "Lab", svc_other: "Other",
+    fromSchedule: (y) => `From the center's ${y} sliding fee schedule`, source: "source", stale: "may be out of date",
+    confirm: "Confirm with the center; this is an estimate.",
+    noSchedule: "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”",
+    pctOff: (a) => `${a}% off`, costPlus: (a) => `cost + $${a}`,
   },
   es: {
     skip: "Ir a los resultados", brand: "Buscador de Salud Comunitaria",
@@ -58,6 +73,21 @@ const STRINGS = {
     b_hospital: "Dentro de un hospital", b_shelter: "En un refugio", b_colocated: "Ubicación compartida",
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} h/semana`,
     langSwitch: "English", langSwitchLang: "en",
+    calcTitle: "¿Cuánto pagaría? (opcional)",
+    calcHelp: "El costo en los centros de salud comunitarios depende del tamaño de su hogar y sus ingresos. Esto se queda en su dispositivo; nunca se envía.",
+    hhSize: "Personas en el hogar", income: "Ingresos del hogar antes de impuestos", per: "Por", month: "mes", year: "año",
+    calcGo: "Ver mis costos", calcBad: "Escriba sus ingresos como número, por ejemplo 24000.",
+    pctLine: (p) => `Sus ingresos son aproximadamente el ${p}% de la guía federal de pobreza.`,
+    g_nominal: "Probablemente califica para la tarifa más baja: una tarifa pequeña fija, o gratis.",
+    g_slide: "Probablemente califica para un descuento según la escala móvil.",
+    g_full: "Puede que pague la tarifa completa, pero no lo pueden rechazar. Pregunte por planes de pago.",
+    yourCost: "Su costo estimado aquí", fullCharge: "tarifa completa", na: "no se ofrece",
+    svc_medical: "Consulta médica", svc_dental: "Dental", svc_behavioral: "Salud mental", svc_vision: "Cuidado de la vista",
+    svc_pharmacy: "Farmacia", svc_lab: "Laboratorio", svc_other: "Otro",
+    fromSchedule: (y) => `Según la escala de tarifas ${y} del centro`, source: "fuente", stale: "puede estar desactualizada",
+    confirm: "Confirme con el centro; esto es un estimado.",
+    noSchedule: "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”",
+    pctOff: (a) => `${a}% de descuento`, costPlus: (a) => `costo + $${a}`,
   },
 };
 let lang = localStorage.getItem("lang") || (navigator.language || "en").slice(0, 2);
@@ -69,6 +99,7 @@ function applyLang() {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   const b = $("#lang"); b.textContent = t("langSwitch"); b.lang = t("langSwitchLang");
+  if (fpg) showCalcResult();
   if (state.results) render(false);
 }
 
@@ -80,7 +111,63 @@ async function getJSON(path) {
   }
   return cache.get(path);
 }
-let meta, cities;
+let meta, cities, pricing = {}, fpg;
+
+/* ------------------------------------------------------------------ sliding fee calculator */
+// Household info stays in sessionStorage (this tab only) and is never put in the URL or sent anywhere.
+let household = JSON.parse(sessionStorage.getItem("household") || "null");
+
+function povertyLine(size, st) {
+  const year = Object.keys(fpg).filter((k) => /^\d{4}$/.test(k)).sort().pop();
+  const g = fpg[year][st === "AK" || st === "HI" ? st : "contiguous"];
+  return g.base + g.per_person * (size - 1);
+}
+const fpgPct = (st) => household && fpg ? Math.round((household.income / povertyLine(household.size, st)) * 100) : null;
+const guidanceKey = (p) => (p <= 100 ? "g_nominal" : p <= 200 ? "g_slide" : "g_full");
+
+function fmtFee(type, a) {
+  if (a === null || a === undefined) return t("na");
+  if (type === "percent_discount") return t("pctOff", a);
+  if (type === "cost_plus") return t("costPlus", a);
+  return `$${Number.isInteger(a) ? a : a.toFixed(2)}`;
+}
+
+function priceBlock(el, s) {
+  const box = el.querySelector(".price");
+  const pct = fpgPct(s.s);
+  if (pct === null) { box.hidden = true; return; }
+  box.hidden = false;
+  const sched = pricing[s.oid];
+  if (!sched) {
+    box.className = "price";
+    box.textContent = `${t(guidanceKey(pct))} ${t("noSchedule")}`;
+    return;
+  }
+  box.className = "price known";
+  const tier = sched.tiers.findIndex((max) => pct <= max);
+  const title = document.createElement("strong");
+  title.textContent = t("yourCost");
+  const ul = document.createElement("ul");
+  for (const f of sched.fees.filter((f) => f.primary)) {
+    const li = document.createElement("li");
+    li.textContent = `${t(`svc_${f.service}`)}: ${tier === -1 ? t("fullCharge") : fmtFee(f.type, f.amounts[tier])}`;
+    ul.append(li);
+  }
+  const fine = document.createElement("p");
+  fine.className = "fine";
+  const a = Object.assign(document.createElement("a"), { href: sched.source, target: "_blank", rel: "noopener", textContent: t("source") });
+  fine.append(`${t("fromSchedule", sched.fpg_year)}${sched.stale ? ` (${t("stale")})` : ""} · `, a, `. ${t("confirm")}`);
+  box.replaceChildren(title, ul, fine);
+}
+
+function showCalcResult() {
+  const out = $("#calc-result");
+  if (!household) { out.textContent = ""; return; }
+  const p = fpgPct("");
+  out.innerHTML = "";
+  const span = Object.assign(document.createElement("span"), { className: "pct", textContent: t("pctLine", p) });
+  out.append(span, " ", t(guidanceKey(p)));
+}
 
 async function geocode(q) {
   q = q.trim();
@@ -194,6 +281,7 @@ function card(tpl, s) {
   }
   if (s.h) { const li = document.createElement("li"); li.textContent = t("b_hours", s.h); badges.append(li); }
   if (!badges.children.length) badges.remove();
+  priceBlock(el, s);
 
   const call = el.querySelector(".call");
   if (s.p) { call.href = `tel:${s.p.replace(/\D/g, "")}`; call.setAttribute("aria-label", `${t("call")} ${s.n}, ${s.p}`); call.querySelector("span").after(` ${s.p}`); }
@@ -283,8 +371,25 @@ async function searchText(q) {
 /* ------------------------------------------------------------------ wire up */
 async function init() {
   applyLang();
-  meta = await getJSON("meta.json");
+  [meta, pricing, fpg] = await Promise.all([getJSON("meta.json"), getJSON("pricing.json"), getJSON("fpg.json")]);
+  pricing ||= {};
   if (meta) $("#built").textContent = new Date(meta.built).toLocaleDateString(lang, { dateStyle: "medium" });
+
+  if (household) {
+    $("#hh").value = String(household.size);
+    $("#income").value = household.income.toLocaleString("en-US");
+    $("#calc").open = true;
+    showCalcResult();
+  }
+  $("#calc-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const amount = parseFloat($("#income").value.replace(/[^0-9.]/g, ""));
+    if (!Number.isFinite(amount) || amount < 0) { $("#calc-result").textContent = t("calcBad"); return; }
+    household = { size: +$("#hh").value, income: Math.round(amount * +$("#period").value) };
+    sessionStorage.setItem("household", JSON.stringify(household));
+    showCalcResult();
+    if (state.results) render(false);
+  });
 
   $("#search").addEventListener("submit", (e) => { e.preventDefault(); searchText($("#q").value); });
   $("#radius").addEventListener("change", () => { if (state.origin) run(state.origin); });

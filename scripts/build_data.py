@@ -95,11 +95,19 @@ def title_case(s: str) -> str:
     s = (s or "").strip()
     if s.isupper():
         small = {"of", "and", "the", "for", "in", "at", "de", "del", "la", "y"}
+        # Short words that look like acronyms but are ordinary words in place names.
+        common = {"west", "east", "park", "hill", "glen", "mill", "town", "city", "bend", "ford",
+                  "well", "help", "hope", "life", "sky", "lynn", "york", "port", "fort", "mt", "st", "cent", "ctr", "dr", "rd", "hwy", "blvd", "ln"}
         words = s.lower().split()
         out = []
         for i, w in enumerate(words):
+            letters = "".join(ch for ch in w if ch.isalpha())
+            vowels = sum(ch in "aeiouy" for ch in letters)
             if w in {"inc", "inc.", "llc", "pc"}:
                 out.append(w.capitalize() if w.startswith("inc") else w.upper())
+            elif letters and letters not in common and letters not in small and (
+                    vowels == 0 or (len(letters) == 4 and vowels == 1)):
+                out.append(w.upper())  # acronyms like CHC, UNHS, MHC
             elif i > 0 and w in small:
                 out.append(w)
             else:
@@ -193,16 +201,50 @@ def main():
     }
     dump(OUT / "cities.json", cities)
 
+    pricing = build_pricing({s["oid"] for v in cells.values() for s in v})
+    dump(OUT / "pricing.json", pricing)
+    dump(OUT / "fpg.json", json.loads((ROOT / "pricing" / "fpg.json").read_text(encoding="utf-8")))
+
     total = sum(len(v) for v in cells.values())
     dump(OUT / "meta.json", {
         "built": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "sites": total,
         "organizations": len({s["oid"] for v in cells.values() for s in v}),
+        "pricing_orgs": len(pricing),
         "cells": sorted(cells.keys()),
         "sources": {"hrsa": HRSA_URL, "zcta": ZCTA_URL},
     })
     print(f"Wrote {total} sites in {len(cells)} cells ({approx} placed at ZIP centroid, {skipped} skipped), "
-          f"{len(zips)} ZIPs, {len(cities)} cities -> {OUT}")
+          f"{len(zips)} ZIPs, {len(cities)} cities, {len(pricing)} verified fee schedules -> {OUT}")
+
+
+def build_pricing(known_oids: set) -> dict:
+    """Publish only verified, valid records from pricing/data/. Drafts are never published."""
+    sys.path.insert(0, str(ROOT / "scripts" / "pricing"))
+    from validate import check  # noqa: E402
+
+    out = {}
+    today = datetime.now(timezone.utc).date()
+    for f in sorted((ROOT / "pricing" / "data").glob("*.json")):
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        errs = check(rec, published=True)
+        if errs or rec["oid"] != f.stem:
+            raise SystemExit(f"Refusing to build: {f} is invalid: {errs or 'file name != oid'}")
+        if rec["oid"] not in known_oids:
+            print(f"warning: {f.name} oid not in current HRSA data; skipped")
+            continue
+        age_days = (today - datetime.fromisoformat(rec["effective"]).date()).days
+        out[rec["oid"]] = {
+            "tiers": [t["max_fpg"] for t in rec["tiers"]],
+            "fees": [{k: v for k, v in fee.items() if k in ("service", "item", "primary", "type", "amounts", "unit", "note")}
+                     for fee in rec["fees"]],
+            "effective": rec["effective"],
+            "fpg_year": rec["fpg_year"],
+            "source": rec["source_url"],
+            "verified_on": rec["verified_on"],
+            "stale": age_days > 456,  # ~15 months: schedules should be refreshed yearly
+        }
+    return out
 
 
 if __name__ == "__main__":

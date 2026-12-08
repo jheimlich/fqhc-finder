@@ -54,6 +54,38 @@
           </label>
         </div>
       </form>
+
+      <details class="calc" id="calc">
+        <summary data-i18n="calcTitle">What would I pay? (optional)</summary>
+        <form id="calc-form" class="calc-form">
+          <p class="calc-help" data-i18n="calcHelp">Fees at community health centers depend on your household size and income. This stays on your device; it is never sent anywhere.</p>
+          <div class="calc-row">
+            <label>
+              <span data-i18n="hhSize">People in household</span>
+              <select id="hh" name="hh">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+                <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="income">Household income before taxes</span>
+              <span class="money-input">
+                <span aria-hidden="true">$</span>
+                <input id="income" name="income" type="text" inputmode="numeric" autocomplete="off" placeholder="0">
+              </span>
+            </label>
+            <label>
+              <span data-i18n="per">Per</span>
+              <select id="period" name="period">
+                <option value="12" data-i18n="month">month</option>
+                <option value="1" selected data-i18n="year">year</option>
+              </select>
+            </label>
+            <button type="submit" class="btn primary" data-i18n="calcGo">See my costs</button>
+          </div>
+          <p id="calc-result" class="calc-result" role="status" aria-live="polite"></p>
+        </form>
+      </details>
     </section>
 
     <section id="results" class="results" tabindex="-1" aria-labelledby="results-heading">
@@ -107,6 +139,7 @@
         <p class="org"></p>
         <address class="addr"></address>
         <ul class="badges"></ul>
+        <div class="price" hidden></div>
       </div>
       <div class="actions">
         <a class="btn primary call"><span data-i18n="call">Call</span></a>

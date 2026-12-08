@@ -1,0 +1,8 @@
+{
+  "_source": "HHS Poverty Guidelines, Federal Register Vol. 91 No. 10 (Jan 15, 2026), https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
+  "2026": {
+    "contiguous": { "base": 15960, "per_person": 5680 },
+    "AK": { "base": 19950, "per_person": 7100 },
+    "HI": { "base": 18360, "per_person": 6530 }
+  }
+}
