@@ -22,6 +22,8 @@ import json
 import math
 import shutil
 import sys
+import time
+import urllib.error
 import urllib.request
 import zipfile
 from collections import defaultdict
@@ -53,8 +55,17 @@ def fetch(url: str, name: str, use_cache: bool) -> bytes:
         return path.read_bytes()
     print(f"Downloading {url}")
     req = urllib.request.Request(url, headers={"User-Agent": "fqhc-finder-build/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        data = r.read()
+    # HRSA's server occasionally refuses a request (seen: one-off HTTP 403 in a Cloudflare build), so retry.
+    for attempt, wait in enumerate((30, 90, None), start=1):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = r.read()
+            break
+        except (urllib.error.URLError, TimeoutError) as e:
+            if wait is None:
+                raise
+            print(f"  attempt {attempt} failed ({e}); retrying in {wait}s")
+            time.sleep(wait)
     path.write_bytes(data)
     return data
 
