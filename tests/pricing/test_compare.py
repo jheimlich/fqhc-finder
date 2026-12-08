@@ -1,0 +1,88 @@
+import copy
+import unittest
+
+from tests.pricing import _paths  # noqa: F401
+from tests.pricing.fixtures import VERIFIED_046560, pass_output
+from compare import compare_passes, compare_to_verified, normalize_item
+
+
+def codes(cs):
+    return [c.code for c in cs]
+
+
+class Passes(unittest.TestCase):
+    def test_identical_passes_no_concerns(self):
+        self.assertEqual(compare_passes("x", pass_output(), pass_output()), [])
+
+    def test_amount_mismatch_names_row_and_values(self):
+        b = pass_output()
+        b["record"]["fees"][0]["amounts"][1] = 49
+        [c] = compare_passes("x", pass_output(), b)
+        self.assertEqual((c.code, c.row, c.values), ("amount_mismatch", "Medical, Behavioral", [[36, 48, 60, 72], [36, 49, 60, 72]]))
+
+    def test_null_amounts_compare_equal(self):
+        a = pass_output()
+        a["record"]["fees"][0]["amounts"] = [None, 10, 20, 30]
+        self.assertEqual(compare_passes("x", a, copy.deepcopy(a)), [])
+
+    def test_item_wording_is_normalized(self):
+        b = pass_output()
+        for f in b["record"]["fees"]:
+            f["item"] = f["item"].upper().replace(",", " ")
+        self.assertEqual(compare_passes("x", pass_output(), b), [])
+        self.assertEqual(normalize_item("Initial  Dental, Optometry."), "initial dental optometry")
+
+    def test_different_chosen_doc_is_concern(self):
+        b = pass_output(review_overrides={"chosen_doc": "https://example.org/old.pdf"})
+        self.assertEqual(codes(compare_passes("x", pass_output(), b)), ["source_mismatch"])
+
+    def test_tier_mismatch(self):
+        b = pass_output()
+        b["record"]["tiers"][1]["max_fpg"] = 138
+        self.assertIn("tier_mismatch", codes(compare_passes("x", pass_output(), b)))
+
+    def test_row_missing(self):
+        b = pass_output()
+        b["record"]["fees"].pop()
+        self.assertEqual(codes(compare_passes("x", pass_output(), b)), ["row_missing"])
+
+    def test_type_and_primary_mismatch(self):
+        b = pass_output()
+        b["record"]["fees"][0]["type"] = "percent_discount"
+        b["record"]["fees"][6]["primary"] = True
+        self.assertEqual(sorted(codes(compare_passes("x", pass_output(), b))), ["primary_mismatch", "type_mismatch"])
+
+    def test_labels_and_notes_not_compared(self):
+        b = pass_output()
+        b["record"]["tiers"][0]["label"] = "Nominal"
+        b["record"]["notes"] = "different words"
+        b["record"]["fees"][0]["unit"] = "each"
+        self.assertEqual(compare_passes("x", pass_output(), b), [])
+
+
+class Verified(unittest.TestCase):
+    def test_verified_reproduced_with_different_split_is_not_failure(self):
+        draft = copy.deepcopy(VERIFIED_046560)
+        draft["fees"] = [f for f in draft["fees"] if not (f["service"] == "behavioral")]  # one row, not split
+        failures, notes = compare_to_verified(draft, VERIFIED_046560)
+        self.assertEqual(failures, [])
+        self.assertTrue(notes)
+
+    def test_verified_amount_difference_is_failure(self):
+        draft = copy.deepcopy(VERIFIED_046560)
+        draft["fees"][2]["amounts"][2] = 74
+        failures, _ = compare_to_verified(draft, VERIFIED_046560)
+        self.assertTrue(failures)
+
+    def test_verified_tier_difference_is_failure(self):
+        draft = copy.deepcopy(VERIFIED_046560)
+        draft["tiers"][1]["max_fpg"] = 138
+        failures, _ = compare_to_verified(draft, VERIFIED_046560)
+        self.assertTrue(failures)
+
+    def test_exact_copy_has_no_failures_or_notes(self):
+        self.assertEqual(compare_to_verified(copy.deepcopy(VERIFIED_046560), VERIFIED_046560), ([], []))
+
+
+if __name__ == "__main__":
+    unittest.main()

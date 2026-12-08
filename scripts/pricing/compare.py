@@ -1,0 +1,72 @@
+"""Compare two independent transcriptions, or a draft against a human-verified record."""
+import re
+
+from concerns import Concern
+
+
+def normalize_item(s: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", str(s).lower())).strip()
+
+
+def _rows(record: dict) -> dict:
+    return {(f.get("service"), normalize_item(f.get("item", ""))): f for f in record.get("fees", [])}
+
+
+def _tiers(record: dict) -> list:
+    return [t.get("max_fpg") for t in record.get("tiers", [])]
+
+
+def compare_passes(oid: str, a: dict, b: dict) -> list[Concern]:
+    """a and b are pass outputs: {"record": ..., "review": {"chosen_doc": ...}}. Labels, notes and units are ignored."""
+    out = []
+    da, db = a.get("review", {}).get("chosen_doc"), b.get("review", {}).get("chosen_doc")
+    if da != db:
+        out.append(Concern(oid, "source_mismatch", "The two transcriptions picked different documents.", values=[da, db]))
+    ra, rb = a["record"], b["record"]
+    if _tiers(ra) != _tiers(rb):
+        out.append(Concern(oid, "tier_mismatch", "The income tiers (% of poverty level) differ.", values=[_tiers(ra), _tiers(rb)]))
+    rows_a, rows_b = _rows(ra), _rows(rb)
+    for key in sorted(rows_a.keys() ^ rows_b.keys(), key=str):
+        f = rows_a.get(key) or rows_b.get(key)
+        which = "first" if key in rows_a else "second"
+        out.append(Concern(oid, "row_missing", f"Row only in the {which} transcription ({key[0]}).", row=f.get("item")))
+    for key in sorted(rows_a.keys() & rows_b.keys(), key=str):
+        fa, fb = rows_a[key], rows_b[key]
+        if fa.get("amounts") != fb.get("amounts"):
+            out.append(Concern(oid, "amount_mismatch", f"Prices differ ({key[0]}).", row=fa.get("item"),
+                               values=[fa.get("amounts"), fb.get("amounts")]))
+        if fa.get("type") != fb.get("type"):
+            out.append(Concern(oid, "type_mismatch", f"Fee type differs ({key[0]}).", row=fa.get("item"),
+                               values=[fa.get("type"), fb.get("type")]))
+        if bool(fa.get("primary")) != bool(fb.get("primary")):
+            out.append(Concern(oid, "primary_mismatch", f"Disagree on whether this is the headline price ({key[0]}).",
+                               row=fa.get("item"), values=[bool(fa.get("primary")), bool(fb.get("primary"))]))
+    return out
+
+
+def compare_to_verified(draft: dict, verified: dict) -> tuple[list[str], list[str]]:
+    """Failures: tiers differ, or a verified row's prices/type don't appear in the draft under the same item.
+    Notes: service mapping, row splitting and headline choices that differ (for a person to judge)."""
+    failures, notes = [], []
+    if _tiers(draft) != _tiers(verified):
+        failures.append(f"tiers differ: {_tiers(draft)} vs verified {_tiers(verified)}")
+    draft_rows = draft.get("fees", [])
+    draft_keys = _rows(draft)
+    for v in verified.get("fees", []):
+        item = normalize_item(v.get("item", ""))
+        d = draft_keys.get((v.get("service"), item))
+        # Same service + item must match exactly; only when the draft maps the row to another service
+        # may any row with the same item reproduce it.
+        candidates = [d] if d is not None else [r for r in draft_rows if normalize_item(r.get("item", "")) == item]
+        if not any(r.get("amounts") == v.get("amounts") and r.get("type") == v.get("type") for r in candidates):
+            failures.append(f"{v.get('service')}: {v.get('item')} {v.get('amounts')} not reproduced")
+            continue
+        if d is None:
+            notes.append(f"{v.get('service')}: {v.get('item')} reproduced under a different service")
+        elif bool(d.get("primary")) != bool(v.get("primary")):
+            notes.append(f"{v.get('service')}: {v.get('item')} headline flag differs")
+    verified_keys = _rows(verified)
+    for key, d in draft_keys.items():
+        if key not in verified_keys:
+            notes.append(f"extra draft row {key[0]}: {d.get('item')}")
+    return failures, notes
