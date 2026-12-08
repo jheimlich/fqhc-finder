@@ -133,7 +133,7 @@
         {
           "oid": "0417140",
           "code": "changes_published",
-          "message": "Differs from the published schedule: service_mismatch Dietitian/Nutritionist; row_missing Level III GYN Procedures; row_missing Level Ill GYN Procedures; row_missing Clinical Pharmacy; row_missing Insulin and Injectable Epinephrine Only (Cost+Admin Fee); row_missing Prescriptions (Cost + Admin Fee); row_missing Specialty Prescriptions; primary_mismatch Comp Exam (including X-rays); primary_mismatch Exams (Recall Limited including X-rays) & Preventative {Prophy, Fluoride & Sealants)",
+          "message": "Differs from the published schedule: service_mismatch Dietitian/Nutritionist; row_missing Level III GYN Procedures; row_missing Level Ill GYN Procedures; row_missing Clinical Pharmacy; row_missing Insulin and Injectable Epinephrine Only (Cost+Admin Fee); row_missing Prescriptions (Cost + Admin Fee); row_missing Specialty Prescriptions; primary_mismatch Comp Exam (including X-rays); primary_mismatch Exams (Recall Limited including X-rays) & Preventative {Prophy, Fluoride & Sealants); effective 2026-04-10 → 2025-07-01",
           "row": null,
           "values": null
         }

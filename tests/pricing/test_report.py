@@ -28,6 +28,11 @@ class Report(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp)
 
+    def test_money_formatting(self):
+        rows = [{**RESULTS[0], "headline": {"pharmacy": [5.5, None, "7", 8]}}]
+        md, _ = write_report("X", rows, self.tmp, date(2026, 12, 8))
+        self.assertIn("pharmacy $5.50 / — / 7 / $8", md.read_text())
+
     def test_report_sections_in_order_and_json_round_trips(self):
         md, js = write_report("TN", RESULTS, self.tmp, date(2026, 12, 8))
         self.assertEqual((md.name, js.name), ("2026-12-08-TN.md", "2026-12-08-TN.json"))

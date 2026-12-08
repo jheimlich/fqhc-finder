@@ -10,7 +10,9 @@ SECTIONS = [("clean", "Ready to approve"), ("concerns", "Concerns"), ("unchanged
 def _money(a):
     if a is None:
         return "—"
-    return f"${a:g}"
+    if isinstance(a, bool) or not isinstance(a, (int, float)):
+        return str(a)
+    return f"${a:,.0f}" if float(a).is_integer() else f"${a:,.2f}"
 
 
 def _as_dict(c):

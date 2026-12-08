@@ -16,7 +16,9 @@ TIMEOUT_S = 600
 # (measured: $0.38 -> $0.03 equivalent for a trivial call), which stretches the subscription's limits.
 SYSTEM_PROMPT = ("You transcribe health center sliding fee schedules into JSON exactly as instructed. "
                  "Use the Read tool to open the files you are given. Never guess a number.")
-_LIMIT = re.compile(r"usage limit|rate limit|limit will reset", re.I)
+# Several phrasings seen across Claude Code versions ("usage limit reached", "5-hour limit reached ∙ resets 3pm",
+# "You've hit your limit", "Weekly limit reached").
+_LIMIT = re.compile(r"usage limit|rate limit|limit reached|hit your limit|limit will reset|\bresets\b", re.I)
 
 
 class BackendError(Exception):
@@ -45,6 +47,8 @@ class ClaudeCodeBackend:
             proc = self.runner(argv, capture_output=True, text=True, timeout=TIMEOUT_S, cwd=ROOT)
         except subprocess.TimeoutExpired as e:
             raise BackendError(f"claude timed out after {TIMEOUT_S}s") from e
+        except FileNotFoundError as e:
+            raise BackendError("claude CLI not found on PATH; install Claude Code or run from a shell where `claude` works") from e
         try:
             res = json.loads(proc.stdout)
         except json.JSONDecodeError:

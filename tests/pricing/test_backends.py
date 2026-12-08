@@ -32,6 +32,19 @@ class ClaudeCode(unittest.TestCase):
         with self.assertRaises(UsageLimitReached):
             ClaudeCodeBackend(runner=fake(out)).run("p", {})
 
+    def test_other_limit_wordings_raise_usage_limit(self):
+        for msg in ["5-hour limit reached \u2219 resets 3pm", "You've hit your limit \u00b7 resets 2am", "Weekly limit reached"]:
+            out = json.dumps({"is_error": True, "result": msg})
+            with self.assertRaises(UsageLimitReached, msg=msg):
+                ClaudeCodeBackend(runner=fake(out)).run("p", {})
+
+    def test_missing_cli_is_backend_error(self):
+        def run(argv, **kw):
+            raise FileNotFoundError("claude")
+        with self.assertRaises(BackendError) as cm:
+            ClaudeCodeBackend(runner=run).run("p", {})
+        self.assertIn("not found", str(cm.exception))
+
     def test_nonzero_exit_or_garbage_raises_backend_error(self):
         with self.assertRaises(BackendError):
             ClaudeCodeBackend(runner=fake("oops", code=1)).run("p", {})

@@ -59,6 +59,16 @@ class Passes(unittest.TestCase):
         self.assertEqual(codes(cs), ["service_mismatch"])
         self.assertEqual(cs[0].values, ["medical", "other"])
 
+    def test_duplicate_rows_with_different_prices_is_concern(self):
+        a, b = pass_output(), pass_output()
+        b["record"]["fees"].insert(0, {**b["record"]["fees"][0], "amounts": [999, 999, 999, 999], "primary": False})
+        self.assertTrue(compare_passes("x", a, b))  # an extra same-label row in one pass must not vanish
+
+    def test_duplicate_rows_with_same_prices_agree(self):
+        a = pass_output()
+        a["record"]["fees"].append({**a["record"]["fees"][0], "primary": False, "unit": "per group visit"})
+        self.assertEqual(compare_passes("x", a, copy.deepcopy(a)), [])
+
     def test_labels_and_notes_not_compared(self):
         b = pass_output()
         b["record"]["tiers"][0]["label"] = "Nominal"

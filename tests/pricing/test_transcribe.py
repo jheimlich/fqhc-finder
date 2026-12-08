@@ -122,6 +122,49 @@ class ProcessOrg(Base):
         self.assertEqual(r["status"], "concerns")
         self.assertIn("invalid_record", [c.code for c in r["concerns"]])
 
+    def _bad(self, mutate):
+        bad = pass_output()
+        mutate(bad)
+        return transcribe.process_org(cand(), FakeBackend([bad, copy.deepcopy(bad)]), self.run_dir, TODAY)
+
+    def test_malformed_values_are_invalid_record_not_crash(self):
+        cases = {
+            "null tier": lambda p: p["record"]["tiers"][0].update(max_fpg=None),
+            "primary without service": lambda p: p["record"]["fees"][0].pop("service"),
+            "string fpg base": lambda p: p["review"].update(fpg_base_seen="15,960"),
+            "scalar amounts": lambda p: p["record"]["fees"][2].update(amounts=5),
+            "string amount": lambda p: p["record"]["fees"][2].update(amounts=["25", 31, 47, 59]),
+        }
+        for name, mutate in cases.items():
+            with self.subTest(name):
+                r = self._bad(mutate)
+                self.assertEqual(r["status"], "concerns")
+                self.assertIn("invalid_record", [c.code for c in r["concerns"]])
+                self.assertFalse((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+
+    def test_stale_draft_removed_when_run_is_unchanged(self):
+        (self.tmp / "pricing" / "data" / "046560.json").write_text(json.dumps(VERIFIED_046560))
+        old = self.tmp / "pricing" / "drafts" / "046560.json"
+        old.write_text("{}")
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "unchanged")
+        self.assertFalse(old.exists())
+
+    def test_stale_draft_removed_when_record_invalid(self):
+        old = self.tmp / "pricing" / "drafts" / "046560.json"
+        old.write_text("{}")
+        self._bad(lambda p: p["record"]["fees"][0].update(amounts=[1, 2]))
+        self.assertFalse(old.exists())
+
+    def test_new_guideline_year_with_same_prices_is_not_unchanged(self):
+        pub = copy.deepcopy(VERIFIED_046560)
+        pub.update(fpg_year=2025, effective="2025-07-01")
+        (self.tmp / "pricing" / "data" / "046560.json").write_text(json.dumps(pub))
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "concerns")
+        self.assertIn("changes_published", [c.code for c in r["concerns"]])
+        self.assertTrue((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+
     def test_oid_and_org_come_from_candidates(self):
         p = pass_output(record_overrides={"oid": "WRONG", "organization": "Wrong Name"})
         r = transcribe.process_org(cand(), FakeBackend([p, copy.deepcopy(p)]), self.run_dir, TODAY)
@@ -155,6 +198,29 @@ class Main(Base):
         transcribe.get_backend = lambda name, model: second
         self.assertEqual(transcribe.main(["--state", "TN"]), 0)
         self.assertEqual(second.calls, 1)  # only the missing pass 2 of the second org
+
+    def test_unexpected_exception_is_error_and_batch_continues(self):
+        self.write_cand(cand("046560"))
+        self.write_cand(cand("999999", org="SECOND CENTER"))
+        real = transcribe.process_org
+        def flaky(c, *a, **k):
+            if c["oid"] == "046560":
+                raise RuntimeError("surprise")
+            return real(c, *a, **k)
+        transcribe.process_org = flaky
+        try:
+            transcribe.get_backend = lambda name, model: FakeBackend([pass_output(), pass_output()])
+            self.assertEqual(transcribe.main(["--state", "TN"]), 0)
+        finally:
+            transcribe.process_org = real
+        rep = json.loads(next((self.tmp / "pricing" / "reports").glob("*-TN.json")).read_text())
+        self.assertEqual(sorted(r["status"] for r in rep["results"]), ["clean", "error"])
+
+    def test_three_backend_errors_in_a_row_stop_with_3(self):
+        for oid in ("046560", "999999", "888888"):
+            self.write_cand(cand(oid, org=f"ORG {oid}"))
+        transcribe.get_backend = lambda name, model: FakeBackend([BackendError("x")] * 6)
+        self.assertEqual(transcribe.main(["--state", "TN"]), 3)
 
     def test_no_document_org_does_not_stop_batch(self):
         self.write_cand(cand("888888", docs=False, org="NO DOCS"))
