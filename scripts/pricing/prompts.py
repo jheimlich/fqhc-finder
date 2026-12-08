@@ -57,7 +57,7 @@ _RULES = """Rules:
 - effective: the effective date printed on the document. If none is printed, use the most specific date you can find (document date, or a date in the file name) and set review.effective_stated to false.
 - fpg_year: the year of the poverty guidelines the schedule uses.
 - review.fpg_base_seen: if the document prints annual income limits by household size, the 100%-of-poverty annual income for a 1-person household; otherwise null.
-- review.omitted: anything on the schedule you could not capture in this format (e.g. "page 2 pharmacy schedule with 5 columns"); empty if nothing.
+- review.omitted: prices or fee conditions on the schedule you could not capture in this format (e.g. "page 2 pharmacy schedule with 5 columns"); empty if nothing. The household-size income limits table is expected and is not omitted content.
 - notes: general conditions printed on the schedule (what the nominal fee excludes, who it is waived for)."""
 
 _INTROS = {

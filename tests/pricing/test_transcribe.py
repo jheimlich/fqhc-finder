@@ -1,0 +1,158 @@
+import copy
+import json
+import shutil
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+from tests.pricing import _paths  # noqa: F401
+from tests.pricing._paths import ROOT
+from tests.pricing.fixtures import DOC_URL, VERIFIED_046560, pass_output
+import transcribe
+from backends import BackendError, UsageLimitReached
+
+TODAY = date(2026, 12, 8)
+
+
+class FakeBackend:
+    """Returns queued pass outputs; raises UsageLimitReached on call number `limit_at` (1-based)."""
+    def __init__(self, outputs, limit_at=None):
+        self.outputs, self.limit_at, self.calls = list(outputs), limit_at, 0
+
+    def run(self, prompt, schema):
+        self.calls += 1
+        if self.limit_at == self.calls:
+            raise UsageLimitReached("Claude usage limit reached")
+        out = self.outputs.pop(0)
+        if isinstance(out, Exception):
+            raise out
+        return {"output": out, "cost_usd": 0.05}
+
+
+def cand(oid="046560", docs=True, org="HARDIN COUNTY REGIONAL HEALTH CENTER"):
+    return {"oid": oid, "organization": org, "state": "TN", "websites": ["https://www.lifespanhealth.com"],
+            "candidates": [{"url": DOC_URL, "kind": "pdf", "via": "https://www.lifespanhealth.com/billing-information/", "score": 12}],
+            "docs": [{"url": DOC_URL, "file": f".cache/pricing/docs/{oid}/a.pdf", "bytes": 4}] if docs else []}
+
+
+class Base(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        (self.tmp / "pricing" / "drafts").mkdir(parents=True)
+        (self.tmp / "pricing" / "data").mkdir(parents=True)
+        (self.tmp / "pricing" / "reports").mkdir(parents=True)
+        shutil.copy(ROOT / "pricing" / "fpg.json", self.tmp / "pricing" / "fpg.json")
+        self.cands = self.tmp / ".cache" / "pricing" / "candidates"
+        self.cands.mkdir(parents=True)
+        for oid in ("046560", "999999", "888888"):
+            d = self.tmp / ".cache" / "pricing" / "docs" / oid
+            d.mkdir(parents=True)
+            (d / "a.pdf").write_bytes(b"%PDF")
+        self._root, self._gb = transcribe.ROOT, transcribe.get_backend
+        transcribe.ROOT = self.tmp
+        self.run_dir = self.tmp / ".cache" / "pricing" / "runs" / "t"
+        self.run_dir.mkdir(parents=True)
+
+    def tearDown(self):
+        transcribe.ROOT, transcribe.get_backend = self._root, self._gb
+        shutil.rmtree(self.tmp)
+
+    def write_cand(self, c):
+        (self.cands / f"{c['oid']}.json").write_text(json.dumps(c))
+
+
+class ProcessOrg(Base):
+    def test_clean_org_writes_draft(self):
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
+        self.assertEqual((r["status"], r["concerns"]), ("clean", []))
+        draft = json.loads((self.tmp / "pricing" / "drafts" / "046560.json").read_text())
+        self.assertEqual(draft["status"], "draft")
+        self.assertEqual(draft["source_url"], DOC_URL)
+        self.assertEqual(draft["source_kind"], "center_site")
+        self.assertEqual(draft["found_on"], "https://www.lifespanhealth.com/billing-information/")
+        self.assertEqual(len(draft["source_sha256"]), 64)
+        self.assertEqual(draft["extracted_by"], "claude-code:opus x2")
+        self.assertEqual(r["headline"]["medical"], [36, 48, 60, 72])
+        self.assertAlmostEqual(r["cost_usd"], 0.10)
+
+    def test_disagreement_yields_concerns_and_still_writes_draft(self):
+        b = pass_output()
+        b["record"]["fees"][0]["amounts"][1] = 49
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), b]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "concerns")
+        self.assertEqual([c.code for c in r["concerns"]], ["amount_mismatch"])
+        self.assertTrue((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+
+    def test_no_pdf_is_no_document(self):
+        fb = FakeBackend([])
+        r = transcribe.process_org(cand(docs=False), fb, self.run_dir, TODAY)
+        self.assertEqual(r["status"], "no_document")
+        self.assertEqual(fb.calls, 0)
+
+    def test_unchanged_published_record_writes_no_draft(self):
+        (self.tmp / "pricing" / "data" / "046560.json").write_text(json.dumps(VERIFIED_046560))
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "unchanged")
+        self.assertFalse((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+
+    def test_changed_published_record_flags_changes_published(self):
+        pub = copy.deepcopy(VERIFIED_046560)
+        pub["fees"][0]["amounts"] = [30, 40, 50, 60]
+        (self.tmp / "pricing" / "data" / "046560.json").write_text(json.dumps(pub))
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "concerns")
+        self.assertIn("changes_published", [c.code for c in r["concerns"]])
+        self.assertTrue((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+
+    def test_malformed_model_record_is_invalid_record_concern_not_crash(self):
+        bad = pass_output()
+        bad["record"]["fees"][0]["amounts"] = [1, 2]
+        bad["record"]["fees"][1]["service"] = "surgery"
+        r = transcribe.process_org(cand(), FakeBackend([bad, copy.deepcopy(bad)]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "concerns")
+        self.assertIn("invalid_record", [c.code for c in r["concerns"]])
+        self.assertFalse((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+
+    def test_structurally_broken_output_is_invalid_record(self):
+        broken = {"record": {"fees": "nope", "tiers": None}, "review": {}}
+        r = transcribe.process_org(cand(), FakeBackend([broken, broken]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "concerns")
+        self.assertIn("invalid_record", [c.code for c in r["concerns"]])
+
+    def test_oid_and_org_come_from_candidates(self):
+        p = pass_output(record_overrides={"oid": "WRONG", "organization": "Wrong Name"})
+        r = transcribe.process_org(cand(), FakeBackend([p, copy.deepcopy(p)]), self.run_dir, TODAY)
+        draft = json.loads((self.tmp / "pricing" / "drafts" / "046560.json").read_text())
+        self.assertEqual(draft["oid"], "046560")
+        self.assertEqual(draft["organization"], "Hardin County Regional Health Center")
+
+    def test_backend_error_is_error_status(self):
+        r = transcribe.process_org(cand(), FakeBackend([BackendError("boom")]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "error")
+
+
+class Main(Base):
+    def test_usage_limit_mid_batch_returns_3_and_resume_skips_done_passes(self):
+        self.write_cand(cand("046560"))
+        self.write_cand(cand("999999", org="SECOND CENTER"))
+        first = FakeBackend([pass_output(), pass_output(), pass_output()], limit_at=4)
+        transcribe.get_backend = lambda name, model: first
+        self.assertEqual(transcribe.main(["--state", "TN"]), 3)
+        self.assertEqual(first.calls, 4)
+        second = FakeBackend([pass_output()])
+        transcribe.get_backend = lambda name, model: second
+        self.assertEqual(transcribe.main(["--state", "TN"]), 0)
+        self.assertEqual(second.calls, 1)  # only the missing pass 2 of the second org
+
+    def test_no_document_org_does_not_stop_batch(self):
+        self.write_cand(cand("888888", docs=False, org="NO DOCS"))
+        self.write_cand(cand("046560"))
+        transcribe.get_backend = lambda name, model: FakeBackend([pass_output(), pass_output()])
+        self.assertEqual(transcribe.main(["--state", "TN"]), 0)
+        rep = json.loads(next((self.tmp / "pricing" / "reports").glob("*-TN.json")).read_text())
+        self.assertEqual(sorted(r["status"] for r in rep["results"]), ["clean", "no_document"])
+
+
+if __name__ == "__main__":
+    unittest.main()

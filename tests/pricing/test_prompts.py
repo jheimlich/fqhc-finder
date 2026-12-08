@@ -25,6 +25,10 @@ class Prompts(unittest.TestCase):
             self.assertIn("primary", p)
             self.assertIn("most recent", p)
 
+    def test_income_table_is_not_omitted_content(self):
+        for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
+            self.assertIn("income limits table", p)
+
     def test_neither_pass_mentions_the_other(self):
         for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
             self.assertNotIn("pass 1", p.lower())
