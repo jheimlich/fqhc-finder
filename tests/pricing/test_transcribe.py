@@ -1,4 +1,6 @@
+import contextlib
 import copy
+import io
 import json
 import shutil
 import tempfile
@@ -133,6 +135,15 @@ class ProcessOrg(Base):
 
 
 class Main(Base):
+    def setUp(self):
+        super().setUp()
+        self._quiet = contextlib.redirect_stdout(io.StringIO())
+        self._quiet.__enter__()
+
+    def tearDown(self):
+        self._quiet.__exit__(None, None, None)
+        super().tearDown()
+
     def test_usage_limit_mid_batch_returns_3_and_resume_skips_done_passes(self):
         self.write_cand(cand("046560"))
         self.write_cand(cand("999999", org="SECOND CENTER"))
