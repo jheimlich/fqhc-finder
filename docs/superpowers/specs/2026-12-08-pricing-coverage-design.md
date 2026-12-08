@@ -1,6 +1,6 @@
 # Sliding-fee coverage: agent review, national discovery, FOIA, and center submissions
 
-Date: 2026-12-08 · Status: draft for approval
+Date: 2026-12-08 · Status: approved by jheimlich 2026-12-08
 
 ## Intent
 
