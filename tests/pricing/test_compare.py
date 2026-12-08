@@ -52,6 +52,13 @@ class Passes(unittest.TestCase):
         b["record"]["fees"][6]["primary"] = True
         self.assertEqual(sorted(codes(compare_passes("x", pass_output(), b))), ["primary_mismatch", "type_mismatch"])
 
+    def test_service_mapping_difference_is_service_mismatch(self):
+        b = pass_output()
+        b["record"]["fees"][6]["service"] = "other"  # same row, same prices, different category
+        cs = compare_passes("x", pass_output(), b)
+        self.assertEqual(codes(cs), ["service_mismatch"])
+        self.assertEqual(cs[0].values, ["medical", "other"])
+
     def test_labels_and_notes_not_compared(self):
         b = pass_output()
         b["record"]["tiers"][0]["label"] = "Nominal"
@@ -77,6 +84,20 @@ class Verified(unittest.TestCase):
     def test_verified_tier_difference_is_failure(self):
         draft = copy.deepcopy(VERIFIED_046560)
         draft["tiers"][1]["max_fpg"] = 138
+        failures, _ = compare_to_verified(draft, VERIFIED_046560)
+        self.assertTrue(failures)
+
+    def test_label_difference_with_same_prices_is_note_not_failure(self):
+        draft = copy.deepcopy(VERIFIED_046560)
+        draft["fees"][6]["item"] = "Chronic Care Mgmt"  # printed label read differently, same prices
+        failures, notes = compare_to_verified(draft, VERIFIED_046560)
+        self.assertEqual(failures, [])
+        self.assertTrue(any("label" in n for n in notes))
+
+    def test_label_difference_with_different_prices_is_failure(self):
+        draft = copy.deepcopy(VERIFIED_046560)
+        draft["fees"][6]["item"] = "Chronic Care Mgmt"
+        draft["fees"][6]["amounts"] = [6, 7, 8, 10]
         failures, _ = compare_to_verified(draft, VERIFIED_046560)
         self.assertTrue(failures)
 

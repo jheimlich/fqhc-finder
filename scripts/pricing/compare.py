@@ -26,7 +26,18 @@ def compare_passes(oid: str, a: dict, b: dict) -> list[Concern]:
     if _tiers(ra) != _tiers(rb):
         out.append(Concern(oid, "tier_mismatch", "The income tiers (% of poverty level) differ.", values=[_tiers(ra), _tiers(rb)]))
     rows_a, rows_b = _rows(ra), _rows(rb)
-    for key in sorted(rows_a.keys() ^ rows_b.keys(), key=str):
+    only_a, only_b = set(rows_a) - set(rows_b), set(rows_b) - set(rows_a)
+    # Same row (item, prices, type) filed under different services: one concern, not two missing rows.
+    for ka in sorted(only_a, key=str):
+        fa = rows_a[ka]
+        kb = next((k for k in sorted(only_b, key=str) if k[1] == ka[1] and rows_b[k].get("amounts") == fa.get("amounts")
+                   and rows_b[k].get("type") == fa.get("type")), None)
+        if kb:
+            out.append(Concern(oid, "service_mismatch", "Same prices, but filed under different services.",
+                               row=fa.get("item"), values=[ka[0], kb[0]]))
+            only_a.discard(ka)
+            only_b.discard(kb)
+    for key in sorted(only_a | only_b, key=str):
         f = rows_a.get(key) or rows_b.get(key)
         which = "first" if key in rows_a else "second"
         out.append(Concern(oid, "row_missing", f"Row only in the {which} transcription ({key[0]}).", row=f.get("item")))
@@ -59,6 +70,13 @@ def compare_to_verified(draft: dict, verified: dict) -> tuple[list[str], list[st
         # may any row with the same item reproduce it.
         candidates = [d] if d is not None else [r for r in draft_rows if normalize_item(r.get("item", "")) == item]
         if not any(r.get("amounts") == v.get("amounts") and r.get("type") == v.get("type") for r in candidates):
+            # The printed label may be read differently (e.g. "Level Ill" for "Level III"); the same service with
+            # identical prices and type still reproduces the row.
+            relabeled = [r for r in draft_rows if not candidates and r.get("service") == v.get("service")
+                         and r.get("amounts") == v.get("amounts") and r.get("type") == v.get("type")]
+            if relabeled:
+                notes.append(f"{v.get('service')}: label differs: {v.get('item')!r} vs {relabeled[0].get('item')!r}")
+                continue
             failures.append(f"{v.get('service')}: {v.get('item')} {v.get('amounts')} not reproduced")
             continue
         if d is None:

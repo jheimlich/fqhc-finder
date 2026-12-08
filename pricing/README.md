@@ -28,6 +28,27 @@ python3 scripts/pricing/review.py 046560 --approve --by <github-name>
 git add pricing && git commit -m "Verify <org> fee schedule" && git push   # site rebuilds with it
 ```
 
+## Automated transcription (two passes + checks)
+
+`transcribe.py` turns the PDFs `discover.py` saved into drafts. Two independent passes run on the Claude Code
+subscription (`claude -p`, no API key); code then compares them row by row and applies rule checks (poverty-guideline
+year and income, effective date, tier bounds, prices that move the wrong way, headline over $100, off-site source,
+parts left out). Nothing is published: you still approve with `review.py`.
+
+```bash
+python3 scripts/pricing/transcribe.py --state TN          # or --oid 046560; add --fresh to redo saved passes
+#   → pricing/drafts/<oid>.json for each schedule, and pricing/reports/<date>-TN.md (+ .json)
+python3 scripts/pricing/accuracy.py --report pricing/reports/<date>-TN.json   # PASS/FAIL gate
+```
+
+The report has five sections: **Ready to approve** (both passes agree, no rule concerns), **Concerns** (each with
+the row, both values and a plain-English reason), **Unchanged** (already published, same numbers), **No document**
+(needs the discovery agent, a phone call, or the FOIA records), and **Errors**.
+If the subscription's usage limit is reached the run stops with exit code 3 and keeps finished passes
+(in `.cache/pricing/runs/`): run the same command again after the reset.
+
+Tests: `python3 -m unittest discover -s tests -t .`
+
 ## Record format
 
 `schema.json` is the reference. A record is shaped like the table in the document: **tiers are the columns,
@@ -38,6 +59,8 @@ fees are the rows**. Each row has one amount per tier, so a reviewer can check i
   - `type`: `flat` ($), `percent_discount` (% off full charge), or `cost_plus` (cost + $, common for pharmacy)
   - `primary: true` marks the one row per service shown as the headline price on the site
 - `oid` is the HRSA BHCMIS Organization ID (6–8 characters). Schedules belong to the organization, not the site.
+- Provenance: `source_kind` (`center_site`, `hrsa_foia`, `submission`), `source_sha256` (to detect changes),
+  `found_on` (the center's page linking to an off-site file). `verified_by` is a GitHub username or `employee:<domain>`.
 
 ## Pilot results (Tennessee, Dec 2026)
 

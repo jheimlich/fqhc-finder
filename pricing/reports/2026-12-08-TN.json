@@ -1,0 +1,358 @@
+{
+  "scope": "TN",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "oid": "041230",
+      "organization": "Ocoee Regional Health CORP",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041260",
+      "organization": "Chattanooga Hamilton County Hospital Authority",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0412790",
+      "organization": "Rural Health Services Consortium, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041290",
+      "organization": "Morgan County Health Council, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0413090",
+      "organization": "Cherokee Health Systems",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041330",
+      "organization": "Community Health of East Tennessee, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0413490",
+      "organization": "East Tennessee State University",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041370",
+      "organization": "Perry County Medical Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041410",
+      "organization": "Memphis Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041420",
+      "organization": "Matthew Walker Comprehensive Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041440",
+      "organization": "Mountain Peoples' Health Councils, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0417140",
+      "organization": "Christ Community Health Services Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0417140",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Dietitian/Nutritionist",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "0417140",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0417140",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Page 2 pharmacy schedule has a 5th column 'Slide 4' (no FPG range printed): Insulin and Injectable Epinephrine Cost+ $10.50; Clinical Pharmacy, Specialty Prescriptions and Prescriptions N/A in Slide 4; No effective date printed; 2025-07-01 taken from file name '7.1.25'. FPG year not printed; 2026 inferred from file name '2026'",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0417140",
+          "code": "changes_published",
+          "message": "Differs from the published schedule: service_mismatch Dietitian/Nutritionist; row_missing Level III GYN Procedures; row_missing Level Ill GYN Procedures; row_missing Clinical Pharmacy; row_missing Insulin and Injectable Epinephrine Only (Cost+Admin Fee); row_missing Prescriptions (Cost + Admin Fee); row_missing Specialty Prescriptions; primary_mismatch Comp Exam (including X-rays); primary_mismatch Exams (Recall Limited including X-rays) & Preventative {Prophy, Fluoride & Sealants)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0417140.json",
+      "cost_usd": 0.2573,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          50
+        ],
+        "behavioral": [
+          25,
+          35,
+          45,
+          50
+        ],
+        "dental": [
+          45,
+          50,
+          55,
+          60
+        ],
+        "pharmacy": [
+          5.5,
+          6.5,
+          7.5,
+          8.5
+        ]
+      }
+    },
+    {
+      "oid": "041780",
+      "organization": "Tennessee Department of Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042030",
+      "organization": "Hamilton County of",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042160",
+      "organization": "Dayspring Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044110",
+      "organization": "United Neighborhood Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0442510",
+      "organization": "Chota Community Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0450710",
+      "organization": "University Community Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045190",
+      "organization": "Hardeman County Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045420",
+      "organization": "Citizens of Lake County for Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046560",
+      "organization": "Hardin County Regional Health Center",
+      "status": "unchanged",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1789,
+      "headline": {
+        "medical": [
+          36,
+          48,
+          60,
+          72
+        ],
+        "behavioral": [
+          36,
+          48,
+          60,
+          72
+        ],
+        "dental": [
+          25,
+          31,
+          47,
+          59
+        ],
+        "vision": [
+          25,
+          31,
+          47,
+          59
+        ]
+      }
+    },
+    {
+      "oid": "046810",
+      "organization": "Rural Medical Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "049040",
+      "organization": "Tennessee Department of Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00473",
+      "organization": "Hope Family Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00496",
+      "organization": "Mercy Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00502",
+      "organization": "Rutherford County Primary Care Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01085",
+      "organization": "Maury Regional Hospital",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01161",
+      "organization": "Tri State Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01224",
+      "organization": "Tennessee Department of Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01382",
+      "organization": "Chattanooga C. A. R. E. S., Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}
