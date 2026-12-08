@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find a Community Health Center — low-cost care near you</title>
+  <meta name="description" content="Free, fast search for Federally Qualified Health Centers (FQHCs) near you. Care is available regardless of ability to pay, with fees based on income.">
+  <meta name="theme-color" content="#0d4f4a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230d4f4a'/><path d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23f4efe6'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#results" data-i18n="skip">Skip to results</a>
+
+  <header class="top">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span data-i18n="brand">Community Health Finder</span>
+    </a>
+    <button class="lang" id="lang" type="button" lang="es">Español</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 data-i18n="headline">Find a low-cost health center near you</h1>
+      <p class="lede" data-i18n="lede">Community health centers serve everyone — with or without insurance. Fees are based on your income.</p>
+
+      <form id="search" class="search" role="search">
+        <label for="q" class="visually-hidden" data-i18n="qLabel">ZIP code or city</label>
+        <div class="search-row">
+          <input id="q" name="q" type="search" inputmode="search" autocomplete="postal-code"
+                 placeholder="ZIP code or city, e.g. 37203 or Nashville, TN" data-i18n-placeholder="qPlaceholder"
+                 list="city-list" required>
+          <datalist id="city-list"></datalist>
+          <button type="submit" class="btn primary" data-i18n="find">Find care</button>
+        </div>
+        <div class="search-opts">
+          <button type="button" id="locate" class="btn link">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm9 3h-2.07A7 7 0 0 0 13 5.07V3h-2v2.07A7 7 0 0 0 5.07 11H3v2h2.07A7 7 0 0 0 11 18.93V21h2v-2.07A7 7 0 0 0 18.93 13H21v-2Zm-9 6a5 5 0 1 1 0-10 5 5 0 0 1 0 10Z"/></svg>
+            <span data-i18n="locate">Use my location</span>
+          </button>
+          <label class="radius">
+            <span data-i18n="within">Within</span>
+            <select id="radius" name="r">
+              <option value="5">5 mi</option>
+              <option value="10">10 mi</option>
+              <option value="25" selected>25 mi</option>
+              <option value="50">50 mi</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="hideSchool" checked>
+            <span data-i18n="hideSchool">Hide school-only sites</span>
+          </label>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" class="results" tabindex="-1" aria-labelledby="results-heading">
+      <div class="results-head" hidden>
+        <h2 id="results-heading" aria-live="polite"></h2>
+        <div class="view-toggle" role="group" aria-label="View">
+          <button type="button" class="btn chip" id="view-list" aria-pressed="true" data-i18n="list">List</button>
+          <button type="button" class="btn chip" id="view-map" aria-pressed="false" data-i18n="map">Map</button>
+        </div>
+      </div>
+      <p id="status" class="status" role="status"></p>
+      <div id="map" class="map" hidden></div>
+      <ol id="list" class="cards"></ol>
+      <button type="button" id="more" class="btn secondary more" hidden data-i18n="more">Show more</button>
+    </section>
+
+    <section class="explain" aria-labelledby="what">
+      <h2 id="what" data-i18n="whatTitle">What is a community health center?</h2>
+      <div class="explain-grid">
+        <div>
+          <h3 data-i18n="e1t">No one is turned away</h3>
+          <p data-i18n="e1">Federally Qualified Health Centers (FQHCs) must serve everyone, regardless of insurance or ability to pay.</p>
+        </div>
+        <div>
+          <h3 data-i18n="e2t">Fees based on income</h3>
+          <p data-i18n="e2">Every center offers a sliding fee discount. If your income is at or below the federal poverty level, you pay only a small fee or nothing.</p>
+        </div>
+        <div>
+          <h3 data-i18n="e3t">More than a doctor</h3>
+          <p data-i18n="e3">Most centers offer primary care, and many also offer dental, mental health, pharmacy, and help signing up for insurance.</p>
+        </div>
+      </div>
+      <p class="tip" data-i18n="tip">Tip: call ahead. Ask about the "sliding fee scale" and what documents to bring (usually proof of income and household size).</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>
+      <span data-i18n="source">Data: U.S. Health Resources &amp; Services Administration (HRSA), updated</span>
+      <time id="built"></time>.
+      <span data-i18n="notAffiliated">Independent public-service project, not affiliated with HRSA.</span>
+    </p>
+    <p data-i18n="emergency">In an emergency, call 911. For crisis support, call or text 988.</p>
+  </footer>
+
+  <template id="card-tpl">
+    <li class="card">
+      <div class="card-main">
+        <p class="dist"></p>
+        <h3 class="name"></h3>
+        <p class="org"></p>
+        <address class="addr"></address>
+        <ul class="badges"></ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary call"><span data-i18n="call">Call</span></a>
+        <a class="btn secondary dir" target="_blank" rel="noopener"><span data-i18n="directions">Directions</span></a>
+        <a class="btn secondary web" target="_blank" rel="noopener"><span data-i18n="website">Website</span></a>
+      </div>
+    </li>
+  </template>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
