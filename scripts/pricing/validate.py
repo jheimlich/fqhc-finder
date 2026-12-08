@@ -18,7 +18,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SERVICES = {"medical", "dental", "behavioral", "vision", "pharmacy", "lab", "other"}
 TOP_KEYS = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "source_page", "retrieved",
-            "extracted_by", "verified_by", "verified_on", "tiers", "fees", "notes"}
+            "extracted_by", "verified_by", "verified_on", "tiers", "fees", "notes",
+            "source_sha256", "source_kind", "found_on"}
+SOURCE_KINDS = {"center_site", "hrsa_foia", "submission"}
+VERIFIED_BY = re.compile(r"[A-Za-z0-9-]{1,39}|employee:[a-z0-9.-]+\.[a-z]{2,}")
 FEE_KEYS = {"service", "item", "primary", "type", "amounts", "unit", "note"}
 FEE_TYPES = {"flat", "percent_discount", "cost_plus"}
 REQUIRED = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "retrieved", "tiers", "fees"}
@@ -53,6 +56,14 @@ def check(rec: dict, published: bool) -> list[str]:
         errs.append("source_url must be an http(s) URL")
     if not isinstance(rec.get("fpg_year"), int) or rec.get("fpg_year", 0) < 2020:
         errs.append("fpg_year must be an integer >= 2020")
+    if "source_sha256" in rec and not re.fullmatch(r"[0-9a-f]{64}", str(rec["source_sha256"])):
+        errs.append("source_sha256 must be 64 lowercase hex characters")
+    if "source_kind" in rec and rec["source_kind"] not in SOURCE_KINDS:
+        errs.append(f"source_kind must be one of {sorted(SOURCE_KINDS)}")
+    if "found_on" in rec and not str(rec["found_on"]).startswith(("http://", "https://")):
+        errs.append("found_on must be an http(s) URL")
+    if "verified_by" in rec and not VERIFIED_BY.fullmatch(str(rec["verified_by"])):
+        errs.append("verified_by must be a GitHub username or employee:<domain>")
 
     tiers = rec.get("tiers")
     if not isinstance(tiers, list) or not tiers:

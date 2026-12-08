@@ -229,6 +229,13 @@ def main():
           f"{len(zips)} ZIPs, {len(cities)} cities, {len(pricing)} verified fee schedules -> {OUT}")
 
 
+def is_stale(effective, fpg_year: int, today) -> bool:
+    """'May be out of date': effective date over ~15 months old, or last year's poverty guidelines.
+    New guidelines count from Feb 15 (HHS publishes them in mid/late January)."""
+    current_fpg_year = today.year if (today.month, today.day) >= (2, 15) else today.year - 1
+    return (today - effective).days > 456 or fpg_year < current_fpg_year
+
+
 def build_pricing(known_oids: set) -> dict:
     """Publish only verified, valid records from pricing/data/. Drafts are never published."""
     sys.path.insert(0, str(ROOT / "scripts" / "pricing"))
@@ -244,7 +251,6 @@ def build_pricing(known_oids: set) -> dict:
         if rec["oid"] not in known_oids:
             print(f"warning: {f.name} oid not in current HRSA data; skipped")
             continue
-        age_days = (today - datetime.fromisoformat(rec["effective"]).date()).days
         out[rec["oid"]] = {
             "tiers": [t["max_fpg"] for t in rec["tiers"]],
             "fees": [{k: v for k, v in fee.items() if k in ("service", "item", "primary", "type", "amounts", "unit", "note")}
@@ -253,7 +259,8 @@ def build_pricing(known_oids: set) -> dict:
             "fpg_year": rec["fpg_year"],
             "source": rec["source_url"],
             "verified_on": rec["verified_on"],
-            "stale": age_days > 456,  # ~15 months: schedules should be refreshed yearly
+            "stale": is_stale(datetime.fromisoformat(rec["effective"]).date(), rec["fpg_year"], today),
+            "source_kind": rec.get("source_kind", "center_site"),
         }
     return out
 

@@ -4,31 +4,106 @@
   "title": "FQHC sliding fee discount schedule",
   "description": "One organization's sliding fee discount schedule (SFDS), shaped like the table in the source document: tiers are the columns, fees are the rows. Files in pricing/data/ are published; files in pricing/drafts/ are not. Enforced by scripts/pricing/validate.py.",
   "type": "object",
-  "required": ["oid", "organization", "status", "effective", "fpg_year", "source_url", "retrieved", "tiers", "fees"],
+  "required": [
+    "oid",
+    "organization",
+    "status",
+    "effective",
+    "fpg_year",
+    "source_url",
+    "retrieved",
+    "tiers",
+    "fees"
+  ],
   "additionalProperties": false,
   "properties": {
-    "oid": { "type": "string", "pattern": "^[0-9A-Z]{6,8}$", "description": "BHCMIS Organization ID from the HRSA sites file (6-8 chars, e.g. 044110 or 04E00473)" },
-    "organization": { "type": "string" },
-    "status": { "enum": ["draft", "verified"], "description": "Only 'verified' records may live in pricing/data/" },
-    "effective": { "type": "string", "format": "date", "description": "Date the schedule took effect (or the document date)" },
-    "fpg_year": { "type": "integer", "minimum": 2020 },
-    "source_url": { "type": "string", "format": "uri" },
-    "source_page": { "type": "integer", "minimum": 1 },
-    "retrieved": { "type": "string", "format": "date" },
-    "extracted_by": { "type": "string", "description": "'human:<github>' or 'model:<model-id>'" },
-    "verified_by": { "type": "string", "description": "GitHub username of the human who checked every number against the source" },
-    "verified_on": { "type": "string", "format": "date" },
+    "oid": {
+      "type": "string",
+      "pattern": "^[0-9A-Z]{6,8}$",
+      "description": "BHCMIS Organization ID from the HRSA sites file (6-8 chars, e.g. 044110 or 04E00473)"
+    },
+    "organization": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "verified"
+      ],
+      "description": "Only 'verified' records may live in pricing/data/"
+    },
+    "effective": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the schedule took effect (or the document date)"
+    },
+    "fpg_year": {
+      "type": "integer",
+      "minimum": 2020
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "retrieved": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "SHA-256 of the source document when it was transcribed; used to detect changes"
+    },
+    "source_kind": {
+      "enum": [
+        "center_site",
+        "hrsa_foia",
+        "submission"
+      ],
+      "description": "Where the source came from: the organization's own website (default), an HRSA FOIA release, or a submission"
+    },
+    "found_on": {
+      "type": "string",
+      "format": "uri",
+      "description": "The organization's own page that links to an off-domain source file (e.g. a site-builder CDN)"
+    },
+    "extracted_by": {
+      "type": "string",
+      "description": "'human:<github>' or 'model:<model-id>'"
+    },
+    "verified_by": {
+      "type": "string",
+      "pattern": "^([A-Za-z0-9-]{1,39}|employee:[a-z0-9.-]+\\.[a-z]{2,})$",
+      "description": "Who checked every number against the source: the reviewer's GitHub username, or employee:<domain> for a confirmed employee of the organization (email on the organization's website domain)"
+    },
+    "verified_on": {
+      "type": "string",
+      "format": "date"
+    },
     "tiers": {
       "type": "array",
       "minItems": 1,
       "description": "The columns of the schedule, ordered by max_fpg ascending. The first must cover 100% FPG. Income above the last tier's max_fpg pays full charge.",
       "items": {
         "type": "object",
-        "required": ["max_fpg"],
+        "required": [
+          "max_fpg"
+        ],
         "additionalProperties": false,
         "properties": {
-          "max_fpg": { "type": "number", "exclusiveMinimum": 0, "description": "Upper bound of the tier as % of the poverty guideline (e.g. 100, 138, 200)" },
-          "label": { "type": "string", "description": "The center's own name for the column, e.g. 'Nominal' or 'Slide 1'" }
+          "max_fpg": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "Upper bound of the tier as % of the poverty guideline (e.g. 100, 138, 200)"
+          },
+          "label": {
+            "type": "string",
+            "description": "The center's own name for the column, e.g. 'Nominal' or 'Slide 1'"
+          }
         }
       }
     },
@@ -38,23 +113,65 @@
       "description": "The rows of the schedule.",
       "items": {
         "type": "object",
-        "required": ["service", "item", "type", "amounts"],
+        "required": [
+          "service",
+          "item",
+          "type",
+          "amounts"
+        ],
         "additionalProperties": false,
         "properties": {
-          "service": { "enum": ["medical", "dental", "behavioral", "vision", "pharmacy", "lab", "other"] },
-          "item": { "type": "string", "description": "Row label as written in the source, e.g. 'Office visit' or 'Comprehensive exam incl. X-rays'" },
-          "primary": { "type": "boolean", "description": "true for the one row per service shown as the headline price (e.g. a standard visit)" },
-          "type": { "enum": ["flat", "percent_discount", "cost_plus"], "description": "flat: patient pays $amount; percent_discount: amount% off full charge; cost_plus: cost of item plus $amount" },
+          "service": {
+            "enum": [
+              "medical",
+              "dental",
+              "behavioral",
+              "vision",
+              "pharmacy",
+              "lab",
+              "other"
+            ]
+          },
+          "item": {
+            "type": "string",
+            "description": "Row label as written in the source, e.g. 'Office visit' or 'Comprehensive exam incl. X-rays'"
+          },
+          "primary": {
+            "type": "boolean",
+            "description": "true for the one row per service shown as the headline price (e.g. a standard visit)"
+          },
+          "type": {
+            "enum": [
+              "flat",
+              "percent_discount",
+              "cost_plus"
+            ],
+            "description": "flat: patient pays $amount; percent_discount: amount% off full charge; cost_plus: cost of item plus $amount"
+          },
           "amounts": {
             "type": "array",
             "description": "One value per tier, same order as tiers. null = not offered / N/A in that tier.",
-            "items": { "type": ["number", "null"], "minimum": 0 }
+            "items": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
           },
-          "unit": { "type": "string", "description": "e.g. 'per visit', 'per tooth', 'per prescription'" },
-          "note": { "type": "string" }
+          "unit": {
+            "type": "string",
+            "description": "e.g. 'per visit', 'per tooth', 'per prescription'"
+          },
+          "note": {
+            "type": "string"
+          }
         }
       }
     },
-    "notes": { "type": "string", "description": "Conditions in the source, e.g. what the nominal fee excludes" }
+    "notes": {
+      "type": "string",
+      "description": "Conditions in the source, e.g. what the nominal fee excludes"
+    }
   }
 }
