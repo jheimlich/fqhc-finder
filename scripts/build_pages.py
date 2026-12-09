@@ -531,11 +531,19 @@ def state_page(lang, langs, plan, st, built):
     t = T[lang]
     sites = plan.states[st]
     name = state_name(st, lang)
-    keys = sorted((k for k in plan.cities if k[0] == st), key=lambda k: plan.city_name[k])
-    oids = sorted({s["oid"] for s in sites}, key=lambda o: plan.org_name[o].lower())
+    keys = sorted((k for k in plan.cities if k[0] == st), key=lambda k: (plan.city_name[k], k[1]))
+    oids = sorted({s["oid"] for s in sites}, key=lambda o: (plan.org_name[o].lower(), o))
     city_lis = "".join(f'<li><a href="{href(lang, city_path(k))}">{esc(plan.city_name[k])}</a> '
                        f'<span class="count">({len(plan.cities[k])})</span></li>' for k in keys)
-    org_lis = "".join(f'<li><a href="{href(lang, center_path(o))}">{esc(plan.org_name[o])}</a></li>' for o in oids)
+    shared = {n for n, c in Counter(plan.org_name[o].lower() for o in oids).items() if c > 1}
+
+    def org_label(o):
+        name = plan.org_name[o]
+        if name.lower() not in shared:
+            return name
+        cities = Counter(s["c"].strip().title() for s in plan.orgs[o] if s["s"] == st and s["c"].strip())
+        return f"{name} ({sorted(cities.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]})" if cities else name
+    org_lis = "".join(f'<li><a href="{href(lang, center_path(o))}">{esc(org_label(o))}</a></li>' for o in oids)
     body = f"""    <section class="page-head">
       <h1>{esc(tr(lang, "state_h1", place=name))}</h1>
       <p class="lede">{esc(tr(lang, "state_count", n=len(sites), k=cities_n(lang, len(keys))))}</p>
