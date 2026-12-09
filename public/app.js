@@ -1,9 +1,18 @@
-// Community Health Finder — no framework, no build step, no tracking.
+// Community Health Finder — no framework, no build step, no tracking (anonymous counts only, see functions/api/count.js).
 // Data comes from static JSON produced by scripts/build_data.py.
 
 const DATA = "data";
 const PAGE = 20;
 const $ = (s) => document.querySelector(s);
+
+// Anonymous counts: an event name plus coarse fields (first 3 ZIP digits, state, how many centers were found).
+// Never household size, income or location. Fire-and-forget; failures are ignored.
+function countEvent(e, fields = {}) {
+  try {
+    if (!navigator.sendBeacon) return;
+    navigator.sendBeacon("/api/count", new Blob([JSON.stringify({ e, ...fields })], { type: "application/json" }));
+  } catch { /* counting must never break the page */ }
+}
 
 /* ------------------------------------------------------------------ i18n */
 const STRINGS = {
@@ -22,6 +31,7 @@ const STRINGS = {
     source: "Data: U.S. Health Resources & Services Administration (HRSA), updated",
     notAffiliated: "Independent public-service project, not affiliated with HRSA.",
     emergency: "In an emergency, call 911. For crisis support, call or text 988.",
+    counting: "We count searches by area (first 3 digits of the ZIP) to see where people need care. We never store your income, your exact location, or anything that identifies you.",
     searching: "Searching…", locating: "Finding your location…",
     notFound: "We couldn't find that place. Try a 5-digit ZIP code, or a city like “Memphis, TN”.",
     geoFail: "We couldn't get your location. Type a ZIP code instead.",
@@ -63,6 +73,7 @@ const STRINGS = {
     source: "Datos: Administración de Recursos y Servicios de Salud de EE. UU. (HRSA), actualizados el",
     notAffiliated: "Proyecto independiente de servicio público, sin afiliación con HRSA.",
     emergency: "En una emergencia, llame al 911. Para apoyo en crisis, llame o envíe un texto al 988.",
+    counting: "Contamos las búsquedas por zona (los 3 primeros dígitos del código postal) para saber dónde se necesita atención. Nunca guardamos sus ingresos, su ubicación exacta ni nada que lo identifique.",
     searching: "Buscando…", locating: "Buscando su ubicación…",
     notFound: "No encontramos ese lugar. Pruebe un código postal de 5 dígitos o una ciudad como “Memphis, TN”.",
     geoFail: "No pudimos obtener su ubicación. Escriba un código postal.",
@@ -211,7 +222,7 @@ async function sitesNear(lat, lon, radius) {
 /* ------------------------------------------------------------------ state */
 const state = { results: null, shown: PAGE, origin: null, view: "list" };
 
-async function run(origin) {
+async function run(origin, isNewSearch = false) {
   const radius = +$("#radius").value;
   setStatus(t("searching"));
   const all = await sitesNear(origin.lat, origin.lon, radius);
@@ -220,6 +231,14 @@ async function run(origin) {
   state.radius = radius;
   state.shown = PAGE;
   filter();
+  if (isNewSearch) {
+    countEvent("search", {
+      zip3: /^\d{5}$/.test(origin.label) ? origin.label.slice(0, 3) : undefined,
+      state: origin.label.match(/,\s*([A-Z]{2})$/)?.[1] ?? all[0]?.s,
+      found: all.length,
+      priced: all.filter((s) => pricing[s.oid]).length,
+    });
+  }
   render(true);
 }
 
@@ -291,6 +310,8 @@ function card(tpl, s) {
   dir.setAttribute("aria-label", `${t("directions")} — ${s.n}`);
   const web = el.querySelector(".web");
   if (s.w) { web.href = s.w; web.setAttribute("aria-label", `${t("website")} — ${s.n}`); } else web.remove();
+  for (const [sel, e] of [[".call", "call"], [".dir", "directions"], [".web", "website"]])
+    el.querySelector(sel)?.addEventListener("click", () => countEvent(e, { state: s.s }));
   return el;
 }
 
@@ -363,14 +384,18 @@ function pushURL(q) {
 async function searchText(q) {
   setStatus(t("searching"));
   const origin = await geocode(q);
-  if (!origin) { $(".results-head").hidden = true; $("#list").replaceChildren(); setStatus(t("notFound"), true); return; }
+  if (!origin) {
+    const zip = q.trim().match(/^\d{5}/)?.[0];
+    countEvent("search", { found: "no_place", zip3: zip ? zip.slice(0, 3) : undefined });
+    $(".results-head").hidden = true; $("#list").replaceChildren(); setStatus(t("notFound"), true); return; }
   pushURL(q);
-  await run(origin);
+  await run(origin, true);
 }
 
 /* ------------------------------------------------------------------ wire up */
 async function init() {
   applyLang();
+  countEvent("view", { lang });
   [meta, pricing, fpg] = await Promise.all([getJSON("meta.json"), getJSON("pricing.json"), getJSON("fpg.json")]);
   pricing ||= {};
   if (meta) $("#built").textContent = new Date(meta.built).toLocaleDateString(lang, { dateStyle: "medium" });
@@ -387,6 +412,7 @@ async function init() {
     if (!Number.isFinite(amount) || amount < 0) { $("#calc-result").textContent = t("calcBad"); return; }
     household = { size: +$("#hh").value, income: Math.round(amount * +$("#period").value) };
     sessionStorage.setItem("household", JSON.stringify(household));
+    countEvent("calculator", { state: state.all?.[0]?.s ?? "" });
     showCalcResult();
     if (state.results) render(false);
   });
@@ -406,7 +432,7 @@ async function init() {
     if (!navigator.geolocation) return setStatus(t("geoFail"), true);
     setStatus(t("locating"));
     navigator.geolocation.getCurrentPosition(
-      (p) => run({ lat: p.coords.latitude, lon: p.coords.longitude, label: "__me__" }),
+      (p) => run({ lat: p.coords.latitude, lon: p.coords.longitude, label: "__me__" }, true),
       () => setStatus(t("geoFail"), true),
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
     );
