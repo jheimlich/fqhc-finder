@@ -3,7 +3,7 @@ from datetime import date
 from urllib.parse import urlparse
 
 from concerns import Concern
-from validate import check
+from validate import check, level_types
 
 HEADLINE_LIMIT = 100  # dollars; a headline (primary) flat price above this needs a person's look
 
@@ -23,11 +23,16 @@ def _on(host: str, domains: set) -> bool:
 
 
 def _not_monotonic(fee: dict) -> bool:
-    vals = [a for a in fee.get("amounts") or [] if isinstance(a, (int, float))]
-    pairs = list(zip(vals, vals[1:]))
-    if fee.get("type") == "percent_discount":
-        return any(b > a for a, b in pairs)   # discounts shrink as income rises
-    return any(b < a for a, b in pairs)       # flat / cost-plus prices grow as income rises
+    """Compares neighboring priced levels of the same type; a flat nominal fee next to a percent can't be ordered."""
+    vals = [(t, a) for t, a in zip(level_types(fee), fee.get("amounts") or []) if isinstance(a, (int, float))]
+    for (ta, a), (tb, b) in zip(vals, vals[1:]):
+        if ta != tb:
+            continue
+        if ta == "percent_discount" and b > a:   # discounts shrink as income rises
+            return True
+        if ta != "percent_discount" and b < a:   # flat / cost-plus prices grow as income rises
+            return True
+    return False
 
 
 def rule_checks(oid: str, record: dict, review: dict, ctx: dict) -> list[Concern]:
@@ -66,8 +71,8 @@ def rule_checks(oid: str, record: dict, review: dict, ctx: dict) -> list[Concern
         if _not_monotonic(f):
             out.append(Concern(oid, "not_monotonic", "Price moves the wrong way as income rises.", row=f.get("item"),
                                values=f.get("amounts")))
-        if f.get("primary") and f.get("type") == "flat" and any(
-                isinstance(a, (int, float)) and a > HEADLINE_LIMIT for a in f.get("amounts") or []):
+        if f.get("primary") and any(t == "flat" and isinstance(a, (int, float)) and a > HEADLINE_LIMIT
+                                    for t, a in zip(level_types(f), f.get("amounts") or [])):
             out.append(Concern(oid, "headline_high", f"Headline {f.get('service')} price is over ${HEADLINE_LIMIT}.",
                                row=f.get("item"), values=f.get("amounts")))
 

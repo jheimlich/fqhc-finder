@@ -26,6 +26,7 @@ EXTRACTION_SCHEMA = {
                         "item": {"type": "string"},
                         "primary": {"type": "boolean"},
                         "type": {"enum": ["flat", "percent_discount", "cost_plus"]},
+                        "types": {"type": "array", "items": {"enum": ["flat", "percent_discount", "cost_plus"]}},
                         "amounts": {"type": "array", "items": {"type": ["number", "null"]}},
                         "unit": {"type": "string"},
                         "note": {"type": "string"}}}},
@@ -52,7 +53,8 @@ _RULES = """Rules:
 - Transcribe only what is printed. Never infer, round or calculate a price. If a cell says N/A, is blank, or the service is not offered in that tier, use null.
 - If several documents are given and they are versions of the same schedule, use the most recent one. If they are parts of one schedule (e.g. separate medical, dental and behavioral health tables, or a main table plus a specialty table), combine them into one record. Either way set review.chosen_doc to the URL of the main (or only) document exactly as listed, and name any other parts you combined in notes. Leave out schedules for a different program with different income limits (e.g. a Ryan White program up to 400%).
 - tiers: one per income column, ordered from lowest income up; max_fpg is the column's upper bound as a percent of the federal poverty guidelines (e.g. 100, 133, 200). Above the last tier is full charge.
-- fees: amounts has exactly one value per tier, in tier order. type is "flat" (patient pays $X), "percent_discount" (X% off full charge) or "cost_plus" (cost of the item plus $X).
+- fees: amounts has exactly one value per tier, in tier order. type is "flat" (patient pays $X), "percent_discount" (X% off full charge) or "cost_plus" (cost of the item plus $X). Percents printed as what the patient pays ("pays 40% of charges") become percent_discount 100 minus that (60).
+- If one printed row changes kind across income levels, e.g. a nominal flat fee ($30) at the lowest level and percentages at the others, output one row with types: one entry per tier, the kind of that tier's amount (e.g. ["flat", "percent_discount", "percent_discount"]), and set type to the most common kind among the tiers. Do this instead of two rows with nulls, and instead of putting the flat amount in a note. Leave types out when every tier has the same kind.
 - service is one of: medical, dental, behavioral, vision, pharmacy, lab, other. If one printed row covers two services (e.g. "Medical, Behavioral"), output one row per service with the same item text.
 - item is the row label as printed. Put conditions printed next to a row in note, and per-unit wording (per visit, per tooth) in unit.
 - primary: true on exactly one row per service, the standard visit or exam price a patient would most likely pay; leave it out elsewhere.

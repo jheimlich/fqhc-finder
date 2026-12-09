@@ -78,6 +78,10 @@ fees are the rows**. Each row has one amount per tier, so a reviewer can check i
 - `tiers`: `[{max_fpg: 100, label: "Nominal"}, {max_fpg: 138}, …]`. Above the last tier means full charge.
 - `fees`: `[{service, item, primary, type, amounts: [..one per tier..], unit, note}]`
   - `type`: `flat` ($), `percent_discount` (% off full charge), or `cost_plus` (cost + $, common for pharmacy)
+  - `types` (optional): one type per tier, for a row that changes type across income levels, e.g. a $30
+    nominal fee at the lowest tier and % off at the others: `"types": ["flat", "percent_discount", …]`.
+    `type` is then the most common type among the tiers with an amount, so readers that only know `type` keep working.
+    Use one row with `types`, not two half-empty rows or a flat amount in `note`.
   - `primary: true` marks the one row per service shown as the headline price on the site
 - `oid` is the HRSA BHCMIS Organization ID (6–8 characters). Schedules belong to the organization, not the site.
 - Provenance: `source_kind` (`center_site`, `hrsa_foia`, `submission`), `source_sha256` (to detect changes),

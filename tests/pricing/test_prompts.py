@@ -33,6 +33,15 @@ class Prompts(unittest.TestCase):
         for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
             self.assertIn("parts of one schedule", p)
 
+    def test_mixed_rows_use_types(self):
+        fee = EXTRACTION_SCHEMA["properties"]["record"]["properties"]["fees"]["items"]
+        self.assertEqual(fee["properties"]["types"]["items"]["enum"], ["flat", "percent_discount", "cost_plus"])
+        self.assertNotIn("types", fee["required"])
+        for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
+            self.assertIn("types", p)
+            self.assertIn("one row", p)
+            self.assertIn("instead of two rows", p)
+
     def test_neither_pass_mentions_the_other(self):
         for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
             self.assertNotIn("pass 1", p.lower())

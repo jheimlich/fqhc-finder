@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DRAFTS = ROOT / "pricing" / "drafts"
 DATA = ROOT / "pricing" / "data"
 sys.path.insert(0, str(Path(__file__).parent))
-from validate import check  # noqa: E402
+from validate import check, level_types  # noqa: E402
 
 
 def money(fee_type, a):
@@ -41,7 +41,7 @@ def show(rec):
     print("-" * (w0 + sum(widths)))
     for f in rec["fees"]:
         label = f"{'★ ' if f.get('primary') else ''}{f['service']}: {f['item']}"
-        cells = [money(f["type"], a) for a in f["amounts"]]
+        cells = [money(t, a) for t, a in zip(level_types(f), f["amounts"])]
         print(label[:w0 - 1].ljust(w0) + "".join(c.rjust(w) for c, w in zip(cells, widths)))
         if f.get("note") or f.get("unit"):
             print("    " + " · ".join(x for x in (f.get("unit"), f.get("note")) if x))

@@ -84,6 +84,15 @@
       "type": "string",
       "format": "date"
     },
+    "revised": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the record was last changed after verification (e.g. a format change), with the values re-checked against the source"
+    },
+    "revision_note": {
+      "type": "string",
+      "description": "What changed in that revision and how it was checked"
+    },
     "tiers": {
       "type": "array",
       "minItems": 1,
@@ -146,7 +155,18 @@
               "percent_discount",
               "cost_plus"
             ],
-            "description": "flat: patient pays $amount; percent_discount: amount% off full charge; cost_plus: cost of item plus $amount"
+            "description": "flat: patient pays $amount; percent_discount: amount% off full charge; cost_plus: cost of item plus $amount. With types, the most common type among the tiers that have an amount (ties: the lowest tier)."
+          },
+          "types": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "flat",
+                "percent_discount",
+                "cost_plus"
+              ]
+            },
+            "description": "Optional, one per tier: the type of each tier's amount, for a row that changes type across income levels (e.g. a $30 nominal fee at the lowest tier, then percent discounts). Overrides type per tier."
           },
           "amounts": {
             "type": "array",

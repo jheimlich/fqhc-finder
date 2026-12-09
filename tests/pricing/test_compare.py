@@ -20,6 +20,24 @@ class Passes(unittest.TestCase):
         [c] = compare_passes("x", pass_output(), b)
         self.assertEqual((c.code, c.row, c.values), ("amount_mismatch", "Medical, Behavioral", [[36, 48, 60, 72], [36, 49, 60, 72]]))
 
+    def test_per_level_type_mismatch(self):
+        a, b = pass_output(), pass_output()
+        b["record"]["fees"][0]["types"] = ["flat", "percent_discount", "flat", "flat"]
+        [c] = compare_passes("x", a, b)
+        self.assertEqual(c.code, "type_mismatch")
+        self.assertEqual(c.values, [["flat"] * 4, ["flat", "percent_discount", "flat", "flat"]])
+
+    def test_types_equal_to_type_everywhere_is_no_change(self):
+        a, b = pass_output(), pass_output()
+        b["record"]["fees"][0]["types"] = ["flat"] * 4
+        self.assertEqual(compare_passes("x", a, b), [])
+
+    def test_verified_mixed_row_needs_same_level_types(self):
+        v = copy.deepcopy(VERIFIED_046560)
+        v["fees"][0]["types"] = ["flat", "percent_discount", "flat", "flat"]
+        failures, _ = compare_to_verified(pass_output()["record"], v)
+        self.assertEqual(len(failures), 1)
+
     def test_null_amounts_compare_equal(self):
         a = pass_output()
         a["record"]["fees"][0]["amounts"] = [None, 10, 20, 30]

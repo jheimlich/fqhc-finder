@@ -19,12 +19,31 @@ ROOT = Path(__file__).resolve().parents[2]
 SERVICES = {"medical", "dental", "behavioral", "vision", "pharmacy", "lab", "other"}
 TOP_KEYS = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "source_page", "retrieved",
             "extracted_by", "verified_by", "verified_on", "tiers", "fees", "notes",
-            "source_sha256", "source_kind", "found_on"}
+            "source_sha256", "source_kind", "found_on", "revised", "revision_note"}
 SOURCE_KINDS = {"center_site", "hrsa_foia", "submission"}
 VERIFIED_BY = re.compile(r"[A-Za-z0-9-]{1,39}|employee:[a-z0-9.-]+\.[a-z]{2,}")
-FEE_KEYS = {"service", "item", "primary", "type", "amounts", "unit", "note"}
+FEE_KEYS = {"service", "item", "primary", "type", "types", "amounts", "unit", "note"}
 FEE_TYPES = {"flat", "percent_discount", "cost_plus"}
 REQUIRED = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "retrieved", "tiers", "fees"}
+
+
+def level_types(fee: dict) -> list:
+    """The fee type at each income level: `types` when the row changes type across levels, else `type` everywhere."""
+    types = fee.get("types")
+    if isinstance(types, list):
+        return types
+    return [fee.get("type")] * len(fee.get("amounts") or [])
+
+
+def main_type(types: list, amounts: list):
+    """The row's `type` for a row with per-level `types`: the most common type among levels with a price
+    (ties go to the lowest level), so readers that only know `type` still get the usual case."""
+    levels = [t for t, a in zip(types, amounts) if a is not None] or list(types)
+    if not levels:
+        return None
+    counts = Counter(levels)
+    top = max(counts.values())
+    return next(t for t in levels if counts[t] == top)
 
 
 def is_date(s):
@@ -49,7 +68,7 @@ def check(rec: dict, published: bool) -> list[str]:
         errs.append("oid must be 6-8 characters, digits or capital letters")
     if rec.get("status") not in {"draft", "verified"}:
         errs.append("status must be 'draft' or 'verified'")
-    for k in ("effective", "retrieved", "verified_on"):
+    for k in ("effective", "retrieved", "verified_on", "revised"):
         if k in rec and not is_date(rec[k]):
             errs.append(f"{k} must be YYYY-MM-DD")
     if not str(rec.get("source_url", "")).startswith(("http://", "https://")):
@@ -116,12 +135,28 @@ def check(rec: dict, published: bool) -> list[str]:
             continue
         if len(amts) != len(tiers):
             errs.append(f"{where}.amounts has {len(amts)} values but there are {len(tiers)} tiers")
+        types = [f.get("type")] * len(amts)
+        if "types" in f:
+            t = f["types"]
+            if not isinstance(t, list):
+                errs.append(f"{where}.types must be a list with one fee type per tier")
+            elif len(t) != len(amts):
+                errs.append(f"{where}.types has {len(t)} values but amounts has {len(amts)}")
+            else:
+                bad = [j for j, x in enumerate(t) if x not in FEE_TYPES]
+                for j in bad:
+                    errs.append(f"{where}.types[{j}] must be one of {sorted(FEE_TYPES)}")
+                if not bad:
+                    types = t
+                    want = main_type(t, amts)
+                    if f.get("type") in FEE_TYPES and f.get("type") != want:
+                        errs.append(f"{where}.type must be '{want}', the most common type in types")
         for j, a in enumerate(amts):
             if a is None:
                 continue
             if not isinstance(a, (int, float)) or a < 0:
                 errs.append(f"{where}.amounts[{j}] must be a number >= 0 or null")
-            elif f.get("type") == "percent_discount" and a > 100:
+            elif types[j] == "percent_discount" and a > 100:
                 errs.append(f"{where}.amounts[{j}] is a percent and must be <= 100")
     for svc, n in primaries.items():
         if n > 1:

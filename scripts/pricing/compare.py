@@ -3,6 +3,7 @@ import json
 import re
 
 from concerns import Concern
+from validate import level_types
 
 
 def normalize_item(s: str) -> str:
@@ -48,7 +49,7 @@ def compare_passes(oid: str, a: dict, b: dict) -> list[Concern]:
             continue
         fa = rows_a[ka][0]
         kb = next((k for k in sorted(only_b, key=str) if k[1] == ka[1] and len(rows_b[k]) == 1
-                   and rows_b[k][0].get("amounts") == fa.get("amounts") and rows_b[k][0].get("type") == fa.get("type")), None)
+                   and rows_b[k][0].get("amounts") == fa.get("amounts") and level_types(rows_b[k][0]) == level_types(fa)), None)
         if kb:
             out.append(Concern(oid, "service_mismatch", "Same prices, but filed under different services.",
                                row=fa.get("item"), values=[ka[0], kb[0]]))
@@ -69,7 +70,8 @@ def compare_passes(oid: str, a: dict, b: dict) -> list[Concern]:
         if am_a != am_b:
             values = [am_a[0], am_b[0]] if len(la) == 1 else [am_a, am_b]
             out.append(Concern(oid, "amount_mismatch", f"Prices differ ({key[0]}).", row=item, values=values))
-        ty_a, ty_b = sorted(str(f.get("type")) for f in la), sorted(str(f.get("type")) for f in lb)
+        # Per level, so a row with `types` matches a plain row only if every level has the same type.
+        ty_a, ty_b = _sorted([level_types(f) for f in la]), _sorted([level_types(f) for f in lb])
         if ty_a != ty_b:
             out.append(Concern(oid, "type_mismatch", f"Fee type differs ({key[0]}).", row=item,
                                values=[ty_a[0], ty_b[0]] if len(la) == 1 else [ty_a, ty_b]))
@@ -94,11 +96,11 @@ def compare_to_verified(draft: dict, verified: dict) -> tuple[list[str], list[st
         # Same service + item must match exactly; only when the draft maps the row to another service
         # may any row with the same item reproduce it.
         candidates = d if d is not None else [r for r in draft_rows if normalize_item(r.get("item", "")) == item]
-        if not any(r.get("amounts") == v.get("amounts") and r.get("type") == v.get("type") for r in candidates):
+        if not any(r.get("amounts") == v.get("amounts") and level_types(r) == level_types(v) for r in candidates):
             # The printed label may be read differently (e.g. "Level Ill" for "Level III"); the same service with
             # identical prices and type still reproduces the row.
             relabeled = [r for r in draft_rows if not candidates and r.get("service") == v.get("service")
-                         and r.get("amounts") == v.get("amounts") and r.get("type") == v.get("type")]
+                         and r.get("amounts") == v.get("amounts") and level_types(r) == level_types(v)]
             if relabeled:
                 notes.append(f"{v.get('service')}: label differs: {v.get('item')!r} vs {relabeled[0].get('item')!r}")
                 continue

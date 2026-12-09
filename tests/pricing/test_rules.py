@@ -78,6 +78,22 @@ class Rules(unittest.TestCase):
         r["fees"][6]["amounts"] = [None, 10, None, 20]
         self.assertEqual(codes(r), [])
 
+    def test_monotonic_within_each_type_only(self):
+        r = rec()
+        r["fees"].append({"service": "dental", "item": "Crown", "type": "percent_discount",
+                          "types": ["flat", "percent_discount", "percent_discount", "percent_discount"],
+                          "amounts": [350, 50, 40, 30]})
+        self.assertEqual(codes(r), [])
+        r["fees"][-1]["amounts"] = [350, 40, 50, 30]
+        self.assertEqual(codes(r), ["not_monotonic"])
+
+    def test_headline_high_only_counts_flat_levels(self):
+        r = rec()
+        r["fees"][0].update(type="percent_discount", types=["flat"] + ["percent_discount"] * 3, amounts=[36, 80, 60, 40])
+        self.assertEqual(codes(r), [])
+        r["fees"][0]["amounts"] = [HEADLINE_LIMIT + 1, 80, 60, 40]
+        self.assertEqual(codes(r), ["headline_high"])
+
     def test_headline_high(self):
         r = rec()
         r["fees"][0]["amounts"] = [36, 48, 60, HEADLINE_LIMIT + 1]
