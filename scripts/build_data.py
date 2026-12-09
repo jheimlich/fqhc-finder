@@ -11,6 +11,7 @@ Output (all under public/data/):
   cells/<lat>_<lon>.json  sites bucketed into 1-degree grid cells (client loads only nearby cells)
   zips/<3-digit>.json     ZIP -> [lat, lon], sharded by ZIP prefix
   cities.json             "City, ST" -> [lat, lon] (centroid of health center sites in that city)
+Then scripts/build_pages.py writes the state, city and center pages and sitemap.xml under public/.
 
 Usage:  python3 scripts/build_data.py            (downloads fresh sources)
         python3 scripts/build_data.py --cache    (reuse files already in .cache/)
@@ -225,6 +226,9 @@ def main():
         "cells": sorted(cells.keys()),
         "sources": {"hrsa": HRSA_URL, "zcta": ZCTA_URL},
     })
+    import build_pages  # noqa: E402  (scripts/ is on sys.path when run as a script)
+    # No build date on the pages: unchanged pages keep the same bytes, so nightly deploys upload only changes.
+    build_pages.build(ROOT / "public", [s for v in cells.values() for s in v], pricing, cities)
     print(f"Wrote {total} sites in {len(cells)} cells ({approx} placed at ZIP centroid, {skipped} skipped), "
           f"{len(zips)} ZIPs, {len(cities)} cities, {len(pricing)} verified fee schedules -> {OUT}")
 

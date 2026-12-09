@@ -8,3 +8,4 @@ m = json.load(open("public/data/meta.json"))
 assert m["sites"] > 15000, f"Only {m['sites']} sites; HRSA file may be broken, refusing to publish"
 print("OK:", m["sites"], "sites")
 PY
+python3 scripts/build_pages.py --check-files public
