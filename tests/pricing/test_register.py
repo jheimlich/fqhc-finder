@@ -48,6 +48,17 @@ class Domains(unittest.TestCase):
         self.assertIn("cherokeehealth.com", hosts)
         self.assertEqual(new, "https://www.rvh.org")
 
+    def test_userinfo_url_rejected(self):
+        self.assertEqual(register.host("http://center.org:80@evil.com/a.pdf"), "evil.com")
+        self.assertFalse(register.doc_allowed("http://center.org:80@evil.com/a.pdf", None, {"center.org"}, fetcher({})))
+        self.assertFalse(register.doc_allowed("http://user@center.org/a.pdf", None, {"center.org"}, fetcher({})))
+
+    def test_found_on_redirected_off_domain_does_not_vouch(self):
+        cdn = "https://cdn.x/s.pdf"
+        page = "https://a.org/go"
+        f = fetcher({page: f'<a href="{cdn}">x</a>'.encode()}, {page: "https://evil.example/page"})
+        self.assertFalse(register.doc_allowed(cdn, page, {"a.org"}, f))
+
     def test_social_media_site_is_not_an_org_domain(self):
         hosts, _ = register.allowed_hosts({"websites": ["https://www.facebook.com", "https://m.facebook.com/x",
                                                         "https://a.org"]}, fetcher({}))
@@ -106,6 +117,11 @@ class Store(TempRoot):
         nf = b"<html><head><title>Page Not Found</title></head><body>" + b"x" * 480 + b"</body></html>"
         self.assertIsNone(register.store("0001", "https://a.org/s.pdf", nf, "text/html"))
         self.assertIsNone(register.store("0001", "https://a.org/s.pdf", b"%PDF-1.4" + b"x" * 92, "application/pdf"))
+
+    def test_bot_check_page_not_stored(self):
+        for t in [b"Just a moment...", b"Attention Required! | Cloudflare", b"Captcha check"]:
+            page = b"<html><head><title>" + t + b"</title></head><body>" + b"x" * 480 + b"</body></html>"
+            self.assertIsNone(register.store("0001", "https://a.org/s", page, "text/html"), t)
 
     def test_html_schedule_stored(self):
         page = b"<html><head><title>Sliding Fee Scale</title></head><body>" + b"<td>$20</td>" * 40 + b"</body></html>"

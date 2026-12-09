@@ -93,9 +93,12 @@ def _remove_stale_draft(oid: str) -> list[Concern]:
 
 def _run_pass(n: int, cand: dict, docs: list, backend, run_dir: Path, fresh: bool) -> dict:
     path = run_dir / f"{cand['oid']}.pass{n}.json"
+    urls = sorted(d["url"] for d in docs)
     if path.exists() and not fresh:
-        return json.loads(path.read_text(encoding="utf-8"))
-    res = backend.run(build_prompt(n, cand, docs), EXTRACTION_SCHEMA)
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        if saved.get("docs") == urls:  # a pass over a different set of documents is stale
+            return saved
+    res = {**backend.run(build_prompt(n, cand, docs), EXTRACTION_SCHEMA), "docs": urls}
     path.write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
     return res
 

@@ -139,8 +139,12 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
 
     fetch = fetch_factory()
     hosts, res["new_site"] = register.allowed_hosts(cand, fetch)
+    seen = set()
     for d in out["documents"][:3]:
         url = d.get("url") if isinstance(d, dict) else None
+        if url in seen:
+            continue
+        seen.add(url) if isinstance(url, str) else None
         found_on = _http(d.get("found_on")) if isinstance(d, dict) else None
         if not isinstance(url, str):
             res["rejected"].append({"url": str(url), "why": "bad_url"})
@@ -149,7 +153,7 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
             res["rejected"].append({"url": url, "why": "off_domain"})
             continue
         try:
-            _, ctype, data = fetch(url)
+            final, ctype, data = fetch(url)
         except PermissionError:
             res["rejected"].append({"url": url, "why": "blocked"})
             continue
@@ -158,6 +162,12 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
             continue
         except Exception as e:  # noqa: BLE001
             res["rejected"].append({"url": url, "why": f"fetch_failed: {type(e).__name__}"})
+            continue
+        if not register.landed_ok(url, final, hosts):
+            res["rejected"].append({"url": url, "why": "redirected_off_domain"})
+            continue
+        if len(data) > MAX_DOC_BYTES:
+            res["rejected"].append({"url": url, "why": "too_large"})
             continue
         path = register.store(oid, url, data, ctype)
         if path is None:
@@ -247,9 +257,14 @@ def main(argv=None, backend=None, fetch_factory=make_fetch, today=None) -> int:
     for f in files:
         cand = json.loads(f.read_text(encoding="utf-8"))
         done = disc_dir / f"{cand['oid']}.json"
-        if not _eligible(cand) and not a.oid:
-            continue
         prev = _load(done) if not a.fresh else None
+        checked = set(cand.get("not_schedule", []))
+        if prev and prev.get("docs") and all(d.get("url") in checked for d in prev["docs"]):
+            prev = None  # what it found turned out to be forms or policies: search again
+        if not _eligible(cand) and not a.oid:
+            if prev is not None:
+                results.append(prev)  # found earlier: keep it in this run's report
+            continue
         if prev is not None:
             results.append(prev)
             continue

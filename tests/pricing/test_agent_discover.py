@@ -158,6 +158,32 @@ class ProcessOrg(Temp):
         self.assertEqual(r["agent_site"], "https://new.example")
 
 
+class Redirects(Temp):
+    def test_download_redirected_off_domain_rejected(self):
+        c = cand()
+        self.write_cand(c)
+        url = "https://www.laurel.org/out?u=evil"
+
+        def factory():
+            def fetch(u):
+                if u.startswith("https://www.laurel.org/out"):
+                    return "https://evil.example/s.pdf", "application/pdf", PDF
+                return u, "text/html", b"<html><title>Home</title></html>"
+            return fetch
+        r = agent_discover.process_org(c, FakeBackend([agent_out([(url, None)])]), factory, TODAY)
+        self.assertEqual(r["outcome"], "not_found")
+        self.assertEqual(r["rejected"][0]["why"], "redirected_off_domain")
+        self.assertEqual(self.read_cand("0001")["docs"], [])
+
+    def test_duplicate_urls_stored_once(self):
+        c = cand()
+        self.write_cand(c)
+        url = "https://www.laurel.org/s.pdf"
+        r = agent_discover.process_org(c, FakeBackend([agent_out([(url, None), (url, None)])]),
+                                       fetch_factory({url: PDF}), TODAY)
+        self.assertEqual(len(r["docs"]), 1)
+
+
 class Prompt(unittest.TestCase):
     def test_prompt_contents(self):
         p = agent_discover.build_agent_prompt(cand())
@@ -205,6 +231,34 @@ class Main(Temp):
         self.assertEqual(b.calls, 1)
         self.assertIn("NOT price schedules", b.prompts[0])
         self.assertIn(form["url"], b.prompts[0])
+
+    def test_found_docs_later_not_schedule_are_searched_again(self):
+        c = cand("0001")
+        self.write_cand(c)
+        url = "https://www.laurel.org/form.pdf"
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            agent_discover.main(["--state", "KY"], backend=FakeBackend([agent_out([(url, None)])]),
+                                fetch_factory=fetch_factory({url: PDF}), today=TODAY)
+        c2 = self.read_cand("0001")
+        c2["not_schedule"] = [url]
+        self.write_cand(c2)
+        b = FakeBackend([agent_out([], "policy_only")])
+        self.run_main(["--state", "KY"], b)
+        self.assertEqual(b.calls, 1)
+
+    def test_resumed_report_keeps_centers_found_earlier(self):
+        self.write_cand(cand("0001"))
+        self.write_cand(cand("0002"))
+        url = "https://www.laurel.org/s.pdf"
+        b = FakeBackend([agent_out([(url, None)])], limit_at=2)
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            agent_discover.main(["--state", "KY"], backend=b, fetch_factory=fetch_factory({url: PDF}), today=TODAY)
+        self.run_main(["--state", "KY"], FakeBackend([agent_out([], "nothing_posted")]))
+        report = (self.tmp / "pricing" / "reports" / "2026-12-09-KY-discovery.md").read_text()
+        self.assertIn("(0001)", report)
+        self.assertIn("(0002)", report)
 
     def test_errors_are_retried_on_rerun(self):
         self.write_cand(cand("0001"))

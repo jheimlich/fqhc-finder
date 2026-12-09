@@ -19,15 +19,31 @@ ROOT = Path(__file__).resolve().parents[2]  # tests point this at a temporary tr
 MIN_BYTES = 200
 # HRSA sometimes lists a social media page as a center's website; those hosts are never the center's own domain.
 SOCIAL = {"facebook.com", "instagram.com", "linkedin.com", "twitter.com", "x.com", "youtube.com", "tiktok.com"}
-_ERROR_TITLE = re.compile(rb"<title[^>]*>[^<]*(403|access denied|not found|forbidden|404|error)[^<]*</title>", re.I)
+_ERROR_TITLE = re.compile(rb"<title[^>]*>[^<]*(403|access denied|not found|forbidden|404|error|just a moment|attention required|captcha)[^<]*</title>", re.I)
 
 
 def host(url: str) -> str:
-    return urllib.parse.urlparse(url or "").netloc.lower().split(":")[0].removeprefix("www.")
+    try:
+        h = urllib.parse.urlparse(url or "").hostname or ""
+    except ValueError:
+        return ""
+    return h.lower().removeprefix("www.")
 
 
 def _http(url) -> bool:
-    return isinstance(url, str) and urllib.parse.urlparse(url).scheme in ("http", "https") and bool(host(url))
+    if not isinstance(url, str):
+        return False
+    try:
+        p = urllib.parse.urlparse(url)
+        has_userinfo = p.username is not None or p.password is not None
+    except ValueError:
+        return False
+    return p.scheme in ("http", "https") and bool(host(url)) and not has_userinfo
+
+
+def landed_ok(url: str, final: str, hosts) -> bool:
+    """After redirects, a download must still be on an allowed host, HRSA, or the host the URL named."""
+    return _http(final) and (_on(host(final), hosts) or _on(host(final), {"hrsa.gov"}) or host(final) == host(url))
 
 
 def _on(h: str, hosts) -> bool:
@@ -65,8 +81,10 @@ def doc_allowed(url, found_on, hosts, fetch) -> bool:
     if not (_http(found_on) and _on(host(found_on), hosts)):
         return False
     try:
-        _, _, page = fetch(found_on)
+        final, _, page = fetch(found_on)
     except Exception:
+        return False
+    if not (_http(final) and _on(host(final), hosts)):
         return False
     return _norm(url) in _norm(page.decode("utf-8", "replace"))
 

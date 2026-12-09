@@ -256,6 +256,18 @@ class NotSchedule(Base):
         r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
         self.assertEqual(r["status"], "clean")
 
+    def test_new_documents_invalidate_cached_passes(self):
+        c = cand()
+        self.write_cand(c)
+        no = pass_output(review_overrides={"is_schedule": False})
+        transcribe.process_org(c, FakeBackend([no, copy.deepcopy(no)]), self.run_dir, TODAY)
+        c["docs"].append({"url": "https://www.lifespanhealth.com/new.pdf", "file": ".cache/pricing/docs/046560/a.pdf",
+                          "bytes": 4})
+        b = FakeBackend([pass_output(), pass_output()])
+        r = transcribe.process_org(c, b, self.run_dir, TODAY)
+        self.assertEqual(b.calls, 2)
+        self.assertEqual(r["status"], "clean")
+
     def test_report_has_not_schedule_section(self):
         from report import write_report
         r = {"oid": "1", "organization": "X", "status": "not_schedule", "concerns": [], "draft_path": None,
