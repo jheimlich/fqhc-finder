@@ -259,6 +259,15 @@ def discover(org: dict) -> dict:
     return result
 
 
+def carry_agent_entries(old: dict, new: dict) -> dict:
+    """A crawler rerun rewrites candidates/<oid>.json; keep documents the discovery agent registered."""
+    have = {d["url"] for d in new.get("docs", [])}
+    kept = [d for d in (old or {}).get("docs", []) if d.get("via") == "agent" and d.get("url") not in have]
+    if not kept:
+        return new
+    return {**new, "docs": list(new.get("docs", [])) + kept}
+
+
 def main():
     ap = argparse.ArgumentParser()
     g = ap.add_mutually_exclusive_group(required=True)
@@ -287,7 +296,13 @@ def main():
                 res = fut.result()
             except Exception as e:  # noqa: BLE001
                 res = {**o, "candidates": [], "docs": [], "errors": [f"crash: {e}"]}
-            (CACHE / "candidates" / f"{o['oid']}.json").write_text(json.dumps(res, indent=2), encoding="utf-8")
+            path = CACHE / "candidates" / f"{o['oid']}.json"
+            try:
+                old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+            except json.JSONDecodeError:
+                old = {}
+            res = carry_agent_entries(old, res)
+            path.write_text(json.dumps(res, indent=2), encoding="utf-8")
             best = res["candidates"][0] if res["candidates"] else None
             strong = [c for c in res["candidates"] if c["score"] >= 10]
             rows.append({"oid": o["oid"], "organization": o["organization"], "state": o["state"],

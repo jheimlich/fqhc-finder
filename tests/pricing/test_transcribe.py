@@ -233,3 +233,10 @@ class Main(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DocsFor(unittest.TestCase):
+    def test_agent_doc_uses_its_own_found_on(self):
+        c = {"candidates": [], "docs": [{"url": "https://cdn.x/s.pdf", "file": "f", "via": "agent",
+                                         "found_on": "https://a.org/billing"}]}
+        self.assertEqual(transcribe.docs_for(c)[0]["found_on"], "https://a.org/billing")

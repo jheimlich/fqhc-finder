@@ -38,7 +38,7 @@ def docs_for(cand: dict) -> list[dict]:
     via = {c["url"]: c.get("via") for c in cand.get("candidates", [])}
     out = []
     for d in cand.get("docs", []):
-        v = via.get(d["url"])
+        v = d.get("found_on") or via.get(d["url"])
         out.append({"url": d["url"], "file": d["file"], "found_on": v if str(v).startswith(("http://", "https://")) else None})
     return out
 
