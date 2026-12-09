@@ -31,6 +31,7 @@ const STRINGS = {
     source: "Data: U.S. Health Resources & Services Administration (HRSA), updated",
     notAffiliated: "Independent public-service project, not affiliated with HRSA.",
     emergency: "In an emergency, call 911. For crisis support, call or text 988.",
+    browse: "Browse health centers by state",
     counting: "We count searches by area (first 3 digits of the ZIP) to see where people need care. We never store your income, your exact location, or anything that identifies you.",
     searching: "Searching…", locating: "Finding your location…",
     notFound: "We couldn't find that place. Try a 5-digit ZIP code, or a city like “Memphis, TN”.",
@@ -50,7 +51,7 @@ const STRINGS = {
     g_nominal: "You likely qualify for the lowest fee: a small set fee, or free.",
     g_slide: "You likely qualify for a sliding-fee discount.",
     g_full: "You may pay the full fee, but you can't be turned away. Ask about payment plans.",
-    yourCost: "Your estimated cost here", fullCharge: "full charge", na: "not offered",
+    yourCost: "Your estimated cost here", fullCharge: "full charge", na: "ask the center",
     svc_medical: "Doctor visit", svc_dental: "Dental", svc_behavioral: "Mental health", svc_vision: "Eye care",
     svc_pharmacy: "Pharmacy", svc_lab: "Lab", svc_other: "Other",
     fromSchedule: (y) => `From the center's ${y} sliding fee schedule`, source: "source", stale: "may be out of date",
@@ -73,6 +74,7 @@ const STRINGS = {
     source: "Datos: Administración de Recursos y Servicios de Salud de EE. UU. (HRSA), actualizados el",
     notAffiliated: "Proyecto independiente de servicio público, sin afiliación con HRSA.",
     emergency: "En una emergencia, llame al 911. Para apoyo en crisis, llame o envíe un texto al 988.",
+    browse: "Ver centros de salud por estado",
     counting: "Contamos las búsquedas por zona (los 3 primeros dígitos del código postal) para saber dónde se necesita atención. Nunca guardamos sus ingresos, su ubicación exacta ni nada que lo identifique.",
     searching: "Buscando…", locating: "Buscando su ubicación…",
     notFound: "No encontramos ese lugar. Pruebe un código postal de 5 dígitos o una ciudad como “Memphis, TN”.",
@@ -92,7 +94,7 @@ const STRINGS = {
     g_nominal: "Probablemente califica para la tarifa más baja: una tarifa pequeña fija, o gratis.",
     g_slide: "Probablemente califica para un descuento según la escala móvil.",
     g_full: "Puede que pague la tarifa completa, pero no lo pueden rechazar. Pregunte por planes de pago.",
-    yourCost: "Su costo estimado aquí", fullCharge: "tarifa completa", na: "no se ofrece",
+    yourCost: "Su costo estimado aquí", fullCharge: "tarifa completa", na: "pregunte al centro",
     svc_medical: "Consulta médica", svc_dental: "Dental", svc_behavioral: "Salud mental", svc_vision: "Cuidado de la vista",
     svc_pharmacy: "Farmacia", svc_lab: "Laboratorio", svc_other: "Otro",
     fromSchedule: (y) => `Según la escala de tarifas ${y} del centro`, source: "fuente", stale: "puede estar desactualizada",
@@ -101,15 +103,33 @@ const STRINGS = {
     pctOff: (a) => `${a}% de descuento`, costPlus: (a) => `costo + $${a}`,
   },
 };
+// ?lang=es comes from the Spanish state/city/center pages (scripts/build_pages.py). Remember it, then drop it
+// from the URL so the language button wins afterwards.
+function langFromURL(href) {
+  const u = new URL(href);
+  const lang = u.searchParams.get("lang");
+  u.searchParams.delete("lang");
+  return { lang, url: u.toString() };
+}
+const fromURL = langFromURL(location.href);
+if (fromURL.lang) {
+  if (STRINGS[fromURL.lang]) localStorage.setItem("lang", fromURL.lang);
+  history.replaceState(null, "", fromURL.url);
+}
 let lang = localStorage.getItem("lang") || (navigator.language || "en").slice(0, 2);
 if (!STRINGS[lang]) lang = "en";
 const t = (k, ...a) => { const v = STRINGS[lang][k] ?? STRINGS.en[k]; return typeof v === "function" ? v(...a) : v; };
+
+function browseHref(lang) {
+  return lang === "es" ? "/es/state/" : "/state/";
+}
 
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   const b = $("#lang"); b.textContent = t("langSwitch"); b.lang = t("langSwitchLang");
+  $("#browse").href = browseHref(lang);
   if (fpg) showCalcResult();
   if (state.results) render(false);
 }

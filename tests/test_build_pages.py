@@ -1,0 +1,316 @@
+"""Tests for scripts/build_pages.py: the static state, city and center pages and the sitemap."""
+import json
+import re
+import sys
+import tempfile
+import unittest
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+
+import build_pages as bp  # noqa: E402
+
+BASE = "https://communityhealthfinder.org"
+HOSTILE = '<script>alert("x")</script> & "Clinic"'
+
+SITES = [
+    {"id": "BPS-H80-001", "n": "Downtown Clinic", "o": "Music City Health", "oid": "040600",
+     "a": "100 Main St", "c": "NASHVILLE", "s": "TN", "z": "37203", "p": "(615) 555-1234",
+     "w": "https://example.org", "y": 36.16, "x": -86.78, "h": 40},
+    {"id": "BPS-H80-002", "n": "East Clinic", "o": "Music City Health", "oid": "040600",
+     "a": "200 East St", "c": "Nashville", "s": "TN", "z": "37206", "p": "", "w": "",
+     "y": 36.17, "x": -86.75, "f": ["school"]},
+    {"id": "BPS-H80-003", "n": HOSTILE, "o": HOSTILE, "oid": "09E<x>",
+     "a": "1 <b>Rd</b>", "c": "Cañon City", "s": "CO", "z": "81212", "p": "719-555-0000",
+     "w": "javascript:alert(1)", "y": 38.44, "x": -105.24},
+]
+PRICING = {"040600": {
+    "tiers": [100, 125, 150, 200],
+    "fees": [{"service": "medical", "primary": True, "type": "flat", "amounts": [25, 35, 50, 75], "unit": "per visit"},
+             {"service": "dental", "primary": True, "type": "flat", "amounts": [40, None, None, None]}],
+    "effective": "2026-01-01", "fpg_year": 2026, "source": "https://example.org/fees.pdf",
+    "verified_on": "2026-02-01", "stale": False, "source_kind": "center_site"}}
+CITIES = {"Nashville, TN": [36.16, -86.78]}
+
+
+def ld_blocks(page):
+    return [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)]
+
+
+def ld_types(page):
+    out = []
+    for block in ld_blocks(page):
+        for node in block.get("@graph", [block]):
+            out.append(node["@type"])
+    return out
+
+
+class Slug(unittest.TestCase):
+    def test_basic(self):
+        self.assertEqual(bp.slugify("St. Louis"), "st-louis")
+        self.assertEqual(bp.slugify("NASHVILLE"), "nashville")
+
+    def test_accents_folded(self):
+        self.assertEqual(bp.slugify("Cañon City"), "canon-city")
+        self.assertEqual(bp.slugify("San Germán"), "san-german")
+
+    def test_hostile_is_safe_ascii(self):
+        for s in ["../../etc/passwd", "<script>", "a/b\\c", "  --x--  ", "日本", ""]:
+            slug = bp.slugify(s)
+            self.assertRegex(slug, r"^[a-z0-9]+(-[a-z0-9]+)*$", s)
+
+
+class Pages(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pages = dict(bp.render_pages(SITES, PRICING, CITIES, langs=("en", "es")))
+
+    def page(self, path):
+        self.assertIn(path, self.pages, sorted(self.pages)[:20])
+        return self.pages[path]
+
+    def common(self, html, canonical):
+        self.assertRegex(html, r"<title>[^<]+</title>")
+        self.assertRegex(html, r'<meta name="description" content="[^"]+">')
+        self.assertIn(f'<link rel="canonical" href="{canonical}">', html)
+        self.assertIn('<main id="main">', html)
+        self.assertIn('<nav aria-label="Breadcrumb"', html)
+        self.assertGreaterEqual(len(ld_blocks(html)), 1)
+        self.assertIn("BreadcrumbList", ld_types(html))
+
+    def test_paths_are_safe(self):
+        for path in self.pages:
+            self.assertRegex(path, r"^[a-z0-9/._-]+$")
+            self.assertNotIn("..", path)
+
+    def test_state_page(self):
+        html = self.page("state/tn/index.html")
+        self.common(html, f"{BASE}/state/tn/")
+        self.assertIn("<h1>Community health centers in Tennessee</h1>", html)
+        self.assertIn('href="/city/tn/nashville/"', html)
+        self.assertIn("2 health center", html)
+        self.assertIn("regardless of", html)
+        self.assertIn('<a class="btn primary" href="/">', html)  # link to the search
+        self.assertIn('data-i18n="emergency">In an emergency, call 911. For crisis support, call or text 988.</p>', html)
+        self.assertIn('data-i18n="counting">We count searches by area', html)
+
+    def test_state_index(self):
+        html = self.page("state/index.html")
+        self.common(html, f"{BASE}/state/")
+        self.assertIn('href="/state/tn/"', html)
+        self.assertIn('href="/state/co/"', html)
+
+    def test_city_page(self):
+        html = self.page("city/tn/nashville/index.html")
+        self.common(html, f"{BASE}/city/tn/nashville/")
+        self.assertIn("Nashville, TN", html)
+        self.assertIn('href="tel:+16155551234"', html)
+        self.assertIn('href="/?q=Nashville%2C%20TN"', html)
+        self.assertIn('href="/state/tn/"', html)
+        self.assertIn('href="/center/040600/"', html)
+        self.assertIn("$25", html)  # sliding-fee summary
+        self.assertIn("$75", html)
+        self.assertIn("https://example.org/fees.pdf", html)
+        clinics = [n for b in ld_blocks(html) for n in b.get("@graph", [b]) if n["@type"] == "MedicalClinic"]
+        self.assertEqual(len(clinics), 2)
+        c = clinics[0]
+        self.assertEqual(c["telephone"], "+1-615-555-1234")
+        self.assertEqual(c["address"]["@type"], "PostalAddress")
+        self.assertEqual(c["address"]["postalCode"], "37203")
+        self.assertEqual(c["geo"]["latitude"], 36.16)
+        self.assertEqual(c["parentOrganization"]["@type"], "MedicalOrganization")
+        self.assertNotIn("25", json.dumps(c.get("priceRange", "")))  # no prices in structured data
+
+    def test_city_search_falls_back_to_zip(self):
+        html = self.page("city/co/canon-city/index.html")
+        self.assertIn('href="/?q=81212"', html)
+
+    def test_center_page(self):
+        html = self.page("center/040600/index.html")
+        self.common(html, f"{BASE}/center/040600/")
+        self.assertIn("<h1>Music City Health</h1>", html)
+        self.assertIn("MedicalOrganization", ld_types(html))
+        self.assertIn('href="tel:+16155551234"', html)
+        self.assertIn("<table", html)  # fee table
+        self.assertIn('href="/city/tn/nashville/"', html)
+
+    def test_hostile_name_escaped(self):
+        hostile_pages = [p for p, h in self.pages.items() if "co/" in p or "center/09e" in p]
+        self.assertTrue(hostile_pages)
+        for path in hostile_pages:
+            html = self.pages[path]
+            self.assertNotIn("<script>alert", html, path)
+            self.assertNotIn("<b>Rd", html, path)
+            self.assertNotIn('href="javascript:', html, path)
+            # the only </script> sequences close our own JSON-LD blocks
+            self.assertEqual(html.count("</script>"), html.count('<script type="application/ld+json">'), path)
+            for block in ld_blocks(html):
+                self.assertIsInstance(block, dict)
+        self.assertIn("&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt; &amp; &quot;Clinic&quot;",
+                      self.pages["city/co/canon-city/index.html"])
+
+    def test_titles_and_descriptions_unique(self):
+        titles = [re.search(r"<title>(.*?)</title>", h).group(1) for h in self.pages.values()]
+        self.assertEqual(len(titles), len(set(titles)))
+        descs = [re.search(r'<meta name="description" content="(.*?)">', h).group(1) for h in self.pages.values()]
+        self.assertEqual(len(descs), len(set(descs)))
+
+    def test_spanish_pages_and_hreflang(self):
+        es = self.page("es/city/tn/nashville/index.html")
+        self.assertIn('<html lang="es">', es)
+        self.assertIn(f'<link rel="canonical" href="{BASE}/es/city/tn/nashville/">', es)
+        self.assertIn(f'<link rel="alternate" hreflang="en" href="{BASE}/city/tn/nashville/">', es)
+        self.assertIn(f'<link rel="alternate" hreflang="x-default" href="{BASE}/city/tn/nashville/">', es)
+        self.assertIn("En una emergencia, llame al 911", es)
+        self.assertIn("lang=es", es)
+        en = self.page("city/tn/nashville/index.html")
+        self.assertIn(f'<link rel="alternate" hreflang="es" href="{BASE}/es/city/tn/nashville/">', en)
+        self.assertIn('href="/es/city/tn/nashville/"', en)  # language switch link
+
+    def test_english_only(self):
+        pages = dict(bp.render_pages(SITES, PRICING, CITIES, langs=("en",)))
+        self.assertFalse([p for p in pages if p.startswith("es/")])
+        self.assertNotIn('hreflang="es"', pages["city/tn/nashville/index.html"])
+
+
+class Sitemap(unittest.TestCase):
+    NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+    def test_single_sitemap(self):
+        urls = [f"{BASE}/", f"{BASE}/state/tn/", f"{BASE}/city/tn/a&b/"]
+        files = dict(bp.sitemap_files(urls))
+        self.assertEqual(list(files), ["sitemap.xml"])
+        root = ET.fromstring(files["sitemap.xml"])
+        self.assertEqual(root.tag, self.NS + "urlset")
+        self.assertEqual([e.text for e in root.iter(self.NS + "loc")], urls)
+
+    def test_index_when_too_many(self):
+        urls = [f"{BASE}/p{i}/" for i in range(25)]
+        files = dict(bp.sitemap_files(urls, max_urls=10))
+        self.assertEqual(sorted(files), ["sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml", "sitemap.xml"])
+        index = ET.fromstring(files["sitemap.xml"])
+        self.assertEqual(index.tag, self.NS + "sitemapindex")
+        self.assertEqual([e.text for e in index.iter(self.NS + "loc")],
+                         [f"{BASE}/sitemap-{i}.xml" for i in (1, 2, 3)])
+        got = [e.text for f in ("sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml")
+               for e in ET.fromstring(files[f]).iter(self.NS + "loc")]
+        self.assertEqual(got, urls)
+
+    def test_all_page_urls_in_sitemap(self):
+        pages = dict(bp.render_pages(SITES, PRICING, CITIES, langs=("en", "es")))
+        urls = bp.page_urls(pages)
+        self.assertIn(f"{BASE}/", urls)
+        self.assertIn(f"{BASE}/es/city/tn/nashville/", urls)
+        self.assertEqual(len(urls), len(pages) + 1)
+
+
+class FileLimit(unittest.TestCase):
+    def test_guard(self):
+        with tempfile.TemporaryDirectory() as d:
+            for i in range(5):
+                (Path(d) / "sub").mkdir(exist_ok=True)
+                (Path(d) / "sub" / f"{i}.html").write_text("x")
+            self.assertEqual(bp.count_files(d), 5)
+            bp.check_file_limit(d, limit=5)
+            with self.assertRaises(SystemExit):
+                bp.check_file_limit(d, limit=4)
+
+    def test_spanish_dropped_when_it_would_not_fit(self):
+        self.assertEqual(bp.choose_langs(existing=1000, pages_per_lang=500, limit=20000), ("en", "es"))
+        self.assertEqual(bp.choose_langs(existing=1000, pages_per_lang=9800, limit=20000), ("en",))
+
+
+# ---------------------------------------------------------------- review fixes
+
+def site(**kw):
+    base = {"id": "S", "n": "Clinic", "o": "Org", "oid": "1", "a": "1 Main St", "c": "Memphis", "s": "TN",
+            "z": "38103", "p": "(901) 555-0100", "w": "", "y": 35.1, "x": -90.0}
+    base.update(kw)
+    return base
+
+
+class PhoneExtensions(unittest.TestCase):
+    def test_parse_phone(self):
+        self.assertEqual(bp.parse_phone("215-985-4448 x54448"), ("2159854448", "54448"))
+        self.assertEqual(bp.parse_phone("(615) 555-1234"), ("6155551234", ""))
+        self.assertEqual(bp.parse_phone("215-985-4448 ext. 12"), ("2159854448", "12"))
+        self.assertEqual(bp.parse_phone("12"), ("", ""))
+
+    def test_extension_gets_call_button_and_text(self):
+        s = site(n="Dental Clinic", c="Philadelphia", s="PA", p="215-985-4448 x54448")
+        pages = dict(bp.render_pages([s], {}, {}, langs=("en",)))
+        html = pages["city/pa/philadelphia/index.html"]
+        self.assertIn('href="tel:+12159854448,54448"', html)
+        self.assertIn("(215) 985-4448, ext. 54448", html)
+        clinic = [n for b in ld_blocks(html) for n in b["@graph"] if n["@type"] == "MedicalClinic"][0]
+        self.assertEqual(clinic["telephone"], "+1-215-985-4448 ext. 54448")
+
+    def test_undialable_phone_text_still_shown(self):
+        pages = dict(bp.render_pages([site(p="555-0100 (front desk)")], {}, {}, langs=("en",)))
+        html = pages["city/tn/memphis/index.html"]
+        self.assertIn("555-0100 (front desk)", html)
+        self.assertNotIn('href="tel:', html)
+
+
+class NullTiers(unittest.TestCase):
+    SCHED = {"tiers": [100, 125, 150, 175, 200],
+             "fees": [{"service": "medical", "primary": True, "type": "percent_discount",
+                       "amounts": [None, 80, 60, 40, 20]},
+                      {"service": "lab", "primary": True, "type": "percent_discount",
+                       "amounts": [100, None, None, None, None]}],
+             "effective": "2026-01-01", "fpg_year": 2026, "source": "https://e.org/f.pdf", "stale": False}
+
+    def test_summary_names_the_tiers(self):
+        html = bp.price_summary("en", self.SCHED)
+        self.assertIn("Doctor visit: 80% off (up to 125%) to 20% off (up to 200%)", html)
+        self.assertIn("Lab: 100% off (up to 100%)", html)
+        self.assertNotIn("Lowest amounts", html)
+
+    def test_table_never_says_not_offered(self):
+        for lang, ask in (("en", "ask the center"), ("es", "pregunte al centro")):
+            html = bp.fee_table(lang, self.SCHED)
+            self.assertNotIn("not offered", html)
+            self.assertNotIn("no se ofrece", html)
+            self.assertIn(ask, html)
+
+    def test_app_js_agrees(self):
+        src = (ROOT / "public" / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("not offered", src)
+        self.assertNotIn("no se ofrece", src)
+        self.assertIn('na: "ask the center"', src)
+        self.assertIn('na: "pregunte al centro"', src)
+
+
+class BadRecord(unittest.TestCase):
+    def test_bad_page_is_skipped(self):
+        bad = site(id="B", n="Broken", oid="2", c="Nashville", z="37203")
+        del bad["a"]  # rendering this site raises KeyError
+        good = [site(id=f"G{i}", oid="1", c=f"Town{i}") for i in range(3)]
+        pages = dict(bp.render_pages(good + [bad], {}, {}, langs=("en",), max_fail=0.5))
+        self.assertNotIn("city/tn/nashville/index.html", pages)
+        self.assertNotIn("center/2/index.html", pages)
+        self.assertIn("city/tn/town0/index.html", pages)
+        self.assertIn("state/tn/index.html", pages)
+
+    def test_too_many_failures_abort(self):
+        bad = site()
+        del bad["a"]
+        with self.assertRaises(SystemExit):
+            dict(bp.render_pages([bad], {}, {}, langs=("en",)))
+
+
+class Deterministic(unittest.TestCase):
+    def test_same_name_orgs_sorted_by_oid_and_show_city(self):
+        sites = [site(oid="9", o="Same Health", n="A", c="Memphis"),
+                 site(oid="3", o="Same Health", n="B", c="Knoxville", z="37902")]
+        html = dict(bp.render_pages(sites, {}, {}, langs=("en",)))["state/tn/index.html"]
+        a = html.index('href="/center/3/">Same Health (Knoxville)</a>')
+        b = html.index('href="/center/9/">Same Health (Memphis)</a>')
+        self.assertLess(a, b)
+
+
+if __name__ == "__main__":
+    unittest.main()

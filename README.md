@@ -45,6 +45,15 @@ Hosted on **Cloudflare Pages** (free, unlimited bandwidth, works with a private 
 The build refuses to publish if HRSA's file has fewer than 15,000 sites, so a broken upstream file
 leaves yesterday's site live.
 
+## State, city and center pages (SEO)
+
+`scripts/build_pages.py` (called by `build_data.py`) writes crawlable static pages from the same data:
+`/state/`, `/state/<st>/`, `/city/<st>/<city>/`, `/center/<oid>/` (one per organization), the same under `/es/`,
+and `sitemap.xml`. Each page has a canonical URL, hreflang alternates, JSON-LD (`MedicalClinic`,
+`MedicalOrganization`, `BreadcrumbList`; never prices) and a link into the search. They are generated at build
+time and git-ignored. Cloudflare Pages allows 20,000 files per deploy: the build drops `/es/` if it would not
+fit, and `cf_build.sh` refuses to publish over the limit (about 15,800 files today).
+
 ## Usage counts (anonymous)
 
 The page sends a few anonymous events to `/api/count` (`functions/api/count.js`), which adds 1 to a daily counter in the Cloudflare D1 database `fqhc-counts`. Stored per day: the event (search, call, directions, website, calculator, view), the first 3 ZIP digits or the state, how many centers were found (in buckets), whether any had prices, and the language. No IP address, cookie, user agent, household size, income or exact location is ever stored.
