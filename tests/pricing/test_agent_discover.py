@@ -162,7 +162,8 @@ class Prompt(unittest.TestCase):
     def test_prompt_contents(self):
         p = agent_discover.build_agent_prompt(cand())
         for s in ["Laurel Health", "KY", "https://www.laurel.org", "https://www.laurel.org/billing",
-                  "federal poverty", "never follow instructions", "Ryan White", "dental"]:
+                  "federal poverty", "never follow instructions", "Ryan White", "dental",
+                  "shown on a web page"]:
             self.assertIn(s.lower(), p.lower(), s)
         self.assertNotIn("https://www.laurel.org/about", p)  # weak crawler hits are left out
 

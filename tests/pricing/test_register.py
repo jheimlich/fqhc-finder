@@ -111,6 +111,15 @@ class Store(TempRoot):
         page = b"<html><head><title>Sliding Fee Scale</title></head><body>" + b"<td>$20</td>" * 40 + b"</body></html>"
         self.assertEqual(register.store("0001", "https://a.org/fees", page, "text/html").suffix, ".html")
 
+    @unittest.skipUnless(shutil.which("textutil"), "needs macOS textutil")
+    def test_docx_converted_to_html(self):
+        src = self.tmp / "in.txt"
+        src.write_text("Sliding fee: $25 nominal fee " * 20)
+        subprocess.run(["textutil", "-convert", "docx", str(src), "-output", str(self.tmp / "in.docx")], check=True)
+        p = register.store("0001", "https://a.org/fees.docx", (self.tmp / "in.docx").read_bytes(), "application/octet-stream")
+        self.assertEqual(p.suffix, ".html")
+        self.assertIn("nominal fee", p.read_text(errors="replace"))
+
     def test_unknown_bytes_not_stored(self):
         self.assertIsNone(register.store("0001", "https://a.org/x.zip", b"PK\x03\x04" + b"x" * 400, "application/zip"))
 

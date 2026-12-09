@@ -82,6 +82,8 @@ def _kind(data: bytes) -> str | None:
         return "webp"
     if data.startswith(bytes.fromhex("D0CF11E0A1B11AE1")):
         return "doc"
+    if data.startswith(b"PK\x03\x04") and b"word/" in data[:65536]:
+        return "docx"
     head = data[:1024].lstrip().lower()
     if head.startswith((b"<!doctype html", b"<html", b"<head", b"<body")) or b"<html" in head:
         return "html"
@@ -111,8 +113,8 @@ def store(oid: str, url: str, data: bytes, ctype: str):
     if kind == "webp":
         data = _convert(data, "webp", "png", lambda s, d: ["sips", "-s", "format", "png", str(s), "--out", str(d)])
         kind = "png"
-    elif kind == "doc":
-        data = _convert(data, "doc", "html", lambda s, d: ["textutil", "-convert", "html", str(s), "-output", str(d)])
+    elif kind in ("doc", "docx"):
+        data = _convert(data, kind, "html", lambda s, d: ["textutil", "-convert", "html", str(s), "-output", str(d)])
         kind = "html"
     if not data:
         return None
