@@ -17,6 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]  # tests point this at a temporary tree
 MIN_BYTES = 200
+# HRSA sometimes lists a social media page as a center's website; those hosts are never the center's own domain.
+SOCIAL = {"facebook.com", "instagram.com", "linkedin.com", "twitter.com", "x.com", "youtube.com", "tiktok.com"}
 _ERROR_TITLE = re.compile(rb"<title[^>]*>[^<]*(403|access denied|not found|forbidden|404|error)[^<]*</title>", re.I)
 
 
@@ -36,14 +38,14 @@ def allowed_hosts(cand: dict, fetch) -> tuple[set, str | None]:
     """Hosts of the HRSA-listed websites, plus where they redirect (the second value: the verified new site)."""
     hosts, new_site = set(), None
     for site in cand.get("websites", []):
-        if not _http(site):
+        if not _http(site) or _on(host(site), SOCIAL):
             continue
         hosts.add(host(site))
         try:
             final, _, _ = fetch(site)
         except Exception:  # blocked or down: the listed host stays allowed, nothing is added
             continue
-        if _http(final) and host(final) not in hosts and not _on(host(final), hosts):
+        if _http(final) and not _on(host(final), SOCIAL) and host(final) not in hosts and not _on(host(final), hosts):
             hosts.add(host(final))
             p = urllib.parse.urlparse(final)
             new_site = new_site or f"{p.scheme}://{p.netloc}"

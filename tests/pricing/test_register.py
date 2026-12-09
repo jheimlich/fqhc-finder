@@ -48,6 +48,11 @@ class Domains(unittest.TestCase):
         self.assertIn("cherokeehealth.com", hosts)
         self.assertEqual(new, "https://www.rvh.org")
 
+    def test_social_media_site_is_not_an_org_domain(self):
+        hosts, _ = register.allowed_hosts({"websites": ["https://www.facebook.com", "https://m.facebook.com/x",
+                                                        "https://a.org"]}, fetcher({}))
+        self.assertEqual(hosts, {"a.org"})
+
     def test_blocked_website_still_listed(self):
         fetch = fetcher({"https://a.org": urllib.error.HTTPError("https://a.org", 403, "Forbidden", {}, None)})
         hosts, new = register.allowed_hosts({"websites": ["https://a.org"]}, fetch)
