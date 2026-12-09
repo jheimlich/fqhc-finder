@@ -54,7 +54,9 @@ disclosure is in the public interest:
 - **It concerns the operations of the government:** these schedules are submitted to HRSA as a condition of
   federal Health Center Program funding and are reviewed by HRSA for compliance.
 - **It will contribute significantly to public understanding:** there is no national, public collection of
-  health center sliding fee schedules. I will transcribe them and publish them free of charge at
+  health center sliding fee schedules, and most centers do not post theirs. In December 2026 I searched the
+  websites of all 30 Tennessee awardees and look-alikes: only 6 published a current schedule with prices;
+  the rest posted only an application form, a policy without prices, or nothing. I will transcribe them and publish them free of charge at
   https://fqhc-finder.pages.dev, a non-profit tool that helps low-income patients find a nearby health center
   and see what a visit would cost them. The transcribed data is published under an open license (CC BY 4.0)
   so others can reuse it.
