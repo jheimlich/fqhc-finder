@@ -223,5 +223,94 @@ class FileLimit(unittest.TestCase):
         self.assertEqual(bp.choose_langs(existing=1000, pages_per_lang=9800, limit=20000), ("en",))
 
 
+# ---------------------------------------------------------------- review fixes
+
+def site(**kw):
+    base = {"id": "S", "n": "Clinic", "o": "Org", "oid": "1", "a": "1 Main St", "c": "Memphis", "s": "TN",
+            "z": "38103", "p": "(901) 555-0100", "w": "", "y": 35.1, "x": -90.0}
+    base.update(kw)
+    return base
+
+
+class PhoneExtensions(unittest.TestCase):
+    def test_parse_phone(self):
+        self.assertEqual(bp.parse_phone("215-985-4448 x54448"), ("2159854448", "54448"))
+        self.assertEqual(bp.parse_phone("(615) 555-1234"), ("6155551234", ""))
+        self.assertEqual(bp.parse_phone("215-985-4448 ext. 12"), ("2159854448", "12"))
+        self.assertEqual(bp.parse_phone("12"), ("", ""))
+
+    def test_extension_gets_call_button_and_text(self):
+        s = site(n="Dental Clinic", c="Philadelphia", s="PA", p="215-985-4448 x54448")
+        pages = dict(bp.render_pages([s], {}, {}, langs=("en",)))
+        html = pages["city/pa/philadelphia/index.html"]
+        self.assertIn('href="tel:+12159854448,54448"', html)
+        self.assertIn("(215) 985-4448, ext. 54448", html)
+        clinic = [n for b in ld_blocks(html) for n in b["@graph"] if n["@type"] == "MedicalClinic"][0]
+        self.assertEqual(clinic["telephone"], "+1-215-985-4448 ext. 54448")
+
+    def test_undialable_phone_text_still_shown(self):
+        pages = dict(bp.render_pages([site(p="555-0100 (front desk)")], {}, {}, langs=("en",)))
+        html = pages["city/tn/memphis/index.html"]
+        self.assertIn("555-0100 (front desk)", html)
+        self.assertNotIn('href="tel:', html)
+
+
+class NullTiers(unittest.TestCase):
+    SCHED = {"tiers": [100, 125, 150, 175, 200],
+             "fees": [{"service": "medical", "primary": True, "type": "percent_discount",
+                       "amounts": [None, 80, 60, 40, 20]},
+                      {"service": "lab", "primary": True, "type": "percent_discount",
+                       "amounts": [100, None, None, None, None]}],
+             "effective": "2026-01-01", "fpg_year": 2026, "source": "https://e.org/f.pdf", "stale": False}
+
+    def test_summary_names_the_tiers(self):
+        html = bp.price_summary("en", self.SCHED)
+        self.assertIn("Doctor visit: 80% off (up to 125%) to 20% off (up to 200%)", html)
+        self.assertIn("Lab: 100% off (up to 100%)", html)
+        self.assertNotIn("Lowest amounts", html)
+
+    def test_table_never_says_not_offered(self):
+        for lang, ask in (("en", "ask the center"), ("es", "pregunte al centro")):
+            html = bp.fee_table(lang, self.SCHED)
+            self.assertNotIn("not offered", html)
+            self.assertNotIn("no se ofrece", html)
+            self.assertIn(ask, html)
+
+    def test_app_js_agrees(self):
+        src = (ROOT / "public" / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("not offered", src)
+        self.assertNotIn("no se ofrece", src)
+        self.assertIn('na: "ask the center"', src)
+        self.assertIn('na: "pregunte al centro"', src)
+
+
+class BadRecord(unittest.TestCase):
+    def test_bad_page_is_skipped(self):
+        bad = site(id="B", n="Broken", oid="2", c="Nashville", z="37203")
+        del bad["a"]  # rendering this site raises KeyError
+        good = [site(id=f"G{i}", oid="1", c=f"Town{i}") for i in range(3)]
+        pages = dict(bp.render_pages(good + [bad], {}, {}, langs=("en",), max_fail=0.5))
+        self.assertNotIn("city/tn/nashville/index.html", pages)
+        self.assertNotIn("center/2/index.html", pages)
+        self.assertIn("city/tn/town0/index.html", pages)
+        self.assertIn("state/tn/index.html", pages)
+
+    def test_too_many_failures_abort(self):
+        bad = site()
+        del bad["a"]
+        with self.assertRaises(SystemExit):
+            dict(bp.render_pages([bad], {}, {}, langs=("en",)))
+
+
+class Deterministic(unittest.TestCase):
+    def test_same_name_orgs_sorted_by_oid_and_show_city(self):
+        sites = [site(oid="9", o="Same Health", n="A", c="Memphis"),
+                 site(oid="3", o="Same Health", n="B", c="Knoxville", z="37902")]
+        html = dict(bp.render_pages(sites, {}, {}, langs=("en",)))["state/tn/index.html"]
+        a = html.index('href="/center/3/">Same Health (Knoxville)</a>')
+        b = html.index('href="/center/9/">Same Health (Memphis)</a>')
+        self.assertLess(a, b)
+
+
 if __name__ == "__main__":
     unittest.main()
