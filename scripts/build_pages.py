@@ -638,19 +638,34 @@ def _org_title_dupes(plan):
     return {k for k, n in seen.items() if n > 1}
 
 
-def render_pages(sites, pricing, cities_index, langs=("en", "es"), built=None, plan=None):
-    """Yield (relative path, html) for every generated page."""
+def render_pages(sites, pricing, cities_index, langs=("en", "es"), built=None, plan=None, max_fail=0.01):
+    """Yield (relative path, html) for every generated page.
+
+    A page that fails to render (one bad record) is logged and skipped, so it never reaches the sitemap.
+    More than max_fail of all pages failing means something systemic: stop the build."""
     plan = plan or Plan(sites, cities_index)
     plan.org_title_dupes = _org_title_dupes(plan)
+    jobs = []
     for lang in langs:
         pre = "es/" if lang == "es" else ""
-        yield pre + "state/index.html", states_index_page(lang, langs, plan, built)
-        for st in sorted(plan.states):
-            yield pre + state_path(st) + "index.html", state_page(lang, langs, plan, st, built)
-        for key in sorted(plan.cities):
-            yield pre + city_path(key) + "index.html", city_page(lang, langs, plan, key, pricing, built)
-        for oid in sorted(plan.orgs):
-            yield pre + center_path(oid) + "index.html", center_page(lang, langs, plan, oid, pricing, built)
+        jobs.append((pre + "state/index.html", states_index_page, (lang, langs, plan, built)))
+        jobs += [(pre + state_path(st) + "index.html", state_page, (lang, langs, plan, st, built))
+                 for st in sorted(plan.states)]
+        jobs += [(pre + city_path(k) + "index.html", city_page, (lang, langs, plan, k, pricing, built))
+                 for k in sorted(plan.cities)]
+        jobs += [(pre + center_path(o) + "index.html", center_page, (lang, langs, plan, o, pricing, built))
+                 for o in sorted(plan.orgs)]
+    failed = 0
+    for path, fn, args in jobs:
+        try:
+            page = fn(*args)
+        except Exception as e:  # noqa: BLE001  one bad HRSA row must not take the whole site down
+            failed += 1
+            print(f"warning: skipped {path}: {type(e).__name__}: {e}", file=sys.stderr)
+            continue
+        yield path, page
+    if failed > max_fail * len(jobs):
+        raise SystemExit(f"Refusing to build: {failed} of {len(jobs)} pages failed to render")
 
 
 # ---------------------------------------------------------------- sitemap, file limit, build
