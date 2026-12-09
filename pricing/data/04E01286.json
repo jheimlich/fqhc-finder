@@ -91,5 +91,5 @@
   "verified_by": "jheimlich",
   "verified_on": "2026-12-09",
   "revised": "2026-12-09",
-  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
+  "revision_note": "Row format changed to per-level fee types. The dental lab Level 1 $30 nominal fee were previously only in the notes and are now stored as amounts; all values re-checked against the source on 2026-12-09."
 }
