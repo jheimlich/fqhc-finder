@@ -1,8 +1,36 @@
 {
   "_source": "HHS Poverty Guidelines, Federal Register Vol. 91 No. 10 (Jan 15, 2026), https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm",
+  "_source_prior": "ASPE, Prior HHS Poverty Guidelines and Federal Register References (contiguous states + DC only; AK/HI not added)",
+  "2023": {
+    "contiguous": {
+      "base": 14580,
+      "per_person": 5140
+    }
+  },
+  "2024": {
+    "contiguous": {
+      "base": 15060,
+      "per_person": 5380
+    }
+  },
+  "2025": {
+    "contiguous": {
+      "base": 15650,
+      "per_person": 5500
+    }
+  },
   "2026": {
-    "contiguous": { "base": 15960, "per_person": 5680 },
-    "AK": { "base": 19950, "per_person": 7100 },
-    "HI": { "base": 18360, "per_person": 6530 }
+    "contiguous": {
+      "base": 15960,
+      "per_person": 5680
+    },
+    "AK": {
+      "base": 19950,
+      "per_person": 7100
+    },
+    "HI": {
+      "base": 18360,
+      "per_person": 6530
+    }
   }
 }
