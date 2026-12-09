@@ -31,6 +31,7 @@ const STRINGS = {
     source: "Data: U.S. Health Resources & Services Administration (HRSA), updated",
     notAffiliated: "Independent public-service project, not affiliated with HRSA.",
     emergency: "In an emergency, call 911. For crisis support, call or text 988.",
+    browse: "Browse health centers by state",
     counting: "We count searches by area (first 3 digits of the ZIP) to see where people need care. We never store your income, your exact location, or anything that identifies you.",
     searching: "Searching…", locating: "Finding your location…",
     notFound: "We couldn't find that place. Try a 5-digit ZIP code, or a city like “Memphis, TN”.",
@@ -73,6 +74,7 @@ const STRINGS = {
     source: "Datos: Administración de Recursos y Servicios de Salud de EE. UU. (HRSA), actualizados el",
     notAffiliated: "Proyecto independiente de servicio público, sin afiliación con HRSA.",
     emergency: "En una emergencia, llame al 911. Para apoyo en crisis, llame o envíe un texto al 988.",
+    browse: "Ver centros de salud por estado",
     counting: "Contamos las búsquedas por zona (los 3 primeros dígitos del código postal) para saber dónde se necesita atención. Nunca guardamos sus ingresos, su ubicación exacta ni nada que lo identifique.",
     searching: "Buscando…", locating: "Buscando su ubicación…",
     notFound: "No encontramos ese lugar. Pruebe un código postal de 5 dígitos o una ciudad como “Memphis, TN”.",
@@ -101,7 +103,8 @@ const STRINGS = {
     pctOff: (a) => `${a}% de descuento`, costPlus: (a) => `costo + $${a}`,
   },
 };
-let lang = localStorage.getItem("lang") || (navigator.language || "en").slice(0, 2);
+// ?lang=es comes from the Spanish state/city/center pages (scripts/build_pages.py).
+let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang") || (navigator.language || "en").slice(0, 2);
 if (!STRINGS[lang]) lang = "en";
 const t = (k, ...a) => { const v = STRINGS[lang][k] ?? STRINGS.en[k]; return typeof v === "function" ? v(...a) : v; };
 
