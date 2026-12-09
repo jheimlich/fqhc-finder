@@ -26,84 +26,66 @@
   "fees": [
     {
       "service": "medical",
-      "item": "Patient Responsibility Medical – Nominal Fee",
-      "type": "flat",
+      "item": "Patient Responsibility Medical",
+      "primary": true,
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         25,
-        null,
-        null,
-        null,
-        null
-      ],
-      "primary": true,
-      "note": "Class A: 'Nominal Fee $25'; Classes B–E are billed a percent of the remaining balance (see next row)"
-    },
-    {
-      "service": "medical",
-      "item": "Patient Responsibility Medical – Billed % of Remaining Balance",
-      "type": "percent_discount",
-      "amounts": [
-        null,
         80,
         60,
         40,
         20
       ],
-      "note": "Printed as 'Billed 20% / 40% / 60% / 80% of Remaining Balance' for Classes B–E; Class F (above 200% FPL) billed 100%"
+      "note": "Class A: 'Nominal Fee $25'. Classes B–E printed as 'Billed 20% / 40% / 60% / 80% of Remaining Balance' (recorded as 80/60/40/20% off); Class F (above 200% FPL) billed 100%"
     },
     {
       "service": "dental",
-      "item": "Patient Responsibility Dental & Behavioral – Nominal Fee",
-      "type": "flat",
+      "item": "Patient Responsibility Dental & Behavioral",
+      "primary": true,
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         50,
-        null,
-        null,
-        null,
-        null
-      ],
-      "primary": true,
-      "note": "Class A: 'Nominal Fee $50'"
-    },
-    {
-      "service": "dental",
-      "item": "Patient Responsibility Dental & Behavioral – Billed % of Remaining Balance",
-      "type": "percent_discount",
-      "amounts": [
-        null,
         80,
         60,
         40,
         20
       ],
-      "note": "Printed as 'Billed 20% / 40% / 60% / 80% of Remaining Balance' for Classes B–E; Class F (above 200% FPL) billed 100%"
+      "note": "Class A: 'Nominal Fee $50'. Classes B–E printed as 'Billed 20% / 40% / 60% / 80% of Remaining Balance' (recorded as 80/60/40/20% off); Class F (above 200% FPL) billed 100%"
     },
     {
       "service": "behavioral",
-      "item": "Patient Responsibility Dental & Behavioral – Nominal Fee",
-      "type": "flat",
+      "item": "Patient Responsibility Dental & Behavioral",
+      "primary": true,
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         50,
-        null,
-        null,
-        null,
-        null
-      ],
-      "primary": true,
-      "note": "Class A: 'Nominal Fee $50'"
-    },
-    {
-      "service": "behavioral",
-      "item": "Patient Responsibility Dental & Behavioral – Billed % of Remaining Balance",
-      "type": "percent_discount",
-      "amounts": [
-        null,
         80,
         60,
         40,
         20
       ],
-      "note": "Printed as 'Billed 20% / 40% / 60% / 80% of Remaining Balance' for Classes B–E; Class F (above 200% FPL) billed 100%"
+      "note": "Class A: 'Nominal Fee $50'. Classes B–E printed as 'Billed 20% / 40% / 60% / 80% of Remaining Balance' (recorded as 80/60/40/20% off); Class F (above 200% FPL) billed 100%"
     }
   ],
   "notes": "Sliding fee scale for self-pay patients. No one will be denied access to services due to inability to pay. ALL self-pay patients must provide proof of income to qualify; documents must be returned within 30 days of the first self-pay visit, otherwise patients are billed at 100%. Class F (above 200% FPL) is billed 100% of remaining balance. The schedule prints Classes B–E as 'Billed X% of Remaining Balance'. Here that is recorded as a discount of (100−X)%. The page also links a Word copy of the schedule (SF-Signage-1.docx).",
@@ -117,5 +99,7 @@
   "source_sha256": "181060e7b2232af43bf839c90333577e768e5d90bd414b16fbb1a8172d3f6ff3",
   "found_on": "https://www.pdchc.org",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }

@@ -64,13 +64,19 @@
       "service": "dental",
       "item": "Dental Lab, Supplies & Equipment Sliding Fee Discount Schedule",
       "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
-        null,
+        30,
         75,
         50,
         25
       ],
-      "note": "Printed as patient pays: Level 1 'Nominal $30 fee', Level 2 'Pays 25%', Level 3 'Pays 50%', Level 4 'Pays 75%' (of charges); above Level 4 pays full charges"
+      "note": "Level 1 printed 'NOMINAL $30 FEE'; Levels 2–4 printed as 'PAYS 25%' / 'PAYS 50%' / 'PAYS 75%' of charges (recorded as 75/50/25% off); above Level 4 pays full charges"
     }
   ],
   "oid": "04E01286",
@@ -83,5 +89,7 @@
   "source_sha256": "e543cab7fda561d5d9ebc2e694007c9e1d16ff47215733b8e37574fe7db24231",
   "found_on": "https://www.cloverforkclinic.org",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }

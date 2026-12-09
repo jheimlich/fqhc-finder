@@ -56,42 +56,63 @@
       "service": "dental",
       "item": "Basic Dental Services (Non-Laboratory)",
       "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
-        null,
+        60,
         50,
         45,
         40,
         35
       ],
-      "note": "Class 1 pays Nominal Fee $60. Includes Fillings, Simple Extractions, Perio (Per Quadrant), Perio (1-3 teeth)."
+      "note": "Class 1 printed as 'Nominal Fee $60'; Classes 2–5 as 'X% Discount'. Includes Fillings, Simple Extractions, Perio (Per Quadrant), Perio (1-3 teeth)."
     },
     {
       "service": "dental",
       "item": "Surgical Extraction",
       "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
-        null,
+        110,
         50,
         45,
         40,
         35
       ],
       "unit": "per service",
-      "note": "Class 1 pays Nominal Fee $110. Other Dental Services - Per Service (Including Lab Fees)."
+      "note": "Class 1 printed as 'Nominal Fee $110'; Classes 2–5 as 'X% Discount'. Other Dental Services - Per Service (Including Lab Fees)."
     },
     {
       "service": "dental",
       "item": "Endotherapy",
       "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
-        null,
+        250,
         50,
         45,
         40,
         35
       ],
       "unit": "per service",
-      "note": "Class 1 pays Nominal Fee $250. Other Dental Services - Per Service (Including Lab Fees)."
+      "note": "Class 1 printed as 'Nominal Fee $250'; Classes 2–5 as 'X% Discount'. Other Dental Services - Per Service (Including Lab Fees)."
     }
   ],
   "source_page": 1,
@@ -106,5 +127,7 @@
   "source_sha256": "9118a777729b8d6b1b9de083edd02bf08561fa40d1470df85a141be2ebf0f637",
   "found_on": "https://www.blountrhc.org/discount-programs",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }

@@ -27,30 +27,24 @@
   "fees": [
     {
       "service": "medical",
-      "item": "Class A Pays Minimum Fee",
-      "type": "flat",
+      "item": "Class A Pays Minimum Fee; Classes B–E Pay % of total charges",
+      "primary": true,
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         20,
-        null,
-        null,
-        null,
-        null
-      ],
-      "note": "English schedule says only 'Pays Minimum Fee' without an amount; the Spanish version of the same schedule (effective 13 Jan 2026) prints 'Paga la tarifa nominal $20'."
-    },
-    {
-      "service": "medical",
-      "item": "Pays % of total charges (Class B Pays 20%, Class C Pays 40%, Class D Pays 60%, Class E Pays 80%)",
-      "type": "percent_discount",
-      "amounts": [
-        null,
         80,
         60,
         40,
         20
       ],
-      "primary": true,
-      "note": "The schedule prints the share the patient pays (20%/40%/60%/80% of total charges). The amounts here are the matching discounts (80/60/40/20% off). Class F (>200% FPL) pays 100%."
+      "note": "Class A: the English schedule says only 'Pays Minimum Fee'; the Spanish version of the same schedule (effective 13 Jan 2026) prints 'Paga la tarifa nominal $20'. Classes B–E printed as the share the patient pays (20% / 40% / 60% / 80% of total charges), recorded as 80/60/40/20% off. Class F (>200% FPL) pays 100%."
     }
   ],
   "notes": "A single sliding fee scale covering all services; no service categories are listed. Patients are expected to pay the minimum fee at the time of the visit. The minimum fee varies, and the patient is billed for the rest of total charges minus the discount. Class F (>200% FPL) pays 100% of charges. The schedule is printed in annual, monthly, bi-weekly and weekly income versions. The $20 nominal fee for Class A comes from the Spanish version (Sliding-Fee-Scale-2026-Spanish.pdf). That file's bi-weekly and weekly pages show an effective date of 15 Jan 2025 but have the same income figures.",
@@ -64,5 +58,7 @@
   "source_sha256": "91661a8a7a2f14a62462dc25688fda6fd1406dd69cccaff53d5c3226bbd58424",
   "found_on": "https://www.fhclouisville.org/get-health-care/for-patients/sliding-fee-scale/",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }

@@ -65,29 +65,23 @@
     },
     {
       "service": "dental",
-      "item": "Fee (Dental Services) - $40.00 (Nominal Fee)",
-      "type": "flat",
+      "item": "Fee (Dental Services)",
+      "primary": true,
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         40,
-        null,
-        null,
-        null
-      ],
-      "primary": true,
-      "unit": "per visit",
-      "note": "Nominal fee applies at or below 100% FPG only"
-    },
-    {
-      "service": "dental",
-      "item": "Fee (Dental Services) - % of Charges",
-      "type": "percent_discount",
-      "amounts": [
-        null,
         50,
         40,
         30
       ],
-      "note": "Printed as patient pays 50% of Charges (101-125%), 60% of Charges (126-150%), 70% of Charges (151-200%); above 200% pays 100% of charges"
+      "unit": "per visit",
+      "note": "At or below 100%: '$40.00 (Nominal Fee)'. Other tiers printed as patient pays 50% / 60% / 70% of Charges (recorded as 50/40/30% off); above 200% pays 100% of charges."
     }
   ],
   "notes": "Page 1: Medical, Behavioral Health & Optometry schedule; page 2: Dental schedule (combined); pages 3-4 are Spanish versions. Discounted charge includes all services performed by the Center during visit (e.g. in-house injection or in-house lab). Patients may incur additional charges for supplies not incident to service (e.g. prescription drugs, dentures, or third-party labs). Based on HHS Poverty Guidelines for 2026. Note: Spanish dental page prints different per-additional-person amounts ($5,500/$6,875/$8,250/$11,000) than English pages ($5,680/$7,100/$8,520/$11,360).",
@@ -101,5 +95,7 @@
   "source_sha256": "724d2036fc5897b5e820e823232ab8efcd33717cbc2c971b52eb28fb50698a07",
   "found_on": "https://www.cfmcky.com/for-patients/questions-about-my-bill/",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }

@@ -60,122 +60,182 @@
     {
       "service": "dental",
       "item": "Root Canal Therapy: Anterior/Premolar Root Canal Therapy",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         50,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off)."
     },
     {
       "service": "dental",
       "item": "Root Canal Therapy: Molar Root Canal Therapy",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         100,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off)."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Dentures",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         500,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Crowns & Bridges",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         300,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Interim (Temporary) Dentures",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         400,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Interim Partial Dentures (Flippers)",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         200,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Denture Relines",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         200,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Occlusal Guards",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         95,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "dental",
       "item": "Phase 2* (Prosthodontics): Whitening",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         75,
-        null,
-        null,
-        null
+        40,
+        35,
+        30
       ],
-      "note": "Level 1: 60% of Fees; Level 2: 65% of Fees; Level 3: 70% of Fees. *Category includes a portion of supply cost"
+      "note": "Levels 1–3 printed as '60% / 65% / 70% of Fees', the share the patient pays (recorded as 40/35/30% off). *Category includes a portion of supply cost."
     },
     {
       "service": "medical",
       "item": "OB/GYN Surgery, LEEP, and Delivery",
-      "type": "flat",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
       "amounts": [
         40,
-        null,
-        null,
-        null
+        90,
+        85,
+        80
       ],
-      "note": "Women's Care chart. Level 1: 10% of Fees; Level 2: 15% of Fees; Level 3: 20% of Fees. If performed in office, only the procedural sliding fee is collected (office visit, supplies/medications adjusted); related follow-up hospital and post-operative (global) visits adjusted"
+      "note": "Women's Care chart. Levels 1–3 printed as '10% / 15% / 20% of Fees', the share the patient pays (recorded as 90/85/80% off). If performed in office, only the procedural sliding fee is collected (office visit, supplies/medications adjusted); related follow-up hospital and post-operative (global) visits adjusted"
     }
   ],
   "notes": "Web page has a 2026 annual income chart, a monthly income chart (headed 2025 but citing 2026 FPG), a dental sliding fee table (headed '2025 Dental Sliding Fees') and a Women's Care OB/GYN surgery/LEEP/delivery table, all combined here. Above 200% FPG: no discount. The medical discounted charge covers all services performed by the center during the visit (in-house labs, x-rays, injections, labs performed by Lab Corp, and non-face-to-face follow-up from the visit). Dental: if services from several categories are given on the same date, the patient pays the highest categorical nominal fee. For Levels 1-3, D&P plus Phase 1 on the same date means only the Phase 1 flat fee is charged. Percentage-based subcategory plus flat-fee category on the same date means only the percentage-based services are charged. No effective date is printed; the date used is the FPG publication date (January 14, 2026).",
@@ -188,5 +248,7 @@
   "source_kind": "center_site",
   "source_sha256": "734064cb7898904cc884c9fceeb90ae61b8f6bfc34193f9b4470e1a210f2248d",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }

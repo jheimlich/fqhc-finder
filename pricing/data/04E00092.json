@@ -37,26 +37,21 @@
     {
       "service": "lab",
       "item": "Labs performed by contracted labs",
-      "type": "percent_discount",
+      "primary": true,
+      "type": "flat",
+      "types": [
+        "percent_discount",
+        "flat",
+        "flat",
+        "flat"
+      ],
       "amounts": [
         100,
-        null,
-        null,
-        null
-      ],
-      "primary": true,
-      "note": "Class A: 100% Discount on labs performed by contracted labs"
-    },
-    {
-      "service": "lab",
-      "item": "Fee for contracted labs",
-      "type": "flat",
-      "amounts": [
-        null,
         15,
         20,
         25
-      ]
+      ],
+      "note": "Class A: '100% Discount on labs performed by contracted labs'. Classes B–D: '$15 / $20 / $25 fee for contracted labs'."
     }
   ],
   "notes": "Health First Community Health Center web page, 2026 Sliding Fee Schedules based on 2026 DHHS Federal Poverty Guidelines, effective March 1, 2026. For uninsured and under-insured patients. Office visit fee is all inclusive including x-ray. Class E (201% and above of FPL): no discount provided. Dental assistance for qualified individuals in Classes A-D (no dental fees printed). Proof of income required for all household members over 18.",
@@ -70,5 +65,7 @@
   "source_kind": "center_site",
   "source_sha256": "b9b201d27d4c0c334fb408f8c23241b2d25fbf29c79dec54c97f37e085321a35",
   "verified_by": "jheimlich",
-  "verified_on": "2026-12-09"
+  "verified_on": "2026-12-09",
+  "revised": "2026-12-09",
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
 }
