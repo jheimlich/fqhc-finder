@@ -18,6 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]  # tests point this at a temporary tree
 MIN_BYTES = 200
 # HRSA sometimes lists a social media page as a center's website; those hosts are never the center's own domain.
+# Website builders serve a site's uploads from their own file hosts (Wix: /_files/ → filesusr.com).
+BUILDER_FILE_HOSTS = {"filesusr.com", "wixstatic.com", "squarespace-cdn.com"}
 SOCIAL = {"facebook.com", "instagram.com", "linkedin.com", "twitter.com", "x.com", "youtube.com", "tiktok.com"}
 _ERROR_TITLE = re.compile(rb"<title[^>]*>[^<]*(403|access denied|not found|forbidden|404|error|just a moment|attention required|captcha)[^<]*</title>", re.I)
 
@@ -43,7 +45,8 @@ def _http(url) -> bool:
 
 def landed_ok(url: str, final: str, hosts) -> bool:
     """After redirects, a download must still be on an allowed host, HRSA, or the host the URL named."""
-    return _http(final) and (_on(host(final), hosts) or _on(host(final), {"hrsa.gov"}) or host(final) == host(url))
+    return _http(final) and (_on(host(final), hosts) or _on(host(final), {"hrsa.gov"})
+                             or host(final) == host(url) or _on(host(final), BUILDER_FILE_HOSTS))
 
 
 def _on(h: str, hosts) -> bool:

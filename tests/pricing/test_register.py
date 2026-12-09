@@ -59,6 +59,11 @@ class Domains(unittest.TestCase):
         f = fetcher({page: f'<a href="{cdn}">x</a>'.encode()}, {page: "https://evil.example/page"})
         self.assertFalse(register.doc_allowed(cdn, page, {"a.org"}, f))
 
+    def test_redirect_to_site_builder_file_host_ok(self):
+        url = "https://www.trinity.net/_files/ugd/x.pdf"
+        self.assertTrue(register.landed_ok(url, "https://a99b.filesusr.com/ugd/x.pdf", {"trinity.net"}))
+        self.assertFalse(register.landed_ok(url, "https://evil.example/x.pdf", {"trinity.net"}))
+
     def test_social_media_site_is_not_an_org_domain(self):
         hosts, _ = register.allowed_hosts({"websites": ["https://www.facebook.com", "https://m.facebook.com/x",
                                                         "https://a.org"]}, fetcher({}))
