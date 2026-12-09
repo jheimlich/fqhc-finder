@@ -176,8 +176,9 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
 
 
 def _eligible(cand: dict) -> bool:
-    docs = cand.get("docs", [])
-    return not docs
+    """No document yet, or every document was found not to be a price schedule."""
+    checked = set(cand.get("not_schedule", []))
+    return all(d.get("url") in checked for d in cand.get("docs", []))
 
 
 def write_discovery_report(scope: str, results: list, today) -> Path:

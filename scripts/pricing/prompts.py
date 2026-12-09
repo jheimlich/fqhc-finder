@@ -35,8 +35,9 @@ EXTRACTION_SCHEMA = {
         "review": {
             "type": "object",
             "additionalProperties": False,
-            "required": ["chosen_doc", "effective_stated", "fpg_base_seen", "omitted"],
+            "required": ["is_schedule", "chosen_doc", "effective_stated", "fpg_base_seen", "omitted"],
             "properties": {
+                "is_schedule": {"type": "boolean"},
                 "chosen_doc": {"type": "string"},
                 "effective_stated": {"type": "boolean"},
                 "fpg_base_seen": {"type": ["number", "null"]},
@@ -47,6 +48,7 @@ EXTRACTION_SCHEMA = {
 }
 
 _RULES = """Rules:
+- review.is_schedule: false if none of the documents prints what patients pay (dollar fees or percent discounts) by income level, e.g. it is only an application form, an income declaration or policy text. Then fill the record with your best reading; it will be discarded. Otherwise true.
 - Transcribe only what is printed. Never infer, round or calculate a price. If a cell says N/A, is blank, or the service is not offered in that tier, use null.
 - If several documents are given and they are versions of the same schedule, use the most recent one. If they are parts of one schedule (e.g. separate medical, dental and behavioral health tables, or a main table plus a specialty table), combine them into one record. Either way set review.chosen_doc to the URL of the main (or only) document exactly as listed, and name any other parts you combined in notes. Leave out schedules for a different program with different income limits (e.g. a Ryan White program up to 400%).
 - tiers: one per income column, ordered from lowest income up; max_fpg is the column's upper bound as a percent of the federal poverty guidelines (e.g. 100, 133, 200). Above the last tier is full charge.

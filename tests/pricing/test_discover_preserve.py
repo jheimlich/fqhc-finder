@@ -22,6 +22,11 @@ class CarryAgentEntries(unittest.TestCase):
         new = {"docs": [{"url": "https://a.org/s.pdf", "file": "crawler"}]}
         self.assertEqual([d["file"] for d in discover.carry_agent_entries(old, new)["docs"]], ["crawler"])
 
+    def test_discover_rerun_keeps_not_schedule(self):
+        old = {"docs": [{"url": "u", "file": "f"}], "not_schedule": ["u"]}
+        new = {"docs": [{"url": "u", "file": "f"}]}
+        self.assertEqual(discover.carry_agent_entries(old, new)["not_schedule"], ["u"])
+
     def test_no_old_file(self):
         new = {"docs": [{"url": "u", "file": "f"}]}
         self.assertEqual(discover.carry_agent_entries({}, new), new)

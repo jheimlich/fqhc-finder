@@ -69,6 +69,20 @@ def _pass_errors(n: int, p: dict) -> list[str]:
     return [f"transcription {n}: {e}" for e in errs]
 
 
+def _is_schedule(p) -> bool:
+    """Older cached passes have no is_schedule; they count as schedules."""
+    rv = p.get("review") if isinstance(p, dict) else None
+    return not (isinstance(rv, dict) and rv.get("is_schedule") is False)
+
+
+def _mark_not_schedule(oid: str, urls: list) -> None:
+    path = ROOT / ".cache" / "pricing" / "candidates" / f"{oid}.json"
+    if path.exists():
+        c = json.loads(path.read_text(encoding="utf-8"))
+        c["not_schedule"] = sorted(set(c.get("not_schedule", [])) | set(urls))
+        path.write_text(json.dumps(c, indent=2), encoding="utf-8")
+
+
 def _remove_stale_draft(oid: str) -> list[Concern]:
     path = ROOT / "pricing" / "drafts" / f"{oid}.json"
     if path.exists():
@@ -105,6 +119,11 @@ def process_org(cand: dict, backend, run_dir: Path, today: date, fresh: bool = F
         return _result(cand, "error", [Concern(oid, "error", str(e))])
     cost = p1.get("cost_usd", 0) + p2.get("cost_usd", 0)
     a, b = p1.get("output"), p2.get("output")
+    if not _is_schedule(a) and not _is_schedule(b):
+        _mark_not_schedule(oid, [d["url"] for d in docs])
+        return _result(cand, "not_schedule", _remove_stale_draft(oid), cost=cost)
+    maybe = [] if _is_schedule(a) and _is_schedule(b) else [Concern(
+        oid, "maybe_not_schedule", "One transcription says these files are not a price schedule.")]
     if not (_shape_ok(a) and _shape_ok(b)):
         return _result(cand, "concerns", [Concern(oid, "invalid_record", "A transcription came back in the wrong shape.")]
                        + _remove_stale_draft(oid), cost=cost)
@@ -113,7 +132,7 @@ def process_org(cand: dict, backend, run_dir: Path, today: date, fresh: bool = F
         return _result(cand, "concerns", [Concern(oid, "invalid_record", "; ".join(errs))] + _remove_stale_draft(oid),
                        cost=cost)
 
-    concerns = compare_passes(oid, a, b)
+    concerns = maybe + compare_passes(oid, a, b)
     chosen = a["review"].get("chosen_doc")
     doc = next((d for d in docs if d["url"] == chosen), None)
     if doc is None:

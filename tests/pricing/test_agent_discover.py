@@ -191,6 +191,20 @@ class Main(Temp):
         self.run_main(["--state", "KY", "--fresh"], b3)
         self.assertEqual(b3.calls, 2)
 
+    def test_agent_runs_on_not_schedule_orgs(self):
+        form = {"url": "https://www.laurel.org/application.pdf", "file": "f", "bytes": 1}
+        c = cand("0001", docs=[form])
+        c["not_schedule"] = [form["url"]]
+        self.write_cand(c)
+        part = cand("0002", docs=[form, {"url": "https://www.laurel.org/fees.pdf", "file": "g", "bytes": 1}])
+        part["not_schedule"] = [form["url"]]
+        self.write_cand(part)
+        b = FakeBackend([agent_out([], "policy_only")])
+        self.run_main(["--state", "KY"], b)
+        self.assertEqual(b.calls, 1)
+        self.assertIn("NOT price schedules", b.prompts[0])
+        self.assertIn(form["url"], b.prompts[0])
+
     def test_usage_limit_stops_with_3(self):
         self.write_cand(cand("0001"))
         self.write_cand(cand("0002"))

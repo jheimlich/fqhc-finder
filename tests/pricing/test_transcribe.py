@@ -235,6 +235,35 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class NotSchedule(Base):
+    def test_not_schedule_both_passes(self):
+        c = cand()
+        self.write_cand(c)
+        (self.tmp / "pricing" / "drafts" / "046560.json").write_text("{}")
+        no = pass_output({"tiers": [{"max_fpg": None}]}, {"is_schedule": False})
+        r = transcribe.process_org(c, FakeBackend([no, copy.deepcopy(no)]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "not_schedule")
+        self.assertFalse((self.tmp / "pricing" / "drafts" / "046560.json").exists())
+        self.assertEqual(json.loads((self.cands / "046560.json").read_text())["not_schedule"], [DOC_URL])
+
+    def test_not_schedule_one_pass_is_concern(self):
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(review_overrides={"is_schedule": False}),
+                                                        pass_output()]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "concerns")
+        self.assertIn("maybe_not_schedule", [c.code for c in r["concerns"]])
+
+    def test_missing_is_schedule_counts_true(self):
+        r = transcribe.process_org(cand(), FakeBackend([pass_output(), pass_output()]), self.run_dir, TODAY)
+        self.assertEqual(r["status"], "clean")
+
+    def test_report_has_not_schedule_section(self):
+        from report import write_report
+        r = {"oid": "1", "organization": "X", "status": "not_schedule", "concerns": [], "draft_path": None,
+             "cost_usd": 0.1, "headline": {}}
+        md, _ = write_report("T", [r], self.tmp / "pricing" / "reports", TODAY)
+        self.assertIn("Not a price schedule", md.read_text())
+
+
 class DocsFor(unittest.TestCase):
     def test_agent_doc_uses_its_own_found_on(self):
         c = {"candidates": [], "docs": [{"url": "https://cdn.x/s.pdf", "file": "f", "via": "agent",

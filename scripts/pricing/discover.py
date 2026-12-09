@@ -263,9 +263,10 @@ def carry_agent_entries(old: dict, new: dict) -> dict:
     """A crawler rerun rewrites candidates/<oid>.json; keep documents the discovery agent registered."""
     have = {d["url"] for d in new.get("docs", [])}
     kept = [d for d in (old or {}).get("docs", []) if d.get("via") == "agent" and d.get("url") not in have]
-    if not kept:
-        return new
-    return {**new, "docs": list(new.get("docs", [])) + kept}
+    out = {**new, "docs": list(new.get("docs", [])) + kept} if kept else new
+    if (old or {}).get("not_schedule"):
+        out = {**out, "not_schedule": old["not_schedule"]}
+    return out
 
 
 def main():

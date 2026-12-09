@@ -42,8 +42,19 @@ class Prompts(unittest.TestCase):
         json.dumps(EXTRACTION_SCHEMA)
         self.assertEqual(set(EXTRACTION_SCHEMA["required"]), {"record", "review"})
         self.assertEqual(set(EXTRACTION_SCHEMA["properties"]["review"]["required"]),
-                         {"chosen_doc", "effective_stated", "fpg_base_seen", "omitted"})
+                         {"is_schedule", "chosen_doc", "effective_stated", "fpg_base_seen", "omitted"})
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class IsSchedule(unittest.TestCase):
+    def test_schema_requires_is_schedule(self):
+        from prompts import EXTRACTION_SCHEMA, build_prompt
+        rv = EXTRACTION_SCHEMA["properties"]["review"]
+        self.assertIn("is_schedule", rv["required"])
+        self.assertEqual(rv["properties"]["is_schedule"]["type"], "boolean")
+        p = build_prompt(1, {"organization": "X", "state": "KY"}, [{"url": "u", "file": "f"}])
+        self.assertIn("is_schedule", p)
+        self.assertIn("application form", p)

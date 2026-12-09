@@ -4,7 +4,8 @@ from datetime import date
 from pathlib import Path
 
 SECTIONS = [("clean", "Ready to approve"), ("concerns", "Concerns"), ("unchanged", "Unchanged"),
-            ("no_document", "No document (needs discovery)"), ("error", "Errors")]
+            ("no_document", "No document (needs discovery)"),
+            ("not_schedule", "Not a price schedule (back to discovery)"), ("error", "Errors")]
 
 
 def _money(a):
@@ -26,7 +27,7 @@ def write_report(scope: str, results: list[dict], out_dir: Path, today: date) ->
     cost = sum(r.get("cost_usd", 0) for r in results)
     lines = [f"# Pricing batch {scope} — {today.isoformat()}", "",
              f"{counts['clean']} clean · {counts['concerns']} with concerns · {counts['unchanged']} unchanged · "
-             f"{counts['no_document']} no document · {counts['error']} errors · model cost ${cost:.2f} (equivalent)", ""]
+             f"{counts['no_document']} no document · {counts['not_schedule']} not a schedule · {counts['error']} errors · model cost ${cost:.2f} (equivalent)", ""]
     for status, title in SECTIONS:
         group = [r for r in results if r["status"] == status]
         lines += [f"## {title}", ""]
