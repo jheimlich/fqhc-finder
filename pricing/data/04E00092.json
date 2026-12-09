@@ -63,10 +63,12 @@
   "source_page": 1,
   "oid": "04E00092",
   "organization": "Regional Health Care Affiliates, Inc.",
-  "status": "draft",
+  "status": "verified",
   "source_url": "https://healthfirstchc.org/payment-assistance-services/",
   "retrieved": "2026-12-09",
   "extracted_by": "claude-code:opus x2",
   "source_kind": "center_site",
-  "source_sha256": "b9b201d27d4c0c334fb408f8c23241b2d25fbf29c79dec54c97f37e085321a35"
+  "source_sha256": "b9b201d27d4c0c334fb408f8c23241b2d25fbf29c79dec54c97f37e085321a35",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-09"
 }

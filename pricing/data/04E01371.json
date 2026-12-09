@@ -43,11 +43,13 @@
   "notes": "2026 Sliding Fee Discount Schedule for Medical Services (Form 2.2, revision date 01-21-2026). The discounted charge includes all services A Plus Family HealthCare performs during the visit, including any in-house labs, injections or x-rays. Patients may have additional charges for supplies not incident to service (prescription drugs or third-party labwork). Above 200% FPG: 100% of charges.",
   "oid": "04E01371",
   "organization": "A+ Family Healthcare, LLC",
-  "status": "draft",
+  "status": "verified",
   "source_url": "https://aplushealth.org/wp-content/uploads/2026-Sliding-Fee-Scale-PDF-1-1-1.pdf",
   "retrieved": "2026-12-09",
   "extracted_by": "claude-code:opus x2",
   "source_kind": "center_site",
   "source_sha256": "b594b77b28d1ba2bf3cc084960d9da076c66fefe076948e45ad0e43769809d31",
-  "found_on": "https://aplushealth.org/billing/"
+  "found_on": "https://aplushealth.org/billing/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-09"
 }

@@ -139,11 +139,13 @@
   "notes": "Schedule taken from the Discount Programs web page (HTML tables for Medical & Behavioral Health Care, Dental Examinations, Dental Endodontic Services, Dental Materials, Hospital). Above Level 4 (>200% FPG) patients pay full charges. Level 1 patients pay a small fee up-front at each visit: $20 per medical/behavioral visit (covers visit, labs and x-rays); $30 per dental visit (covers only visit and x-rays; additional fees apply for dentures, partials, crowns, bridges, etc.). Levels 2-4 pay a discounted portion of each visit. Program for uninsured and under-insured patients; proof of income required. No effective date printed; date taken from the linked 2025 eligibility form URL (2025/03), though income limits (4-person $33,000) correspond to 2026 poverty guidelines. Tier bounds derived from limits: Level 2 = 150%, Level 3 = 175%, Level 4 = 200% (e.g. 4-person 49,500 / 57,750 / 66,000). 1-person Level 1 limit printed as $15,690 (appears to be a typo of 15,960 given 23,940 = 150%). Also mentions 340B pharmacy discount program with participating pharmacies (no prices). No effective date is printed; the income limits are the 2026 poverty guidelines (published Jan 15, 2026), used here as the date.",
   "oid": "0438280",
   "organization": "Juniper Health, Inc.",
-  "status": "draft",
+  "status": "verified",
   "source_url": "https://juniperhealth.org/sliding-scale/",
   "retrieved": "2026-12-09",
   "extracted_by": "claude-code:opus x2",
   "source_kind": "center_site",
   "source_sha256": "4fe6b0e7e85ba08f212c604af7cc552b322330fe08078fcba169f87d92c0a488",
-  "found_on": "https://www.juniperhealth.org"
+  "found_on": "https://www.juniperhealth.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-09"
 }

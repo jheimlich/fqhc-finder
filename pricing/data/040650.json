@@ -109,11 +109,13 @@
   "notes": "Sliding fee scale for self-pay patients. No one will be denied access to services due to inability to pay. ALL self-pay patients must provide proof of income to qualify; documents must be returned within 30 days of the first self-pay visit, otherwise patients are billed at 100%. Class F (above 200% FPL) is billed 100% of remaining balance. The schedule prints Classes B–E as 'Billed X% of Remaining Balance'. Here that is recorded as a discount of (100−X)%. The page also links a Word copy of the schedule (SF-Signage-1.docx).",
   "oid": "040650",
   "organization": "Park Duvalle Community Health Center Inc",
-  "status": "draft",
+  "status": "verified",
   "source_url": "https://pdchc.org/sliding-scale-fee/",
   "retrieved": "2026-12-09",
   "extracted_by": "claude-code:opus x2",
   "source_kind": "center_site",
   "source_sha256": "181060e7b2232af43bf839c90333577e768e5d90bd414b16fbb1a8172d3f6ff3",
-  "found_on": "https://www.pdchc.org"
+  "found_on": "https://www.pdchc.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-09"
 }
