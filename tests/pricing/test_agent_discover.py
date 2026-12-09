@@ -185,6 +185,23 @@ class Redirects(Temp):
         self.assertEqual(len(r["docs"]), 1)
 
 
+class NewSite(Temp):
+    def test_verified_new_site_added_to_websites(self):
+        c = cand()
+        self.write_cand(c)
+        url = "https://laurelhealthky.org/s.pdf"
+
+        def factory():
+            def fetch(u):
+                if u == "https://www.laurel.org":
+                    return "https://laurelhealthky.org/", "text/html", b"<html></html>"
+                return u, "application/pdf", PDF
+            return fetch
+        r = agent_discover.process_org(c, FakeBackend([agent_out([(url, None)])]), factory, TODAY)
+        self.assertEqual(r["outcome"], "found")
+        self.assertIn("https://laurelhealthky.org", self.read_cand("0001")["websites"])
+
+
 class Prompt(unittest.TestCase):
     def test_prompt_contents(self):
         p = agent_discover.build_agent_prompt(cand())

@@ -177,7 +177,7 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
                             "via": "agent", "found_on": found_on})
 
     if res["docs"]:
-        register.merge_into_candidates(oid, res["docs"])
+        register.merge_into_candidates(oid, res["docs"], res["new_site"])
         res["outcome"] = "found"
     elif out["outcome"] == "found" or res["rejected"]:
         res["outcome"] = "blocked" if any(x["why"] == "blocked" for x in res["rejected"]) else "not_found"

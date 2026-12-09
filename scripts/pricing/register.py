@@ -147,10 +147,12 @@ def store(oid: str, url: str, data: bytes, ctype: str):
     return out
 
 
-def merge_into_candidates(oid: str, docs: list) -> None:
+def merge_into_candidates(oid: str, docs: list, new_site: str | None = None) -> None:
     path = ROOT / ".cache" / "pricing" / "candidates" / f"{oid}.json"
     cand = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"oid": oid, "candidates": [], "docs": []}
     urls = {d["url"] for d in docs}
     cand["docs"] = [d for d in cand.get("docs", []) if d.get("url") not in urls] + list(docs)
+    if new_site and new_site not in cand.get("websites", []):  # verified by redirect: the rule checks count it as own site
+        cand["websites"] = list(cand.get("websites", [])) + [new_site]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(cand, indent=2), encoding="utf-8")
