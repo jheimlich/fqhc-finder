@@ -41,6 +41,17 @@ class Passes(unittest.TestCase):
         b["record"]["tiers"][1]["max_fpg"] = 138
         self.assertIn("tier_mismatch", codes(compare_passes("x", pass_output(), b)))
 
+    def test_tier_bound_written_as_x99_matches_whole_number(self):
+        a, b = pass_output(), pass_output()
+        a["record"]["tiers"][1]["max_fpg"] = 133
+        b["record"]["tiers"][1]["max_fpg"] = 132.99  # "100-132.99%" printed on the schedule
+        self.assertEqual(compare_passes("x", a, b), [])
+
+    def test_real_tier_difference_still_flagged(self):
+        a, b = pass_output(), pass_output()
+        b["record"]["tiers"][1]["max_fpg"] = 132
+        self.assertIn("tier_mismatch", codes(compare_passes("x", a, b)))
+
     def test_row_missing(self):
         b = pass_output()
         b["record"]["fees"].pop()

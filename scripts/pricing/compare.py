@@ -23,7 +23,12 @@ def _sorted(vals):
 
 
 def _tiers(record: dict) -> list:
-    return [t.get("max_fpg") for t in record.get("tiers", [])]
+    """Tier upper bounds, with "149.99%"-style bounds read as 150 (schedules print both ways)."""
+    out = []
+    for t in record.get("tiers", []):
+        m = t.get("max_fpg")
+        out.append(round(m) if isinstance(m, (int, float)) and abs(m - round(m)) <= 0.01 else m)
+    return out
 
 
 def compare_passes(oid: str, a: dict, b: dict) -> list[Concern]:

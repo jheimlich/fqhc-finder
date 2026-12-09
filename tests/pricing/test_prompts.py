@@ -29,6 +29,10 @@ class Prompts(unittest.TestCase):
         for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
             self.assertIn("income limits table", p)
 
+    def test_multi_part_schedules_are_combined(self):
+        for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
+            self.assertIn("parts of one schedule", p)
+
     def test_neither_pass_mentions_the_other(self):
         for p in (build_prompt(1, ORG, DOCS), build_prompt(2, ORG, DOCS)):
             self.assertNotIn("pass 1", p.lower())

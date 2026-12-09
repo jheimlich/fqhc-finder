@@ -1,0 +1,74 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "<100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "100.01% - 149.99%",
+      "max_fpg": 150
+    },
+    {
+      "label": "150.00% - 174.99%",
+      "max_fpg": 175
+    },
+    {
+      "label": "175% - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical & Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35
+      ],
+      "primary": true,
+      "note": "<100% tier labeled 'Nominal $20 fee'"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical & Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35
+      ],
+      "primary": true,
+      "note": "<100% tier labeled 'Nominal $20 fee'"
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "cost_plus",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "primary": true,
+      "note": "Fee + Lab Costs"
+    }
+  ],
+  "notes": "MCMC Sliding Fee Scale. Above 200% FPG: Full Charge. Dental fees are the flat fee plus lab costs. For households with more than 8 persons, add $5,680 for each additional person. No effective date printed; date taken from file name (sliding-fee-scale-2026).",
+  "source_page": 1,
+  "oid": "041290",
+  "organization": "Morgan County Health Council, Inc.",
+  "status": "draft",
+  "source_url": "https://www.morgancountymedical.com/wp-content/uploads/sliding-fee-scale-2026-scaled.jpg",
+  "retrieved": "2026-12-08",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "0195f2253791ccede332f1546c6ba257314b0701cfe09f1af4e7bf651136ee03",
+  "found_on": "https://www.morgancountymedical.com/medical-assistance/"
+}

@@ -48,7 +48,7 @@ EXTRACTION_SCHEMA = {
 
 _RULES = """Rules:
 - Transcribe only what is printed. Never infer, round or calculate a price. If a cell says N/A, is blank, or the service is not offered in that tier, use null.
-- If several documents are given, use the most recent sliding fee schedule; set review.chosen_doc to that document's URL exactly as listed.
+- If several documents are given and they are versions of the same schedule, use the most recent one. If they are parts of one schedule (e.g. separate medical, dental and behavioral health tables, or a main table plus a specialty table), combine them into one record. Either way set review.chosen_doc to the URL of the main (or only) document exactly as listed, and name any other parts you combined in notes. Leave out schedules for a different program with different income limits (e.g. a Ryan White program up to 400%).
 - tiers: one per income column, ordered from lowest income up; max_fpg is the column's upper bound as a percent of the federal poverty guidelines (e.g. 100, 133, 200). Above the last tier is full charge.
 - fees: amounts has exactly one value per tier, in tier order. type is "flat" (patient pays $X), "percent_discount" (X% off full charge) or "cost_plus" (cost of the item plus $X).
 - service is one of: medical, dental, behavioral, vision, pharmacy, lab, other. If one printed row covers two services (e.g. "Medical, Behavioral"), output one row per service with the same item text.

@@ -32,11 +32,38 @@
     {
       "oid": "041290",
       "organization": "Morgan County Health Council, Inc.",
-      "status": "no_document",
-      "concerns": [],
-      "draft_path": null,
-      "cost_usd": 0.0,
-      "headline": {}
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041290",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/041290.json",
+      "cost_usd": 0.1408,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          35
+        ],
+        "dental": [
+          40,
+          50,
+          60,
+          70
+        ]
+      }
     },
     {
       "oid": "0413090",
@@ -50,10 +77,18 @@
     {
       "oid": "041330",
       "organization": "Community Health of East Tennessee, Inc.",
-      "status": "no_document",
-      "concerns": [],
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041330",
+          "code": "invalid_record",
+          "message": "transcription 1: fpg_year must be an integer >= 2020; transcription 2: fpg_year must be an integer >= 2020",
+          "row": null,
+          "values": null
+        }
+      ],
       "draft_path": null,
-      "cost_usd": 0.0,
+      "cost_usd": 0.302,
       "headline": {}
     },
     {
@@ -303,11 +338,139 @@
     {
       "oid": "04E00496",
       "organization": "Mercy Health Services, Inc.",
-      "status": "no_document",
-      "concerns": [],
-      "draft_path": null,
-      "cost_usd": 0.0,
-      "headline": {}
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "COVID",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "DEPO CONTRACEPTIVE",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "FLU",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "HEP A",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "HEP B",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "HIGH DOSE FLU",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "HPV",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "MENNINGOCOCCAL ACWY",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "MENNINGOCOCCAL B",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "MMR",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nurse Visits",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "PREVANAR 20 (Pneumonia)",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "SHINGRIX",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "TDAP",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "TETNUS",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "VARICELLA",
+          "values": null
+        },
+        {
+          "oid": "04E00496",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Gynecology schedule Level 1-5 Procedures rows: nominal tier flat fee ($100, $175, $450, $800, $1,300) and tiers B-E printed as percentages (50%, 55%, 60%, 65%) whose meaning (percent of charge paid vs. discount) is not stated, so they cannot be captured as one fee type",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00496.json",
+      "cost_usd": 0.2059,
+      "headline": {
+        "medical": [
+          30,
+          45,
+          55,
+          65,
+          75
+        ]
+      }
     },
     {
       "oid": "04E00502",
@@ -348,11 +511,39 @@
     {
       "oid": "04E01382",
       "organization": "Chattanooga C. A. R. E. S., Inc.",
-      "status": "no_document",
-      "concerns": [],
-      "draft_path": null,
-      "cost_usd": 0.0,
-      "headline": {}
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01382",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E01382",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental discounted fees by service and procedure (Appendix E, Table E.2) are referenced but not included in the provided dental document; only the Table E.1 income table was available",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01382.json",
+      "cost_usd": 0.2735,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
     }
   ]
 }
