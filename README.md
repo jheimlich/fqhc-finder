@@ -45,6 +45,15 @@ Hosted on **Cloudflare Pages** (free, unlimited bandwidth, works with a private 
 The build refuses to publish if HRSA's file has fewer than 15,000 sites, so a broken upstream file
 leaves yesterday's site live.
 
+## Usage counts (anonymous)
+
+The page sends a few anonymous events to `/api/count` (`functions/api/count.js`), which adds 1 to a daily counter in the Cloudflare D1 database `fqhc-counts`. Stored per day: the event (search, call, directions, website, calculator, view), the first 3 ZIP digits or the state, how many centers were found (in buckets), whether any had prices, and the language. No IP address, cookie, user agent, household size, income or exact location is ever stored.
+
+- Schema: `migrations/0001_counts.sql`. Config: `wrangler.jsonc` (Cloudflare reads the database binding from it).
+- Gap report: `python3 scripts/usage_report.py [--since YYYY-MM-DD]` writes `.cache/usage/<today>.md`. It needs `npx wrangler@4 login` once.
+- Tests: `node --test tests/functions/*.test.mjs` and `python3 -m unittest discover -s tests -t .`
+- Local check: `npx wrangler@4 d1 migrations apply fqhc-counts --local`, then `npx wrangler@4 pages dev`. In a git worktree, add `--d1 DB=<database_id>`, because wrangler doesn't find the config file there.
+
 ## Known limits / next ideas
 
 - The map uses OpenStreetMap's public tiles. Their usage policy is meant for light use.
