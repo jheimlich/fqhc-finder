@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[2]  # tests point this at a temporary tr
 MIN_BYTES = 200
 # HRSA sometimes lists a social media page as a center's website; those hosts are never the center's own domain.
 # Website builders serve a site's uploads from their own file hosts (Wix: /_files/ → filesusr.com).
-BUILDER_FILE_HOSTS = {"filesusr.com", "wixstatic.com", "squarespace-cdn.com"}
+BUILDER_FILE_HOSTS = {"filesusr.com", "wixstatic.com", "squarespace-cdn.com", "squarespace.com"}
 SOCIAL = {"facebook.com", "instagram.com", "linkedin.com", "twitter.com", "x.com", "youtube.com", "tiktok.com"}
 _ERROR_TITLE = re.compile(rb"<title[^>]*>[^<]*(403|access denied|not found|forbidden|404|error|just a moment|attention required|captcha)[^<]*</title>", re.I)
 

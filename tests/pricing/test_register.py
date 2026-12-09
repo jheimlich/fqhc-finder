@@ -63,6 +63,7 @@ class Domains(unittest.TestCase):
         url = "https://www.trinity.net/_files/ugd/x.pdf"
         self.assertTrue(register.landed_ok(url, "https://a99b.filesusr.com/ugd/x.pdf", {"trinity.net"}))
         self.assertFalse(register.landed_ok(url, "https://evil.example/x.pdf", {"trinity.net"}))
+        self.assertTrue(register.landed_ok("https://s.org/s/fees.pdf", "https://static1.squarespace.com/x.pdf", {"s.org"}))
 
     def test_social_media_site_is_not_an_org_domain(self):
         hosts, _ = register.allowed_hosts({"websites": ["https://www.facebook.com", "https://m.facebook.com/x",
