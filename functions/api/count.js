@@ -13,6 +13,10 @@ const STATES = new Set(("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA M
   "NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR GU VI AS MP FM MH PW").split(" "));
 const MAX_BODY = 1024;
 
+function hostOf(url) {
+  try { return new URL(url).host; } catch { return null; } // e.g. "Origin: null" from sandboxed frames
+}
+
 function count(n) {
   return Number.isInteger(n) && n >= 0 ? n : null;
 }
@@ -43,7 +47,8 @@ export async function onRequestPost({ request, env }) {
   const done = new Response(null, { status: 204 });
   try {
     const origin = request.headers.get("Origin");
-    if (origin && new URL(origin).host !== new URL(request.url).host) return done;
+    if (origin && hostOf(origin) !== new URL(request.url).host) return done;
+    if (Number(request.headers.get("Content-Length")) > MAX_BODY) return done;
     const text = await request.text();
     if (text.length > MAX_BODY) return done;
     const row = clean(JSON.parse(text), new Date().toISOString().slice(0, 10));

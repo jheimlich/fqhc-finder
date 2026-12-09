@@ -94,3 +94,26 @@ test("post_ignores_other_sites", async () => {
   await onRequestPost({ request: req({ e: "view", lang: "en" }), env: { DB } });
   assert.equal(DB.calls.length, 2);
 });
+
+test("post_skips_big_body_by_content_length", async () => {
+  const DB = fakeDB();
+  let read = false;
+  const request = req({ e: "view", lang: "en" }, { "Content-Length": "5000000" });
+  const orig = request.text.bind(request);
+  request.text = async () => { read = true; return orig(); };
+  assert.equal((await onRequestPost({ request, env: { DB } })).status, 204);
+  assert.equal(read, false);
+  assert.equal(DB.calls.length, 0);
+});
+
+test("post_null_origin_dropped_quietly", async () => {
+  const DB = fakeDB();
+  const errors = [];
+  const old = console.error;
+  console.error = (...a) => errors.push(a);
+  try {
+    await onRequestPost({ request: req({ e: "view", lang: "en" }, { Origin: "null" }), env: { DB } });
+  } finally { console.error = old; }
+  assert.equal(DB.calls.length, 0);
+  assert.deepEqual(errors, []);
+});

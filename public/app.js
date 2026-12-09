@@ -240,11 +240,16 @@ async function run(origin, isNewSearch = false) {
 }
 
 const COUNT_RADIUS = 25;
+// The searched city's state, else (ZIP or near-me) the nearest center's state.
+function searchState(origin, sites) {
+  return origin?.label?.match(/,\s*([A-Z]{2})$/)?.[1] ?? sites?.[0]?.s ?? "";
+}
+
 function searchCountFields(origin, sites, pricing) {
   const near = sites.filter((s) => s.d <= 25);
   return {
     zip3: /^\d{5}$/.test(origin.label) ? origin.label.slice(0, 3) : undefined,
-    state: origin.label.match(/,\s*([A-Z]{2})$/)?.[1] ?? sites[0]?.s,
+    state: searchState(origin, sites),
     found: near.length,
     priced: near.filter((s) => pricing[s.oid]).length,
   };
@@ -364,7 +369,10 @@ async function updateMap() {
     pop.querySelector("strong").textContent = s.n;
     pop.querySelector("span").textContent = `${s.a}, ${s.c}`;
     const a = pop.querySelector("a");
-    if (s.p) { a.href = `tel:${s.p.replace(/\D/g, "")}`; a.textContent = s.p; } else a.remove();
+    if (s.p) {
+      a.href = `tel:${s.p.replace(/\D/g, "")}`; a.textContent = s.p;
+      a.addEventListener("click", () => countEvent("call", { state: s.s }));
+    } else a.remove();
     m.bindPopup(pop).addTo(layer);
     pts.push([s.y, s.x]);
   }
@@ -421,7 +429,7 @@ async function init() {
     if (!Number.isFinite(amount) || amount < 0) { $("#calc-result").textContent = t("calcBad"); return; }
     household = { size: +$("#hh").value, income: Math.round(amount * +$("#period").value) };
     sessionStorage.setItem("household", JSON.stringify(household));
-    countEvent("calculator", { state: state.all?.[0]?.s ?? "" });
+    countEvent("calculator", { state: searchState(state.origin, state.all) });
     showCalcResult();
     if (state.results) render(false);
   });

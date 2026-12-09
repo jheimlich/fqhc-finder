@@ -51,6 +51,7 @@ The page sends a few anonymous events to `/api/count` (`functions/api/count.js`)
 
 - Schema: `migrations/0001_counts.sql`. Config: `wrangler.jsonc` (Cloudflare reads the database binding from it).
 - Gap report: `python3 scripts/usage_report.py [--since YYYY-MM-DD]` writes `.cache/usage/<today>.md`. It needs `npx wrangler@4 login` once.
+- Known limits: opening or reloading a search link (`/?q=...`) counts as a new search. A typed ZIP of `00000` is stored as area `000`, so use another marker when you add test rows.
 - Tests: `node --test tests/functions/*.test.mjs` and `python3 -m unittest discover -s tests -t .`
 - Local check: `npx wrangler@4 d1 migrations apply fqhc-counts --local`, then `npx wrangler@4 pages dev`. In a git worktree, add `--d1 DB=<database_id>`, because wrangler doesn't find the config file there.
 
