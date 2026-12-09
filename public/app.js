@@ -231,16 +231,25 @@ async function run(origin, isNewSearch = false) {
   state.radius = radius;
   state.shown = PAGE;
   filter();
-  if (isNewSearch) {
-    countEvent("search", {
-      zip3: /^\d{5}$/.test(origin.label) ? origin.label.slice(0, 3) : undefined,
-      state: origin.label.match(/,\s*([A-Z]{2})$/)?.[1] ?? all[0]?.s,
-      found: all.length,
-      priced: all.filter((s) => pricing[s.oid]).length,
-    });
-  }
   render(true);
+  if (isNewSearch) {
+    // Always measured within 25 miles, whatever radius the visitor picked, so areas compare fairly.
+    const near = radius >= COUNT_RADIUS ? all : await sitesNear(origin.lat, origin.lon, COUNT_RADIUS).catch(() => null);
+    if (near) countEvent("search", searchCountFields(origin, near, pricing));
+  }
 }
+
+const COUNT_RADIUS = 25;
+function searchCountFields(origin, sites, pricing) {
+  const near = sites.filter((s) => s.d <= 25);
+  return {
+    zip3: /^\d{5}$/.test(origin.label) ? origin.label.slice(0, 3) : undefined,
+    state: origin.label.match(/,\s*([A-Z]{2})$/)?.[1] ?? sites[0]?.s,
+    found: near.length,
+    priced: near.filter((s) => pricing[s.oid]).length,
+  };
+}
+
 
 function filter() {
   const hideSchool = $("#hideSchool").checked;
