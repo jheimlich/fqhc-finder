@@ -100,11 +100,12 @@ T = {
         "b_hospital": "Inside a hospital", "b_shelter": "At a shelter", "b_colocated": "Shared location",
         "b_lookalike": "FQHC Look-Alike", "b_hours": "{h} hrs/week",
         "fees_h": "Sliding fee ({y} schedule)",
-        "fees_range": "Lowest amounts are for incomes at or below {lo}% of the federal poverty level. "
+        "fees_range": "Percentages are household income compared with the federal poverty level. "
                       "Above {hi}%, you may pay the full charge.",
+        "range": "{a} to {b}",
         "fees_caption": "Cost by household income, as a percent of the federal poverty level ({y} schedule)",
         "service": "Service", "upto": "Up to {p}%", "above": "Above {p}%", "fullCharge": "full charge",
-        "na": "not offered", "source_link": "Source", "stale": "may be out of date",
+        "na": "ask the center", "source_link": "Source", "stale": "may be out of date",
         "confirm": "Confirm with the center; this is an estimate.",
         "svc_medical": "Doctor visit", "svc_dental": "Dental", "svc_behavioral": "Mental health",
         "svc_vision": "Eye care", "svc_pharmacy": "Pharmacy", "svc_lab": "Lab", "svc_other": "Other",
@@ -158,12 +159,13 @@ T = {
         "b_seasonal": "De temporada", "b_hospital": "Dentro de un hospital", "b_shelter": "En un refugio",
         "b_colocated": "Ubicación compartida", "b_lookalike": "FQHC Look-Alike", "b_hours": "{h} h/semana",
         "fees_h": "Escala de tarifas móvil ({y})",
-        "fees_range": "Los montos más bajos son para ingresos en o por debajo del {lo}% del nivel federal de "
-                      "pobreza. Por encima del {hi}%, puede que pague la tarifa completa.",
+        "fees_range": "Los porcentajes son los ingresos del hogar comparados con el nivel federal de pobreza. "
+                      "Por encima del {hi}%, puede que pague la tarifa completa.",
+        "range": "{a} a {b}",
         "fees_caption": "Costo según los ingresos del hogar, como porcentaje del nivel federal de pobreza "
                         "(escala {y})",
         "service": "Servicio", "upto": "Hasta {p}%", "above": "Más de {p}%", "fullCharge": "tarifa completa",
-        "na": "no se ofrece", "source_link": "Fuente", "stale": "puede estar desactualizada",
+        "na": "pregunte al centro", "source_link": "Fuente", "stale": "puede estar desactualizada",
         "confirm": "Confirme con el centro; esto es un estimado.",
         "svc_medical": "Consulta médica", "svc_dental": "Dental", "svc_behavioral": "Salud mental",
         "svc_vision": "Cuidado de la vista", "svc_pharmacy": "Farmacia", "svc_lab": "Laboratorio",
@@ -189,11 +191,26 @@ def is_web(u: str) -> bool:
     return (u or "").lower().startswith(("http://", "https://"))
 
 
-def phone_digits(p: str) -> str:
-    d = re.sub(r"\D", "", p or "")
+EXT = re.compile(r"\s*(?:x|ext\.?|extension)\s*(\d+)\s*$", re.I)
+
+
+def parse_phone(p: str):
+    """(10 digits, extension) or ("", "") when the number isn't dialable. HRSA writes '215-985-4448 x54448'."""
+    p = p or ""
+    m = EXT.search(p)
+    ext = m.group(1) if m else ""
+    d = re.sub(r"\D", "", p[:m.start()] if m else p)
     if len(d) == 11 and d.startswith("1"):
         d = d[1:]
-    return d if len(d) == 10 else ""
+    return (d, ext) if len(d) == 10 else ("", "")
+
+
+def phone_text(p: str) -> str:
+    """Display form; the HRSA text as-is when we can't parse it."""
+    d, ext = parse_phone(p)
+    if not d:
+        return (p or "").strip()
+    return f"({d[:3]}) {d[3:6]}-{d[6:]}" + (f", ext. {ext}" if ext else "")
 
 
 def state_name(st: str, lang: str) -> str:
@@ -387,18 +404,20 @@ def source_note(lang, sched):
 
 def price_summary(lang, sched):
     lis = []
+    tiers = sched["tiers"]
     for f in primary_fees(sched):
-        vals = [fmt_fee(lang, f["type"], a) for a in f["amounts"] if a is not None]
+        # Name the income tier of each end, so a missing (null) tier is never implied to be the cheapest.
+        vals = [f"{fmt_fee(lang, f['type'], a)} ({tr(lang, 'upto', p=tiers[i]).lower()})"
+                for i, a in enumerate(f["amounts"]) if a is not None]
         if not vals:
             continue
-        rng = vals[0] if vals[0] == vals[-1] else f"{vals[0]}–{vals[-1]}"
+        rng = vals[0] if len(vals) == 1 else tr(lang, "range", a=vals[0], b=vals[-1])
         unit = f' {esc(f["unit"])}' if f.get("unit") else ""
         lis.append(f'<li>{esc(tr(lang, "svc_" + f["service"]))}: {esc(rng)}{unit}</li>')
     if not lis:
         return ""
-    tiers = sched["tiers"]
     return (f'<div class="price known"><strong>{esc(tr(lang, "fees_h", y=sched["fpg_year"]))}</strong>'
-            f'<ul>{"".join(lis)}</ul><p class="fine">{esc(tr(lang, "fees_range", lo=tiers[0], hi=tiers[-1]))}'
+            f'<ul>{"".join(lis)}</ul><p class="fine">{esc(tr(lang, "fees_range", hi=tiers[-1]))}'
             f' {source_note(lang, sched).lstrip(" ·.")}</p></div>')
 
 
@@ -436,9 +455,9 @@ def clinic_ld(s, org_name):
         "parentOrganization": {"@type": "MedicalOrganization", "name": org_name,
                                "url": BASE + "/" + center_path(s["oid"])},
     }
-    d = phone_digits(s["p"])
+    d, ext = parse_phone(s["p"])
     if d:
-        node["telephone"] = f"+1-{d[:3]}-{d[3:6]}-{d[6:]}"
+        node["telephone"] = f"+1-{d[:3]}-{d[3:6]}-{d[6:]}" + (f" ext. {ext}" if ext else "")
     if is_web(s["w"]):
         node["url"] = s["w"]
     return node
@@ -465,10 +484,14 @@ def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
     sched = pricing.get(s["oid"])
     price = price_summary(lang, sched) if sched else ""
     actions = []
-    d = phone_digits(s["p"])
+    d, ext = parse_phone(s["p"])
+    shown = phone_text(s["p"])
     if d:
-        actions.append(f'<a class="btn primary" href="tel:+1{d}" aria-label="{esc(t["call"])} {esc(s["n"])}, '
-                       f'{esc(s["p"])}">{esc(t["call"])} {esc(s["p"])}</a>')
+        dial = f"+1{d}" + (f",{ext}" if ext else "")  # the comma pauses, then dials the extension
+        actions.append(f'<a class="btn primary" href="tel:{dial}" aria-label="{esc(t["call"])} {esc(s["n"])}, '
+                       f'{esc(shown)}">{esc(t["call"])} {esc(shown)}</a>')
+    elif shown:
+        actions.append(f'<p class="phone">{esc(shown)}</p>')
     actions.append(f'<a class="btn secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination='
                    f'{quote(addr, safe="")}" rel="noopener" aria-label="{esc(t["directions"])} — {esc(s["n"])}">'
                    f'{esc(t["directions"])}</a>')
