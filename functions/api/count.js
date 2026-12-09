@@ -47,10 +47,11 @@ export async function onRequestPost({ request, env }) {
     const text = await request.text();
     if (text.length > MAX_BODY) return done;
     const row = clean(JSON.parse(text), new Date().toISOString().slice(0, 10));
-    if (!row || !env?.DB) return done;
+    if (!row) return done;
+    if (!env?.DB) { console.error("count: no DB binding"); return done; }
     await env.DB.prepare(SQL).bind(row.day, row.event, row.zip3, row.state, row.found, row.priced, row.lang).run();
-  } catch {
-    // Counting must never break anything for the visitor.
+  } catch (e) {
+    console.error("count failed:", e?.message); // counting must never break anything for the visitor
   }
   return done;
 }
