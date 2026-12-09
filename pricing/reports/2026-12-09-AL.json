@@ -1,0 +1,358 @@
+{
+  "scope": "AL",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "oid": "040130",
+      "organization": "Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041960",
+      "organization": "Alabama Regional Medical Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041960",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041960",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-03-26 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041960",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: No Discount column F (above 200% FPG): $85 for both the Medical and the BH (Counselor) nominal fee; Printed percent discounts per column (100/80/70/60/50%) that go with the nominal fees",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/041960.json",
+      "cost_usd": 0.1568,
+      "headline": {
+        "medical": [
+          35,
+          40,
+          45,
+          50,
+          55
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "042450",
+      "organization": "Whatley Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042850",
+      "organization": "Rural Health Medical Program Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "042850",
+          "code": "invalid_record",
+          "message": "transcription 1: fpg_year must be an integer >= 2020; transcription 2: fpg_year must be an integer >= 2020",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2122,
+      "headline": {}
+    },
+    {
+      "oid": "044120",
+      "organization": "Quality of Life Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044700",
+      "organization": "Bayou La Batre Area Health Development Board, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044710",
+      "organization": "Franklin Primary Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Nominal Charge / Minimum Fee",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Percent Discount",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Nominal Charge / Minimum Fee (Dental)",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Percent Discount (Dental)",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical / Optometry Nominal Charge / Minimum Fee",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical / Optometry Percent Discount",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Nominal Charge / Minimum Fee (Medical / Optometry)",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Percent Discount (Medical / Optometry)",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "Medical / Optometry Nominal Charge / Minimum Fee",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "Medical / Optometry Percent Discount",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Nominal Charge / Minimum Fee (Medical / Optometry)",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Percent Discount (Medical / Optometry)",
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "044710",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Behavioral health >200% 'No Discount' prices: Assessment $75.00, Group $10.00/session, Individual $13.00/session, Family $13.00/session; Behavioral health 'Physical screen/Med SFD' row (charged per medical sliding fee, no dollar amount)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/044710.json",
+      "cost_usd": 0.3859,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          31,
+          32,
+          33
+        ],
+        "vision": [
+          25,
+          30,
+          31,
+          32,
+          33
+        ],
+        "dental": [
+          40,
+          45,
+          46,
+          47,
+          48
+        ],
+        "behavioral": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "oid": "0448530",
+      "organization": "Capstone Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045710",
+      "organization": "Northeast Alabama Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "047080",
+      "organization": "Mobile County Board of Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1628,
+      "headline": {}
+    },
+    {
+      "oid": "048190",
+      "organization": "Central North Alabama Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048950",
+      "organization": "Southeast Alabama Rural Health Associate",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00519",
+      "organization": "Cahaba Medical Care Foundation",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3122,
+      "headline": {}
+    },
+    {
+      "oid": "04E01095",
+      "organization": "Christ Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01241",
+      "organization": "Aletheia House Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01304",
+      "organization": "Altapointe Health Systems Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "04E01304",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01318",
+      "organization": "Aids Action Coalition of Huntsville",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01383",
+      "organization": "Happi Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01431",
+      "organization": "Physicians Care of Clarke",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}
