@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / ".cache" / "pricing"
-UA = "fqhc-finder-pricing-bot/0.1 (+https://fqhc-finder.pages.dev; nonprofit patient-information project)"
+UA = "fqhc-finder-pricing-bot/0.1 (+https://communityhealthfinder.org; nonprofit patient-information project)"
 DELAY = 1.0          # seconds between requests to the same site
 PAGE_BUDGET = 8      # HTML pages fetched per org
 PDF_BUDGET = 3       # PDFs downloaded per org
