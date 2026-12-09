@@ -17,7 +17,7 @@
 - The site keeps working if counting fails; the function always answers `204` and never throws to the page.
 - No new runtime dependencies; `app.js` stays framework-free; wrangler is used only by hand (`npx wrangler@4`).
 - Privacy note, verbatim: EN "We count searches by area (first 3 digits of the ZIP) to see where people need care. We never store your income, your exact location, or anything that identifies you." ES "Contamos las búsquedas por zona (los 3 primeros dígitos del código postal) para saber dónde se necesita atención. Nunca guardamos sus ingresos, su ubicación exacta ni nada que lo identifique."
-- Tests: `python3 -m unittest discover -s tests -t .` and `node --test tests/functions/`.
+- Tests: `python3 -m unittest discover -s tests -t .` and `node --test tests/functions/*.test.mjs`.
 
 ## Rulings made while planning
 
@@ -55,9 +55,9 @@
   - `post_upserts_one_row`: valid body → exactly one `run()`, SQL contains `ON CONFLICT` and `n = n + 1`, bound values match `clean(...)`; status 204.
   - `post_ignores_garbage_and_errors`: invalid JSON → 204 and no `run()`; body over 1024 bytes → 204 and no `run()`; `env.DB` whose `run()` throws → 204; `env` with no `DB` → 204.
   - `post_ignores_other_sites`: `Origin: https://evil.example` → 204 and no `run()`; same-host Origin or no Origin → counted.
-- [ ] **Step 2:** Run `node --test tests/functions/` → FAIL (module not found).
+- [ ] **Step 2:** Run `node --test tests/functions/*.test.mjs` → FAIL (module not found).
 - [ ] **Step 3:** Implement `functions/api/count.js`. The state list is the 50 states + DC + PR, GU, VI, AS, MP, FM, MH, PW. Read the body with `request.text()` and check its length before parsing. Day = `new Date().toISOString().slice(0, 10)`. Then write `migrations/0001_counts.sql` and `wrangler.toml` as in Interfaces.
-- [ ] **Step 4:** Run `node --test tests/functions/` → PASS; Python suite still OK.
+- [ ] **Step 4:** Run `node --test tests/functions/*.test.mjs` → PASS; Python suite still OK.
 - [ ] **Step 5:** Commit `Usage counts: anonymous counter function and D1 schema`.
 
 ### Task 2: The page sends events, and says so

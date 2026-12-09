@@ -1,0 +1,8 @@
+name = "fqhc-finder"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fqhc-counts"
+database_id = "REPLACE_IN_TASK_4"
