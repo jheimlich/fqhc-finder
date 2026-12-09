@@ -19,6 +19,14 @@ OK = json.dumps({"type": "result", "is_error": False, "structured_output": {"a":
 
 
 class ClaudeCode(unittest.TestCase):
+    def test_custom_tools_and_system_prompt_are_passed(self):
+        calls = []
+        ClaudeCodeBackend(runner=fake(OK, calls=calls), tools=("WebSearch", "WebFetch"), system_prompt="S").run("p", {})
+        argv = calls[0]
+        self.assertEqual(argv[argv.index("--tools") + 1], "WebSearch,WebFetch")
+        self.assertEqual(argv[argv.index("--allowedTools") + 1], "WebSearch,WebFetch")
+        self.assertEqual(argv[argv.index("--system-prompt") + 1], "S")
+
     def test_returns_structured_output_and_cost(self):
         r = ClaudeCodeBackend(runner=fake(OK)).run("p", {"type": "object"})
         self.assertEqual(r, {"output": {"a": 1}, "cost_usd": 0.12})
