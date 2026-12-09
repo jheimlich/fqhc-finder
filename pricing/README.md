@@ -41,11 +41,32 @@ python3 scripts/pricing/transcribe.py --state TN          # or --oid 046560; add
 python3 scripts/pricing/accuracy.py --report pricing/reports/<date>-TN.json   # PASS/FAIL gate
 ```
 
-The report has five sections: **Ready to approve** (both passes agree, no rule concerns), **Concerns** (each with
+The report has six sections: **Ready to approve** (both passes agree, no rule concerns), **Concerns** (each with
 the row, both values and a plain-English reason), **Unchanged** (already published, same numbers), **No document**
-(needs the discovery agent, a phone call, or the FOIA records), and **Errors**.
+(needs the discovery agent, a phone call, or the FOIA records), **Not a price schedule** (both passes found only a
+form or policy; the center goes back to the discovery agent), and **Errors**.
 If the subscription's usage limit is reached the run stops with exit code 3 and keeps finished passes
 (in `.cache/pricing/runs/`): run the same command again after the reset.
+
+## Discovery agent (stage 2)
+
+For centers where the crawler found nothing (or only forms and policies), `agent_discover.py` runs one Claude search
+session per center (Sonnet, subscription). The agent can only search and read the web; it answers with URLs. The
+script then downloads them itself, politely, and only from the center's HRSA-listed site, a site that one redirects to,
+HRSA, or a file host that the center's own page links to. Error pages and tiny files are refused; WebP images and
+old Word files are converted. Accepted files are added to the candidates, so `transcribe.py` picks them up.
+
+```bash
+python3 scripts/pricing/agent_discover.py --state KY      # or --oid 044090; --fresh redoes centers already searched
+#   → .cache/pricing/discovery/<oid>.json and pricing/reports/<date>-KY-discovery.md
+python3 scripts/pricing/transcribe.py --state KY          # drafts from what it found
+```
+
+Each center gets an outcome: **found**, **no_website**, **blocked** (the site refuses automated visits; we never
+work around that automatically: open it in a browser yourself if you want it), **nothing_posted**, **policy_only**
+(a policy or form without prices), **not_found**, or **error**. If the agent says the center moved to a new site
+but the old one doesn't redirect there, the report shows it as "not verified" and nothing is downloaded from it;
+add the site by hand if it is right. Usage limit: exit 3, rerun the same command.
 
 Tests: `python3 -m unittest discover -s tests -t .`
 

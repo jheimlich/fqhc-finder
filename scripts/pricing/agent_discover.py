@@ -175,6 +175,15 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
     return _save(res)
 
 
+def _load(path: Path):
+    """A finished agent result, or None (missing, unreadable, an error to retry, or an older hand-run log)."""
+    try:
+        r = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    return r if isinstance(r, dict) and r.get("outcome") in OUTCOMES else None
+
+
 def _eligible(cand: dict) -> bool:
     """No document yet, or every document was found not to be a price schedule."""
     checked = set(cand.get("not_schedule", []))
@@ -239,8 +248,9 @@ def main(argv=None, backend=None, fetch_factory=make_fetch, today=None) -> int:
         done = disc_dir / f"{cand['oid']}.json"
         if not _eligible(cand) and not a.oid:
             continue
-        if done.exists() and not a.fresh:
-            results.append(json.loads(done.read_text(encoding="utf-8")))
+        prev = _load(done) if not a.fresh else None
+        if prev is not None:
+            results.append(prev)
             continue
         try:
             r = process_org(cand, backend, fetch_factory, today)

@@ -205,6 +205,22 @@ class Main(Temp):
         self.assertIn("NOT price schedules", b.prompts[0])
         self.assertIn(form["url"], b.prompts[0])
 
+    def test_errors_are_retried_on_rerun(self):
+        self.write_cand(cand("0001"))
+        self.run_main(["--state", "KY"], FakeBackend([BackendError("x")]))
+        b = FakeBackend([agent_out([], "nothing_posted")])
+        self.run_main(["--state", "KY"], b)
+        self.assertEqual(b.calls, 1)
+
+    def test_old_hand_run_log_is_searched_again(self):
+        self.write_cand(cand("0001"))
+        d = self.tmp / ".cache" / "pricing" / "discovery"
+        d.mkdir(parents=True)
+        (d / "0001.json").write_text(json.dumps({"oid": "0001", "found": [], "notes": ["x"], "date": "2026-12-08"}))
+        b = FakeBackend([agent_out([], "nothing_posted")])
+        code, _ = self.run_main(["--state", "KY"], b)
+        self.assertEqual((code, b.calls), (0, 1))
+
     def test_usage_limit_stops_with_3(self):
         self.write_cand(cand("0001"))
         self.write_cand(cand("0002"))
