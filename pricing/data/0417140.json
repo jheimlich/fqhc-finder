@@ -1,36 +1,29 @@
 {
-  "oid": "0417140",
-  "organization": "Christ Community Health Services",
-  "status": "verified",
-  "effective": "2026-04-10",
+  "effective": "2025-07-01",
   "fpg_year": 2026,
-  "source_url": "https://cdn.prod.website-files.com/5e62b2e758df448d146c6dfa/69d91cc03d698dc0a62096c0_Sliding%20Fee%20Discount%20Policy%207.1.25%202026.pdf",
   "source_page": 1,
-  "retrieved": "2026-12-08",
-  "extracted_by": "model:claude-opus-5-5",
   "tiers": [
     {
-      "max_fpg": 100,
-      "label": "Nominal Fee"
+      "label": "Nominal Fee <=100% FPG",
+      "max_fpg": 100
     },
     {
-      "max_fpg": 138,
-      "label": "Slide 1"
+      "label": "Slide 1 >100-138% FPG",
+      "max_fpg": 138
     },
     {
-      "max_fpg": 176,
-      "label": "Slide 2"
+      "label": "Slide 2 >138-176% FPG",
+      "max_fpg": 176
     },
     {
-      "max_fpg": 200,
-      "label": "Slide 3"
+      "label": "Slide 3 >176-200% FPG",
+      "max_fpg": 200
     }
   ],
   "fees": [
     {
       "service": "medical",
       "item": "Medical, OB/GYN, Behavioral Health Visits, Level I GYN Procedures",
-      "primary": true,
       "type": "flat",
       "amounts": [
         25,
@@ -38,12 +31,11 @@
         45,
         50
       ],
-      "unit": "per visit"
+      "primary": true
     },
     {
       "service": "behavioral",
       "item": "Medical, OB/GYN, Behavioral Health Visits, Level I GYN Procedures",
-      "primary": true,
       "type": "flat",
       "amounts": [
         25,
@@ -51,7 +43,7 @@
         45,
         50
       ],
-      "unit": "per visit"
+      "primary": true
     },
     {
       "service": "behavioral",
@@ -73,7 +65,8 @@
         85,
         95,
         100
-      ]
+      ],
+      "unit": "first hour"
     },
     {
       "service": "behavioral",
@@ -84,10 +77,11 @@
         30,
         35,
         40
-      ]
+      ],
+      "unit": "each additional hour"
     },
     {
-      "service": "medical",
+      "service": "other",
       "item": "Dietitian/Nutritionist",
       "type": "flat",
       "amounts": [
@@ -107,7 +101,7 @@
         125,
         150
       ],
-      "note": "Anesthesia and facility fee are additional charge"
+      "note": "anesthesia and facility fee are additional charge"
     },
     {
       "service": "medical",
@@ -122,7 +116,7 @@
     },
     {
       "service": "medical",
-      "item": "Level III GYN Procedures",
+      "item": "Level Ill GYN Procedures",
       "type": "flat",
       "amounts": [
         423,
@@ -199,8 +193,7 @@
     },
     {
       "service": "dental",
-      "item": "Exams (Recall Limited including X-rays) & Preventative (Prophy, Fluoride & Sealants)",
-      "primary": true,
+      "item": "Exams (Recall Limited including X-rays) & Preventative {Prophy, Fluoride & Sealants)",
       "type": "flat",
       "amounts": [
         25,
@@ -218,7 +211,8 @@
         50,
         55,
         60
-      ]
+      ],
+      "primary": true
     },
     {
       "service": "dental",
@@ -230,7 +224,7 @@
         45,
         50
       ],
-      "unit": "per tooth, quad, or arch"
+      "unit": "by tooth, quad, or arch"
     },
     {
       "service": "dental",
@@ -242,7 +236,7 @@
         65,
         75
       ],
-      "unit": "per tooth, quad, or arch"
+      "unit": "by tooth, quad, or arch"
     },
     {
       "service": "dental",
@@ -254,7 +248,7 @@
         80,
         85
       ],
-      "unit": "per tooth, quad, or arch"
+      "unit": "by tooth, quad, or arch"
     },
     {
       "service": "dental",
@@ -266,7 +260,7 @@
         250,
         275
       ],
-      "unit": "per tooth, quad, or arch"
+      "unit": "by tooth, quad, or arch"
     },
     {
       "service": "dental",
@@ -278,8 +272,8 @@
         300,
         325
       ],
-      "unit": "per tooth, quad, or arch",
-      "note": "Labs are additional charge"
+      "unit": "by tooth, quad, or arch",
+      "note": "labs are add'l charge"
     },
     {
       "service": "dental",
@@ -291,8 +285,8 @@
         375,
         400
       ],
-      "unit": "per tooth, quad, or arch",
-      "note": "Labs are additional charge"
+      "unit": "by tooth, quad, or arch",
+      "note": "labs are add'l charge"
     },
     {
       "service": "dental",
@@ -304,7 +298,8 @@
         50,
         55
       ],
-      "note": "Labs are additional charge"
+      "unit": "by tooth, quad, or arch",
+      "note": "labs are add'l charge"
     },
     {
       "service": "dental",
@@ -316,11 +311,66 @@
         550,
         575
       ],
-      "unit": "per tooth, quad, or arch",
-      "note": "Labs are additional charge"
+      "unit": "by tooth, quad, or arch",
+      "note": "labs are add'l charge"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Clinical Pharmacy",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Specialty Prescriptions",
+      "type": "flat",
+      "amounts": [
+        50,
+        100,
+        150,
+        200
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Insulin and Injectable Epinephrine Only (Cost+Admin Fee)",
+      "type": "cost_plus",
+      "amounts": [
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "note": "not to exceed $35 per month"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Prescriptions (Cost + Admin Fee)",
+      "type": "cost_plus",
+      "amounts": [
+        5.5,
+        6.5,
+        7.5,
+        8.5
+      ],
+      "primary": true
     }
   ],
-  "notes": "Nominal fee applies only at or below 100% FPL and is waived for homeless patients. Dental nominal fee excludes lab fees, crowns, bridges, and removable prosthetics; medical nominal fee excludes clinically administered drugs. Page 2 has a separate pharmacy schedule (not included here). Effective date uncertain: the document states none; 2026-04-10 is the PDF creation date (file name says '7.1.25 2026'). Tier amounts confirmed against 2026 FPG.",
+  "notes": "Board-approved nominal fees. The nominal fee for homeless patients will be waived. The Medical/Behavioral Health slide also includes Level I GYN procedures. For Dental, the nominal fee does not include lab fees or crowns, bridges, and removable prosthetics; all lab fees are paid by the patient. For Medical, the nominal fee does not include clinically administered drugs. The nominal fee will only be provided to those <= 100% of FPL; patients above 100% of poverty will pay no less than the nominal fee for the service category provided.",
+  "oid": "0417140",
+  "organization": "Christ Community Health Services Inc",
+  "status": "verified",
+  "source_url": "https://cdn.prod.website-files.com/5e62b2e758df448d146c6dfa/69d91cc03d698dc0a62096c0_Sliding%20Fee%20Discount%20Policy%207.1.25%202026.pdf",
+  "retrieved": "2026-12-08",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5a2dd5b5961fd106a11a97b9c1f0cc86746fa12939fefd35eca3877106bc0d5e",
+  "found_on": "https://www.christcommunityhealth.org/patient-info/payment-options",
   "verified_by": "jheimlich",
   "verified_on": "2026-12-08"
 }
