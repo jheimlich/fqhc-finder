@@ -1,0 +1,66 @@
+{
+  "effective": "2026-01-13",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Class A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Class B",
+      "max_fpg": 125
+    },
+    {
+      "label": "Class C",
+      "max_fpg": 150
+    },
+    {
+      "label": "Class D",
+      "max_fpg": 175
+    },
+    {
+      "label": "Class E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Class A Pays Minimum Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "English schedule says only 'Pays Minimum Fee' without an amount; the Spanish version of the same schedule (effective 13 Jan 2026) prints 'Paga la tarifa nominal $20'."
+    },
+    {
+      "service": "medical",
+      "item": "Pays % of total charges (Class B Pays 20%, Class C Pays 40%, Class D Pays 60%, Class E Pays 80%)",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "The schedule prints the share the patient pays (20%/40%/60%/80% of total charges). The amounts here are the matching discounts (80/60/40/20% off). Class F (>200% FPL) pays 100%."
+    }
+  ],
+  "notes": "A single sliding fee scale covering all services; no service categories are listed. Patients are expected to pay the minimum fee at the time of the visit. The minimum fee varies, and the patient is billed for the rest of total charges minus the discount. Class F (>200% FPL) pays 100% of charges. The schedule is printed in annual, monthly, bi-weekly and weekly income versions. The $20 nominal fee for Class A comes from the Spanish version (Sliding-Fee-Scale-2026-Spanish.pdf). That file's bi-weekly and weekly pages show an effective date of 15 Jan 2025 but have the same income figures.",
+  "oid": "046840",
+  "organization": "Family Health Centers, Inc.",
+  "status": "draft",
+  "source_url": "https://www.fhclouisville.org/wp-content/uploads/2026/02/2026-Sliding-Fee-Scale.pdf",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "91661a8a7a2f14a62462dc25688fda6fd1406dd69cccaff53d5c3226bbd58424",
+  "found_on": "https://www.fhclouisville.org/get-health-care/for-patients/sliding-fee-scale/"
+}

@@ -1,0 +1,52 @@
+{
+  "effective": "2026-12-09",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Minimum",
+      "max_fpg": 100
+    },
+    {
+      "label": "A",
+      "max_fpg": 125
+    },
+    {
+      "label": "B",
+      "max_fpg": 150
+    },
+    {
+      "label": "C",
+      "max_fpg": 175
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding fee (no row label printed)",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "primary": true,
+      "note": "The chart does not name a service or row label. Medical is assumed."
+    }
+  ],
+  "notes": "Discounts are based on the federal poverty level (FPL). Some exclusions may apply. Sliding fee discounts are good for one year, and patients must reapply to continue the discount. Above 200% FPL there is no discount. The image prints no date and no poverty-guideline year. The effective date (date of retrieval) and fpg_year are placeholders, not printed values.",
+  "oid": "040670",
+  "organization": "Big Sandy Health Care",
+  "status": "draft",
+  "source_url": "https://irp.cdn-website.com/c1cfe9ae/dms3rep/multi/opt/FPL+Simplified+Chart-1920w.PNG",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "bae6b7121276bd1da7c3e1543ede66878febb4f653c5bf9c4872f874b543136b",
+  "found_on": "https://www.bshc.org/financial-assistance"
+}

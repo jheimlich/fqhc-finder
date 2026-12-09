@@ -1,0 +1,1119 @@
+{
+  "scope": "KY",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "oid": "040600",
+      "organization": "Mountain Comprehensive Health Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040600",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "Glasses (selection of standard frames and lenses)",
+          "values": null
+        },
+        {
+          "oid": "040600",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Glasses (standard frames and lenses)",
+          "values": null
+        },
+        {
+          "oid": "040600",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "MEDICAL, BEHAVIORAL and OPTOMETRY services, including ancillary services like lab and x-ray",
+          "values": null
+        },
+        {
+          "oid": "040600",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Optometry visits (examinations)",
+          "values": null
+        },
+        {
+          "oid": "040600",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040600.json",
+      "cost_usd": 2.3882,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          50,
+          75
+        ],
+        "behavioral": [
+          25,
+          35,
+          50,
+          75
+        ],
+        "vision": [
+          25,
+          35,
+          50,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "040650",
+      "organization": "Park Duvalle Community Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Patient Responsibility Dental & Behavioral – Billed % of Remaining Balance",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Patient Responsibility Dental & Behavioral – Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Patient Responsibility Dental & Behavioral",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Patient Responsibility Dental & Behavioral – Billed % of Remaining Balance",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Patient Responsibility Dental & Behavioral – Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Patient Responsibility Dental & Behavioral",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Patient Responsibility Medical – Billed % of Remaining Balance",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Patient Responsibility Medical – Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Patient Responsibility Medical",
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040650",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Image on page (image006.webp) and linked DOCX (SF-Signage-1.docx) not available for transcription",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040650.json",
+      "cost_usd": 0.7874,
+      "headline": {
+        "medical": [
+          25,
+          null,
+          null,
+          null,
+          null
+        ],
+        "dental": [
+          50,
+          null,
+          null,
+          null,
+          null
+        ],
+        "behavioral": [
+          50,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "040670",
+      "organization": "Big Sandy Health Care",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040670",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding fee (no row label printed)",
+          "values": null
+        },
+        {
+          "oid": "040670",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding fee",
+          "values": null
+        },
+        {
+          "oid": "040670",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-12-09 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040670",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 'Some exclusions may apply': the excluded services are not listed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040670.json",
+      "cost_usd": 0.1071,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "0421240",
+      "organization": "Bowling Green-warren County Primary Care Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0438280",
+      "organization": "Juniper Health, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1218,
+      "headline": {}
+    },
+    {
+      "oid": "044090",
+      "organization": "Health Point Family Care, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "044090",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/044090.json",
+      "cost_usd": 0.1965,
+      "headline": {
+        "medical": [
+          23,
+          25,
+          29,
+          32,
+          33
+        ],
+        "dental": [
+          30,
+          31,
+          34,
+          37,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "0441420",
+      "organization": "Kentucky River Foothills Development Council",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044820",
+      "organization": "Health Help, Incorporated",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2028,
+      "headline": {}
+    },
+    {
+      "oid": "0450640",
+      "organization": "Kentucky Mountain Health Alliance, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0450640",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-21 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0450640",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental partials: $300 Per Partial + Applicable Level Charges (no per-tier totals printed); Bridges and crowns: $400 Per Unit on Bridges and $400 Per Unit on Crowns; Root Canal: Applicable Level Charges per Visit for a total of 3 visits; 35% discount for patients paying in full at time of service (in addition to sliding discount; applies to Level VI too); Insulin and injectable epinephrine at or below 340B price plus minimal administration fee for eligible low-income individuals at or below 200% FPG",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0450640.json",
+      "cost_usd": 0.2339,
+      "headline": {
+        "pharmacy": [
+          2,
+          6,
+          10,
+          12,
+          15
+        ],
+        "medical": [
+          0,
+          10,
+          25,
+          35,
+          50
+        ],
+        "behavioral": [
+          0,
+          10,
+          25,
+          35,
+          50
+        ],
+        "dental": [
+          50,
+          60,
+          75,
+          85,
+          100
+        ]
+      }
+    },
+    {
+      "oid": "0452070",
+      "organization": "Cumberland Family Medical Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0452070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Fee (Dental Services) - $40.00 (Nominal Fee)",
+          "values": null
+        },
+        {
+          "oid": "0452070",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Fee - Dental Services (Nominal Fee)",
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0452070.json",
+      "cost_usd": 0.3097,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          40
+        ],
+        "behavioral": [
+          15,
+          20,
+          25,
+          40
+        ],
+        "vision": [
+          15,
+          20,
+          25,
+          40
+        ],
+        "dental": [
+          40,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "0452880",
+      "organization": "Triad Health Sysyems Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2503,
+      "headline": {}
+    },
+    {
+      "oid": "046840",
+      "organization": "Family Health Centers, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "046840",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (medical).",
+          "row": "Class A Pays Minimum Fee",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "046840",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (medical).",
+          "row": "Pays % of total charges (Class B Pays 20%, Class C Pays 40%, Class D Pays 60%, Class E Pays 80%)",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "046840",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: The English version states 'minimum fee varies', which conflicts with the $20 nominal fee in the Spanish version; the variation by service is not captured",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/046840.json",
+      "cost_usd": 0.4515,
+      "headline": {
+        "medical": [
+          null,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "048070",
+      "organization": "Community Health Centers of Western Kentucky, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048980",
+      "organization": "Lewis County Primary Care Center Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2934,
+      "headline": {}
+    },
+    {
+      "oid": "04E00055",
+      "organization": "Grace Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Crowns & Bridges",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Denture Relines",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Dentures",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Interim Partial Dentures (Flippers)",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Interim (Temporary) Dentures",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Occlusal Guards",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Phase 2* (Prosthodontics): Whitening",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Root Canal Therapy: Anterior/Premolar Root Canal Therapy",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Root Canal Therapy: Molar Root Canal Therapy",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Charge",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal Fee / Level Charge",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "OB/GYN Surgery, LEEP, and Delivery",
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-14 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E00055",
+          "code": "off_domain_source",
+          "message": "Source is on gracehealthky.org, not the center's own website or linked from it.",
+          "row": null,
+          "values": [
+            "https://gracehealthky.org/services/sliding-fee-discount/"
+          ]
+        },
+        {
+          "oid": "04E00055",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental root canal and Phase 2 prosthodontic rows: Levels 1-3 are '60% / 65% / 70% of Fees' (only in notes; amounts null); Women's Care OB/GYN Surgery, LEEP, and Delivery: Levels 1-3 are '10% / 15% / 20% of Fees' (only in notes; amounts null)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00055.json",
+      "cost_usd": 0.8909,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "dental": [
+          10,
+          20,
+          30,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "04E00092",
+      "organization": "Regional Health Care Affiliates, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00092",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (lab).",
+          "row": "Contracted labs",
+          "values": null
+        },
+        {
+          "oid": "04E00092",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (lab).",
+          "row": "Fee for contracted labs",
+          "values": null
+        },
+        {
+          "oid": "04E00092",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal Fee / Office Visit, all inclusive including x-ray",
+          "values": null
+        },
+        {
+          "oid": "04E00092",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Office Visit",
+          "values": null
+        },
+        {
+          "oid": "04E00092",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (lab).",
+          "row": "Labs performed by contracted labs",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "04E00092",
+          "code": "off_domain_source",
+          "message": "Source is on healthfirstchc.org, not the center's own website or linked from it.",
+          "row": null,
+          "values": [
+            "https://healthfirstchc.org/payment-assistance-services/"
+          ]
+        },
+        {
+          "oid": "04E00092",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 'Dental assistance for qualified individuals' listed for Classes A-D without any dental fee amounts",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00092.json",
+      "cost_usd": 0.7638,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "lab": [
+          100,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "04E00512",
+      "organization": "Sterling Health Solutions, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00527",
+      "organization": "Mountain Comprehensive Care Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00527",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00527.json",
+      "cost_usd": 0.1056,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "04E01090",
+      "organization": "Pennyroyal Healthcare Services, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01125",
+      "organization": "Health First Bluegrass",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1296,
+      "headline": {}
+    },
+    {
+      "oid": "04E01172",
+      "organization": "Shawnee Christian Healthcare Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01172",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E01172",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental rows where Class 1 is a nominal flat fee and Classes 2-5 are percent discounts were split into two rows each (flat row with Class 1 only, percent_discount row with Classes 2-5)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01172.json",
+      "cost_usd": 0.3304,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          40,
+          45,
+          50
+        ],
+        "behavioral": [
+          25,
+          35,
+          40,
+          45,
+          50
+        ],
+        "dental": [
+          40,
+          50,
+          55,
+          60,
+          65
+        ],
+        "pharmacy": [
+          8,
+          11,
+          14,
+          17,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "04E01244",
+      "organization": "Audubon Area Community Care Clinic, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01244",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01244.json",
+      "cost_usd": 0.2177,
+      "headline": {
+        "medical": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "behavioral": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "lab": [
+          0,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "04E01286",
+      "organization": "Clover FORK Outpatient Medical Project Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01286",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Dental Lab, Supplies & Equipment Sliding Fee Discount Schedule",
+          "values": [
+            [
+              null,
+              75,
+              50,
+              25
+            ],
+            [
+              30,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "04E01286",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Dental Lab, Supplies & Equipment Sliding Fee Discount Schedule",
+          "values": [
+            "percent_discount",
+            "flat"
+          ]
+        },
+        {
+          "oid": "04E01286",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-19 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E01286",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Lab, Supplies & Equipment Level 1 nominal $30 flat fee (row otherwise percent-based; Level 1 set to null)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01286.json",
+      "cost_usd": 0.3552,
+      "headline": {
+        "medical": [
+          10,
+          22,
+          32,
+          42
+        ],
+        "pharmacy": [
+          10,
+          22,
+          32,
+          42
+        ],
+        "dental": [
+          10,
+          22,
+          32,
+          42
+        ]
+      }
+    },
+    {
+      "oid": "04E01371",
+      "organization": "A+ Family Healthcare, LLC",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/04E01371.json",
+      "cost_usd": 0.1362,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "04E01384",
+      "organization": "Bluegrass Primary Health Care Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01419",
+      "organization": "Faith Healthcare Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01421",
+      "organization": "Monticello Medical Associates, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01421",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[1].max_fpg must increase (got 200 after 200); transcription 1: tiers[2].max_fpg must increase (got 200 after 200); transcription 1: tiers[3].max_fpg must increase (got 200 after 200); transcription 2: tiers[1].max_fpg must increase (got 200 after 200); transcription 2: tiers[2].max_fpg must increase (got 200 after 200); transcription 2: tiers[3].max_fpg must increase (got 200 after 200)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.3324,
+      "headline": {}
+    },
+    {
+      "oid": "04E01455",
+      "organization": "University of Kentucky",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01470",
+      "organization": "Trinity Family Health, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1267,
+      "headline": {}
+    },
+    {
+      "oid": "04E01484",
+      "organization": "One Cross Community Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01484",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Slide",
+          "values": null
+        },
+        {
+          "oid": "04E01484",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding fee (Slide A / B / C / D)",
+          "values": null
+        },
+        {
+          "oid": "04E01484",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Exclusions on page 3: Category 0 injectables billed at 100% of actual cost; in Categories 1-3, some in-office surgeries/procedures and certain injectables billed at 100% of charge (Category 0 is not defined in the income table)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01484.json",
+      "cost_usd": 0.2367,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "04E01520",
+      "organization": "Helping Hands Health Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01520",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Pays Nominal Fee / Pays Fee (by class)",
+          "values": null
+        },
+        {
+          "oid": "04E01520",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Pays Nominal Fee / Pays Fee",
+          "values": null
+        },
+        {
+          "oid": "04E01520",
+          "code": "row_missing",
+          "message": "Row appears 1 time(s) in the first transcription and 2 in the second (dental).",
+          "row": "Basic Dental Services (Non-Laboratory)",
+          "values": null
+        },
+        {
+          "oid": "04E01520",
+          "code": "row_missing",
+          "message": "Row appears 1 time(s) in the first transcription and 2 in the second (dental).",
+          "row": "Endotherapy",
+          "values": null
+        },
+        {
+          "oid": "04E01520",
+          "code": "row_missing",
+          "message": "Row appears 1 time(s) in the first transcription and 2 in the second (dental).",
+          "row": "Surgical Extraction",
+          "values": null
+        },
+        {
+          "oid": "04E01520",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E01520",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Class 1 flat nominal fees ($60 basic dental, $110 surgical extraction, $250 endotherapy) on rows where Classes 2-5 are percent discounts; captured only in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01520.json",
+      "cost_usd": 0.259,
+      "headline": {
+        "medical": [
+          40,
+          45,
+          50,
+          55,
+          60
+        ],
+        "dental": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "04E01533",
+      "organization": "East Kentucky Health Service Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01545",
+      "organization": "Ramey-estep Homes Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01545",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Discount (percentage of Full Fee)",
+          "values": null
+        },
+        {
+          "oid": "04E01545",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Discount",
+          "values": null
+        },
+        {
+          "oid": "04E01545",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-09-15 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01545.json",
+      "cost_usd": 0.1551,
+      "headline": {
+        "other": [
+          100,
+          75,
+          50,
+          25
+        ]
+      }
+    }
+  ]
+}

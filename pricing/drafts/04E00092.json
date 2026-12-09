@@ -1,0 +1,72 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Class A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Class B",
+      "max_fpg": 150
+    },
+    {
+      "label": "Class C",
+      "max_fpg": 175
+    },
+    {
+      "label": "Class D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Nominal Fee / Office Visit, all inclusive including x-ray",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Class A labeled '$10 Nominal Fee'; Classes B-D labeled 'Office Visit'"
+    },
+    {
+      "service": "lab",
+      "item": "Labs performed by contracted labs",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Class A: 100% Discount on labs performed by contracted labs"
+    },
+    {
+      "service": "lab",
+      "item": "Fee for contracted labs",
+      "type": "flat",
+      "amounts": [
+        null,
+        15,
+        20,
+        25
+      ]
+    }
+  ],
+  "notes": "Health First Community Health Center web page, 2026 Sliding Fee Schedules based on 2026 DHHS Federal Poverty Guidelines, effective March 1, 2026. For uninsured and under-insured patients. Office visit fee is all inclusive including x-ray. Class E (201% and above of FPL): no discount provided. Dental assistance for qualified individuals in Classes A-D (no dental fees printed). Proof of income required for all household members over 18.",
+  "source_page": 1,
+  "oid": "04E00092",
+  "organization": "Regional Health Care Affiliates, Inc.",
+  "status": "draft",
+  "source_url": "https://healthfirstchc.org/payment-assistance-services/",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b9b201d27d4c0c334fb408f8c23241b2d25fbf29c79dec54c97f37e085321a35"
+}

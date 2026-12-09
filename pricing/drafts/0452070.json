@@ -1,0 +1,103 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "At or Below 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 - 125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126 - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151 - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Fee (Medical, Behavioral Health, & Optometry Services)",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        40
+      ],
+      "primary": true,
+      "unit": "per visit",
+      "note": "$15 tier labeled Nominal Fee; above 200% pays 100% of charges"
+    },
+    {
+      "service": "behavioral",
+      "item": "Fee (Medical, Behavioral Health, & Optometry Services)",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        40
+      ],
+      "primary": true,
+      "unit": "per visit",
+      "note": "$15 tier labeled Nominal Fee; above 200% pays 100% of charges"
+    },
+    {
+      "service": "vision",
+      "item": "Fee (Medical, Behavioral Health, & Optometry Services)",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        40
+      ],
+      "primary": true,
+      "unit": "per visit",
+      "note": "Optometry; $15 tier labeled Nominal Fee; above 200% pays 100% of charges"
+    },
+    {
+      "service": "dental",
+      "item": "Fee (Dental Services) - $40.00 (Nominal Fee)",
+      "type": "flat",
+      "amounts": [
+        40,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "unit": "per visit",
+      "note": "Nominal fee applies at or below 100% FPG only"
+    },
+    {
+      "service": "dental",
+      "item": "Fee (Dental Services) - % of Charges",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        40,
+        30
+      ],
+      "note": "Printed as patient pays 50% of Charges (101-125%), 60% of Charges (126-150%), 70% of Charges (151-200%); above 200% pays 100% of charges"
+    }
+  ],
+  "notes": "Page 1: Medical, Behavioral Health & Optometry schedule; page 2: Dental schedule (combined); pages 3-4 are Spanish versions. Discounted charge includes all services performed by the Center during visit (e.g. in-house injection or in-house lab). Patients may incur additional charges for supplies not incident to service (e.g. prescription drugs, dentures, or third-party labs). Based on HHS Poverty Guidelines for 2026. Note: Spanish dental page prints different per-additional-person amounts ($5,500/$6,875/$8,250/$11,000) than English pages ($5,680/$7,100/$8,520/$11,360).",
+  "oid": "0452070",
+  "organization": "Cumberland Family Medical Center, Inc.",
+  "status": "draft",
+  "source_url": "https://account-media.s3.amazonaws.com/33578/uploaded/s/0e21004987_1775041755_sliding-fee-discount-schedules04012026.pdf",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "724d2036fc5897b5e820e823232ab8efcd33717cbc2c971b52eb28fb50698a07",
+  "found_on": "https://www.cfmcky.com/for-patients/questions-about-my-bill/"
+}

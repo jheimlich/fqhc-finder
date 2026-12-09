@@ -1,0 +1,47 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Up to 100% FPG",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-150% FPG",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-175% FPG",
+      "max_fpg": 175
+    },
+    {
+      "label": "176-200% FPG",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "COST",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true,
+      "note": "Single 'COST' row; the schedule does not say which service(s) it applies to"
+    }
+  ],
+  "notes": "Sliding Fee Scale - 2026 (English/Spanish). Gross household income limits by family size 1-8. Only one nominal cost row ($5/$10/$15/$20) is printed, with no service breakdown and no listed conditions or exclusions. Tier bounds were worked out from the income limits (1-person: $15,960 = 100%, $23,940 = 150%, $27,930 = 175%, $31,920 = 200%).",
+  "oid": "04E00527",
+  "organization": "Mountain Comprehensive Care Center, Inc.",
+  "status": "draft",
+  "source_url": "https://www.mtcomp.org/sites/default/files/glazed-builder/sliding-scale2026.jpg",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "c7a170393970c794de554ac55fdfb09d8ceb6372694a9b651e19de19ddd7f86e",
+  "found_on": "https://www.mtcomp.org/NHSC-Site"
+}

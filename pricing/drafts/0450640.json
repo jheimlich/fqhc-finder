@@ -1,0 +1,117 @@
+{
+  "effective": "2026-01-21",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Level I (At or Below 100% FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level II (101% - 125% FPG)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Level III (126% - 150% FPG)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level IV (151% - 175% FPG)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Level V (176% - 200% FPG)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "pharmacy",
+      "item": "340B Pharmacy Drugs",
+      "type": "cost_plus",
+      "amounts": [
+        2,
+        6,
+        10,
+        12,
+        15
+      ],
+      "unit": "plus acquisition costs",
+      "primary": true,
+      "note": "Patients over 200% FPG pay the fully loaded 340B cost (cost of medication + Administrative Fee + Dispense Fee)"
+    },
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        25,
+        35,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        25,
+        35,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental (Preventative)",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        75,
+        85,
+        100
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental (Sedation)",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        75,
+        85,
+        100
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental (Full-set dentures)",
+      "type": "flat",
+      "amounts": [
+        450,
+        460,
+        475,
+        485,
+        500
+      ],
+      "note": "$400 Full Set Dentures + Applicable Level Charges (printed totals: $400 + $50/$60/$75/$85/$100)"
+    }
+  ],
+  "oid": "0450640",
+  "organization": "Kentucky Mountain Health Alliance, Inc.",
+  "status": "draft",
+  "source_url": "https://img1.wsimg.com/blobby/go/fd197810-7977-4117-b3a2-f5d755b9a8fa/2026%20Sliding%20Fee%20Scale%20-UPDATED%2012126.pdf",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "35849b9f398f6c33d8b10577b0c3bbed495f15d8aa147da181b6406d6e5b2a6a",
+  "found_on": "https://kymha.com/sliding-fee",
+  "notes": "No effective date is printed; 2026-01-21 is taken from the file name (\"UPDATED 12126\"). A partial denture is $300 plus the level charge; bridges and crowns are $400 per unit plus the level charge; a root canal is the level charge per visit (3 visits). Paying in full at the time of service takes 35% off on top of the sliding discount (above 200% FPG, that is the only discount). Proof of income is due within 60 business days."
+}

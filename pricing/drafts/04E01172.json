@@ -1,0 +1,336 @@
+{
+  "effective": "2023-02-01",
+  "fpg_year": 2023,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Class 1 (0-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Class 2 (101-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Class 3 (126-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Class 4 (151-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Class 5 (176-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical & Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        40,
+        45,
+        50
+      ],
+      "primary": true,
+      "note": "Class 1 printed as 'Pays Nominal Fee $25'"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical & Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        40,
+        45,
+        50
+      ],
+      "primary": true,
+      "note": "Class 1 printed as 'Pays Nominal Fee $25'"
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostic & Preventative Dental Services",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        55,
+        60,
+        65
+      ],
+      "primary": true,
+      "note": "Includes dental exams, X-Rays, Cleaning & Fluoride, Sealants and Oral Hygiene Instruction. Class 1 printed as 'Nominal Fee $40'"
+    },
+    {
+      "service": "dental",
+      "item": "Basic Dental Services (Non-Laboratory)",
+      "type": "flat",
+      "amounts": [
+        50,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Class 1 nominal fee; Classes 2-5 are percent discounts (see next row). Includes Fillings, Simple Extractions, Perio (Per Quadrant), Perio (1-3 teeth), Pulpotomy, Stainless Steel Crowns"
+    },
+    {
+      "service": "dental",
+      "item": "Basic Dental Services (Non-Laboratory)",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "note": "Class 1 pays nominal fee $50 (see previous row)"
+    },
+    {
+      "service": "dental",
+      "item": "Surgical Extraction",
+      "type": "flat",
+      "amounts": [
+        80,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Surgical Extraction",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Endotherapy",
+      "type": "flat",
+      "amounts": [
+        200,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Endotherapy",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Crown",
+      "type": "flat",
+      "amounts": [
+        350,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Crown",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Denture or Partial (Single Arch)",
+      "type": "flat",
+      "amounts": [
+        400,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Denture or Partial (Single Arch)",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Add Tooth to Existing Partial",
+      "type": "flat",
+      "amounts": [
+        65,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Add Tooth to Existing Partial",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Flipper",
+      "type": "flat",
+      "amounts": [
+        200,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Flipper",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Reline (Single Arch)",
+      "type": "flat",
+      "amounts": [
+        120,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Reline (Single Arch)",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "dental",
+      "item": "Occlusal Guard",
+      "type": "flat",
+      "amounts": [
+        150,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per service (including lab fees)",
+      "note": "Class 1 nominal fee; Classes 2-5 percent discounts"
+    },
+    {
+      "service": "dental",
+      "item": "Occlusal Guard",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        45,
+        40,
+        35
+      ],
+      "unit": "per service (including lab fees)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Services",
+      "type": "cost_plus",
+      "amounts": [
+        8,
+        11,
+        14,
+        17,
+        20
+      ],
+      "primary": true,
+      "note": "Pays ACQ + $X; ACQ = Actual Acquisition Cost"
+    }
+  ],
+  "oid": "04E01172",
+  "organization": "Shawnee Christian Healthcare Center Inc",
+  "status": "draft",
+  "source_url": "https://www.shawneechristianhealthcare.org/s/2-Sliding-Fee-Scale-Chart_2023-1.pdf",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "faa1cebad6f0b0a8f5a265d30b7c7b171b9ee1d17845b69d2a2c919849d705f4",
+  "found_on": "https://shawneechristianhealthcare.org/patient-forms"
+}

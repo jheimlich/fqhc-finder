@@ -1,0 +1,48 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 4,
+  "tiers": [
+    {
+      "label": "Category 1 (100% Poverty Level) - Slide A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Category 2 (101%-150%) - Slide B",
+      "max_fpg": 150
+    },
+    {
+      "label": "Category 3 (151%-175%) - Slide C",
+      "max_fpg": 175
+    },
+    {
+      "label": "Category 4 (176%-200%) - Slide D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Slide",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "primary": true,
+      "note": "Slide A $20 / Slide B $30 / Slide C $40 / Slide D $50; the table does not say which services this applies to. Category 5 (above 200%) is Full Pay."
+    }
+  ],
+  "notes": "Board Approved 2/24/26, Effective 3/1/2026. Application says the discount applies to all services at the clinic. Inability to pay will not be a barrier to services. Exclusions: Category 0 medical injectables are billed at 100% of the Health Center's actual costs. Categories 1-3 medical: some in-office surgeries/procedures and certain injectables are billed at 100% of the actual charge based on the Health Center's fee schedule. Above 200% FPG is Full Pay.",
+  "oid": "04E01484",
+  "organization": "One Cross Community Inc",
+  "status": "draft",
+  "source_url": "https://onecrosshealth.com/wp-content/uploads/2026/03/Application-Sliding-Fee-Scale_One-Cross_2026.pdf",
+  "retrieved": "2026-12-09",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "906935ad48b8922dc5270efcb3fad460b83d2ef72bde847f5d92dcc3a00df147",
+  "found_on": "https://onecrosshealth.com/patient-resources/"
+}
