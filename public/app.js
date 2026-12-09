@@ -103,16 +103,33 @@ const STRINGS = {
     pctOff: (a) => `${a}% de descuento`, costPlus: (a) => `costo + $${a}`,
   },
 };
-// ?lang=es comes from the Spanish state/city/center pages (scripts/build_pages.py).
-let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang") || (navigator.language || "en").slice(0, 2);
+// ?lang=es comes from the Spanish state/city/center pages (scripts/build_pages.py). Remember it, then drop it
+// from the URL so the language button wins afterwards.
+function langFromURL(href) {
+  const u = new URL(href);
+  const lang = u.searchParams.get("lang");
+  u.searchParams.delete("lang");
+  return { lang, url: u.toString() };
+}
+const fromURL = langFromURL(location.href);
+if (fromURL.lang) {
+  if (STRINGS[fromURL.lang]) localStorage.setItem("lang", fromURL.lang);
+  history.replaceState(null, "", fromURL.url);
+}
+let lang = localStorage.getItem("lang") || (navigator.language || "en").slice(0, 2);
 if (!STRINGS[lang]) lang = "en";
 const t = (k, ...a) => { const v = STRINGS[lang][k] ?? STRINGS.en[k]; return typeof v === "function" ? v(...a) : v; };
+
+function browseHref(lang) {
+  return lang === "es" ? "/es/state/" : "/state/";
+}
 
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   const b = $("#lang"); b.textContent = t("langSwitch"); b.lang = t("langSwitchLang");
+  $("#browse").href = browseHref(lang);
   if (fpg) showCalcResult();
   if (state.results) render(false);
 }
