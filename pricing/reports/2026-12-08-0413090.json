@@ -1,0 +1,40 @@
+{
+  "scope": "0413090",
+  "date": "2026-12-08",
+  "results": [
+    {
+      "oid": "0413090",
+      "organization": "Cherokee Health Systems",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/0413090.json",
+      "cost_usd": 0.2066,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          40
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          40
+        ],
+        "vision": [
+          20,
+          25,
+          30,
+          40
+        ],
+        "dental": [
+          20,
+          25,
+          30,
+          40
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "effective": "2026-02-04",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide Level A/Nominal Fee (≤100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide Level B (101%-125% FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Slide Level C (126%-150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide Level D (151%-200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical/Behavioral Health/Optometry Services",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "A variety of services fall under this category including adult primary and behavioral care, child and adolescent care, optometry, addiction services, social services, and more."
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical/Behavioral Health/Optometry Services",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "A variety of services fall under this category including adult primary and behavioral care, child and adolescent care, optometry, addiction services, social services, and more."
+    },
+    {
+      "service": "vision",
+      "item": "Medical/Behavioral Health/Optometry Services",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "A variety of services fall under this category including adult primary and behavioral care, child and adolescent care, optometry, addiction services, social services, and more."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Tier 1",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "Diagnostic and preventive care procedures include office visit, x-rays, oral evaluation, topical fluoride varnish, etc."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Tier 2",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Restorative procedures are available with an additional fee. Services include sedative filling (aka protective restoration), recement crown, and nitrous oxide."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Tier 3",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "note": "Other dental services, including tooth extraction, scaling for gingivitis inflammation, and application of desensitizing medication, are available for an additional fee."
+    },
+    {
+      "service": "dental",
+      "item": "Maximum Dental Fee",
+      "type": "flat",
+      "amounts": [
+        85,
+        105,
+        125,
+        150
+      ],
+      "unit": "per visit",
+      "note": "To help minimize financial burden of dental services, a maximum fee is set for any combination of tiers 1, 2, and 3 for same-visit service."
+    }
+  ],
+  "notes": "WARNING: This document is River Valley Health's (rvh.org) 2026 Sliding Fee Discount Scale, not Cherokee Health Systems (TN). Check the source link. Slide Level A fees are Board-approved nominal fees. Above 200% FPL: River Valley Health acknowledges financial barriers exist above this cut-off; patients can speak to a patient services representative about flexible billing options. No patient will be denied services due to an inability to pay. Page 2 (2026 Eligibility Criteria income table, effective 2/4/2026, 2026 FPG) was combined with page 1.",
+  "oid": "0413090",
+  "organization": "Cherokee Health Systems",
+  "status": "draft",
+  "source_url": "https://www.rvh.org/app/files/public/83244d4b-7afe-48b3-b185-d6a24f07f719/2026%20RVH%20Sliding%20Scale%20FINAL%20effective%202.4.26.pdf",
+  "retrieved": "2026-12-08",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "025991e0b9431da3d7e0b996e1d71bb61a0660de82e34e35e618d44d996e093e",
+  "found_on": "https://www.rvh.org/patients-visitors/billing-financial-assistance/"
+}
