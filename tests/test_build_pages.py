@@ -284,6 +284,40 @@ class NullTiers(unittest.TestCase):
         self.assertIn('na: "pregunte al centro"', src)
 
 
+class MixedTypes(unittest.TestCase):
+    """A row with a flat nominal fee at the lowest level and percent discounts at the others."""
+    SCHED = {"tiers": [100, 125, 150, 175, 200],
+             "fees": [{"service": "medical", "primary": True, "type": "percent_discount",
+                       "types": ["flat", "percent_discount", "percent_discount", "percent_discount", "percent_discount"],
+                       "amounts": [25, 80, 60, 40, 20]},
+                      {"service": "dental", "primary": True, "type": "percent_discount",
+                       "types": ["flat", "percent_discount", "percent_discount", "percent_discount", "percent_discount"],
+                       "amounts": [50, None, 60, 40, None]}],
+             "effective": "2026-01-01", "fpg_year": 2026, "source": "https://e.org/f.pdf", "stale": False}
+
+    def test_summary_keeps_dollars_and_percents_apart(self):
+        html = bp.price_summary("en", self.SCHED)
+        self.assertIn("Doctor visit: $25 (up to 100%), then 80% off (up to 125%) to 20% off (up to 200%)", html)
+        self.assertIn("Dental: $50 (up to 100%), then 60% off (up to 150%) to 40% off (up to 175%)", html)
+        self.assertNotIn("$25 (up to 100%) to", html)
+
+    def test_summary_spanish(self):
+        html = bp.price_summary("es", self.SCHED)
+        self.assertIn("Consulta médica: $25 (hasta 100%), luego 80% de descuento (hasta 125%) a "
+                      "20% de descuento (hasta 200%)", html)
+
+    def test_single_type_summary_unchanged(self):
+        html = bp.price_summary("en", {**self.SCHED, "fees": PRICING["040600"]["fees"], "tiers": PRICING["040600"]["tiers"]})
+        self.assertIn("Doctor visit: $25 (up to 100%) to $75 (up to 200%) per visit", html)
+
+    def test_table_formats_each_cell(self):
+        html = bp.fee_table("en", self.SCHED)
+        row = re.search(r"Doctor visit</th>(.*?)</tr>", html).group(1)
+        self.assertEqual(re.findall(r"<td>(.*?)</td>", row),
+                         ["$25", "80% off", "60% off", "40% off", "20% off", "full charge"])
+        self.assertNotIn("25% off", html)
+
+
 class BadRecord(unittest.TestCase):
     def test_bad_page_is_skipped(self):
         bad = site(id="B", n="Broken", oid="2", c="Nashville", z="37203")

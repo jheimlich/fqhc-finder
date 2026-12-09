@@ -102,7 +102,7 @@ T = {
         "fees_h": "Sliding fee ({y} schedule)",
         "fees_range": "Percentages are household income compared with the federal poverty level. "
                       "Above {hi}%, you may pay the full charge.",
-        "range": "{a} to {b}",
+        "range": "{a} to {b}", "then": "{a}, then {b}",
         "fees_caption": "Cost by household income, as a percent of the federal poverty level ({y} schedule)",
         "service": "Service", "upto": "Up to {p}%", "above": "Above {p}%", "fullCharge": "full charge",
         "na": "ask the center", "source_link": "Source", "stale": "may be out of date",
@@ -161,7 +161,7 @@ T = {
         "fees_h": "Escala de tarifas móvil ({y})",
         "fees_range": "Los porcentajes son los ingresos del hogar comparados con el nivel federal de pobreza. "
                       "Por encima del {hi}%, puede que pague la tarifa completa.",
-        "range": "{a} a {b}",
+        "range": "{a} a {b}", "then": "{a}, luego {b}",
         "fees_caption": "Costo según los ingresos del hogar, como porcentaje del nivel federal de pobreza "
                         "(escala {y})",
         "service": "Servicio", "upto": "Hasta {p}%", "above": "Más de {p}%", "fullCharge": "tarifa completa",
@@ -386,6 +386,11 @@ def fmt_fee(lang, ftype, a):
     return f"${int(a) if float(a).is_integer() else amt}"
 
 
+def level_type(f, i):
+    """A row may change type across income levels (e.g. a $30 nominal fee, then % off); `types` says which."""
+    return f["types"][i] if f.get("types") else f["type"]
+
+
 def primary_fees(sched):
     seen, out = set(), []
     for f in sched["fees"]:
@@ -407,11 +412,24 @@ def price_summary(lang, sched):
     tiers = sched["tiers"]
     for f in primary_fees(sched):
         # Name the income tier of each end, so a missing (null) tier is never implied to be the cheapest.
-        vals = [f"{fmt_fee(lang, f['type'], a)} ({tr(lang, 'upto', p=tiers[i]).lower()})"
-                for i, a in enumerate(f["amounts"]) if a is not None]
-        if not vals:
+        # A row that changes type gets one range per run of the same type ("$30 …, then 75% off … to 25% off …"),
+        # so dollars and percents are never joined into one range.
+        runs = []
+        for i, a in enumerate(f["amounts"]):
+            if a is None:
+                continue
+            ft = level_type(f, i)
+            val = f"{fmt_fee(lang, ft, a)} ({tr(lang, 'upto', p=tiers[i]).lower()})"
+            if runs and runs[-1][0] == ft:
+                runs[-1][1].append(val)
+            else:
+                runs.append((ft, [val]))
+        if not runs:
             continue
-        rng = vals[0] if len(vals) == 1 else tr(lang, "range", a=vals[0], b=vals[-1])
+        parts = [v[0] if len(v) == 1 else tr(lang, "range", a=v[0], b=v[-1]) for _, v in runs]
+        rng = parts[0]
+        for p in parts[1:]:
+            rng = tr(lang, "then", a=rng, b=p)
         unit = f' {esc(f["unit"])}' if f.get("unit") else ""
         lis.append(f'<li>{esc(tr(lang, "svc_" + f["service"]))}: {esc(rng)}{unit}</li>')
     if not lis:
@@ -430,7 +448,7 @@ def fee_table(lang, sched):
     head += f'<th scope="col">{esc(tr(lang, "above", p=tiers[-1]))}</th>'
     rows = "".join(
         f'<tr><th scope="row">{esc(tr(lang, "svc_" + f["service"]))}</th>'
-        + "".join(f'<td>{esc(fmt_fee(lang, f["type"], a))}</td>' for a in f["amounts"])
+        + "".join(f'<td>{esc(fmt_fee(lang, level_type(f, i), a))}</td>' for i, a in enumerate(f["amounts"]))
         + f'<td>{esc(tr(lang, "fullCharge"))}</td></tr>'
         for f in fees)
     return f"""    <section aria-labelledby="fees">

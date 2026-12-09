@@ -163,6 +163,15 @@ function fmtFee(type, a) {
   return `$${Number.isInteger(a) ? a : a.toFixed(2)}`;
 }
 
+// A row may change type across income levels (e.g. a $30 nominal fee, then % off); `types` says which.
+function levelType(f, i) {
+  return f.types ? f.types[i] : f.type;
+}
+
+function feeAt(f, tier) {
+  return tier === -1 ? t("fullCharge") : fmtFee(levelType(f, tier), f.amounts[tier]);
+}
+
 function priceBlock(el, s) {
   const box = el.querySelector(".price");
   const pct = fpgPct(s.s);
@@ -181,7 +190,7 @@ function priceBlock(el, s) {
   const ul = document.createElement("ul");
   for (const f of sched.fees.filter((f) => f.primary)) {
     const li = document.createElement("li");
-    li.textContent = `${t(`svc_${f.service}`)}: ${tier === -1 ? t("fullCharge") : fmtFee(f.type, f.amounts[tier])}`;
+    li.textContent = `${t(`svc_${f.service}`)}: ${feeAt(f, tier)}`;
     ul.append(li);
   }
   const fine = document.createElement("p");

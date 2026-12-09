@@ -257,7 +257,7 @@ def build_pricing(known_oids: set) -> dict:
             continue
         out[rec["oid"]] = {
             "tiers": [t["max_fpg"] for t in rec["tiers"]],
-            "fees": [{k: v for k, v in fee.items() if k in ("service", "item", "primary", "type", "amounts", "unit", "note")}
+            "fees": [{k: v for k, v in fee.items() if k in ("service", "item", "primary", "type", "types", "amounts", "unit", "note")}
                      for fee in rec["fees"]],
             "effective": rec["effective"],
             "fpg_year": rec["fpg_year"],
