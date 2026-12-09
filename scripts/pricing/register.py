@@ -89,7 +89,9 @@ def doc_allowed(url, found_on, hosts, fetch) -> bool:
         return False
     if not (_http(final) and _on(host(final), hosts)):
         return False
-    return _norm(url) in _norm(page.decode("utf-8", "replace"))
+    text = _norm(page.decode("utf-8", "replace")).lower()
+    # The exact file, or any file on a host the center's own page loads from (CDN image sizes, short links).
+    return _norm(url).lower() in text or f"//{host(url)}/" in text or f"//www.{host(url)}/" in text
 
 
 def _kind(data: bytes) -> str | None:

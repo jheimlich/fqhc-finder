@@ -96,6 +96,14 @@ class Domains(unittest.TestCase):
         unlinked = fetcher({page: b'<a href="https://cdn.files.example/other.pdf">x</a>'})
         self.assertFalse(register.doc_allowed(cdn, page, {"a.org"}, unlinked))
 
+    def test_file_host_used_by_org_page_allowed(self):
+        page = "https://bshc.org/financial"
+        body = b'<img src="https://irp.cdn-website.com/c1/dms3rep/multi/opt/FPL+Chart-640w.PNG">'
+        f = fetcher({page: body})
+        self.assertTrue(register.doc_allowed("https://irp.cdn-website.com/c1/dms3rep/multi/opt/FPL+Chart-1920w.PNG",
+                                             page, {"bshc.org"}, f))
+        self.assertFalse(register.doc_allowed("https://other-cdn.example/x.png", page, {"bshc.org"}, f))
+
     def test_found_on_must_itself_be_allowed(self):
         cdn = "https://cdn.files.example/s.pdf"
         page = "https://directory.example/clinic"

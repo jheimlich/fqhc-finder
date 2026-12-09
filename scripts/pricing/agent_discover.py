@@ -150,28 +150,28 @@ def process_org(cand: dict, backend, fetch_factory, today) -> dict:
             res["rejected"].append({"url": str(url), "why": "bad_url"})
             continue
         if not register.doc_allowed(url, found_on, hosts, fetch):
-            res["rejected"].append({"url": url, "why": "off_domain"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": "off_domain"})
             continue
         try:
             final, ctype, data = fetch(url)
         except PermissionError:
-            res["rejected"].append({"url": url, "why": "blocked"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": "blocked"})
             continue
         except urllib.error.HTTPError as e:
-            res["rejected"].append({"url": url, "why": "blocked" if e.code in (401, 403, 429) else f"http_{e.code}"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": "blocked" if e.code in (401, 403, 429) else f"http_{e.code}"})
             continue
         except Exception as e:  # noqa: BLE001
-            res["rejected"].append({"url": url, "why": f"fetch_failed: {type(e).__name__}"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": f"fetch_failed: {type(e).__name__}"})
             continue
         if not register.landed_ok(url, final, hosts):
-            res["rejected"].append({"url": url, "why": "redirected_off_domain"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": "redirected_off_domain"})
             continue
         if len(data) > MAX_DOC_BYTES:
-            res["rejected"].append({"url": url, "why": "too_large"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": "too_large"})
             continue
         path = register.store(oid, url, data, ctype)
         if path is None:
-            res["rejected"].append({"url": url, "why": "not_a_document"})
+            res["rejected"].append({"url": url, "found_on": found_on, "why": "not_a_document"})
             continue
         res["docs"].append({"url": url, "file": str(path.relative_to(ROOT)), "bytes": path.stat().st_size,
                             "via": "agent", "found_on": found_on})

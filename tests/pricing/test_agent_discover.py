@@ -97,6 +97,7 @@ class ProcessOrg(Temp):
                                        fetch_factory(), TODAY)
         self.assertEqual(r["outcome"], "not_found")
         self.assertEqual(r["rejected"][0]["why"], "off_domain")
+        self.assertIn("found_on", r["rejected"][0])
         self.assertEqual(self.read_cand("0001")["docs"], [])
 
     def test_blocked_download_is_blocked(self):
