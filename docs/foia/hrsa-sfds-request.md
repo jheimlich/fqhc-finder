@@ -81,7 +81,7 @@ disclosure is in the public interest:
   so others can reuse it.
 - **No commercial interest:** the project has no ads, no accounts, no tracking, and no revenue.
 
-If the fee waiver is denied, I agree to pay fees up to **$[amount, e.g. 50]**; please contact me before
+If the fee waiver is denied, I agree to pay fees up to **$50**; please contact me before
 incurring more.
 
 Thank you. Please contact me at [email] with any questions about the scope of this request — I am glad to
