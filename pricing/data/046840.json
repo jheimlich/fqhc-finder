@@ -27,24 +27,17 @@
   "fees": [
     {
       "service": "medical",
-      "item": "Class A Pays Minimum Fee; Classes B–E Pay % of total charges",
+      "item": "Classes B–E pay % of total charges (Class A: minimum fee, ask the center)",
       "primary": true,
       "type": "percent_discount",
-      "types": [
-        "flat",
-        "percent_discount",
-        "percent_discount",
-        "percent_discount",
-        "percent_discount"
-      ],
       "amounts": [
-        20,
+        null,
         80,
         60,
         40,
         20
       ],
-      "note": "Class A: the English schedule says only 'Pays Minimum Fee'; the Spanish version of the same schedule (effective 13 Jan 2026) prints 'Paga la tarifa nominal $20'. Classes B–E printed as the share the patient pays (20% / 40% / 60% / 80% of total charges), recorded as 80/60/40/20% off. Class F (>200% FPL) pays 100%."
+      "note": "Class A (at or below 100% FPL): the English schedule says only 'Pays Minimum Fee' and that the minimum fee varies; the Spanish version prints $20. Because the two disagree, the site says 'ask the center' for Class A. Classes B–E printed as the share the patient pays (20% / 40% / 60% / 80% of total charges), recorded as 80/60/40/20% off. Class F (>200% FPL) pays 100%."
     }
   ],
   "notes": "A single sliding fee scale covering all services; no service categories are listed. Patients are expected to pay the minimum fee at the time of the visit. The minimum fee varies, and the patient is billed for the rest of total charges minus the discount. Class F (>200% FPL) pays 100% of charges. The schedule is printed in annual, monthly, bi-weekly and weekly income versions. The $20 nominal fee for Class A comes from the Spanish version (Sliding-Fee-Scale-2026-Spanish.pdf). That file's bi-weekly and weekly pages show an effective date of 15 Jan 2025 but have the same income figures.",
@@ -60,5 +53,5 @@
   "verified_by": "jheimlich",
   "verified_on": "2026-12-09",
   "revised": "2026-12-09",
-  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed."
+  "revision_note": "Row format changed: a row that charges a flat nominal fee at the lowest income level and a percent at the others is now one row with per-level types (before: two half-empty rows, or the flat amount only in a note). Every value was re-checked against the cached source document on 2026-12-09; no amounts changed. 2026-12-10: Class A amount removed ($20 appears only on the Spanish schedule; English says the minimum fee varies), so the site shows 'ask the center' for that level."
 }
