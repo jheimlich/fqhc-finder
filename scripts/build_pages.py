@@ -658,7 +658,10 @@ def center_page(lang, langs, plan, oid, pricing, built):
         title += f" ({oid})"
     sched = pricing.get(oid)
     cards = "\n".join(card(lang, s, plan, {}, show_org=False, show_city_link=True) for s in sites)
-    q = plan.city_q[k] if len(city_keys) == 1 else ""
+    # Pre-fill the search with the org's most common city (ties: by city name), like city pages do.
+    per_city = Counter((s["s"], slugify(s["c"])) for s in sites if s["c"].strip())
+    top = min(per_city, key=lambda c: (-per_city[c], plan.city_name[c], c)) if per_city else None
+    q = plan.city_q[top] if top else ""
     no_schedule = f'    <p class="price">{esc(t["no_schedule"])}</p>'  # same note as the search cards
     body = f"""    <section class="page-head">
       <h1>{esc(name)}</h1>

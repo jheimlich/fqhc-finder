@@ -439,6 +439,23 @@ class NoSchedule(unittest.TestCase):
         self.assertIn(f'noSchedule: "{self.ES}"', app)
 
 
+class CenterSearchButton(unittest.TestCase):
+    def test_multi_city_org_prefills_its_most_common_city(self):
+        memphis = dict(SITES[0], id="M1", a="9 Beale St", c="Memphis", z="38103", y=35.14, x=-90.05)
+        pages = dict(bp.render_pages([SITES[0], SITES[1], memphis], PRICING,
+                                     {**CITIES, "Memphis, TN": [35.14, -90.05]}, langs=("en", "es")))
+        self.assertIn('<a class="btn primary" href="/?q=Nashville%2C%20TN&amp;lang=en">',
+                      pages["center/040600/index.html"])
+        self.assertIn('<a class="btn primary" href="/?q=Nashville%2C%20TN&amp;lang=es">',
+                      pages["es/center/040600/index.html"])
+
+    def test_tie_is_broken_by_city_name(self):
+        memphis = dict(SITES[0], id="M1", c="Memphis", z="38103")
+        pages = dict(bp.render_pages([SITES[0], memphis], PRICING, {**CITIES, "Memphis, TN": [35.1, -90.0]},
+                                     langs=("en",)))
+        self.assertIn('href="/?q=Memphis%2C%20TN&amp;lang=en"', pages["center/040600/index.html"])
+
+
 class SearchLinks(unittest.TestCase):
     def test_search_links_name_the_page_language(self):
         self.assertEqual(bp.search_href("en"), "/?lang=en")
