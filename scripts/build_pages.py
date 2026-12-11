@@ -493,8 +493,8 @@ def fee_table(lang, sched, dental_site=False):
     rows = "".join(row(f) for f in dental_first(fees, dental_site))
     return f"""    <section aria-labelledby="fees">
       <h2 id="fees" class="section-title">{esc(tr(lang, "fees_h", y=sched["fpg_year"]))}</h2>
-      <div class="table-wrap"><table class="fees">
-        <caption>{esc(tr(lang, "fees_caption", y=sched["fpg_year"]))}</caption>
+      <p class="table-caption fine" id="fees-cap">{esc(tr(lang, "fees_caption", y=sched["fpg_year"]))}</p>
+      <div class="table-wrap"><table class="fees" aria-describedby="fees-cap">
         <thead><tr><th scope="col">{esc(tr(lang, "service"))}</th>{head}</tr></thead>
         <tbody>{rows}</tbody>
       </table></div>

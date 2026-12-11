@@ -20,7 +20,7 @@ test("directions_url_is_google_maps_to_the_address", () => {
 
 test("popup_has_call_and_directions", () => {
   assert.deepEqual(popupLinks(S), [
-    { kind: "call", href: "tel:6155551234", text: "(615) 555-1234" },
+    { kind: "call", href: "tel:6155551234", text: "Call (615) 555-1234" },
     { kind: "directions", href: dirURL(S), text: "Directions" },
   ]);
 });

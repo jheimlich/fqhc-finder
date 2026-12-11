@@ -346,6 +346,50 @@ class Deterministic(unittest.TestCase):
         self.assertLess(a, b)
 
 
+class Fixes2Static(unittest.TestCase):
+    def test_fee_caption_sits_outside_the_scroll_box(self):
+        html = bp.fee_table("en", PRICING["040600"])
+        self.assertNotIn("<caption>", html)
+        cap = html.index('<p class="table-caption fine" id="fees-cap">')
+        self.assertLess(cap, html.index('<div class="table-wrap">'))
+        self.assertIn('<table class="fees" aria-describedby="fees-cap">', html)
+        self.assertIn("Cost by household income", html[cap:html.index('<div class="table-wrap">')])
+
+    def test_table_wrap_hugs_the_table(self):
+        css = (ROOT / "public" / "styles.css").read_text()
+        wrap = re.search(r"\.table-wrap \{[^}]*\}", css).group(0)
+        self.assertIn("width: fit-content", wrap)
+        self.assertIn("max-width: 100%", wrap)
+
+
+class CostPlus(unittest.TestCase):
+    def render(self, services=None, langs=("en", "es")):
+        return dict(bp.render_pages(SITES, PRICING, CITIES, langs=langs, services=services))
+
+    def test_center_page_links_cost_plus(self):
+        pages = self.render()
+        en, es = pages["center/040600/index.html"], pages["es/center/040600/index.html"]
+        link = '<a href="https://costplusdrugs.com/" target="_blank" rel="noopener">'
+        self.assertIn(f"Need prescriptions? {link}Compare cash prices at Mark Cuban Cost Plus Drugs</a> (not affiliated)", en)
+        self.assertIn(f"¿Necesita medicamentos? {link}Compare precios en efectivo en Mark Cuban Cost Plus Drugs</a> (sin afiliación)", es)
+        self.assertNotIn("on-site pharmacy; ask them", en)
+        # After the fee section, before the locations.
+        self.assertLess(en.index('id="fees"'), en.index("costplusdrugs.com"))
+        self.assertLess(en.index("costplusdrugs.com"), en.index('id="locs"'))
+
+    def test_pharmacy_orgs_are_told_to_ask_the_center_first(self):
+        pages = self.render({"year": 2025, "orgs": {"040600": ["medical", "pharmacy"]}})
+        self.assertIn("This center reports an on-site pharmacy; ask them about low-cost prescriptions first. Need prescriptions?",
+                      pages["center/040600/index.html"])
+        self.assertIn("Este centro informa que tiene farmacia propia; pregunte primero por medicamentos de bajo costo. ¿Necesita medicamentos?",
+                      pages["es/center/040600/index.html"])
+
+    def test_only_on_center_pages(self):
+        for path, html in self.render(langs=("en",)).items():
+            if not path.startswith("center/"):
+                self.assertNotIn("costplusdrugs", html, path)
+
+
 if __name__ == "__main__":
     unittest.main()
 

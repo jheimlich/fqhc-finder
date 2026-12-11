@@ -595,7 +595,7 @@ async function ensureLeaflet() {
 // The links in a map popup: Call (when there is a phone) and Directions, the same URLs as the card's.
 function popupLinks(s) {
   const links = [];
-  if (s.p) links.push({ kind: "call", href: `tel:${s.p.replace(/\D/g, "")}`, text: s.p });
+  if (s.p) links.push({ kind: "call", href: `tel:${s.p.replace(/\D/g, "")}`, text: `${t("call")} ${s.p}` });
   links.push({ kind: "directions", href: dirURL(s), text: t("directions") });
   return links;
 }

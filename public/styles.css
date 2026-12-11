@@ -234,7 +234,7 @@ a.lang { text-decoration: none; }
 }
 .fees th[scope="row"] { position: sticky; left: 0; background: var(--card); }
 .fees { border-collapse: collapse; background: transparent; border: 1px solid var(--line); font-size: .95rem; }
-.fees caption { text-align: left; color: var(--ink-soft); font-size: .9rem; padding-bottom: .4rem; }
+.table-caption { margin-bottom: .4rem; }
 .fees th, .fees td { padding: .45rem .75rem; border-bottom: 1px solid var(--line); text-align: left; }
 .fees thead th { background: #e8f0ee; color: var(--teal); }
 .fine { color: var(--ink-soft); font-size: .85rem; }
