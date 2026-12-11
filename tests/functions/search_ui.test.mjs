@@ -61,6 +61,17 @@ test("not_found_and_zero_results_use_the_clearing_helpers", () => {
   assert.match(grab("render"), /if \(!results\.length\) \{\s*clearResultsView\(\);/);
 });
 
+test("failure_messages_scroll_into_view_in_a_live_region", () => {
+  const html = readFileSync(new URL("../../public/index.html", import.meta.url), "utf8");
+  assert.match(html, /<p id="status" class="status" role="status"[^>]*>/);
+  const page = fakePage("https://x.org/");
+  const revealStatus = new Function("$", `${grab("revealStatus")}; return revealStatus;`)(page.$);
+  revealStatus();
+  assert.deepEqual(page.els["#status"].scrolled, { block: "nearest" });
+  assert.match(grab("searchText"), /setStatus\(t\("notFound"\), true\);\s*revealStatus\(\);/);
+  assert.match(grab("render"), /setStatus\(t\("none", state\.radius\)\);\s*if \(focus\) revealStatus\(\);/);
+});
+
 test("show_more_never_brings_back_cleared_results", () => {
   assert.match(src, /\$\("#more"\)\.addEventListener\("click", \(\) => \{ if \(!state\.results\) return;/);
 });

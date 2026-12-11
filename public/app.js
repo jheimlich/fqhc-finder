@@ -341,6 +341,11 @@ function setStatus(msg, error = false) {
   el.classList.toggle("error", error);
 }
 
+// With the calculator open, the message sits below the fold: bring it into view (#status is a live region).
+function revealStatus() {
+  $("#status").scrollIntoView({ block: "nearest" });
+}
+
 function render(focus) {
   const { results, origin } = state;
   const head = $(".results-head");
@@ -349,6 +354,7 @@ function render(focus) {
   if (!results.length) {
     clearResultsView();
     setStatus(t("none", state.radius));
+    if (focus) revealStatus();
     updateMap();
     return;
   }
@@ -504,6 +510,7 @@ async function searchText(q) {
     countEvent("search", { found: "no_place", zip3: zip ? zip.slice(0, 3) : undefined });
     clearResults();
     setStatus(t("notFound"), true);
+    revealStatus();
     return;
   }
   pushURL(q);
