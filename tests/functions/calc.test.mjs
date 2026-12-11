@@ -44,6 +44,32 @@ test("alaska_and_hawaii_use_their_own_poverty_line", () => {
   assert.equal(summary(hh, { results: [{ s: "TN" }] }).match(/pct=\d+/)[0], lower48.match(/pct=\d+/)[0]);
 });
 
+test("clear_button_is_labeled_in_both_languages", () => {
+  const strings = new Function(`${src.match(/const STRINGS = \{[\s\S]*?\n\};\n/)[0]} return STRINGS;`)();
+  assert.equal(strings.en.calcClear, "Clear my info");
+  assert.equal(strings.es.calcClear, "Borrar mis datos");
+  const html = readFileSync(new URL("../../public/index.html", import.meta.url), "utf8");
+  assert.match(html, /<button type="button" id="calc-clear"[^>]*data-i18n="calcClear">Clear my info<\/button>/);
+  assert.match(src, /\$\("#calc-clear"\)\.addEventListener\("click", clearHousehold\)/);
+});
+
+test("clearing_forgets_household_and_rerenders_without_prices", () => {
+  const calls = [];
+  const storage = { household: "{}", removeItem(k) { delete this[k]; } };
+  const form = { reset() { calls.push("reset"); } };
+  const get = new Function("sessionStorage", "$", "state", "render", "showCalcResult",
+    `let household = { size: 2, income: 1 }; ${grab("clearHousehold")}; clearHousehold(); return () => household;`)(
+    storage, (s) => (s === "#calc-form" ? form : null), { results: [1] },
+    (focus) => calls.push(`render:${focus}`), () => calls.push("summary"));
+  assert.equal(get(), null);
+  assert.equal(storage.household, undefined);
+  assert.deepEqual(calls, ["reset", "summary", "render:false"]);
+});
+
+test("empty_income_clears_instead_of_erroring", () => {
+  assert.match(src, /if \(!\$\("#income"\)\.value\.trim\(\)\) \{ clearHousehold\(\); return; \}/);
+});
+
 test("summary_updates_after_a_search", () => {
   assert.match(grab("run"), /if \(fpg\) showCalcResult\(\);/);
 });

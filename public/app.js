@@ -68,7 +68,7 @@ const STRINGS = {
     calcTitle: "What would I pay? (optional)",
     calcHelp: "Fees at community health centers depend on your household size and income. This stays on your device; it is never sent anywhere.",
     hhSize: "People in household", income: "Household income before taxes", per: "Per", month: "month", year: "year",
-    calcGo: "See my costs", calcBad: "Enter your income as a number, like 24000.",
+    calcGo: "See my costs", calcClear: "Clear my info", calcBad: "Enter your income as a number, like 24000.",
     pctLine: (p) => `Your income is about ${p}% of the federal poverty guideline.`,
     g_nominal: "You likely qualify for the lowest fee: a small set fee, or free.",
     g_slide: "You likely qualify for a sliding-fee discount.",
@@ -116,7 +116,7 @@ const STRINGS = {
     calcTitle: "¿Cuánto pagaría? (opcional)",
     calcHelp: "El costo en los centros de salud comunitarios depende del tamaño de su hogar y sus ingresos. Esto se queda en su dispositivo; nunca se envía.",
     hhSize: "Personas en el hogar", income: "Ingresos del hogar antes de impuestos", per: "Por", month: "mes", year: "año",
-    calcGo: "Ver mis costos", calcBad: "Escriba sus ingresos como número, por ejemplo 24000.",
+    calcGo: "Ver mis costos", calcClear: "Borrar mis datos", calcBad: "Escriba sus ingresos como número, por ejemplo 24000.",
     pctLine: (p) => `Sus ingresos son aproximadamente el ${p}% de la guía federal de pobreza.`,
     g_nominal: "Probablemente califica para la tarifa más baja: una tarifa pequeña fija, o gratis.",
     g_slide: "Probablemente califica para un descuento según la escala móvil.",
@@ -243,6 +243,15 @@ function priceBlock(el, s) {
   const a = Object.assign(document.createElement("a"), { href: sched.source, target: "_blank", rel: "noopener", textContent: t("source") });
   fine.append(`${t("fromSchedule", sched.fpg_year)}${sched.stale ? ` (${t("stale")})` : ""} · `, a, `. ${t("confirm")}`);
   box.replaceChildren(title, ul, fine);
+}
+
+// "Clear my info" (or submitting an empty income): forget the household and drop the price blocks.
+function clearHousehold() {
+  household = null;
+  sessionStorage.removeItem("household");
+  $("#calc-form").reset();
+  showCalcResult();
+  if (state.results) render(false);
 }
 
 // Whose poverty line the summary uses: the nearest result's state, else the searched city's, else "" (lower 48).
@@ -546,6 +555,7 @@ async function init() {
   }
   $("#calc-form").addEventListener("submit", (e) => {
     e.preventDefault();
+    if (!$("#income").value.trim()) { clearHousehold(); return; }
     const amount = parseFloat($("#income").value.replace(/[^0-9.]/g, ""));
     if (!Number.isFinite(amount) || amount < 0) { $("#calc-result").textContent = t("calcBad"); return; }
     household = { size: +$("#hh").value, income: Math.round(amount * +$("#period").value) };
@@ -555,6 +565,7 @@ async function init() {
     if (state.results) render(false);
   });
 
+  $("#calc-clear").addEventListener("click", clearHousehold);
   $("#search").addEventListener("submit", (e) => { e.preventDefault(); searchText($("#q").value); });
   $("#radius").addEventListener("change", () => { if (state.origin) run(state.origin); });
   $("#hideSchool").addEventListener("change", () => { if (state.all) { filter(); render(false); } });
