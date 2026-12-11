@@ -28,6 +28,29 @@ python3 scripts/pricing/review.py 046560 --approve --by <github-name>
 git add pricing && git commit -m "Verify <org> fee schedule" && git push   # site rebuilds with it
 ```
 
+## Reviewing a whole state: sample, then bulk (option B)
+
+For a state's sweep results, a person checks a random sample of the **Ready to approve** group (both passes agree,
+no rule concerns) against the source documents. If every sampled draft is right, the rest of that group is approved
+in one step. Drafts with **Concerns** are always reviewed one by one.
+
+```bash
+python3 scripts/pricing/review.py --sample KY             # 1. draw ~10% (at least 2) of the ready drafts
+#   → pricing/reviews/KY-sample.json (commit it). Re-running never re-draws; --resample does, and keeps the old draw.
+python3 scripts/pricing/review.py --html KY               #    local page: the sample, then every concern draft,
+#   → .cache/pricing/review_KY.html                            with source links, local copies and the commands
+python3 scripts/pricing/review.py <oid> --approve --by <you>          # 2. each sampled draft, every number checked
+python3 scripts/pricing/review.py --reject <oid> --why "..."          #    or take a wrong one out (pricing/rejected/)
+python3 scripts/pricing/review.py --approve-ready KY --by <you>       # 3. the rest of the ready group
+#   refuses unless every sampled draft is approved and none was rejected, and the report hasn't changed since the draw
+#   4. Concerns: review each one with review.py <oid> and --approve or --reject
+git add pricing && git commit -m "Verify KY fee schedules (sample-checked)" && git push
+```
+
+A record approved this way carries `review_method: "sample"` and `review_sample` (the sample file it relied on);
+one approved on its own carries `review_method: "individual"`. If a sampled draft is wrong, the state can't be
+bulk-approved: review its ready drafts one by one instead.
+
 ## Automated transcription (two passes + checks)
 
 `transcribe.py` turns the PDFs `discover.py` saved into drafts. Two independent passes run on the Claude Code

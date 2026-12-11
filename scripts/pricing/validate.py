@@ -19,11 +19,13 @@ ROOT = Path(__file__).resolve().parents[2]
 SERVICES = {"medical", "dental", "behavioral", "vision", "pharmacy", "lab", "other"}
 TOP_KEYS = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "source_page", "retrieved",
             "extracted_by", "verified_by", "verified_on", "tiers", "fees", "notes",
-            "source_sha256", "source_kind", "found_on", "revised", "revision_note"}
+            "source_sha256", "source_kind", "found_on", "revised", "revision_note",
+            "review_method", "review_sample"}
 SOURCE_KINDS = {"center_site", "hrsa_foia", "submission"}
 VERIFIED_BY = re.compile(r"[A-Za-z0-9-]{1,39}|employee:[a-z0-9.-]+\.[a-z]{2,}")
 FEE_KEYS = {"service", "item", "primary", "type", "types", "amounts", "unit", "note"}
 FEE_TYPES = {"flat", "percent_discount", "cost_plus"}
+REVIEW_METHODS = {"individual", "sample"}
 REQUIRED = {"oid", "organization", "status", "effective", "fpg_year", "source_url", "retrieved", "tiers", "fees"}
 
 
@@ -81,6 +83,10 @@ def check(rec: dict, published: bool) -> list[str]:
         errs.append(f"source_kind must be one of {sorted(SOURCE_KINDS)}")
     if "found_on" in rec and not str(rec["found_on"]).startswith(("http://", "https://")):
         errs.append("found_on must be an http(s) URL")
+    if "review_method" in rec and rec["review_method"] not in REVIEW_METHODS:
+        errs.append("review_method must be 'individual' or 'sample'")
+    if rec.get("review_method") == "sample" and not rec.get("review_sample"):
+        errs.append("review_method 'sample' needs review_sample (the sample file it relied on)")
     if "verified_by" in rec and not VERIFIED_BY.fullmatch(str(rec["verified_by"])):
         errs.append("verified_by must be a GitHub username or employee:<domain>")
 
