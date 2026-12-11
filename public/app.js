@@ -279,8 +279,12 @@ async function geocode(q) {
     return pt ? { lat: pt[0], lon: pt[1], label: zip } : null;
   }
   cities ??= await getJSON("cities.json");
-  const m = matchCity(Object.keys(cities), q);
-  if (!m) return null;
+  const keys = Object.keys(cities);
+  const m = matchCity(keys, q);
+  if (!m) {
+    const near = typoCities(keys, q);
+    return near.length ? { choices: near } : null;
+  }
   if (m.choices) return { choices: m.choices };
   return { lat: cities[m.hit][0], lon: cities[m.hit][1], label: m.hit };
 }
@@ -310,6 +314,52 @@ function matchCity(keys, q) {
   if (!pool.length) return null;
   // Every same-named city is offered (12 Springfields); prefix-only guesses stay at 8.
   return pool.length === 1 ? { hit: pool[0] } : { choices: pool.slice(0, exact.length ? 20 : 8) };
+}
+
+// Autocomplete: up to 10 "City, ST" keys for what's typed so far (2+ letters, not a ZIP).
+// Keys that start with it come first, then keys with a word that starts with it ("nash" → North Nashville, TN).
+function citySuggest(keys, v) {
+  const nv = normPlace(v);
+  if (nv.length < 2 || /^\d/.test(v.trim())) return [];
+  const starts = [], words = [];
+  for (const k of keys) {
+    const nk = normPlace(k);
+    if (nk.startsWith(nv)) starts.push(k);
+    else if (nk.includes(` ${nv}`)) words.push(k);
+  }
+  return starts.concat(words).slice(0, 10);
+}
+
+// Levenshtein distance: how many single-letter edits turn a into b.
+function editDistance(a, b) {
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++)
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+// Typo guesses for "Did you mean…" when nothing matched ("Nashvile" → Nashville, TN): city names within
+// 2 edits (1 for names of 5 letters or fewer), closest first, at most 8. "City, ST" or "City ST" narrows the state.
+function typoCities(keys, q) {
+  let city = normPlace(q), st = "";
+  const m = city.match(/^(.*?),? ([a-z]{2})$/);
+  if (m && keys.some((k) => k.endsWith(`, ${m[2].toUpperCase()}`))) [city, st] = [m[1], m[2].toUpperCase()];
+  city = city.replace(/,/g, "").trim();
+  if (city.length < 4) return [];
+  const max = city.length <= 5 ? 1 : 2;
+  const found = [];
+  for (const k of keys) {
+    if (st && !k.endsWith(`, ${st}`)) continue;
+    const name = normPlace(k.replace(/,[^,]*$/, ""));
+    if (Math.abs(name.length - city.length) > max) continue;
+    const d = editDistance(city, name);
+    if (d <= max) found.push([d, k]);
+  }
+  return found.sort((a, b) => a[0] - b[0] || (a[1] < b[1] ? -1 : 1)).slice(0, 8).map((f) => f[1]);
 }
 
 // "Did you mean…": one button per "City, ST"; a click runs that search.
@@ -635,13 +685,18 @@ async function init() {
     );
   });
 
-  // City suggestions once the user starts typing letters.
+  // City suggestions as the user types; picking one runs the search.
   $("#q").addEventListener("input", async (e) => {
-    const v = e.target.value.trim();
-    if (v.length < 2 || /^\d/.test(v)) return;
+    const v = e.target.value;
+    if (normPlace(v).length < 2 || /^\d/.test(v.trim())) { $("#city-list").replaceChildren(); return; }
     cities ??= await getJSON("cities.json");
-    const lv = v.toLowerCase();
-    const opts = Object.keys(cities).filter((k) => k.toLowerCase().startsWith(lv)).slice(0, 8);
+    if (!cities) return;
+    if (cities[v] && (e.inputType === "insertReplacementText" || e.inputType === undefined)) {
+      $("#city-list").replaceChildren();
+      searchText(v);
+      return;
+    }
+    const opts = citySuggest(Object.keys(cities), v);
     $("#city-list").replaceChildren(...opts.map((o) => Object.assign(document.createElement("option"), { value: o })));
   }, { passive: true });
 

@@ -9,7 +9,7 @@ const grab = (name) => {
   assert.ok(m, `${name} not found in public/app.js`);
   return m[0];
 };
-const helpers = () => ["normPlace", "matchCity"].filter((n) => src.includes(`function ${n}(`)).map(grab).join("");
+const helpers = () => ["normPlace", "matchCity", "editDistance", "typoCities"].filter((n) => src.includes(`function ${n}(`)).map(grab).join("");
 
 const CITIES = {
   ", FM": [6.9, 158.2],
