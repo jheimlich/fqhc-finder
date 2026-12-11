@@ -58,6 +58,7 @@ const STRINGS = {
     searching: "Searching…", locating: "Finding your location…",
     notFound: "We couldn't find that place. Try a 5-digit ZIP code, or a city like “Memphis, TN”.",
     geoFail: "We couldn't get your location. Type a ZIP code instead.",
+    didYouMean: "Did you mean…",
     none: (r) => `No health centers within ${r} miles. Try a larger distance.`,
     count: (n, place) => `${n} health center${n === 1 ? "" : "s"} near ${place}`,
     yourLocation: "your location", mi: (d) => `${d < 10 ? d.toFixed(1) : Math.round(d)} mi away`,
@@ -106,6 +107,7 @@ const STRINGS = {
     searching: "Buscando…", locating: "Buscando su ubicación…",
     notFound: "No encontramos ese lugar. Pruebe un código postal de 5 dígitos o una ciudad como “Memphis, TN”.",
     geoFail: "No pudimos obtener su ubicación. Escriba un código postal.",
+    didYouMean: "¿Quiso decir…?",
     none: (r) => `No hay centros de salud a menos de ${r} millas. Pruebe una distancia mayor.`,
     count: (n, place) => `${n} centro${n === 1 ? "" : "s"} de salud cerca de ${place}`,
     yourLocation: "su ubicación", mi: (d) => `a ${d < 10 ? d.toFixed(1) : Math.round(d)} millas`,
@@ -277,14 +279,50 @@ async function geocode(q) {
     return pt ? { lat: pt[0], lon: pt[1], label: zip } : null;
   }
   cities ??= await getJSON("cities.json");
-  const norm = (s) => s.toLowerCase().replace(/[^a-z, ]/g, "").replace(/\s+/g, " ").trim();
-  const nq = norm(q);
+  const m = matchCity(Object.keys(cities), q);
+  if (!m) return null;
+  if (m.choices) return { choices: m.choices };
+  return { lat: cities[m.hit][0], lon: cities[m.hit][1], label: m.hit };
+}
+
+// Lowercase, accents folded, only letters, commas and single spaces.
+function normPlace(s) {
+  return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    .replace(/[^a-z, ]/g, "").replace(/\s+/g, " ").trim();
+}
+
+// A "City, ST" key for the query: { hit }, { choices } (up to 8, for "Did you mean…"), or null.
+// "City, ST" (or "City ST") works as before. A bare name prefers exact city names over prefix matches,
+// and asks when several cities match, so "Springfield" doesn't jump to Springfield Gardens, NY.
+function matchCity(keys, q) {
+  const nq = normPlace(q);
   if (!/[a-z]/.test(nq)) return null; // "1234" or ", " would match a blank city name
-  const keys = Object.keys(cities);
-  const hit = keys.find((k) => norm(k) === nq)
-    || keys.find((k) => norm(k).replace(",", "") === nq.replace(",", ""))
-    || keys.find((k) => norm(k).startsWith(nq));
-  return hit ? { lat: cities[hit][0], lon: cities[hit][1], label: hit } : null;
+  const hit = keys.find((k) => normPlace(k) === nq)
+    || keys.find((k) => normPlace(k).replace(",", "") === nq.replace(",", ""));
+  if (hit) return { hit };
+  if (nq.includes(",")) {
+    const pre = keys.find((k) => normPlace(k).startsWith(nq));
+    return pre ? { hit: pre } : null;
+  }
+  const cityName = (k) => normPlace(k.replace(/,[^,]*$/, ""));
+  const exact = keys.filter((k) => cityName(k) === nq);
+  const pool = exact.length ? exact : keys.filter((k) => normPlace(k).startsWith(nq));
+  if (!pool.length) return null;
+  return pool.length === 1 ? { hit: pool[0] } : { choices: pool.slice(0, 8) };
+}
+
+// "Did you mean…": one button per "City, ST"; a click runs that search.
+function showChoices(choices) {
+  const box = $("#choices");
+  box.replaceChildren(...choices.map((c) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn chip";
+    b.textContent = c;
+    b.addEventListener("click", () => { $("#q").value = c; searchText(c); });
+    return b;
+  }));
+  box.hidden = false;
 }
 
 function milesBetween(a, b, c, d) {
@@ -313,6 +351,7 @@ const state = { results: null, shown: PAGE, origin: null, view: "list" };
 
 async function run(origin, isNewSearch = false) {
   const radius = +$("#radius").value;
+  $("#choices").hidden = true;
   setStatus(t("searching"));
   const all = await sitesNear(origin.lat, origin.lon, radius);
   state.origin = origin;
@@ -524,8 +563,16 @@ function clearResults() {
 }
 
 async function searchText(q) {
+  $("#choices").hidden = true;
   setStatus(t("searching"));
   const origin = await geocode(q);
+  if (origin?.choices) {
+    clearResults();
+    setStatus(t("didYouMean"));
+    showChoices(origin.choices);
+    revealStatus();
+    return;
+  }
   if (!origin) {
     const zip = q.trim().match(/^\d{5}/)?.[0];
     countEvent("search", { found: "no_place", zip3: zip ? zip.slice(0, 3) : undefined });
