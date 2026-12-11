@@ -614,7 +614,7 @@ async function init() {
 
   $("#calc-clear").addEventListener("click", clearHousehold);
   $("#search").addEventListener("submit", (e) => { e.preventDefault(); searchText($("#q").value); });
-  $("#radius").addEventListener("change", () => { if (state.origin) run(state.origin); });
+  $("#radius").addEventListener("change", () => { history.replaceState(null, "", setParam(location.href, "r", $("#radius").value)); if (state.origin) run(state.origin); });
   $("#hideSchool").addEventListener("change", () => { if (state.all) { filter(); render(false); } });
   $("#more").addEventListener("click", () => { if (!state.results) return; state.shown += PAGE; render(false); });
   $("#view-list").addEventListener("click", () => setView("list"));

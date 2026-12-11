@@ -72,6 +72,13 @@ test("failure_messages_scroll_into_view_in_a_live_region", () => {
   assert.match(grab("render"), /setStatus\(t\("none", state\.radius\)\);\s*if \(focus\) revealStatus\(\);/);
 });
 
+test("radius_change_is_saved_in_the_url", () => {
+  const handler = src.match(/\$\("#radius"\)\.addEventListener\("change", \(\) => \{[^\n]*\n/);
+  assert.ok(handler, "radius change handler not found");
+  assert.match(handler[0], /history\.replaceState\(null, "", setParam\(location\.href, "r", \$\("#radius"\)\.value\)\)/);
+  assert.match(handler[0], /if \(state\.origin\) run\(state\.origin\)/);
+});
+
 test("show_more_never_brings_back_cleared_results", () => {
   assert.match(src, /\$\("#more"\)\.addEventListener\("click", \(\) => \{ if \(!state\.results\) return;/);
 });
