@@ -511,6 +511,7 @@ function render(focus) {
   }
   setStatus("");
   head.hidden = false;
+  $("#map").hidden = !mapShown(state.view, results);
   const place = origin.label === "__me__" ? t("yourLocation") : origin.label;
   $("#results-heading").textContent = t("count", results.length, place);
 
@@ -633,11 +634,16 @@ async function updateMap() {
   map.fitBounds(pts, { padding: [30, 30], maxZoom: 14 });
 }
 
+// The map shows only in map view, and only when there are results to put on it (never a stale map).
+function mapShown(view, results) {
+  return view === "map" && !!results?.length;
+}
+
 function setView(v) {
   state.view = v;
   $("#view-list").setAttribute("aria-pressed", v === "list");
   $("#view-map").setAttribute("aria-pressed", v === "map");
-  $("#map").hidden = v !== "map";
+  $("#map").hidden = !mapShown(v, state.results);
   updateMap();
 }
 
@@ -659,6 +665,7 @@ function clearResultsView() {
   $("#results-heading").textContent = "";
   $("#list").replaceChildren();
   $("#more").hidden = true;
+  $("#map").hidden = true;
   layer?.remove();
 }
 
