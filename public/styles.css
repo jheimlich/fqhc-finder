@@ -222,6 +222,8 @@ a.lang { text-decoration: none; }
 /* A shadow at an edge means more columns that way (scroll shadows: the covers scroll with the table). */
 .table-wrap {
   overflow-x: auto;
+  width: fit-content;
+  max-width: 100%;
   background:
     linear-gradient(to right, var(--card) 30%, rgb(255 253 249 / 0)) left center,
     linear-gradient(to left, var(--card) 30%, rgb(255 253 249 / 0)) right center,
