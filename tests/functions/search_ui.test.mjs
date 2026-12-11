@@ -18,7 +18,7 @@ function fakePage(href) {
     replaceChildren(...c) { this.children = c; },
     scrollIntoView(o) { this.scrolled = o; },
   });
-  const els = { ".results-head": el(), "#results-heading": el(), "#list": el(), "#more": el(), "#status": el() };
+  const els = { ".results-head": el(), "#results-heading": el(), "#list": el(), "#more": el(), "#status": el(), "#map": el() };
   const page = { els, href, layerRemoved: false };
   page.$ = (s) => els[s];
   page.location = { get href() { return page.href; } };
@@ -52,6 +52,7 @@ test("failed_search_clears_old_results_and_url", () => {
   assert.equal(page.els["#results-heading"].textContent, "");
   assert.deepEqual(page.els["#list"].children, []);
   assert.equal(page.els["#more"].hidden, true);
+  assert.equal(page.els["#map"].hidden, true);
   assert.equal(page.layerRemoved, true);
   assert.equal(page.href, "https://x.org/?r=25");
 });
