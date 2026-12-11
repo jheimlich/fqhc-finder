@@ -348,3 +348,49 @@ class Deterministic(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Services(unittest.TestCase):
+    SVC = {"year": 2025, "orgs": {"040600": ["dental", "medical"], "09E<x>": None}}
+
+    def render(self, services, langs=("en", "es")):
+        return dict(bp.render_pages(SITES, {}, CITIES, langs=langs, services=services))
+
+    def test_services_listed_on_center_page(self):
+        pages = self.render(self.SVC)
+        en, es = pages["center/040600/index.html"], pages["es/center/040600/index.html"]
+        self.assertIn("Services: Medical · Dental", en)
+        self.assertIn("call to ask which locations", en)
+        self.assertIn("2025 report to HRSA", en)
+        self.assertIn("Servicios: Médico · Dental", es)
+        self.assertIn("2025 del centro a HRSA", es)
+
+    def test_services_not_reported(self):
+        unknown = "Services: not reported — call to ask"
+        for svc in ({"year": 2025, "orgs": {"040600": None}}, {"year": 2025, "orgs": {"040600": []}},
+                    {"year": 2025, "orgs": {}}, None):
+            html = self.render(svc, langs=("en",))["center/040600/index.html"]
+            self.assertIn(unknown, html, svc)
+            self.assertNotIn("Services: Medical", html)
+        es = self.render({"year": 2025, "orgs": {}})["es/center/040600/index.html"]
+        self.assertIn("Servicios: no informados — llame para preguntar", es)
+
+    def test_services_on_city_cards_once_per_card_not_on_center_cards(self):
+        pages = self.render(self.SVC, langs=("en",))
+        city = pages["city/tn/nashville/index.html"]
+        self.assertEqual(city.count('class="services"'), 2)  # two Nashville locations
+        center = pages["center/040600/index.html"]
+        self.assertEqual(center.count('class="services"'), 1)  # once, in the page head
+
+
+class LoadServices(unittest.TestCase):
+    def test_load_services_filters_and_tolerates_missing(self):
+        import build_data
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.object(build_data, "ROOT", Path(d)):
+                self.assertEqual(build_data.load_services({"A"}), {"year": None, "orgs": {}})
+                (Path(d) / "services").mkdir()
+                (Path(d) / "services" / "uds.json").write_text(json.dumps(
+                    {"year": 2025, "source": ["x"], "orgs": {"A": ["dental"], "B": None}}))
+                self.assertEqual(build_data.load_services({"A", "C"}), {"year": 2025, "orgs": {"A": ["dental"]}})

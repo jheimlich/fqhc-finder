@@ -224,3 +224,7 @@ a.lang { text-decoration: none; }
   .skip, .lang, .actions, .explain, .page-head .btn { display: none !important; }
   .card { box-shadow: none; break-inside: avoid; animation: none; }
 }
+
+/* ---------- services offered (UDS) ---------- */
+.services { margin: .4rem 0; font-size: .95rem; color: var(--ink); }
+.services .fine { display: block; color: var(--ink-soft); font-size: .85rem; }

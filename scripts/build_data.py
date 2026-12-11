@@ -215,6 +215,8 @@ def main():
 
     pricing = build_pricing({s["oid"] for v in cells.values() for s in v})
     dump(OUT / "pricing.json", pricing)
+    services = load_services({s["oid"] for v in cells.values() for s in v})
+    dump(OUT / "services.json", services)
     dump(OUT / "fpg.json", json.loads((ROOT / "pricing" / "fpg.json").read_text(encoding="utf-8")))
 
     total = sum(len(v) for v in cells.values())
@@ -223,14 +225,26 @@ def main():
         "sites": total,
         "organizations": len({s["oid"] for v in cells.values() for s in v}),
         "pricing_orgs": len(pricing),
+        "services_orgs": sum(1 for v in services["orgs"].values() if v),
         "cells": sorted(cells.keys()),
         "sources": {"hrsa": HRSA_URL, "zcta": ZCTA_URL},
     })
     import build_pages  # noqa: E402  (scripts/ is on sys.path when run as a script)
     # No build date on the pages: unchanged pages keep the same bytes, so nightly deploys upload only changes.
-    build_pages.build(ROOT / "public", [s for v in cells.values() for s in v], pricing, cities)
+    build_pages.build(ROOT / "public", [s for v in cells.values() for s in v], pricing, cities,
+                      services=services)
     print(f"Wrote {total} sites in {len(cells)} cells ({approx} placed at ZIP centroid, {skipped} skipped), "
-          f"{len(zips)} ZIPs, {len(cities)} cities, {len(pricing)} verified fee schedules -> {OUT}")
+          f"{len(zips)} ZIPs, {len(cities)} cities, {len(pricing)} verified fee schedules, "
+          f"{sum(1 for v in services['orgs'].values() if v)} orgs with services -> {OUT}")
+
+
+def load_services(known_oids: set) -> dict:
+    """services/uds.json (made yearly by scripts/services/extract_uds.py), limited to orgs we list."""
+    p = ROOT / "services" / "uds.json"
+    if not p.exists():
+        return {"year": None, "orgs": {}}
+    d = json.loads(p.read_text(encoding="utf-8"))
+    return {"year": d.get("year"), "orgs": {k: v for k, v in sorted(d["orgs"].items()) if k in known_oids}}
 
 
 def is_stale(effective, fpg_year: int, today) -> bool:

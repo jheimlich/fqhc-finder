@@ -107,6 +107,11 @@ T = {
         "service": "Service", "upto": "Up to {p}%", "above": "Above {p}%", "fullCharge": "full charge",
         "na": "ask the center", "source_link": "Source", "stale": "may be out of date",
         "confirm": "Confirm with the center; this is an estimate.",
+        "sv_label": "Services", "sv_medical": "Medical", "sv_dental": "Dental", "sv_mental_health": "Mental health",
+        "sv_substance_use": "Substance use", "sv_vision": "Vision", "sv_pharmacy": "Pharmacy",
+        "sv_note": "Offered somewhere in this organization; call to ask which locations.",
+        "sv_source": "From the center's {year} report to HRSA.",
+        "sv_unknown": "Services: not reported — call to ask.",
         "svc_medical": "Doctor visit", "svc_dental": "Dental", "svc_behavioral": "Mental health",
         "svc_vision": "Eye care", "svc_pharmacy": "Pharmacy", "svc_lab": "Lab", "svc_other": "Other",
         "pctOff": "{a}% off", "costPlus": "cost + ${a}",
@@ -167,6 +172,11 @@ T = {
         "service": "Servicio", "upto": "Hasta {p}%", "above": "Más de {p}%", "fullCharge": "tarifa completa",
         "na": "pregunte al centro", "source_link": "Fuente", "stale": "puede estar desactualizada",
         "confirm": "Confirme con el centro; esto es un estimado.",
+        "sv_label": "Servicios", "sv_medical": "Médico", "sv_dental": "Dental", "sv_mental_health": "Salud mental",
+        "sv_substance_use": "Uso de sustancias", "sv_vision": "Visión", "sv_pharmacy": "Farmacia",
+        "sv_note": "Se ofrecen en alguna clínica de esta organización; llame para preguntar en cuáles.",
+        "sv_source": "Según el informe de {year} del centro a HRSA.",
+        "sv_unknown": "Servicios: no informados — llame para preguntar.",
         "svc_medical": "Consulta médica", "svc_dental": "Dental", "svc_behavioral": "Salud mental",
         "svc_vision": "Cuidado de la vista", "svc_pharmacy": "Farmacia", "svc_lab": "Laboratorio",
         "svc_other": "Otro",
@@ -275,6 +285,7 @@ class Plan:
             hit = next((q for q in keys if q in cities_index), None)
             self.city_q[k] = hit or next((x["z"] for x in v if x["z"]), "")
         self.org_title_dupes = set()
+        self.services = {"year": None, "orgs": {}}
         self.org_name = {oid: Counter(x["o"] for x in v).most_common(1)[0][0] for oid, v in self.orgs.items()}
 
     def pages_per_lang(self) -> int:
@@ -481,6 +492,21 @@ def clinic_ld(s, org_name):
     return node
 
 
+SERVICE_ORDER = ("medical", "dental", "mental_health", "substance_use", "vision", "pharmacy")
+
+
+def services_line(lang, services, oid):
+    """The organization's services from UDS; unknown, withheld and empty all read 'not reported'."""
+    t = T[lang]
+    have = (services or {}).get("orgs", {}).get(oid)
+    if not have:
+        return f'<p class="services">{esc(t["sv_unknown"])}</p>'
+    names = " · ".join(t["sv_" + k] for k in SERVICE_ORDER if k in have)
+    src = tr(lang, "sv_source", year=services.get("year")) if services.get("year") else ""
+    return (f'<p class="services"><strong>{esc(t["sv_label"])}: {esc(names)}</strong> '
+            f'<span class="fine">{esc(t["sv_note"])} {esc(src)}</span></p>')
+
+
 def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
     t = T[lang]
     city = s["c"].strip().title()
@@ -521,7 +547,7 @@ def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
           {place}<h3 class="name">{esc(s["n"])}</h3>
           {org}
           <address class="addr">{esc(addr)}</address>
-          {badge_html}{price}
+          {services_line(lang, plan.services, s["oid"]) if show_org else ""}{badge_html}{price}
         </div>
         <div class="actions">{"".join(actions)}</div>
       </li>"""
@@ -629,6 +655,7 @@ def center_page(lang, langs, plan, oid, pricing, built):
     body = f"""    <section class="page-head">
       <h1>{esc(name)}</h1>
       <p class="lede">{esc(tr(lang, "center_count", n=len(sites)))}</p>
+      {services_line(lang, plan.services, oid)}
       <p><a class="btn primary" href="{esc(search_href(lang, q))}">{esc(t["search"])}</a></p>
     </section>
 {fee_table(lang, sched) if sched else ""}
@@ -656,13 +683,16 @@ def _org_title_dupes(plan):
     return {k for k, n in seen.items() if n > 1}
 
 
-def render_pages(sites, pricing, cities_index, langs=("en", "es"), built=None, plan=None, max_fail=0.01):
+def render_pages(sites, pricing, cities_index, langs=("en", "es"), built=None, plan=None, max_fail=0.01,
+                 services=None):
     """Yield (relative path, html) for every generated page.
 
     A page that fails to render (one bad record) is logged and skipped, so it never reaches the sitemap.
     More than max_fail of all pages failing means something systemic: stop the build."""
     plan = plan or Plan(sites, cities_index)
     plan.org_title_dupes = _org_title_dupes(plan)
+    if services is not None:
+        plan.services = services
     jobs = []
     for lang in langs:
         pre = "es/" if lang == "es" else ""
@@ -736,7 +766,7 @@ def clean(public: Path):
         f.unlink()
 
 
-def build(public: Path, sites, pricing, cities_index, built=None):
+def build(public: Path, sites, pricing, cities_index, built=None, services=None):
     public = Path(public)
     clean(public)
     plan = Plan(sites, cities_index)
@@ -744,7 +774,8 @@ def build(public: Path, sites, pricing, cities_index, built=None):
     if langs == ("en",):
         print("warning: Spanish pages skipped; they would pass the Cloudflare file limit")
     paths, size = [], 0
-    for rel, page in render_pages(sites, pricing, cities_index, langs=langs, built=built, plan=plan):
+    for rel, page in render_pages(sites, pricing, cities_index, langs=langs, built=built, plan=plan,
+                                  services=services):
         out = public / rel
         out.parent.mkdir(parents=True, exist_ok=True)
         data = page.encode("utf-8")
