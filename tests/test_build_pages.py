@@ -401,6 +401,26 @@ class LoadServices(unittest.TestCase):
                 self.assertEqual(build_data.load_services({"A", "C"}), {"year": 2025, "orgs": {"A": ["dental"]}})
 
 
+class Redirects(unittest.TestCase):
+    def test_es_root_redirects_to_spanish_search(self):
+        lines = [ln.split() for ln in (ROOT / "public" / "_redirects").read_text().splitlines()
+                 if ln.strip() and not ln.startswith("#")]
+        self.assertIn(["/es/", "/?lang=es", "302"], lines)
+        self.assertIn(["/es", "/?lang=es", "302"], lines)
+
+    def test_redirects_file_survives_a_build(self):
+        with tempfile.TemporaryDirectory() as d:
+            public = Path(d)
+            (public / "_redirects").write_text("/es/ /?lang=es 302\n")
+            (public / "es").mkdir()
+            bp.build(public, SITES, PRICING, CITIES)
+            self.assertEqual((public / "_redirects").read_text(), "/es/ /?lang=es 302\n")
+            self.assertTrue((public / "es" / "state" / "index.html").exists())
+        cf = (ROOT / "scripts" / "cf_build.sh").read_text()
+        self.assertNotIn("_redirects", cf)
+        self.assertNotRegex(cf, r"\brm\b")
+
+
 class SearchLinks(unittest.TestCase):
     def test_search_links_name_the_page_language(self):
         self.assertEqual(bp.search_href("en"), "/?lang=en")

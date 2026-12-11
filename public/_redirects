@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects. /es/ has only generated subpages (state, city, center): send its root to the
+# Spanish search. Kept by scripts/build_pages.py clean(), which only removes the generated folders.
+/es/ /?lang=es 302
+/es /?lang=es 302
