@@ -247,12 +247,13 @@ def href(lang: str, path: str) -> str:
 
 
 def search_href(lang: str, q: str = "") -> str:
+    """Link into the search, always naming the page's language (a stored Spanish choice must not leak into
+    an English page's search, nor the reverse)."""
     params = []
     if q:
         params.append("q=" + quote(q, safe=""))
-    if lang == "es":
-        params.append("lang=es")
-    return "/" + ("?" + "&".join(params) if params else "")
+    params.append("lang=" + ("es" if lang == "es" else "en"))
+    return "/?" + "&".join(params)
 
 
 def ld_json(obj) -> str:

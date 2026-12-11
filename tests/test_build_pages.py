@@ -93,7 +93,7 @@ class Pages(unittest.TestCase):
         self.assertIn('href="/city/tn/nashville/"', html)
         self.assertIn("2 health center", html)
         self.assertIn("regardless of", html)
-        self.assertIn('<a class="btn primary" href="/">', html)  # link to the search
+        self.assertIn('<a class="btn primary" href="/?lang=en">', html)  # link to the search, in English
         self.assertIn('data-i18n="emergency">In an emergency, call 911. For crisis support, call or text 988.</p>', html)
         self.assertIn('data-i18n="counting">We count searches by area', html)
 
@@ -108,7 +108,7 @@ class Pages(unittest.TestCase):
         self.common(html, f"{BASE}/city/tn/nashville/")
         self.assertIn("Nashville, TN", html)
         self.assertIn('href="tel:+16155551234"', html)
-        self.assertIn('href="/?q=Nashville%2C%20TN"', html)
+        self.assertIn('href="/?q=Nashville%2C%20TN&amp;lang=en"', html)
         self.assertIn('href="/state/tn/"', html)
         self.assertIn('href="/center/040600/"', html)
         self.assertIn("$25", html)  # sliding-fee summary
@@ -126,7 +126,7 @@ class Pages(unittest.TestCase):
 
     def test_city_search_falls_back_to_zip(self):
         html = self.page("city/co/canon-city/index.html")
-        self.assertIn('href="/?q=81212"', html)
+        self.assertIn('href="/?q=81212&amp;lang=en"', html)
 
     def test_center_page(self):
         html = self.page("center/040600/index.html")
@@ -399,6 +399,22 @@ class LoadServices(unittest.TestCase):
                 (Path(d) / "services" / "uds.json").write_text(json.dumps(
                     {"year": 2025, "source": ["x"], "orgs": {"A": ["dental"], "B": None}}))
                 self.assertEqual(build_data.load_services({"A", "C"}), {"year": 2025, "orgs": {"A": ["dental"]}})
+
+
+class SearchLinks(unittest.TestCase):
+    def test_search_links_name_the_page_language(self):
+        self.assertEqual(bp.search_href("en"), "/?lang=en")
+        self.assertEqual(bp.search_href("es"), "/?lang=es")
+        self.assertEqual(bp.search_href("en", "Nashville, TN"), "/?q=Nashville%2C%20TN&lang=en")
+        self.assertEqual(bp.search_href("es", "37203"), "/?q=37203&lang=es")
+
+    def test_english_pages_never_link_to_a_bare_search(self):
+        pages = dict(bp.render_pages(SITES, PRICING, CITIES, langs=("en", "es")))
+        for path, html in pages.items():
+            if not path.startswith("es/"):
+                self.assertNotIn('href="/"', html, path)
+                for h in re.findall(r'href="(/\?[^"]*)"', html):
+                    self.assertIn("lang=en", h, path)
 
 
 class BlankCity(unittest.TestCase):

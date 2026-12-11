@@ -18,6 +18,16 @@ test("lang_param_is_read_then_removed_from_the_url", () => {
   assert.deepEqual(langFromURL("https://x.org/?q=1"), { lang: null, url: "https://x.org/?q=1" });
 });
 
+test("english_pages_pass_lang_en_and_it_is_stored", () => {
+  const langFromURL = load("langFromURL");
+  // English static pages link to /?lang=en, so a visitor who read Spanish earlier gets English here.
+  assert.deepEqual(langFromURL("https://x.org/?q=37203&lang=en"), { lang: "en", url: "https://x.org/?q=37203" });
+  const strings = new Function(`${src.match(/const STRINGS = \{[\s\S]*?\n\};\n/)[0]} return STRINGS;`)();
+  assert.ok(strings.en && strings.es);
+  // Stored whenever it is a language we have, en included.
+  assert.match(src, /if \(STRINGS\[fromURL\.lang\]\) localStorage\.setItem\("lang", fromURL\.lang\)/);
+});
+
 test("lang_param_is_stored_so_the_toggle_wins_later", () => {
   assert.match(src, /const fromURL = langFromURL\(location\.href\);/);
   assert.match(src, /localStorage\.setItem\("lang", fromURL\.lang\)/);

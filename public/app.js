@@ -137,7 +137,7 @@ const STRINGS = {
     pctOff: (a) => `${a}% de descuento`, costPlus: (a) => `costo + $${a}`,
   },
 };
-// ?lang=es comes from the Spanish state/city/center pages (scripts/build_pages.py). Remember it, then drop it
+// ?lang=es / ?lang=en come from the Spanish / English state/city/center pages (scripts/build_pages.py). Remember it, then drop it
 // from the URL so the language button wins afterwards.
 function langFromURL(href) {
   const u = new URL(href);
