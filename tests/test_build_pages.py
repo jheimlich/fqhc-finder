@@ -421,6 +421,24 @@ class Redirects(unittest.TestCase):
         self.assertNotRegex(cf, r"\brm\b")
 
 
+class NoSchedule(unittest.TestCase):
+    EN = "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”"
+    ES = "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”"
+
+    def test_center_without_schedule_says_so(self):
+        site = dict(SITES[0], oid="X1", o="Other Health", n="Other Clinic")
+        pages = dict(bp.render_pages([SITES[0], site], PRICING, CITIES, langs=("en", "es")))
+        import html as h
+        self.assertIn(h.escape(self.EN), pages["center/x1/index.html"])
+        self.assertIn(h.escape(self.ES), pages["es/center/x1/index.html"])
+        self.assertNotIn(h.escape(self.EN), pages["center/040600/index.html"])  # has a fee table
+
+    def test_same_words_as_the_search_cards(self):
+        app = (ROOT / "public" / "app.js").read_text(encoding="utf-8")
+        self.assertIn(f'noSchedule: "{self.EN}"', app)
+        self.assertIn(f'noSchedule: "{self.ES}"', app)
+
+
 class SearchLinks(unittest.TestCase):
     def test_search_links_name_the_page_language(self):
         self.assertEqual(bp.search_href("en"), "/?lang=en")

@@ -107,6 +107,7 @@ T = {
         "service": "Service", "upto": "Up to {p}%", "above": "Above {p}%", "fullCharge": "full charge",
         "na": "ask the center", "source_link": "Source", "stale": "may be out of date",
         "confirm": "Confirm with the center; this is an estimate.",
+        "no_schedule": "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”",
         "sv_label": "Services", "sv_medical": "Medical", "sv_dental": "Dental", "sv_mental_health": "Mental health",
         "sv_substance_use": "Substance use treatment", "sv_vision": "Vision", "sv_pharmacy": "On-site pharmacy",
         "sv_note": "Offered somewhere in this organization; call to ask which locations.",
@@ -172,6 +173,7 @@ T = {
         "service": "Servicio", "upto": "Hasta {p}%", "above": "Más de {p}%", "fullCharge": "tarifa completa",
         "na": "pregunte al centro", "source_link": "Fuente", "stale": "puede estar desactualizada",
         "confirm": "Confirme con el centro; esto es un estimado.",
+        "no_schedule": "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”",
         "sv_label": "Servicios", "sv_medical": "Atención médica", "sv_dental": "Dental", "sv_mental_health": "Salud mental",
         "sv_substance_use": "Tratamiento por uso de sustancias", "sv_vision": "Visión", "sv_pharmacy": "Farmacia en el centro",
         "sv_note": "Se ofrecen en alguna clínica de esta organización; llame para preguntar en cuáles.",
@@ -657,13 +659,14 @@ def center_page(lang, langs, plan, oid, pricing, built):
     sched = pricing.get(oid)
     cards = "\n".join(card(lang, s, plan, {}, show_org=False, show_city_link=True) for s in sites)
     q = plan.city_q[k] if len(city_keys) == 1 else ""
+    no_schedule = f'    <p class="price">{esc(t["no_schedule"])}</p>'  # same note as the search cards
     body = f"""    <section class="page-head">
       <h1>{esc(name)}</h1>
       <p class="lede">{esc(tr(lang, "center_count", n=len(sites)))}</p>
       {services_line(lang, plan.services, oid)}
       <p><a class="btn primary" href="{esc(search_href(lang, q))}">{esc(t["search"])}</a></p>
     </section>
-{fee_table(lang, sched) if sched else ""}
+{fee_table(lang, sched) if sched else no_schedule}
     <section aria-labelledby="locs">
       <h2 id="locs" class="section-title">{esc(t["locations"])}</h2>
       <ol class="cards">
