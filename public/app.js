@@ -57,6 +57,11 @@ const STRINGS = {
     fromSchedule: (y) => `From the center's ${y} sliding fee schedule`, source: "source", stale: "may be out of date",
     confirm: "Confirm with the center; this is an estimate.",
     noSchedule: "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”",
+    sv_label: "Services", sv_medical: "Medical", sv_dental: "Dental", sv_mental_health: "Mental health",
+    sv_substance_use: "Substance use", sv_vision: "Vision", sv_pharmacy: "Pharmacy",
+    sv_note: "Offered somewhere in this organization; call to ask which locations.",
+    sv_source: (y) => `From the center's ${y} report to HRSA.`,
+    sv_unknown: "Services: not reported — call to ask.",
     pctOff: (a) => `${a}% off`, costPlus: (a) => `cost + $${a}`,
   },
   es: {
@@ -100,6 +105,11 @@ const STRINGS = {
     fromSchedule: (y) => `Según la escala de tarifas ${y} del centro`, source: "fuente", stale: "puede estar desactualizada",
     confirm: "Confirme con el centro; esto es un estimado.",
     noSchedule: "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”",
+    sv_label: "Servicios", sv_medical: "Médico", sv_dental: "Dental", sv_mental_health: "Salud mental",
+    sv_substance_use: "Uso de sustancias", sv_vision: "Visión", sv_pharmacy: "Farmacia",
+    sv_note: "Se ofrecen en alguna clínica de esta organización; llame para preguntar en cuáles.",
+    sv_source: (y) => `Según el informe de ${y} del centro a HRSA.`,
+    sv_unknown: "Servicios: no informados — llame para preguntar.",
     pctOff: (a) => `${a}% de descuento`, costPlus: (a) => `costo + $${a}`,
   },
 };
@@ -142,7 +152,20 @@ async function getJSON(path) {
   }
   return cache.get(path);
 }
-let meta, cities, pricing = {}, fpg;
+let meta, cities, pricing = {}, fpg, services = null;
+
+/* ------------------------------------------------------------------ services offered (UDS) */
+const SERVICE_ORDER = ["medical", "dental", "mental_health", "substance_use", "vision", "pharmacy"];
+
+// null when services.json didn't load (hide the line); withheld, empty and unknown all read "not reported".
+function servicesText(svc, oid) {
+  if (!svc) return null;
+  const have = svc.orgs?.[oid];
+  if (!have || !have.length) return t("sv_unknown");
+  const names = SERVICE_ORDER.filter((k) => have.includes(k)).map((k) => t(`sv_${k}`)).join(" · ");
+  return `${t("sv_label")}: ${names}. ${t("sv_note")}${svc.year ? ` ${t("sv_source", svc.year)}` : ""}`;
+}
+
 
 /* ------------------------------------------------------------------ sliding fee calculator */
 // Household info stays in sessionStorage (this tab only) and is never put in the URL or sent anywhere.
@@ -343,6 +366,8 @@ function card(tpl, s) {
   }
   if (s.h) { const li = document.createElement("li"); li.textContent = t("b_hours", s.h); badges.append(li); }
   if (!badges.children.length) badges.remove();
+  const sv = el.querySelector(".services"), svText = servicesText(services, s.oid);
+  if (svText === null) sv.remove(); else { sv.textContent = svText; sv.hidden = false; }
   priceBlock(el, s);
 
   const call = el.querySelector(".call");
@@ -442,7 +467,8 @@ async function searchText(q) {
 async function init() {
   applyLang();
   countEvent("view", { lang });
-  [meta, pricing, fpg] = await Promise.all([getJSON("meta.json"), getJSON("pricing.json"), getJSON("fpg.json")]);
+  [meta, pricing, fpg, services] = await Promise.all([getJSON("meta.json"), getJSON("pricing.json"), getJSON("fpg.json"),
+    getJSON("services.json")]);
   pricing ||= {};
   if (meta) $("#built").textContent = new Date(meta.built).toLocaleDateString(lang, { dateStyle: "medium" });
 

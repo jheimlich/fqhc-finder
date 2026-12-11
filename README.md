@@ -64,12 +64,25 @@ The page sends a few anonymous events to `/api/count` (`functions/api/count.js`)
 - Tests: `node --test tests/functions/*.test.mjs` and `python3 -m unittest discover -s tests -t .`
 - Local check: `npx wrangler@4 d1 migrations apply fqhc-counts --local`, then `npx wrangler@4 pages dev`. In a git worktree, add `--d1 DB=<database_id>`, because wrangler doesn't find the config file there.
 
+## Services offered (UDS)
+
+Center pages, city pages and search cards show the kinds of care each organization reported in HRSA's
+yearly Uniform Data System (UDS) report: medical, dental, mental health, substance use, vision, and pharmacy
+(on-site pharmacy staff). It is organization-wide, not per location, so the page says to call and ask which
+locations offer it. About half of centers withhold this table; they, and centers not in the file, show
+"not reported — call to ask". Nothing is ever hidden or filtered because of it.
+
+- Data: `services/uds.json` (committed). The nightly build copies it to `public/data/services.json`.
+- Refresh once a year, when HRSA posts the new UDS files (usually late summer or fall): download
+  `H80-YYYY.xlsx` and `LAL-YYYY.xlsx` from https://data.hrsa.gov/data/download (Health Centers), then
+  `python3 scripts/services/extract_uds.py H80-YYYY.xlsx LAL-YYYY.xlsx` (needs `pip install openpyxl`) and commit.
+  The script stops with an error if HRSA renames or moves a column.
+
 ## Known limits / next ideas
 
 - The map uses OpenStreetMap's public tiles. Their usage policy is meant for light use.
   If traffic grows, switch to a free-tier tile provider (e.g. Stadia, MapTiler, or self-hosted Protomaps).
-- HRSA has no services field (dental, behavioral health, pharmacy) in this file.
-  UDS data reports services at the organization level and could be joined in later.
+- HRSA's site file has no services field; services come from UDS instead (see below), per organization only.
 - Address search is ZIP and city only, by design (no third-party geocoder, no data leaving the browser).
 
 ## Phase 2: sliding fee (pricing) data
