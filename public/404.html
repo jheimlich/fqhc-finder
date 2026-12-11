@@ -6,6 +6,10 @@
   <title>Page not found — Community Health Finder</title>
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="/styles.css">
+  <script>
+    // Page paths are all lowercase: /center/04E00055/ means /center/04e00055/.
+    if (/[A-Z]/.test(location.pathname)) location.replace(location.pathname.toLowerCase() + location.search + location.hash);
+  </script>
 </head>
 <body>
   <main class="wrap" style="padding:2rem 1rem;max-width:40rem;margin:0 auto">
