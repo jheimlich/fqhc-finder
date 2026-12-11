@@ -265,6 +265,7 @@ async function geocode(q) {
   cities ??= await getJSON("cities.json");
   const norm = (s) => s.toLowerCase().replace(/[^a-z, ]/g, "").replace(/\s+/g, " ").trim();
   const nq = norm(q);
+  if (!/[a-z]/.test(nq)) return null; // "1234" or ", " would match a blank city name
   const keys = Object.keys(cities);
   const hit = keys.find((k) => norm(k) === nq)
     || keys.find((k) => norm(k).replace(",", "") === nq.replace(",", ""))
@@ -375,13 +376,18 @@ function applyStaticLabels(root) {
   root.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
 }
 
+// "1 Main St, Kolonia, FM 96941", with blank parts left out (never ", , FM").
+function addrText(s) {
+  return [s.a, s.c, `${s.s || ""} ${s.z || ""}`].map((p) => (p || "").trim()).filter(Boolean).join(", ");
+}
+
 function card(tpl, s) {
   const el = tpl.content.firstElementChild.cloneNode(true);
   el.querySelector(".dist").textContent = t("mi", s.d);
   el.querySelector(".name").textContent = s.n;
   const org = el.querySelector(".org");
   if (s.o && s.o.toLowerCase() !== s.n.toLowerCase()) org.textContent = s.o; else org.remove();
-  el.querySelector(".addr").textContent = `${s.a}, ${s.c}, ${s.s} ${s.z}`;
+  el.querySelector(".addr").textContent = addrText(s);
 
   const badges = el.querySelector(".badges");
   for (const f of s.f || []) {
@@ -401,7 +407,7 @@ function card(tpl, s) {
   if (s.p) { call.href = `tel:${s.p.replace(/\D/g, "")}`; call.setAttribute("aria-label", `${t("call")} ${s.n}, ${s.p}`); call.querySelector("span").after(` ${s.p}`); }
   else call.remove();
   const dir = el.querySelector(".dir");
-  dir.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${s.a}, ${s.c}, ${s.s} ${s.z}`)}`;
+  dir.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addrText(s))}`;
   dir.setAttribute("aria-label", `${t("directions")} — ${s.n}`);
   const web = el.querySelector(".web");
   if (s.w) { web.href = s.w; web.setAttribute("aria-label", `${t("website")} — ${s.n}`); } else web.remove();
@@ -448,7 +454,7 @@ async function updateMap() {
     const pop = document.createElement("div");
     pop.innerHTML = "<strong></strong><br><span></span><br><a></a>";
     pop.querySelector("strong").textContent = s.n;
-    pop.querySelector("span").textContent = `${s.a}, ${s.c}`;
+    pop.querySelector("span").textContent = [s.a, s.c].filter((p) => p && p.trim()).join(", ");
     const a = pop.querySelector("a");
     if (s.p) {
       a.href = `tel:${s.p.replace(/\D/g, "")}`; a.textContent = s.p;

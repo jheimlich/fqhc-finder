@@ -507,10 +507,14 @@ def services_line(lang, services, oid):
             f'<span class="fine">{esc(t["sv_note"])} {esc(src)}</span></p>')
 
 
+def addr_text(s) -> str:
+    """'1 Main St, Kolonia, FM 96941', with blank parts left out (never ', , FM')."""
+    return ", ".join(p for p in (s["a"].strip(), s["c"].strip().title(), f'{s["s"]} {s["z"]}'.strip()) if p)
+
+
 def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
     t = T[lang]
-    city = s["c"].strip().title()
-    addr = f'{s["a"]}, {city}, {s["s"]} {s["z"]}'
+    addr = addr_text(s)
     org = ""
     if show_org and s["o"] and s["o"].lower() != s["n"].lower():
         org = (f'<p class="org">{esc(t["part_of"])} '

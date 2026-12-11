@@ -399,3 +399,15 @@ class LoadServices(unittest.TestCase):
                 (Path(d) / "services" / "uds.json").write_text(json.dumps(
                     {"year": 2025, "source": ["x"], "orgs": {"A": ["dental"], "B": None}}))
                 self.assertEqual(build_data.load_services({"A", "C"}), {"year": 2025, "orgs": {"A": ["dental"]}})
+
+
+class BlankCity(unittest.TestCase):
+    def test_address_without_city_has_no_empty_part(self):
+        site = {"id": "B1", "n": "Island Clinic", "o": "Island Health", "oid": "FM0001", "a": "1 Main St",
+                "c": "", "s": "FM", "z": "96941", "p": "", "w": "", "y": 6.9, "x": 158.2}
+        pages = dict(bp.render_pages([site], {}, {}, langs=("en",)))
+        html = pages["center/fm0001/index.html"]
+        self.assertIn("1 Main St, FM 96941", html)
+        self.assertNotIn(", ,", html)
+        self.assertNotIn("%2C%20%2C", html)
+        self.assertEqual(bp.addr_text({"a": "1 Main St", "c": "kolonia", "s": "FM", "z": ""}), "1 Main St, Kolonia, FM")

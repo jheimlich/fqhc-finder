@@ -207,10 +207,7 @@ def main():
     for prefix, d in shards.items():
         dump(OUT / "zips" / f"{prefix}.json", d)
 
-    cities = {
-        k: [round(sum(p[0] for p in v) / len(v), 4), round(sum(p[1] for p in v) / len(v), 4)]
-        for k, v in sorted(city_pts.items())
-    }
+    cities = city_index(city_pts)
     dump(OUT / "cities.json", cities)
 
     pricing = build_pricing({s["oid"] for v in cells.values() for s in v})
@@ -236,6 +233,16 @@ def main():
     print(f"Wrote {total} sites in {len(cells)} cells ({approx} placed at ZIP centroid, {skipped} skipped), "
           f"{len(zips)} ZIPs, {len(cities)} cities, {len(pricing)} verified fee schedules, "
           f"{sum(1 for v in services['orgs'].values() if v)} orgs with services -> {OUT}")
+
+
+def city_index(city_pts: dict) -> dict:
+    """"City, ST" -> centroid [lat, lon], sorted. Keys with a blank city (", FM") are skipped: a search with no
+    letters would otherwise match them."""
+    return {
+        k: [round(sum(p[0] for p in v) / len(v), 4), round(sum(p[1] for p in v) / len(v), 4)]
+        for k, v in sorted(city_pts.items())
+        if k.rsplit(",", 1)[0].strip()
+    }
 
 
 def load_services(known_oids: set) -> dict:
