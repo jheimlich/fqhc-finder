@@ -111,6 +111,9 @@ T = {
         "no_schedule": "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”",
         "sv_label": "Services", "sv_medical": "Medical", "sv_dental": "Dental", "sv_mental_health": "Mental health",
         "sv_substance_use": "Substance use treatment", "sv_vision": "Vision", "sv_pharmacy": "On-site pharmacy",
+        "rx_own": "This center reports an on-site pharmacy; ask them about low-cost prescriptions first.",
+        "rx_ask": "Need prescriptions?", "rx_link": "Compare cash prices at Mark Cuban Cost Plus Drugs",
+        "rx_na": "(not affiliated)",
         "sv_note": "Offered somewhere in this organization; call to ask which locations.",
         "sv_source": "From the center's {year} report to HRSA.",
         "sv_unknown": "Services: not reported — call to ask.",
@@ -178,6 +181,9 @@ T = {
         "no_schedule": "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”",
         "sv_label": "Servicios", "sv_medical": "Atención médica", "sv_dental": "Dental", "sv_mental_health": "Salud mental",
         "sv_substance_use": "Tratamiento por uso de sustancias", "sv_vision": "Visión", "sv_pharmacy": "Farmacia en el centro",
+        "rx_own": "Este centro informa que tiene farmacia propia; pregunte primero por medicamentos de bajo costo.",
+        "rx_ask": "¿Necesita medicamentos?", "rx_link": "Compare precios en efectivo en Mark Cuban Cost Plus Drugs",
+        "rx_na": "(sin afiliación)",
         "sv_note": "Se ofrecen en alguna clínica de esta organización; llame para preguntar en cuáles.",
         "sv_source": "Según el informe de {year} del centro a HRSA.",
         "sv_unknown": "Servicios: no informados — llame para preguntar.",
@@ -536,6 +542,18 @@ def services_line(lang, services, oid):
             f'<span class="fine">{esc(t["sv_note"])} {esc(src)}</span></p>')
 
 
+COST_PLUS = "https://costplusdrugs.com/"
+
+
+def rx_note(lang, services, oid):
+    """Center pages only: prescriptions. An org that reports an on-site pharmacy is named first; no tracking codes."""
+    t = T[lang]
+    own = "pharmacy" in ((services or {}).get("orgs", {}).get(oid) or [])
+    first = f'{esc(t["rx_own"])} ' if own else ""
+    return (f'    <p class="fine rx">{first}{esc(t["rx_ask"])} <a href="{COST_PLUS}" target="_blank" rel="noopener">'
+            f'{esc(t["rx_link"])}</a> {esc(t["rx_na"])}</p>')
+
+
 def addr_text(s) -> str:
     """'1 Main St, Kolonia, FM 96941', with blank parts left out (never ', , FM')."""
     return ", ".join(p for p in (s["a"].strip(), s["c"].strip().title(), f'{s["s"]} {s["z"]}'.strip()) if p)
@@ -696,6 +714,7 @@ def center_page(lang, langs, plan, oid, pricing, built):
       <p><a class="btn primary" href="{esc(search_href(lang, q))}">{esc(t["search"])}</a></p>
     </section>
 {fee_table(lang, sched, any(dental_only(s["n"]) for s in sites)) if sched else no_schedule}
+{rx_note(lang, plan.services, oid)}
     <section aria-labelledby="locs">
       <h2 id="locs" class="section-title">{esc(t["locations"])}</h2>
       <ol class="cards">
