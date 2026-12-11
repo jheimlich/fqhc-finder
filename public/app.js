@@ -7,8 +7,30 @@ const $ = (s) => document.querySelector(s);
 
 // Anonymous counts: an event name plus coarse fields (first 3 ZIP digits, state, how many centers were found).
 // Never household size, income or location. Fire-and-forget; failures are ignored.
+// ?nocount turns counting off in this browser (for the owner and test agents), ?count turns it back on.
+// stored is localStorage "nocount". Returns whether counting is off and, if a param was used, the clean URL.
+function countSwitch(href, stored) {
+  const u = new URL(href);
+  if (!u.searchParams.has("nocount") && !u.searchParams.has("count")) return { off: stored === "1", url: null };
+  const off = u.searchParams.has("nocount");
+  u.searchParams.delete("nocount");
+  u.searchParams.delete("count");
+  return { off, url: u.toString() };
+}
+
+let countingOff = false;
+try {
+  const sw = countSwitch(location.href, localStorage.getItem("nocount"));
+  countingOff = sw.off;
+  if (sw.url) {
+    if (sw.off) localStorage.setItem("nocount", "1"); else localStorage.removeItem("nocount");
+    history.replaceState(null, "", sw.url);
+  }
+} catch { /* storage blocked: keep counting on */ }
+
 function countEvent(e, fields = {}) {
   try {
+    if (countingOff) return;
     if (!navigator.sendBeacon) return;
     navigator.sendBeacon("/api/count", new Blob([JSON.stringify({ e, ...fields })], { type: "application/json" }));
   } catch { /* counting must never break the page */ }
