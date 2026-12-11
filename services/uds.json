@@ -5,6 +5,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "010060": null,
@@ -12,7 +13,8 @@
   "010120": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "010130": [
    "medical",
@@ -26,13 +28,15 @@
   "010220": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "010330": null,
   "010340": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "010380": null,
@@ -55,6 +59,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -71,6 +76,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -96,6 +102,7 @@
   "011190": [
    "medical",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -104,7 +111,8 @@
   "0112220": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0112230": [
    "medical",
@@ -147,6 +155,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0114410": null,
@@ -162,6 +171,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -170,6 +180,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -181,7 +192,8 @@
   "012230": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "012410": [
    "medical",
@@ -193,7 +205,8 @@
   "013250": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "013260": null,
   "013280": null,
@@ -227,7 +240,8 @@
   "015110": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "015160": [
    "medical",
@@ -240,14 +254,16 @@
   "019970": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "019980": null,
   "01E00009": null,
   "01E00010": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "01E00011": null,
   "01E00025": null,
@@ -263,7 +279,8 @@
   "01E00069": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "01E00089": null,
   "01E00090": [
@@ -278,18 +295,21 @@
   "01E00228": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "01E00272": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "01E01028": null,
   "01E01057": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "01E01077": [
    "medical",
@@ -312,12 +332,14 @@
   "01E01297": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "020010": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -358,7 +380,8 @@
   "020500": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "020560": [
    "medical",
@@ -401,16 +424,29 @@
   "020710": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "020730": null,
-  "020800": null,
+  "020800": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "020870": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
-  "020890": null,
+  "020890": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "020910": [
    "medical",
    "dental",
@@ -421,7 +457,8 @@
   "020930": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "021030": null,
   "021040": [
@@ -435,18 +472,21 @@
   "021080": [
    "medical",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "021200": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "021210": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -454,7 +494,8 @@
   "021240": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "021250": null,
   "021260": [
@@ -468,7 +509,9 @@
   "021280": null,
   "021300": [
    "medical",
-   "dental"
+   "dental",
+   "mental_health",
+   "substance_use"
   ],
   "0213350": [
    "medical",
@@ -494,30 +537,35 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "021630": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "021770": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0217710": null,
   "021790": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "021830": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "021870": [
    "medical",
@@ -538,7 +586,8 @@
   "0219440": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "021960": [
    "medical",
@@ -565,7 +614,8 @@
   "022110": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "022120": null,
   "022230": [
@@ -580,7 +630,8 @@
   "023710": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "024260": null,
   "024270": null,
@@ -595,12 +646,14 @@
   "025320": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "025500": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -609,6 +662,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -621,19 +675,22 @@
   "02E00027": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E00028": null,
   "02E00053": null,
   "02E00091": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E00093": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E00100": null,
   "02E00103": [
@@ -647,31 +704,36 @@
   "02E00340": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E00487": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "02E00488": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "02E00509": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E00510": null,
   "02E00511": null,
   "02E00696": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E00868": [
    "medical",
@@ -697,12 +759,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "02E01157": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E01163": [
    "medical",
@@ -725,32 +789,40 @@
   ],
   "02E01238": [
    "medical",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "02E01239": null,
   "02E01268": null,
   "02E01282": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E01283": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "02E01288": null,
   "02E01296": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E01377": null,
   "02E01399": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E01412": null,
   "02E01469": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "02E01476": [
    "medical",
@@ -761,7 +833,12 @@
   "02E01480": null,
   "02E01487": null,
   "02E01516": null,
-  "030130": null,
+  "030130": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "030150": [
    "medical",
    "dental",
@@ -772,7 +849,8 @@
   "030220": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "030290": [
    "medical",
@@ -783,11 +861,19 @@
    "pharmacy"
   ],
   "030340": null,
-  "030440": null,
+  "030440": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "vision",
+   "pharmacy"
+  ],
   "030480": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "030560": null,
   "030700": null,
@@ -795,12 +881,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "030740": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "030750": [
    "medical",
@@ -812,12 +900,14 @@
   "030790": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "030800": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "030820": [
@@ -840,6 +930,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -855,9 +946,16 @@
   "031040": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
-  "0310560": null,
+  "0310560": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "0310600": null,
   "031160": [
    "medical",
@@ -871,6 +969,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "031230": [
@@ -881,7 +980,8 @@
   "031260": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0314560": [
    "medical",
@@ -893,6 +993,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "031600": null,
@@ -914,6 +1015,7 @@
   ],
   "031760": [
    "medical",
+   "substance_use",
    "pharmacy"
   ],
   "031810": [
@@ -935,7 +1037,8 @@
   ],
   "0318400": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0318410": null,
   "0318420": null,
@@ -945,13 +1048,15 @@
   "0322290": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "032240": null,
   "0322430": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "032300": [
    "medical",
@@ -982,6 +1087,8 @@
   "032840": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "032900": [
@@ -999,6 +1106,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1014,6 +1122,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "033200": null,
@@ -1029,32 +1138,42 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "033780": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "033930": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "034050": null,
   "034060": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "034100": null,
-  "034120": null,
+  "034120": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "034140": null,
   "034180": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "034190": null,
   "034210": [
@@ -1078,11 +1197,13 @@
   "037150": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "037460": [
    "medical",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1109,13 +1230,15 @@
   "03E00038": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E00049": null,
   "03E00050": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E00052": [
    "medical",
@@ -1127,6 +1250,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "03E00099": null,
@@ -1138,7 +1262,8 @@
   ],
   "03E00324": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E00360": null,
   "03E00378": null,
@@ -1169,23 +1294,28 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "03E00504": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E00505": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "03E00566": null,
   "03E00583": null,
   "03E00927": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "03E00937": null,
   "03E01039": [
@@ -1197,7 +1327,8 @@
   "03E01047": null,
   "03E01049": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E01054": [
    "medical",
@@ -1225,22 +1356,26 @@
   ],
   "03E01218": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E01267": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E01355": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "03E01378": null,
   "03E01379": null,
   "03E01415": [
    "medical",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1248,6 +1383,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1263,6 +1399,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "040310": null,
@@ -1286,17 +1423,21 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "040370": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "040380": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "040390": [
@@ -1316,6 +1457,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1333,6 +1475,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "040910": null,
@@ -1342,6 +1485,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "041110": null,
@@ -1349,7 +1493,8 @@
   "041190": null,
   "041230": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "041260": null,
   "0412790": [
@@ -1363,6 +1508,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "041290": [
@@ -1375,6 +1521,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0413090": null,
@@ -1382,7 +1529,8 @@
   "041330": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0413490": null,
   "0413510": null,
@@ -1401,7 +1549,8 @@
   "0415310": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0416080": null,
   "041660": null,
@@ -1409,6 +1558,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1431,12 +1581,15 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "041750": null,
   "041780": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "041960": null,
@@ -1461,6 +1614,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0421000": null,
@@ -1470,12 +1624,16 @@
   "0421720": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0423590": null,
   "0423770": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "042400": [
@@ -1500,7 +1658,8 @@
   "042720": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "042780": [
    "medical",
@@ -1517,7 +1676,12 @@
    "pharmacy"
   ],
   "042850": null,
-  "0429000": null,
+  "0429000": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "043060": [
    "medical",
    "dental",
@@ -1530,6 +1694,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "0438180": null,
@@ -1562,6 +1727,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1586,12 +1752,14 @@
   ],
   "0442510": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "044310": null,
   "0443690": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0445230": null,
@@ -1599,12 +1767,14 @@
   "044710": null,
   "044790": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "044820": null,
   "0448530": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "044855E": null,
@@ -1612,11 +1782,13 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "044920": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "045050": null,
   "0450640": [
@@ -1627,7 +1799,8 @@
   ],
   "0450710": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "045180": [
    "medical",
@@ -1651,10 +1824,17 @@
   "045220": null,
   "045230": null,
   "045240": null,
-  "045260": null,
+  "045260": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "0452880": [
    "medical",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1662,6 +1842,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1678,12 +1859,14 @@
   "045710": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "045770": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1692,10 +1875,18 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "046080": null,
-  "046150": null,
+  "046150": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "vision",
+   "pharmacy"
+  ],
   "046450": null,
   "046560": null,
   "046680": [
@@ -1729,7 +1920,8 @@
   "046910": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "047000": null,
   "047060": null,
@@ -1762,11 +1954,18 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "048190": null,
-  "048270": null,
+  "048270": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "vision"
+  ],
   "048420": null,
   "048430": [
    "medical",
@@ -1793,20 +1992,28 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "049010": null,
-  "049040": null,
+  "049040": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "049070": null,
   "049100": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "049190": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E00012": null,
@@ -1818,16 +2025,23 @@
    "vision",
    "pharmacy"
   ],
-  "04E00024": null,
+  "04E00024": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "04E00055": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E00092": [
    "medical",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1836,19 +2050,27 @@
   "04E00220": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E00336": null,
-  "04E00341": null,
+  "04E00341": [
+   "medical",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "04E00350": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E00464": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E00465": null,
   "04E00471": null,
@@ -1856,6 +2078,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E00479": null,
@@ -1873,6 +2096,7 @@
   "04E00503": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E00508": null,
@@ -1919,11 +2143,18 @@
   "04E00754": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01031": null,
   "04E01034": null,
-  "04E01055": null,
+  "04E01055": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "04E01061": null,
   "04E01063": null,
   "04E01069": [
@@ -1948,7 +2179,8 @@
   ],
   "04E01085": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01089": null,
   "04E01090": null,
@@ -1956,6 +2188,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -1965,12 +2198,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01140": null,
   "04E01146": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01150": [
@@ -2000,11 +2235,13 @@
   "04E01224": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01228": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01241": null,
@@ -2030,50 +2267,61 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "04E01274": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01286": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01290": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "04E01301": null,
   "04E01302": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01304": null,
   "04E01318": null,
   "04E01321": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "04E01364": null,
   "04E01371": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01382": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01383": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01384": [
@@ -2088,6 +2336,7 @@
   "04E01426": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01428": [
@@ -2096,23 +2345,27 @@
   ],
   "04E01431": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01451": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "04E01452": null,
   "04E01455": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01458": null,
   "04E01461": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01468": [
@@ -2132,6 +2385,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "04E01506": null,
@@ -2149,6 +2403,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2156,6 +2411,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2169,7 +2425,8 @@
   "050320": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "050360": null,
   "050390": [
@@ -2201,6 +2458,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "050960": null,
@@ -2230,6 +2488,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0512480": [
@@ -2268,7 +2527,8 @@
   "0515200": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "051570": [
    "medical",
@@ -2281,6 +2541,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0516380": [
@@ -2294,12 +2555,14 @@
   "051660": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0516700": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "051680": null,
@@ -2314,6 +2577,7 @@
   "0517410": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "051750": null,
@@ -2334,6 +2598,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0518270": null,
@@ -2349,12 +2614,14 @@
   "051830": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0518310": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0518330": [
@@ -2367,7 +2634,8 @@
   "051900": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "051920": null,
   "051980": [
@@ -2389,12 +2657,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "052090": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "052130": null,
@@ -2403,12 +2673,14 @@
   "052200": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "052250": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "052270": null,
   "052360": [
@@ -2423,30 +2695,35 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0526690": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "052700": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "052710": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "052730": null,
   "052760": null,
   "052900": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "052910": [
    "medical",
@@ -2462,6 +2739,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2499,6 +2777,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2522,6 +2801,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2529,7 +2809,8 @@
   "0537520": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0537580": [
    "medical",
@@ -2549,7 +2830,8 @@
   "0537610": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0537630": [
    "medical",
@@ -2568,7 +2850,8 @@
   "056360": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "056420": [
    "medical",
@@ -2590,12 +2873,14 @@
   "056620": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "056730": null,
   "056750": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "056770": null,
@@ -2617,12 +2902,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "057030": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "057110": null,
@@ -2632,6 +2919,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2639,6 +2927,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "057480": [
@@ -2671,7 +2960,8 @@
   "059030": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "059110": [
    "medical",
@@ -2682,7 +2972,8 @@
   "059300": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "059700": null,
   "059720": null,
@@ -2690,24 +2981,28 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "059880": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "05E00015": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E00022": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E00029": null,
   "05E00030": null,
@@ -2736,6 +3031,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2757,6 +3053,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2809,6 +3106,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -2816,20 +3114,25 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E00533": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E00734": null,
   "05E00781": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "05E00936": [
    "medical",
+   "mental_health",
    "pharmacy"
   ],
   "05E01026": [
@@ -2843,18 +3146,21 @@
   "05E01059": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01067": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01076": null,
   "05E01081": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01097": [
@@ -2880,12 +3186,14 @@
   "05E01106": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01136": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01138": null,
@@ -2895,6 +3203,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01162": null,
@@ -2910,12 +3219,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01186": null,
   "05E01203": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01226": null,
@@ -2928,6 +3239,7 @@
   "05E01236": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01246": [
@@ -2948,58 +3260,69 @@
   "05E01262": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01266": null,
   "05E01269": null,
   "05E01271": null,
   "05E01276": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01284": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01285": null,
   "05E01292": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01299": null,
   "05E01303": null,
   "05E01314": [
    "medical",
    "dental",
+   "mental_health",
    "substance_use"
   ],
   "05E01317": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01319": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01325": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01354": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01356": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01359": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01361": [
    "medical",
@@ -3008,7 +3331,8 @@
   ],
   "05E01374": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01387": null,
   "05E01394": [
@@ -3019,12 +3343,14 @@
   "05E01413": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01414": null,
   "05E01417": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01424": null,
@@ -3039,6 +3365,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "05E01472": null,
@@ -3046,7 +3373,8 @@
   "05E01490": null,
   "05E01493": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "05E01494": null,
   "05E01495": null,
@@ -3061,12 +3389,14 @@
   "060110": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "060140": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3074,11 +3404,22 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
-  "060190": null,
+  "060190": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "060240": null,
-  "060300": null,
+  "060300": [
+   "medical",
+   "dental",
+   "substance_use",
+   "pharmacy"
+  ],
   "060310": null,
   "060330": [
    "medical",
@@ -3089,11 +3430,19 @@
   ],
   "060370": null,
   "060460": null,
-  "060530": null,
+  "060530": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "vision",
+   "pharmacy"
+  ],
   "060670": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "060680": null,
@@ -3117,6 +3466,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "060940": [
@@ -3136,12 +3486,14 @@
   ],
   "0611930": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0612020": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "061220": null,
@@ -3156,12 +3508,19 @@
   ],
   "0612230": null,
   "061230": null,
-  "061260": null,
+  "061260": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "0612740": null,
   "061290": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0613350": [
@@ -3194,6 +3553,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3208,7 +3568,8 @@
   "061550": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "061600": [
    "medical",
@@ -3221,18 +3582,22 @@
   "061730": null,
   "061750": null,
   "0618420": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "0618980": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "061920": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0619490": [
@@ -3250,6 +3615,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "062120": [
@@ -3261,12 +3627,14 @@
   "062140": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0621770": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0622350": null,
   "0622370": null,
@@ -3280,6 +3648,8 @@
   ],
   "0622450": [
    "medical",
+   "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3288,6 +3658,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0622480": null,
@@ -3295,6 +3666,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3302,24 +3674,28 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0623760": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "062390": null,
   "062480": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "0625340": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3334,6 +3710,7 @@
   "0627190": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0627260": null,
@@ -3351,6 +3728,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0627800": null,
@@ -3358,6 +3736,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0627960": [
@@ -3374,6 +3753,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "063010": null,
@@ -3398,7 +3778,8 @@
   "063710": null,
   "063720": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "063730": null,
   "063740": null,
@@ -3408,6 +3789,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "063930": null,
@@ -3426,12 +3808,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "067570": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "067960": [
@@ -3445,6 +3829,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "068480": [
@@ -3466,17 +3851,20 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "06E00034": null,
   "06E00035": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "06E00036": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "06E00041": null,
@@ -3484,6 +3872,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3497,7 +3886,8 @@
   ],
   "06E00045": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "06E00046": null,
   "06E00057": null,
@@ -3506,6 +3896,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3536,13 +3927,16 @@
   "06E00501": null,
   "06E00522": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "06E00523": null,
   "06E00612": null,
   "06E00846": [
    "medical",
-   "dental"
+   "dental",
+   "mental_health",
+   "substance_use"
   ],
   "06E01037": [
    "medical",
@@ -3556,7 +3950,8 @@
   "06E01060": null,
   "06E01062": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "06E01066": null,
   "06E01075": null,
@@ -3580,12 +3975,14 @@
   "06E01198": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "06E01205": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "06E01206": null,
   "06E01229": [
@@ -3599,19 +3996,22 @@
   "06E01275": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "06E01291": null,
   "06E01298": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "06E01357": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "06E01365": null,
@@ -3651,6 +4051,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "070150": null,
@@ -3659,6 +4060,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3666,6 +4068,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "070370": null,
@@ -3681,18 +4084,21 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "070890": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "071170": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "071190": [
@@ -3721,14 +4127,21 @@
   "071370": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "071410": null,
-  "0714880": null,
+  "0714880": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "0714960": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3760,6 +4173,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0718730": [
@@ -3773,6 +4187,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -3791,7 +4206,8 @@
   "074020": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "074400": null,
   "074490": [
@@ -3805,6 +4221,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "074630": null,
@@ -3849,12 +4266,14 @@
   "078030": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "078170": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "07E00016": null,
   "07E00017": null,
@@ -3875,7 +4294,8 @@
   "07E00251": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "07E00472": [
    "medical",
@@ -3914,18 +4334,21 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "07E01149": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "07E01164": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "07E01179": [
    "medical",
@@ -3947,10 +4370,17 @@
   "07E01462": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "07E01465": null,
-  "07E01515": null,
+  "07E01515": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "pharmacy"
+  ],
   "080030": [
    "medical",
    "dental",
@@ -3984,7 +4414,8 @@
   ],
   "080590": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "080620": null,
   "080730": null,
@@ -3992,6 +4423,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0810710": null,
@@ -4015,6 +4447,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0814640": null,
@@ -4045,13 +4478,15 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "082160": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "082240": [
    "medical",
@@ -4060,11 +4495,17 @@
    "substance_use",
    "pharmacy"
   ],
-  "082480": null,
+  "082480": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "082490": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "082500": [
@@ -4078,6 +4519,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "083430": [
@@ -4106,16 +4548,20 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "083950": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "083970": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "084100": null,
   "084620": null,
@@ -4134,28 +4580,33 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "08E00382": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "08E00393": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "08E00412": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "08E00441": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "08E00468": [
@@ -4171,6 +4622,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4186,6 +4638,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4193,6 +4646,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "08E01320": null,
@@ -4215,6 +4669,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "090080": [
@@ -4285,6 +4740,7 @@
   "090830": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "090850": [
@@ -4339,6 +4795,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4354,6 +4811,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4378,6 +4836,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "091540": [
@@ -4393,7 +4852,8 @@
   "091650": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "091670": null,
   "091700": null,
@@ -4417,6 +4877,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0920440": [
@@ -4451,6 +4912,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4458,6 +4920,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0921430": null,
@@ -4480,12 +4943,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "092290": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4493,6 +4958,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0923660": null,
@@ -4516,18 +4982,28 @@
   "0925370": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
-  "0925380": null,
+  "0925380": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "vision"
+  ],
   "0925390": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "092640": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "092650": null,
   "092870": null,
@@ -4544,6 +5020,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "0929830": null,
@@ -4561,12 +5038,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "093530": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "093540": [
@@ -4587,13 +5066,15 @@
   "093590": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "093640": null,
   "093650": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4601,6 +5082,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4633,13 +5115,15 @@
   "096030": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "096040": null,
   "097180": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "097210": null,
@@ -4661,7 +5145,14 @@
    "substance_use",
    "pharmacy"
   ],
-  "098790": null,
+  "098790": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use",
+   "vision",
+   "pharmacy"
+  ],
   "098820": null,
   "099000": null,
   "099040": null,
@@ -4686,7 +5177,8 @@
   "09E00003": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E00004": null,
   "09E00005": null,
@@ -4743,7 +5235,8 @@
   ],
   "09E00231": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E00280": null,
   "09E00345": null,
@@ -4751,7 +5244,8 @@
   "09E00421": null,
   "09E00422": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E00427": null,
   "09E00436": [
@@ -4773,6 +5267,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "09E00521": null,
@@ -4787,16 +5282,20 @@
   "09E00647": null,
   "09E00703": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E00864": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "09E00911": null,
   "09E00942": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -4813,7 +5312,8 @@
   "09E01065": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01068": [
    "medical",
@@ -4833,13 +5333,15 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "09E01087": null,
   "09E01091": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01092": null,
   "09E01093": [
@@ -4852,7 +5354,8 @@
   "09E01096": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01102": [
    "medical",
@@ -4864,12 +5367,14 @@
   "09E01121": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "09E01133": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "09E01141": null,
@@ -4879,6 +5384,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "09E01152": null,
@@ -4906,6 +5412,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "09E01185": null,
@@ -4946,15 +5453,22 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "09E01263": null,
   "09E01270": null,
-  "09E01272": null,
+  "09E01272": [
+   "medical",
+   "dental",
+   "mental_health",
+   "substance_use"
+  ],
   "09E01287": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "09E01293": [
@@ -4967,7 +5481,8 @@
   "09E01295": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01300": null,
   "09E01313": null,
@@ -4977,7 +5492,8 @@
   "09E01367": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01368": [
    "medical",
@@ -4990,7 +5506,8 @@
   "09E01380": null,
   "09E01391": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01392": null,
   "09E01398": null,
@@ -5000,7 +5517,8 @@
   "09E01450": null,
   "09E01456": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01460": [
    "medical",
@@ -5020,7 +5538,8 @@
   "09E01483": null,
   "09E01489": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "09E01491": [
    "medical",
@@ -5040,6 +5559,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "100070": null,
@@ -5047,6 +5567,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "100160": null,
@@ -5066,6 +5587,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "100790": null,
@@ -5084,12 +5606,15 @@
   "1010860": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "101120": null,
   "1011760": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "1011870": [
@@ -5102,6 +5627,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "101230": [
@@ -5137,7 +5663,8 @@
   "101340": null,
   "1014200": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "101470": null,
   "1014910": null,
@@ -5170,7 +5697,8 @@
   "1017080": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "1017440": [
    "medical",
@@ -5183,28 +5711,34 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "101840": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "1018560": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "102040": [
-   "medical"
+   "medical",
+   "mental_health",
+   "substance_use"
   ],
   "102080": null,
   "102120": [
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -5226,12 +5760,14 @@
   "102360": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "102400": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "102480": null,
   "102520": null,
@@ -5274,7 +5810,8 @@
   "106220": [
    "medical",
    "dental",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "106230": null,
   "106290": null,
@@ -5283,6 +5820,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision"
   ],
   "107200": null,
@@ -5295,6 +5833,7 @@
   "107860": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "107880": null,
@@ -5304,6 +5843,7 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
@@ -5318,11 +5858,13 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "10E00136": [
    "medical",
    "mental_health",
+   "substance_use",
    "pharmacy"
   ],
   "10E00288": null,
@@ -5354,12 +5896,14 @@
    "medical",
    "dental",
    "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ],
   "10E01181": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "10E01196": null,
   "10E01202": null,
@@ -5374,10 +5918,15 @@
   ],
   "10E01385": null,
   "10E01418": null,
-  "10E01420": null,
+  "10E01420": [
+   "medical",
+   "mental_health",
+   "substance_use"
+  ],
   "10E01466": [
    "medical",
-   "mental_health"
+   "mental_health",
+   "substance_use"
   ],
   "11E01249": [
    "medical",
@@ -5387,6 +5936,8 @@
   "11E01386": [
    "medical",
    "dental",
+   "mental_health",
+   "substance_use",
    "vision",
    "pharmacy"
   ]

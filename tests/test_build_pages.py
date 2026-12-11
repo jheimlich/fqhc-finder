@@ -362,8 +362,13 @@ class Services(unittest.TestCase):
         self.assertIn("Services: Medical · Dental", en)
         self.assertIn("call to ask which locations", en)
         self.assertIn("2025 report to HRSA", en)
-        self.assertIn("Servicios: Médico · Dental", es)
+        self.assertIn("Servicios: Atención médica · Dental", es)
         self.assertIn("2025 del centro a HRSA", es)
+
+    def test_service_names_are_unambiguous(self):
+        pages = self.render({"year": 2025, "orgs": {"040600": ["substance_use", "pharmacy"]}})
+        self.assertIn("Substance use treatment · On-site pharmacy", pages["center/040600/index.html"])
+        self.assertIn("Tratamiento por uso de sustancias · Farmacia en el centro", pages["es/center/040600/index.html"])
 
     def test_services_not_reported(self):
         unknown = "Services: not reported — call to ask"

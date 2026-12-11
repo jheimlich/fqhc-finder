@@ -41,3 +41,12 @@ before they travel there. HRSA publishes this per organization in the yearly UDS
 
 ## Left to the builder
 Exact wording and styling, the Spanish copy, and the shape of the tests.
+
+## Rulings after review (2026-12-11)
+- `--` in UDS means 1–15 patients (suppressed small count), so the service counts as offered. Only `---`
+  means withheld. Any other non-numeric marker stops the extractor.
+- Mental health and substance use also count patients seen by primary care and other staff (Table 5
+  addendum lines 20a01–04 and 21a–h). Line 21 alone missed addiction care given in primary care at 388
+  organizations, which would have implied those centers don't offer it.
+- Names: "Substance use treatment" and "On-site pharmacy" (contract pharmacies aren't counted); Spanish
+  "Atención médica".

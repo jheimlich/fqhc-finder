@@ -31,10 +31,16 @@ test("unknown_variants", () => {
 
 test("spanish", () => {
   const { servicesText } = load("es");
-  assert.ok(servicesText(SVC, "A").startsWith("Servicios: Médico · Dental"));
+  assert.ok(servicesText(SVC, "A").startsWith("Servicios: Atención médica · Dental"));
   assert.equal(servicesText(SVC, "W"), "Servicios: no informados — llame para preguntar.");
 });
 
 test("file_missing_hides", () => {
   assert.equal(load("en").servicesText(null, "A"), null);
+});
+
+test("names_are_unambiguous", () => {
+  const svc = { year: 2025, orgs: { A: ["substance_use", "pharmacy"] } };
+  assert.ok(load("en").servicesText(svc, "A").startsWith("Services: Substance use treatment · On-site pharmacy"));
+  assert.ok(load("es").servicesText(svc, "A").startsWith("Servicios: Tratamiento por uso de sustancias · Farmacia en el centro"));
 });
