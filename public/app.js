@@ -245,10 +245,15 @@ function priceBlock(el, s) {
   box.replaceChildren(title, ul, fine);
 }
 
+// Whose poverty line the summary uses: the nearest result's state, else the searched city's, else "" (lower 48).
+function calcState(origin, results) {
+  return results?.[0]?.s || origin?.label?.match(/,\s*([A-Z]{2})$/)?.[1] || "";
+}
+
 function showCalcResult() {
   const out = $("#calc-result");
   if (!household) { out.textContent = ""; return; }
-  const p = fpgPct("");
+  const p = fpgPct(calcState(state.origin, state.results));
   out.innerHTML = "";
   const span = Object.assign(document.createElement("span"), { className: "pct", textContent: t("pctLine", p) });
   out.append(span, " ", t(guidanceKey(p)));
@@ -307,6 +312,7 @@ async function run(origin, isNewSearch = false) {
   state.shown = PAGE;
   filter();
   render(true);
+  if (fpg) showCalcResult(); // the poverty line depends on the state (Alaska and Hawaii differ)
   if (isNewSearch) {
     // Always measured within 25 miles, whatever radius the visitor picked, so areas compare fairly.
     const near = radius >= COUNT_RADIUS ? all : await sitesNear(origin.lat, origin.lon, COUNT_RADIUS).catch(() => null);
