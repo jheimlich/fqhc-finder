@@ -482,3 +482,47 @@ class BlankCity(unittest.TestCase):
         self.assertNotIn(", ,", html)
         self.assertNotIn("%2C%20%2C", html)
         self.assertEqual(bp.addr_text({"a": "1 Main St", "c": "kolonia", "s": "FM", "z": ""}), "1 Main St, Kolonia, FM")
+
+
+class DentalOnlySites(unittest.TestCase):
+    """A dental clinic whose org schedule has no dental row must not look like it only charges doctor visits."""
+    NO_DENTAL = {"tiers": [100, 200],
+                 "fees": [{"service": "medical", "primary": True, "type": "flat", "amounts": [35, 55]},
+                          {"service": "behavioral", "primary": True, "type": "flat", "amounts": [5, 25]}],
+                 "fpg_year": 2025, "source": "https://example.org/f.pdf", "stale": False}
+
+    def test_dental_only_names(self):
+        for n in ("Northside Dental Clinic", "SCHC Dental Clinic", "BSHC Mobile Dental Unit #1", "HomePlace Dental",
+                  "Smith Dentistry"):
+            self.assertTrue(bp.dental_only(n), n)
+        for n in ("Downtown Clinic", "Medical and Dental Center", "Dentonville Clinic", ""):
+            self.assertFalse(bp.dental_only(n), n)
+
+    def test_card_says_ask_about_dental_first_when_schedule_has_none(self):
+        html = bp.price_summary("en", self.NO_DENTAL, site_name="Northside Dental Clinic")
+        lis = re.findall(r"<li>(.*?)</li>", html)
+        self.assertEqual(lis[0], "Dental: ask the center")
+        self.assertTrue(lis[1].startswith("Doctor visit"))  # medical prices stay
+        es = bp.price_summary("es", self.NO_DENTAL, site_name="Northside Dental Clinic")
+        self.assertEqual(re.findall(r"<li>(.*?)</li>", es)[0], "Dental: pregunte al centro")
+
+    def test_card_puts_dental_row_first_when_there_is_one(self):
+        lis = re.findall(r"<li>(.*?)</li>", bp.price_summary("en", PRICING["040600"], site_name="Smile Dental"))
+        self.assertTrue(lis[0].startswith("Dental:"), lis)
+        self.assertEqual(len(lis), 2)
+
+    def test_other_sites_unchanged(self):
+        html = bp.price_summary("en", self.NO_DENTAL, site_name="Downtown Clinic")
+        self.assertNotIn("Dental", html)
+        self.assertEqual(html, bp.price_summary("en", self.NO_DENTAL))
+
+    def test_center_page_table_has_dental_row_for_dental_site(self):
+        sites = [dict(SITES[0], oid="D1", o="Dent Org"), dict(SITES[0], id="D2", oid="D1", o="Dent Org",
+                                                             n="Northside Dental Clinic")]
+        pages = dict(bp.render_pages(sites, {"D1": self.NO_DENTAL}, CITIES, langs=("en", "es")))
+        en, es = pages["center/d1/index.html"], pages["es/center/d1/index.html"]
+        self.assertRegex(en, r'<tr><th scope="row">Dental</th><td colspan="3">ask the center</td></tr>')
+        self.assertRegex(es, r'<tr><th scope="row">Dental</th><td colspan="3">pregunte al centro</td></tr>')
+        plain = dict(bp.render_pages([dict(SITES[0], oid="D1", o="Dent Org")], {"D1": self.NO_DENTAL}, CITIES,
+                                     langs=("en",)))
+        self.assertNotIn(">Dental<", plain["center/d1/index.html"])

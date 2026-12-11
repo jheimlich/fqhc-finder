@@ -219,6 +219,20 @@ function feeAt(f, tier) {
   return tier === -1 ? t("fullCharge") : fmtFee(levelType(f, tier), f.amounts[tier]);
 }
 
+// A site whose name says dental and not medical ("Northside Dental Clinic"). Same rule as dental_only in build_pages.py.
+function dentalOnly(name) {
+  return /\bdent(al|ist|istry)\b/i.test(name || "") && !/\bmedical\b/i.test(name || "");
+}
+
+// The fee rows a card shows. A dental-only site gets its dental row first, or an "ask the center" row
+// (amounts null) when the schedule has none, so dental is never silently missing.
+function cardFees(sched, name) {
+  const fees = sched.fees.filter((f) => f.primary);
+  if (!dentalOnly(name)) return fees;
+  const dental = fees.filter((f) => f.service === "dental");
+  return [...(dental.length ? dental : [{ service: "dental", amounts: null }]), ...fees.filter((f) => f.service !== "dental")];
+}
+
 function priceBlock(el, s) {
   const box = el.querySelector(".price");
   const pct = fpgPct(s.s);
@@ -235,9 +249,9 @@ function priceBlock(el, s) {
   const title = document.createElement("strong");
   title.textContent = t("yourCost");
   const ul = document.createElement("ul");
-  for (const f of sched.fees.filter((f) => f.primary)) {
+  for (const f of cardFees(sched, s.n)) {
     const li = document.createElement("li");
-    li.textContent = `${t(`svc_${f.service}`)}: ${feeAt(f, tier)}`;
+    li.textContent = `${t(`svc_${f.service}`)}: ${f.amounts ? feeAt(f, tier) : t("na")}`;
     ul.append(li);
   }
   const fine = document.createElement("p");

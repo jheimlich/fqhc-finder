@@ -414,6 +414,24 @@ def primary_fees(sched):
     return out
 
 
+# A site whose name says dental and not medical ("Northside Dental Clinic"). Same rule as dentalOnly in public/app.js.
+_DENTAL = re.compile(r"\bdent(al|ist|istry)\b", re.I)
+_MEDICAL = re.compile(r"\bmedical\b", re.I)
+
+
+def dental_only(name: str) -> bool:
+    return bool(_DENTAL.search(name or "")) and not _MEDICAL.search(name or "")
+
+
+def dental_first(fees, dental_site):
+    """For a dental-only site: the dental row first, or a placeholder (amounts None = ask the center) when the
+    schedule has none, so dental is never silently missing. Other sites keep the schedule's order."""
+    if not dental_site:
+        return fees
+    dental = [f for f in fees if f["service"] == "dental"]
+    return (dental or [{"service": "dental", "amounts": None}]) + [f for f in fees if f["service"] != "dental"]
+
+
 def source_note(lang, sched):
     stale = f' ({esc(tr(lang, "stale"))})' if sched.get("stale") else ""
     link = (f' · <a href="{esc(sched["source"])}" rel="noopener">{esc(tr(lang, "source_link"))}</a>'
@@ -421,10 +439,13 @@ def source_note(lang, sched):
     return f'{stale}{link}. {esc(tr(lang, "confirm"))}'
 
 
-def price_summary(lang, sched):
+def price_summary(lang, sched, site_name=""):
     lis = []
     tiers = sched["tiers"]
-    for f in primary_fees(sched):
+    for f in dental_first(primary_fees(sched), dental_only(site_name)):
+        if f["amounts"] is None:
+            lis.append(f'<li>{esc(tr(lang, "svc_dental"))}: {esc(tr(lang, "na"))}</li>')
+            continue
         # Name the income tier of each end, so a missing (null) tier is never implied to be the cheapest.
         # A row that changes type gets one range per run of the same type ("$30 …, then 75% off … to 25% off …"),
         # so dollars and percents are never joined into one range.
@@ -453,18 +474,21 @@ def price_summary(lang, sched):
             f' {source_note(lang, sched).lstrip(" ·.")}</p></div>')
 
 
-def fee_table(lang, sched):
+def fee_table(lang, sched, dental_site=False):
     fees = primary_fees(sched)
     if not fees:
         return ""
     tiers = sched["tiers"]
     head = "".join(f'<th scope="col">{esc(tr(lang, "upto", p=p))}</th>' for p in tiers)
     head += f'<th scope="col">{esc(tr(lang, "above", p=tiers[-1]))}</th>'
-    rows = "".join(
-        f'<tr><th scope="row">{esc(tr(lang, "svc_" + f["service"]))}</th>'
-        + "".join(f'<td>{esc(fmt_fee(lang, level_type(f, i), a))}</td>' for i, a in enumerate(f["amounts"]))
-        + f'<td>{esc(tr(lang, "fullCharge"))}</td></tr>'
-        for f in fees)
+
+    def row(f):
+        label = f'<tr><th scope="row">{esc(tr(lang, "svc_" + f["service"]))}</th>'
+        if f["amounts"] is None:
+            return label + f'<td colspan="{len(tiers) + 1}">{esc(tr(lang, "na"))}</td></tr>'
+        return (label + "".join(f'<td>{esc(fmt_fee(lang, level_type(f, i), a))}</td>' for i, a in enumerate(f["amounts"]))
+                + f'<td>{esc(tr(lang, "fullCharge"))}</td></tr>')
+    rows = "".join(row(f) for f in dental_first(fees, dental_site))
     return f"""    <section aria-labelledby="fees">
       <h2 id="fees" class="section-title">{esc(tr(lang, "fees_h", y=sched["fpg_year"]))}</h2>
       <div class="table-wrap"><table class="fees">
@@ -533,7 +557,7 @@ def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
         badges.append(esc(tr(lang, "b_hours", h=s["h"])))
     badge_html = f'<ul class="badges">{"".join(f"<li>{b}</li>" for b in badges)}</ul>' if badges else ""
     sched = pricing.get(s["oid"])
-    price = price_summary(lang, sched) if sched else ""
+    price = price_summary(lang, sched, s["n"]) if sched else ""
     actions = []
     d, ext = parse_phone(s["p"])
     shown = phone_text(s["p"])
@@ -669,7 +693,7 @@ def center_page(lang, langs, plan, oid, pricing, built):
       {services_line(lang, plan.services, oid)}
       <p><a class="btn primary" href="{esc(search_href(lang, q))}">{esc(t["search"])}</a></p>
     </section>
-{fee_table(lang, sched) if sched else no_schedule}
+{fee_table(lang, sched, any(dental_only(s["n"]) for s in sites)) if sched else no_schedule}
     <section aria-labelledby="locs">
       <h2 id="locs" class="section-title">{esc(t["locations"])}</h2>
       <ol class="cards">
