@@ -49,7 +49,7 @@ test("clear_button_is_labeled_in_both_languages", () => {
   assert.equal(strings.en.calcClear, "Clear my info");
   assert.equal(strings.es.calcClear, "Borrar mis datos");
   const html = readFileSync(new URL("../../public/index.html", import.meta.url), "utf8");
-  assert.match(html, /<button type="button" id="calc-clear"[^>]*data-i18n="calcClear">Clear my info<\/button>/);
+  assert.match(html, /<button type="button" id="calc-clear"[^>]*data-i18n="calcClear"[^>]*>Clear my info<\/button>/);
   assert.match(src, /\$\("#calc-clear"\)\.addEventListener\("click", clearHousehold\)/);
 });
 
@@ -57,13 +57,13 @@ test("clearing_forgets_household_and_rerenders_without_prices", () => {
   const calls = [];
   const storage = { household: "{}", removeItem(k) { delete this[k]; } };
   const form = { reset() { calls.push("reset"); } };
-  const get = new Function("sessionStorage", "$", "state", "render", "showCalcResult",
+  const get = new Function("sessionStorage", "$", "state", "render", "showCalcResult", "updateClear",
     `let household = { size: 2, income: 1 }; ${grab("clearHousehold")}; clearHousehold(); return () => household;`)(
     storage, (s) => (s === "#calc-form" ? form : null), { results: [1] },
-    (focus) => calls.push(`render:${focus}`), () => calls.push("summary"));
+    (focus) => calls.push(`render:${focus}`), () => calls.push("summary"), () => calls.push("hide-clear"));
   assert.equal(get(), null);
   assert.equal(storage.household, undefined);
-  assert.deepEqual(calls, ["reset", "summary", "render:false"]);
+  assert.deepEqual(calls, ["reset", "hide-clear", "summary", "render:false"]);
 });
 
 test("empty_income_clears_instead_of_erroring", () => {

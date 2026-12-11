@@ -526,3 +526,27 @@ class DentalOnlySites(unittest.TestCase):
         plain = dict(bp.render_pages([dict(SITES[0], oid="D1", o="Dent Org")], {"D1": self.NO_DENTAL}, CITIES,
                                      langs=("en",)))
         self.assertNotIn(">Dental<", plain["center/d1/index.html"])
+
+
+class PolishStatic(unittest.TestCase):
+    STALE = {**PRICING["040600"], "stale": True, "fpg_year": 2025}
+
+    def test_fee_table_note_starts_with_where_it_came_from(self):
+        fine = re.search(r'<p class="fine">(.*?)</p>', bp.fee_table("en", self.STALE)).group(1)
+        self.assertTrue(fine.startswith("From the center’s 2025 sliding fee schedule (may be out of date) · "), fine)
+        fine_es = re.search(r'<p class="fine">(.*?)</p>', bp.fee_table("es", self.STALE)).group(1)
+        self.assertTrue(fine_es.startswith("Según la escala de tarifas 2025 del centro (puede estar desactualizada) · "),
+                        fine_es)
+
+    def test_summary_note_has_no_bare_parenthesis(self):
+        html = bp.price_summary("en", self.STALE)
+        self.assertIn("From the center’s 2025 sliding fee schedule (may be out of date) · ", html)
+        self.assertNotRegex(html, r"\. \(may be out of date\)")
+
+    def test_card_buttons_come_before_the_price_block(self):
+        pages = dict(bp.render_pages(SITES, PRICING, CITIES, langs=("en",)))
+        page = pages["tn/nashville/index.html"] if "tn/nashville/index.html" in pages else next(
+            v for k, v in pages.items() if 'class="price known"' in v)
+        li = page[page.index('<li class="card">'):]
+        li = li[:li.index("</li>\n") if "</li>\n" in li else len(li)]
+        self.assertLess(li.index('class="actions"'), li.index('class="price'))

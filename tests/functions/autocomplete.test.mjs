@@ -67,7 +67,7 @@ test("typo_closest_first_and_nothing_for_far_or_short", () => {
 
 const CITIES = { "Nashville, TN": [36.16, -86.78], "Memphis, TN": [35.1, -90.0] };
 const loadGeocode = (cities) => new Function("data",
-  `let cities = null; const getJSON = async () => data; ${fns("normPlace", "matchCity", "editDistance", "typoCities", "geocode")}; return geocode;`)(cities);
+  `let cities = null; const getJSON = async () => data; ${fns("normPlace", "matchCity", "editDistance", "typoCities", "placeLabel", "geocode")}; return geocode;`)(cities);
 
 test("geocode_offers_typo_guesses_as_choices", async () => {
   const geocode = loadGeocode(CITIES);

@@ -39,6 +39,7 @@ function countEvent(e, fields = {}) {
 /* ------------------------------------------------------------------ i18n */
 const STRINGS = {
   en: {
+    pageTitle: "Find a Community Health Center — low-cost care near you",
     skip: "Skip to results", brand: "Community Health Finder",
     headline: "Find a low-cost health center near you",
     lede: "Community health centers serve everyone — with or without insurance. Fees are based on your income.",
@@ -88,6 +89,7 @@ const STRINGS = {
     pctOff: (a) => `${a}% off`, costPlus: (a) => `cost + $${a}`,
   },
   es: {
+    pageTitle: "Encuentre un centro de salud comunitario — atención de bajo costo cerca de usted",
     skip: "Ir a los resultados", brand: "Buscador de Salud Comunitaria",
     headline: "Encuentre un centro de salud de bajo costo cerca de usted",
     lede: "Los centros de salud comunitarios atienden a todos, con o sin seguro. El costo depende de sus ingresos.",
@@ -160,6 +162,7 @@ function browseHref(lang) {
 
 function applyLang() {
   document.documentElement.lang = lang;
+  document.title = t("pageTitle");
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   const b = $("#lang"); b.textContent = t("langSwitch"); b.lang = t("langSwitchLang");
@@ -261,11 +264,21 @@ function priceBlock(el, s) {
   box.replaceChildren(title, ul, fine);
 }
 
+// "Clear my info" shows only when there is something to clear: a saved household or a typed income.
+function showClear(household, incomeText) {
+  return !!household || incomeText.trim() !== "";
+}
+
+function updateClear() {
+  $("#calc-clear").hidden = !showClear(household, $("#income").value);
+}
+
 // "Clear my info" (or submitting an empty income): forget the household and drop the price blocks.
 function clearHousehold() {
   household = null;
   sessionStorage.removeItem("household");
   $("#calc-form").reset();
+  updateClear();
   showCalcResult();
   if (state.results) render(false);
 }
@@ -300,7 +313,25 @@ async function geocode(q) {
     return near.length ? { choices: near } : null;
   }
   if (m.choices) return { choices: m.choices };
-  return { lat: cities[m.hit][0], lon: cities[m.hit][1], label: m.hit };
+  return { lat: cities[m.hit][0], lon: cities[m.hit][1], label: placeLabel(m.hit, q) };
+}
+
+// The "City, ST" key, with the accents the user typed when HRSA's spelling has none ("Cañon City" → "Cañon City, CO",
+// not "Canon City, CO"). Only when the typed city is the key's city letter for letter; never removes accents.
+function placeLabel(key, q) {
+  const i = key.lastIndexOf(",");
+  const city = [...(i < 0 ? key : key.slice(0, i))], rest = i < 0 ? "" : key.slice(i);
+  const typed = [...q.normalize("NFC").replace(/,.*$/, "").trim().replace(/\s+/g, " ")];
+  if (typed.length !== city.length) return key;
+  const fold = (c) => c.normalize("NFD")[0].toLowerCase();
+  let out = "";
+  for (let j = 0; j < city.length; j++) {
+    const k = city[j], u = typed[j];
+    if (fold(k) !== fold(u)) return key;
+    const accented = u.normalize("NFD").length > 1 && k.normalize("NFD").length === 1;
+    out += accented ? (k === k.toUpperCase() ? u.toUpperCase() : u.toLowerCase()) : k;
+  }
+  return out + rest;
 }
 
 // Lowercase, accents folded, only letters, commas and single spaces.
@@ -688,10 +719,13 @@ async function init() {
     sessionStorage.setItem("household", JSON.stringify(household));
     countEvent("calculator", { state: searchState(state.origin, state.all) });
     showCalcResult();
+    updateClear();
     if (state.results) render(false);
   });
 
   $("#calc-clear").addEventListener("click", clearHousehold);
+  $("#income").addEventListener("input", updateClear);
+  updateClear();
   $("#search").addEventListener("submit", (e) => { e.preventDefault(); searchText($("#q").value); });
   $("#radius").addEventListener("change", () => { history.replaceState(null, "", setParam(location.href, "r", $("#radius").value)); if (state.origin) run(state.origin); });
   $("#hideSchool").addEventListener("change", () => { if (state.all) { filter(); render(false); } });

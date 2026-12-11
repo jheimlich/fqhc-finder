@@ -105,6 +105,7 @@ T = {
         "range": "{a} to {b}", "then": "{a}, then {b}",
         "fees_caption": "Cost by household income, as a percent of the federal poverty level ({y} schedule)",
         "service": "Service", "upto": "Up to {p}%", "above": "Above {p}%", "fullCharge": "full charge",
+        "from_sched": "From the center’s {y} sliding fee schedule",
         "na": "ask the center", "source_link": "Source", "stale": "may be out of date",
         "confirm": "Confirm with the center; this is an estimate.",
         "no_schedule": "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”",
@@ -171,6 +172,7 @@ T = {
         "fees_caption": "Costo según los ingresos del hogar, como porcentaje del nivel federal de pobreza "
                         "(escala {y})",
         "service": "Servicio", "upto": "Hasta {p}%", "above": "Más de {p}%", "fullCharge": "tarifa completa",
+        "from_sched": "Según la escala de tarifas {y} del centro",
         "na": "pregunte al centro", "source_link": "Fuente", "stale": "puede estar desactualizada",
         "confirm": "Confirme con el centro; esto es un estimado.",
         "no_schedule": "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”",
@@ -436,7 +438,7 @@ def source_note(lang, sched):
     stale = f' ({esc(tr(lang, "stale"))})' if sched.get("stale") else ""
     link = (f' · <a href="{esc(sched["source"])}" rel="noopener">{esc(tr(lang, "source_link"))}</a>'
             if is_web(sched.get("source", "")) else "")
-    return f'{stale}{link}. {esc(tr(lang, "confirm"))}'
+    return f'{esc(tr(lang, "from_sched", y=sched["fpg_year"]))}{stale}{link}. {esc(tr(lang, "confirm"))}'
 
 
 def price_summary(lang, sched, site_name=""):
@@ -471,7 +473,7 @@ def price_summary(lang, sched, site_name=""):
         return ""
     return (f'<div class="price known"><strong>{esc(tr(lang, "fees_h", y=sched["fpg_year"]))}</strong>'
             f'<ul>{"".join(lis)}</ul><p class="fine">{esc(tr(lang, "fees_range", hi=tiers[-1]))}'
-            f' {source_note(lang, sched).lstrip(" ·.")}</p></div>')
+            f' {source_note(lang, sched)}</p></div>')
 
 
 def fee_table(lang, sched, dental_site=False):
@@ -496,7 +498,7 @@ def fee_table(lang, sched, dental_site=False):
         <thead><tr><th scope="col">{esc(tr(lang, "service"))}</th>{head}</tr></thead>
         <tbody>{rows}</tbody>
       </table></div>
-      <p class="fine">{source_note(lang, sched).lstrip(" ·.")}</p>
+      <p class="fine">{source_note(lang, sched)}</p>
     </section>"""
 
 
@@ -578,9 +580,9 @@ def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
           {place}<h3 class="name">{esc(s["n"])}</h3>
           {org}
           <address class="addr">{esc(addr)}</address>
-          {services_line(lang, plan.services, s["oid"]) if show_org else ""}{badge_html}{price}
+          {services_line(lang, plan.services, s["oid"]) if show_org else ""}{badge_html}
         </div>
-        <div class="actions">{"".join(actions)}</div>
+        <div class="actions">{"".join(actions)}</div>{price}
       </li>"""
 
 

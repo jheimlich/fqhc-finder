@@ -202,6 +202,8 @@ h1 {
 .price strong { display: block; margin-bottom: .15rem; }
 .price ul { list-style: none; margin: .2rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
 .price .fine { color: var(--ink-soft); font-size: .82rem; margin: .25rem 0 0; }
+/* The price block sits after the buttons (so Call comes first when tabbing) and spans the card. */
+.card > .price { grid-column: 1 / -1; margin-top: 0; }
 
 /* ---------- static pages: state, city, center (scripts/build_pages.py) ---------- */
 a.lang { text-decoration: none; }
@@ -217,8 +219,21 @@ a.lang { text-decoration: none; }
 .count { color: var(--ink-soft); font-size: .9rem; }
 .dist a { color: inherit; }
 .explain > p + p { margin-top: .75rem; }
-.table-wrap { overflow-x: auto; }
-.fees { border-collapse: collapse; background: var(--card); border: 1px solid var(--line); font-size: .95rem; }
+/* A shadow at an edge means more columns that way (scroll shadows: the covers scroll with the table). */
+.table-wrap {
+  overflow-x: auto;
+  background:
+    linear-gradient(to right, var(--card) 30%, rgb(255 253 249 / 0)) left center,
+    linear-gradient(to left, var(--card) 30%, rgb(255 253 249 / 0)) right center,
+    radial-gradient(farthest-side at 0 50%, rgb(23 34 31 / .22), transparent) left center,
+    radial-gradient(farthest-side at 100% 50%, rgb(23 34 31 / .22), transparent) right center;
+  background-repeat: no-repeat;
+  background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%;
+  background-attachment: local, local, scroll, scroll;
+  background-color: var(--card);
+}
+.fees th[scope="row"] { position: sticky; left: 0; background: var(--card); }
+.fees { border-collapse: collapse; background: transparent; border: 1px solid var(--line); font-size: .95rem; }
 .fees caption { text-align: left; color: var(--ink-soft); font-size: .9rem; padding-bottom: .4rem; }
 .fees th, .fees td { padding: .45rem .75rem; border-bottom: 1px solid var(--line); text-align: left; }
 .fees thead th { background: #e8f0ee; color: var(--teal); }
