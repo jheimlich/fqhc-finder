@@ -26,6 +26,8 @@ body {
 img, svg { display: block; }
 a { color: var(--teal-2); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+/* `hidden` must win over display rules like .results-head{display:flex}. */
+[hidden] { display: none !important; }
 
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; overflow: hidden;

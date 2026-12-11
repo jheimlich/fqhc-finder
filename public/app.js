@@ -347,9 +347,8 @@ function render(focus) {
   const list = $("#list");
   list.replaceChildren();
   if (!results.length) {
-    head.hidden = true;
+    clearResultsView();
     setStatus(t("none", state.radius));
-    $("#more").hidden = true;
     updateMap();
     return;
   }
@@ -467,11 +466,34 @@ function setView(v) {
 }
 
 /* ------------------------------------------------------------------ URL state (shareable searches) */
+// The URL with one search param set, or deleted when v is null.
+function setParam(href, k, v) {
+  const u = new URL(href);
+  if (v === null) u.searchParams.delete(k); else u.searchParams.set(k, v);
+  return u.toString();
+}
+
 function pushURL(q) {
-  const u = new URL(location.href);
-  u.searchParams.set("q", q);
-  u.searchParams.set("r", $("#radius").value);
-  history.replaceState(null, "", u);
+  history.replaceState(null, "", setParam(setParam(location.href, "q", q), "r", $("#radius").value));
+}
+
+// Empty the results area (heading, list, "Show more", map markers).
+function clearResultsView() {
+  $(".results-head").hidden = true;
+  $("#results-heading").textContent = "";
+  $("#list").replaceChildren();
+  $("#more").hidden = true;
+  layer?.remove();
+}
+
+// A failed search forgets the previous one, so nothing (Show more, language, radius) can bring it back.
+function clearResults() {
+  state.results = null;
+  state.all = null;
+  state.origin = null;
+  state.shown = PAGE;
+  clearResultsView();
+  history.replaceState(null, "", setParam(location.href, "q", null));
 }
 
 async function searchText(q) {
@@ -480,7 +502,10 @@ async function searchText(q) {
   if (!origin) {
     const zip = q.trim().match(/^\d{5}/)?.[0];
     countEvent("search", { found: "no_place", zip3: zip ? zip.slice(0, 3) : undefined });
-    $(".results-head").hidden = true; $("#list").replaceChildren(); setStatus(t("notFound"), true); return; }
+    clearResults();
+    setStatus(t("notFound"), true);
+    return;
+  }
   pushURL(q);
   await run(origin, true);
 }
@@ -514,7 +539,7 @@ async function init() {
   $("#search").addEventListener("submit", (e) => { e.preventDefault(); searchText($("#q").value); });
   $("#radius").addEventListener("change", () => { if (state.origin) run(state.origin); });
   $("#hideSchool").addEventListener("change", () => { if (state.all) { filter(); render(false); } });
-  $("#more").addEventListener("click", () => { state.shown += PAGE; render(false); });
+  $("#more").addEventListener("click", () => { if (!state.results) return; state.shown += PAGE; render(false); });
   $("#view-list").addEventListener("click", () => setView("list"));
   $("#view-map").addEventListener("click", () => setView("map"));
   $("#lang").addEventListener("click", () => {
