@@ -93,7 +93,21 @@ def clean_url(u: str) -> str:
     return u
 
 
+def is_placeholder_phone(p: str) -> bool:
+    """HRSA fills unknown numbers with things like (606) 000-0000 or (999) 999-9999: the last 7 digits all 0 or
+    all 9, or area code 000 or 999. Only the first 10 digits count (an extension may follow)."""
+    digits = "".join(ch for ch in (p or "") if ch.isdigit())
+    if digits.startswith("1") and len(digits) >= 11:
+        digits = digits[1:]
+    if len(digits) < 10:
+        return False
+    area, local = digits[:3], digits[3:10]
+    return area in ("000", "999") or local in ("0000000", "9999999")
+
+
 def clean_phone(p: str) -> str:
+    if is_placeholder_phone(p):
+        return ""  # no Call button; Directions still shows
     digits = "".join(ch for ch in (p or "") if ch.isdigit())
     if len(digits) == 11 and digits.startswith("1"):
         digits = digits[1:]

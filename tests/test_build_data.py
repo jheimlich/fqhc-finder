@@ -21,5 +21,21 @@ class Cities(unittest.TestCase):
         self.assertEqual(out["A, TN"], [3.0, 3.0])
 
 
+class Phones(unittest.TestCase):
+    def test_placeholders_from_hrsa_are_no_phone(self):
+        # Real values from the HRSA sites file.
+        for p in ["0000000000", "502-000-0000", "999-999-9999", "606-000-0000", "337-000-0000", "979-000-0000",
+                  "(000) 000-0000", "(999) 999-9999", "1-606-000-0000", "000-555-1234", "999-555-1234",
+                  "606-000-0000 x12"]:
+            self.assertEqual(bd.clean_phone(p), "", p)
+
+    def test_real_numbers_kept(self):
+        self.assertEqual(bd.clean_phone("615-555-1234"), "(615) 555-1234")
+        self.assertEqual(bd.clean_phone("1 (606) 900-0000"), "(606) 900-0000")
+        self.assertEqual(bd.clean_phone("719-555-0000"), "(719) 555-0000")
+        self.assertEqual(bd.clean_phone("215-985-4448 x54448"), "215-985-4448 x54448")
+        self.assertEqual(bd.clean_phone(""), "")
+
+
 if __name__ == "__main__":
     unittest.main()
