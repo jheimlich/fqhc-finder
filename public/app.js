@@ -500,6 +500,10 @@ function addrText(s) {
   return [s.a, s.c, `${s.s || ""} ${s.z || ""}`].map((p) => (p || "").trim()).filter(Boolean).join(", ");
 }
 
+function dirURL(s) {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addrText(s))}`;
+}
+
 function card(tpl, s) {
   const el = tpl.content.firstElementChild.cloneNode(true);
   el.querySelector(".dist").textContent = t("mi", s.d);
@@ -526,7 +530,7 @@ function card(tpl, s) {
   if (s.p) { call.href = `tel:${s.p.replace(/\D/g, "")}`; call.setAttribute("aria-label", `${t("call")} ${s.n}, ${s.p}`); call.querySelector("span").after(` ${s.p}`); }
   else call.remove();
   const dir = el.querySelector(".dir");
-  dir.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addrText(s))}`;
+  dir.href = dirURL(s);
   dir.setAttribute("aria-label", `${t("directions")} — ${s.n}`);
   const web = el.querySelector(".web");
   if (s.w) { web.href = s.w; web.setAttribute("aria-label", `${t("website")} — ${s.n}`); } else web.remove();
@@ -556,6 +560,14 @@ async function ensureLeaflet() {
   L = window.L;
 }
 
+// The links in a map popup: Call (when there is a phone) and Directions, the same URLs as the card's.
+function popupLinks(s) {
+  const links = [];
+  if (s.p) links.push({ kind: "call", href: `tel:${s.p.replace(/\D/g, "")}`, text: s.p });
+  links.push({ kind: "directions", href: dirURL(s), text: t("directions") });
+  return links;
+}
+
 async function updateMap() {
   if (state.view !== "map" || !state.results) return;
   await ensureLeaflet();
@@ -568,17 +580,19 @@ async function updateMap() {
   layer?.remove();
   layer = L.layerGroup().addTo(map);
   const pts = [];
-  for (const s of state.results.slice(0, state.shown)) {
+  // Every result, not just the cards shown so far.
+  for (const s of state.results) {
     const m = L.circleMarker([s.y, s.x], { radius: 8, color: "#0d4f4a", fillColor: "#d9622b", fillOpacity: .9, weight: 2 });
     const pop = document.createElement("div");
-    pop.innerHTML = "<strong></strong><br><span></span><br><a></a>";
+    pop.innerHTML = "<strong></strong><br><span></span>";
     pop.querySelector("strong").textContent = s.n;
     pop.querySelector("span").textContent = [s.a, s.c].filter((p) => p && p.trim()).join(", ");
-    const a = pop.querySelector("a");
-    if (s.p) {
-      a.href = `tel:${s.p.replace(/\D/g, "")}`; a.textContent = s.p;
-      a.addEventListener("click", () => countEvent("call", { state: s.s }));
-    } else a.remove();
+    for (const l of popupLinks(s)) {
+      const a = Object.assign(document.createElement("a"), { href: l.href, textContent: l.text });
+      if (l.kind === "directions") Object.assign(a, { target: "_blank", rel: "noopener" });
+      a.addEventListener("click", () => countEvent(l.kind, { state: s.s }));
+      pop.append(document.createElement("br"), a);
+    }
     m.bindPopup(pop).addTo(layer);
     pts.push([s.y, s.x]);
   }
