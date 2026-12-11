@@ -443,7 +443,12 @@ async function sitesNear(lat, lon, radius) {
 }
 
 /* ------------------------------------------------------------------ state */
-const state = { results: null, shown: PAGE, origin: null, view: "list" };
+// The map shows with every search unless the visitor hid it earlier in this tab.
+function initialView(stored) {
+  return stored === "list" ? "list" : "map";
+}
+
+const state = { results: null, shown: PAGE, origin: null, view: initialView(sessionStorage.getItem("view")) };
 
 async function run(origin, isNewSearch = false) {
   const radius = +$("#radius").value;
@@ -601,7 +606,7 @@ function popupLinks(s) {
 }
 
 async function updateMap() {
-  if (state.view !== "map" || !state.results) return;
+  if (state.view !== "map" || !state.results?.length) return;
   await ensureLeaflet();
   if (!map) {
     map = L.map("map", { scrollWheelZoom: false });
@@ -628,10 +633,18 @@ async function updateMap() {
     m.bindPopup(pop).addTo(layer);
     pts.push([s.y, s.x]);
   }
+  L.circle([state.origin.lat, state.origin.lon], { radius: state.radius * 1609.34, color: "#0d4f4a", weight: 1, fillOpacity: .04, interactive: false }).addTo(layer);
   L.circleMarker([state.origin.lat, state.origin.lon], { radius: 6, color: "#17221f", fillColor: "#fff", fillOpacity: 1, weight: 3 }).addTo(layer);
-  pts.push([state.origin.lat, state.origin.lon]);
   map.invalidateSize();
-  map.fitBounds(pts, { padding: [30, 30], maxZoom: 14 });
+  map.fitBounds(mapBounds(state.origin, state.radius, pts), { padding: [20, 20], maxZoom: 14 });
+}
+
+// [[south, west], [north, east]] covering the search circle and every result, so a wider distance zooms out.
+function mapBounds(origin, radiusMi, pts) {
+  const dLat = radiusMi / 69, dLon = radiusMi / (69 * Math.max(Math.cos(origin.lat * Math.PI / 180), 0.2));
+  let s = origin.lat - dLat, n = origin.lat + dLat, w = origin.lon - dLon, e = origin.lon + dLon;
+  for (const [y, x] of pts) { s = Math.min(s, y); n = Math.max(n, y); w = Math.min(w, x); e = Math.max(e, x); }
+  return [[s, w], [n, e]];
 }
 
 // The map shows only in map view, and only when there are results to put on it (never a stale map).
@@ -641,6 +654,7 @@ function mapShown(view, results) {
 
 function setView(v) {
   state.view = v;
+  sessionStorage.setItem("view", v);
   $("#view-list").setAttribute("aria-pressed", v === "list");
   $("#view-map").setAttribute("aria-pressed", v === "map");
   $("#map").hidden = !mapShown(v, state.results);
@@ -739,6 +753,7 @@ async function init() {
   $("#more").addEventListener("click", () => { if (!state.results) return; state.shown += PAGE; render(false); });
   $("#view-list").addEventListener("click", () => setView("list"));
   $("#view-map").addEventListener("click", () => setView("map"));
+  setView(state.view); // the toggle shows a choice remembered from earlier in this tab
   $("#lang").addEventListener("click", () => {
     lang = lang === "en" ? "es" : "en";
     localStorage.setItem("lang", lang);
