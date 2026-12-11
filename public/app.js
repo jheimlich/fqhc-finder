@@ -291,7 +291,7 @@ function normPlace(s) {
     .replace(/[^a-z, ]/g, "").replace(/\s+/g, " ").trim();
 }
 
-// A "City, ST" key for the query: { hit }, { choices } (up to 8, for "Did you mean…"), or null.
+// A "City, ST" key for the query: { hit }, { choices } (for "Did you mean…"), or null.
 // "City, ST" (or "City ST") works as before. A bare name prefers exact city names over prefix matches,
 // and asks when several cities match, so "Springfield" doesn't jump to Springfield Gardens, NY.
 function matchCity(keys, q) {
@@ -308,7 +308,8 @@ function matchCity(keys, q) {
   const exact = keys.filter((k) => cityName(k) === nq);
   const pool = exact.length ? exact : keys.filter((k) => normPlace(k).startsWith(nq));
   if (!pool.length) return null;
-  return pool.length === 1 ? { hit: pool[0] } : { choices: pool.slice(0, 8) };
+  // Every same-named city is offered (12 Springfields); prefix-only guesses stay at 8.
+  return pool.length === 1 ? { hit: pool[0] } : { choices: pool.slice(0, exact.length ? 20 : 8) };
 }
 
 // "Did you mean…": one button per "City, ST"; a click runs that search.

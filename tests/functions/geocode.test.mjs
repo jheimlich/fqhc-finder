@@ -93,3 +93,12 @@ test("address_skips_blank_parts", () => {
   assert.equal(addrText({ a: "1 Main St", c: "  ", s: "FM", z: "" }), "1 Main St, FM");
   assert.doesNotMatch(grab("card"), /\$\{s\.a\}, \$\{s\.c\}/);
 });
+
+test("every_exact_city_match_is_listed", () => {
+  // The real data has 12 cities named Springfield; all of them must be offered, not just the first 8.
+  const sts = ["CO", "FL", "GA", "IL", "KY", "MA", "MO", "OH", "OR", "PA", "TN", "VT"];
+  const keys = [...sts.map((s) => `Springfield, ${s}`), "Springfield Gardens, NY"].sort();
+  const r = matchCity(keys, "Springfield");
+  assert.equal(r.choices.length, 12);
+  assert.ok(r.choices.includes("Springfield, VT"));
+});
