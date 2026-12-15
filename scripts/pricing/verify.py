@@ -345,6 +345,10 @@ def verify_state(root: Path, st: str, agent, today: date, fresh: bool = False) -
     rep_path = latest_report(root, st)
     report = json.loads(rep_path.read_text(encoding="utf-8"))
     todo = [r for r in report["results"] if r.get("draft_path") or r.get("status") == "concerns"]
+    # Without a draft, an org already published or rejected (e.g. reviewed by hand before this step) is settled.
+    d = _dirs(root)
+    todo = [r for r in todo if (d["drafts"] / f"{r['oid']}.json").exists()
+            or not ((d["data"] / f"{r['oid']}.json").exists() or (d["rejected"] / f"{r['oid']}.json").exists())]
     out = _load(root, st, today)
     if fresh:
         out["results"] = {}

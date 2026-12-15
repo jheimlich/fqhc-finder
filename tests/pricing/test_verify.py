@@ -228,6 +228,18 @@ class Coverage(Base):
         self.assertFalse(any("oid 100009" in p for p in agent.prompts))
         self.assertIn("100009", (t.root / "pricing" / "reviews" / "queue.md").read_text())
 
+    def test_already_published_or_rejected_orgs_are_skipped(self):
+        """Running verify on a state reviewed before the verify step existed: drafts approved by hand are in
+        pricing/data, rejected ones in pricing/rejected. Neither is a 'no draft' case for the queue."""
+        t = self.tree(drafts=("100001",), no_draft=("100008", "100009"))
+        (t.root / "pricing" / "data" / "100008.json").write_text("{}")
+        (t.root / "pricing" / "rejected" / "100009.json").write_text("{}")
+        _, out = t.run(FakeAgent())
+        self.assertNotIn("100008", out["results"])
+        self.assertNotIn("100009", out["results"])
+        self.assertIn("100001", out["results"])
+        self.assertNotIn("100008", (t.root / "pricing" / "reviews" / "queue.md").read_text())
+
     def test_no_cached_source_goes_to_a_person(self):
         t = self.tree(no_source=("100001",))
         agent = FakeAgent()
