@@ -219,6 +219,10 @@ def _standing_rules(verdict: str, rec: dict, expires: str, today: date) -> tuple
     if not recent and (eff is not None or fpg is not None):
         return "REJECT", (f"Effective {rec.get('effective')}, {rec.get('fpg_year')} poverty guidelines: older than "
                           f"{STALE_YEARS} years: stale; re-check next sweep.")
+    tops = [t.get("max_fpg") for t in rec.get("tiers", []) if isinstance(t.get("max_fpg"), (int, float))]
+    if verdict in ("APPROVE", "FIXED") and tops and max(tops) < 200:
+        return "CONTACT", (f"Levels printed only up to {max(tops)}% FPG; the site would show full charge below 200%. "
+                           "Ask the center for the rest.")
     return verdict, None
 
 

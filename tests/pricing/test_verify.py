@@ -334,6 +334,21 @@ class Rules(Base):
         self.assertEqual(r["verdict"], "REJECT")
         self.assertIn("expired; re-check next sweep", r["reason"])
 
+    def test_tiers_ending_below_200_percent_become_contact_even_if_the_model_approves(self):
+        """The site shows full charge above the last tier, so a schedule printed only up to 100% would tell
+        everyone at 101-200% they get no discount. Ask the center instead."""
+        t = self.tree()
+        rec = t.read_draft("100001")
+        rec["tiers"] = rec["tiers"][:1]
+        rec["tiers"][0]["max_fpg"] = 100
+        for f in rec["fees"]:
+            f["amounts"] = f["amounts"][:1]
+        t.write_draft(rec)
+        _, out = t.run(FakeAgent({"100001": answer("APPROVE")}))
+        r = out["results"]["100001"]
+        self.assertEqual(r["verdict"], "CONTACT")
+        self.assertIn("200%", r["reason"])
+
     def test_rule1_end_date_still_ahead_is_fine(self):
         t = self.tree()
         _, out = t.run(FakeAgent({"100001": answer("APPROVE", expires="2027-01-31")}))

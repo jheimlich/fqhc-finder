@@ -1,0 +1,53 @@
+{
+  "state": "NY",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-14-NY.json",
+  "published": null,
+  "results": {
+    "021510": {
+      "oid": "021510",
+      "organization": "Sun River Health, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Rule R2 settles this one. The General Medical PDF is dated 3/4/2022 in its header and footer. It uses the poverty guidelines published in the Federal Register on 01/12/2022 (2022 FPG). No end or expiry date is printed. Today is 2026-12-15, so both the effective date and the guideline year are more than 3 years old: stale. Checked against the source: the Medical tier headings are Under 100%, 101-133%, 134-167%, 168-200%, 201-250% and 251-1000%. The family-size-1 dollar limits ($13,590 at 100% up to $33,975 at 250%) are consistent with the 2022 guidelines. The E/M and wellness rows on page 1 (99201-99387) match the draft: $15/$25/$30/$35, then the full fee at tiers E-F. I did not do a full check of the other rows, which would only matter after a fresh schedule is found. If this is re-extracted from a newer schedule, fix these problems in the draft: (1) Every immunization row puts the supply fee in all six levels, and 90632 shows 64 while its note says 66. (2) The optometry fitting and repair rows go $0 below 250% and $160 at tier F, with the 101-133% cell blank. (3) The lab headline is the Title X HIV test, which only applies at the listed Title X sites. Rule R3 says a Title X scale must not be the headline or mixed in as if it were the general schedule. (4) Two vision rows (V2780 and V2783) are entirely blank.",
+      "triage": ".cache/pricing/triage_NY/021510.md",
+      "cost_usd": 0.2995,
+      "checked": "2026-12-15",
+      "reason": "Stale; re-check next sweep. The schedule is dated 3/4/2022 and uses 2022 poverty guidelines, more than 3 years before today.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "0e74d2b9d65422e558ced124d78452e54b59cc2f42627f76eef32750e5dc1cd3"
+    },
+    "021520": {
+      "oid": "021520",
+      "organization": "Open Door Family Medical Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Dental based on type of service: unit \"$35 to $95 nominal fee, depending on type of service\""
+      ],
+      "notes": "I read the cached HTML section 'Sliding Fees for Uninsured Patients'. It lists nominal fees for patients within 100% FPL: Medical $25.00, Dental $35 to $95 depending on service, Specialty (includes Podiatry and Optometry) $25.00, Behavioral Health and Nutrition $15.00, Obstetrical $60.00, Optometry $25.00. Every draft amount matches.\n\n- **Tiers:** The page prints only one income level (within 100% FPL) and no fees for higher incomes. The single tier with max_fpg 100 is therefore correct. The tier_bounds flag only reflects that the levels above 100% were never published.\n- **Rows and headlines:** Headlines are medical $25, dental (blank), other/Specialty $25, behavioral $15 and vision/Optometry $25. Rows 4 (a duplicate Behavioral filed under other) and 5 (Obstetrical $60 under medical) are not headlines and are harmless.\n- **Dental:** The amount is correctly blank because the page prints a range. Its explanation was only in `note`, which patients never see, so I added it to `unit`.\n- **Dates:** No effective date, end date or FPG year is printed. The page's modified date is 2025-07-09, within 3 years of today, so R2 allows it (shown as 'may be out of date').\n- **Program:** This is the center's own general sliding-fee page, not a Title X, Ryan White or county program scale.\n- **Insured patients:** The page mentions copay and deductible discounts but gives no amounts.\n\nOptional follow-up for the monthly contact list: ask the center for the fee levels above 100% FPL.",
+      "triage": ".cache/pricing/triage_NY/021520.md",
+      "cost_usd": 0.4197,
+      "checked": "2026-12-15",
+      "reason": "Held by reviewer: only the \u2264100% FPG level is printed; the site would show full charge to 101-200%.",
+      "ask": "Your sliding fee amounts for patients between 101% and 200% of the poverty guidelines.",
+      "verdict": "CONTACT",
+      "draft_sha": "a11196baa6dc2b38767d219c83edccd685955732f1d0027cf73a11070ee18d16"
+    },
+    "02E01412": {
+      "oid": "02E01412",
+      "organization": "Ehs, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read all 4 pages, rendering them to images under /tmp because I didn't have permission to create the triage_NY/pages folder. Page 3 is the 'Income Eligibility Chart 2025'. Its 100% column for a family of one is $0-$15,650, which is the 2025 poverty guideline, and the 125%, 150%, 175% and 200% bounds all line up with it. Above 200% means paying 100%, with no discount. The draft's tier bounds (100/125/150/175/200) and its discounts (Full 100%, then 80%, 60%, 40%, 20%) match the source. No nominal or minimum fee is printed anywhere, so showing '100% off' at the lowest level is accurate. Page 1 says 'A discounted fee will be charged per visit', which supports 'per visit' as the unit. No services are named; the draft files the scale under medical, a reasonable choice for a general sliding-fee form found on the center's financial-counseling page. This is Evergreen Health's own general schedule, not a Title X, Ryan White or county program's scale. There is no printed effective or end date. The 2025-07-01 date comes from the upload path in the URL. The 2025 poverty guidelines are within 3 years, so R2 lets it publish with the 'may be out of date' label. The draft's notes correctly record the mismatch between the chart's 'each person over 8 add' row and the text's '$6,330 per additional member'. That only affects households over 8 people, not the headline discounts. Small source typo: the 200% range for a family of 8 starts at $94,762, the same number that ends the 175% range; it doesn't affect the draft. Pages 2 and 4 are the household income form and the office-use approval boxes (Full Discount / 20% / 40% / 60% / 80% charge), which are consistent with the chart.",
+      "triage": ".cache/pricing/triage_NY/02E01412.md",
+      "cost_usd": 0.1596,
+      "checked": "2026-12-15",
+      "reason": "Held by reviewer: percent-only chart, no services named; page 1 implies a per-visit nominal fee not shown.",
+      "ask": "Which services the discount chart covers, and the nominal per-visit fee at each level.",
+      "verdict": "CONTACT",
+      "draft_sha": "bb7aa45db0b9807eccde2c9e9624bf30325eea656783dc2576f2ab301b13da23"
+    }
+  }
+}
