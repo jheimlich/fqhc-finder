@@ -1,0 +1,83 @@
+{
+  "effective": "2025-03-19",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "other",
+      "item": "Charge / Cobro",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Printed as share of charges the patient pays: A Nominal Fee / Cobro Nominal (no amount printed in this row), B 20%, C 40%, D 60%, E 80%, F (201%+) 100%. Services this row applies to are not named."
+    },
+    {
+      "service": "medical",
+      "item": "Medical / Médico",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ],
+      "primary": true,
+      "note": "Nominal Charge / Cobro Nominal; category F (201%+) Full Charge / Cobro Completo"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health / Servicios de Salud Mental",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Nominal Charge / Cobro Nominal; category F (201%+) Full Charge / Cobro Completo"
+    }
+  ],
+  "notes": "Legacy Medical Care 2025 Sliding Fee Discount Schedule. Category F (201%+ FPG) pays 100% / full charge. For households with more than 8 persons, add $5,500 for each additional person. 2025 poverty guidelines in effect as of January 19, 2025. No effective date printed; date taken from footer code 20250319.",
+  "oid": "05E01162",
+  "organization": "Legacy Medical Care",
+  "status": "verified",
+  "source_url": "https://www.legacymedicalcare.org/_files/ugd/83a953_dde1469d45dc4df2aa6dbe053a6e03fa.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2a758d2684f76640882b1f1a16df5215c1ccafa70ec6f56f5d4df30835ec06db",
+  "found_on": "https://www.legacymedicalcare.org/insurance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

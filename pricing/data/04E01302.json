@@ -1,0 +1,100 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "notes": "Category E (above 200% FPL) pays 100% of charges. Everyone is expected to pay something, but no one is turned away. Only a year ('2026 Sliding Fee Discount Program') is printed; no specific effective date, so 2026-01-01 is used (file uploaded under 2026/12). The Spanish document (2026-CPH-Sliding-Fee-Scale-Guidelines-Spanish.pdf) is a translation of the same schedule with identical amounts.",
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Services",
+      "type": "flat",
+      "amounts": [
+        15,
+        30,
+        45,
+        65
+      ],
+      "note": "Category A labeled 'Nominal Fee $15'",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Specialty* Services",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        90
+      ],
+      "note": "*Specialty services include Behavioral Health and Ob/Gyn Services"
+    },
+    {
+      "service": "behavioral",
+      "item": "Specialty* Services",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        90
+      ],
+      "note": "*Specialty services include Behavioral Health and Ob/Gyn Services",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Preventive Dental",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        55,
+        80
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Restorative Dental",
+      "type": "percent_discount",
+      "amounts": [
+        75,
+        65,
+        50,
+        25
+      ],
+      "note": "Printed as patient pays 25%/35%/50%/75% of charges"
+    }
+  ],
+  "oid": "04E01302",
+  "organization": "Centerplace Health, Inc",
+  "status": "verified",
+  "source_url": "https://centerplacehealth.org/wp-content/uploads/2026/12/2026-CPH-Sliding-Fee-Scale-Guidelines.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "08f620beaff34a504e86d0dff1e08d55dfb23de8e1cbad745c8afb1dd0d1a69c",
+  "found_on": "https://centerplacehealth.org/patient-info/cost-insurance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

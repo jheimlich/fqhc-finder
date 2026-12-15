@@ -1,0 +1,112 @@
+{
+  "effective": "2025-01-01",
+  "fpg_year": 2025,
+  "tiers": [
+    {
+      "label": "<100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "<190%",
+      "max_fpg": 190
+    },
+    {
+      "label": "<195%",
+      "max_fpg": 195
+    },
+    {
+      "label": "<200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit",
+      "type": "flat",
+      "amounts": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "primary": true,
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Dental General Services",
+      "type": "flat",
+      "amounts": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "primary": true,
+      "note": "Dental pricing shown for adult oral exam. Additional services priced per procedure.",
+      "unit": "adult oral exam (other dental services priced per procedure)"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health (non-handoff) - BH Group",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health (non-handoff) - BH 1:1",
+      "type": "flat",
+      "amounts": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "primary": true,
+      "unit": "per 1:1 visit"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry Exam",
+      "type": "flat",
+      "amounts": [
+        75,
+        76,
+        77,
+        78
+      ],
+      "primary": true,
+      "note": "Optometry visits do not include cost of glasses. Additional testing and procedures priced separately.",
+      "unit": "per exam (glasses and extra tests not included)"
+    },
+    {
+      "service": "medical",
+      "item": "Immediate Care",
+      "type": "flat",
+      "amounts": [
+        50,
+        51,
+        52,
+        53
+      ]
+    }
+  ],
+  "oid": "056420",
+  "organization": "Lawndale Christian Health Center",
+  "status": "verified",
+  "source_url": "https://images.squarespace-cdn.com/content/v1/5ce5a0a707d84d0001f09e17/1c59fcb2-e246-4080-a2d2-24d9c0876cc0/Sliding_scale_schedule_2025.jpg",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2f749a68be5f2951b376c9d67cea5177d073ef1e428ab21b43d98975561311bd",
+  "found_on": "https://lawndale.org/payment-health-insurance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

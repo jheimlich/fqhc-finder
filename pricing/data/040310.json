@@ -1,0 +1,215 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (0-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "C (151-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "D (176-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical (including Podiatry)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        75,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "A: $25 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $26/$27/$28",
+      "unit": "per visit (minimum $26 at 101–150%, $27 at 151–175%, $28 at 176–200% FPG)"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health (including Psychiatry)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        75,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "A: $25 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $26/$27/$28",
+      "unit": "per visit (minimum $26 at 101–150%, $27 at 151–175%, $28 at 176–200% FPG)"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Preventative",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        60,
+        75,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "A: $60 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $61/$62/$63",
+      "unit": "per visit (minimum $61 at 101–150%, $62 at 151–175%, $63 at 176–200% FPG)"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Restorative",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        70,
+        75,
+        50,
+        25
+      ],
+      "note": "A: $70 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $71/$72/$73"
+    },
+    {
+      "service": "lab",
+      "item": "Lab, X-Ray, EKG, Immunizations",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        75,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "A: $10 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $11/$12/$13",
+      "unit": "(minimum $11 at 101–150%, $12 at 151–175%, $13 at 176–200% FPG)"
+    },
+    {
+      "service": "other",
+      "item": "Complimentary and Alternative Medicine or Chiropractic",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        35,
+        75,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "A: $35 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $36/$37/$38",
+      "unit": "per visit (minimum $36 at 101–150%, $37 at 151–175%, $38 at 176–200% FPG)"
+    },
+    {
+      "service": "other",
+      "item": "Nutrition",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        5,
+        75,
+        50,
+        25
+      ],
+      "note": "A: $5 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $6/$7/$8"
+    },
+    {
+      "service": "medical",
+      "item": "Other Specialty, Endocrinology, Neurology",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        55,
+        75,
+        50,
+        25
+      ],
+      "note": "A: $55 Nominal Fee; B-D printed as patient pays 25%/50%/75% of charges, minimums $56/$57/$58"
+    },
+    {
+      "service": "medical",
+      "item": "Non-C-Section Delivery*",
+      "type": "flat",
+      "amounts": [
+        950,
+        1220,
+        1491,
+        1762
+      ],
+      "note": "* Multiple Births - each additional baby is $500"
+    },
+    {
+      "service": "medical",
+      "item": "Cesarean Section Delivery*",
+      "type": "flat",
+      "amounts": [
+        1186,
+        1525,
+        1864,
+        2203
+      ],
+      "note": "* Multiple Births - each additional baby is $500"
+    }
+  ],
+  "notes": "Patients at or below 100% FPG get a full discount and pay a nominal fee (Slide A). Sliding fees go up to 200% FPG; above 200% (E) pays the full fee. Supply/lab costs that go with services (dentures, crowns, bridges, etc.) are billed on top at actual cost. Some in-office surgeries/procedures or injectables are billed separately at cost. The CFO/CEO can approve fee waivers. Tiers use the fee table's bands (101-150, 151-175, 176-200). The income finder table's header prints different bands (101-138, 139-159, 160-200), but its dollar limits match 150/175/200%. The schedule is dated only 'as of 2026'. A footnote says 'Based on 2022 HHS poverty Guidelines', but the dollar limits ($15,960 base, +$5,680 per extra person) are not 2022 values.",
+  "oid": "040310",
+  "organization": "Borinquen Health Care Center Inc",
+  "status": "verified",
+  "source_url": "https://borinquenhealth.org/about/payment-info/",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5995d3ec551ab3d2354bdf4c033d4c90e390adcd47df8907c5103717b51178c7",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

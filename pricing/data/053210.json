@@ -1,0 +1,332 @@
+{
+  "effective": "2025-01-08",
+  "fpg_year": 2024,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0 - 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151 - 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "176 - 200%",
+      "max_fpg": 200
+    },
+    {
+      "label": "201 - 400%",
+      "max_fpg": 400
+    },
+    {
+      "label": "401% - 600%",
+      "max_fpg": 600
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical and Behavioral Health Visits",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        65,
+        80
+      ],
+      "unit": "per visit if paid at the visit with proof of income (more if paid later); includes lab and vaccines",
+      "note": "Pay Today (with current proof of income)",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical and Behavioral Health Visits",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        65,
+        80
+      ],
+      "unit": "per visit if paid at the visit with proof of income (more if paid later); includes lab and vaccines",
+      "note": "Pay Today (with current proof of income)",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Medical and Behavioral Health Visits",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        130,
+        160
+      ],
+      "unit": "per visit",
+      "note": "Pay Later"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical and Behavioral Health Visits",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        130,
+        160
+      ],
+      "unit": "per visit",
+      "note": "Pay Later"
+    },
+    {
+      "service": "dental",
+      "item": "Oral Health Visits",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        65,
+        80
+      ],
+      "unit": "per visit if paid at the visit with proof of income (more if paid later)",
+      "note": "Pay Today (with current proof of income)",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Oral Health Visits",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60,
+        130,
+        160
+      ],
+      "unit": "per visit",
+      "note": "Pay Later"
+    },
+    {
+      "service": "medical",
+      "item": "Repeat Visit Discounted Fee",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        40,
+        50
+      ],
+      "note": "For above services (medical, behavioral health, oral health visits) within 30 days of last visit; Pay Today (with current proof of income)"
+    },
+    {
+      "service": "behavioral",
+      "item": "Repeat Visit Discounted Fee",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        40,
+        50
+      ],
+      "note": "For above services (medical, behavioral health, oral health visits) within 30 days of last visit; Pay Today (with current proof of income)"
+    },
+    {
+      "service": "dental",
+      "item": "Repeat Visit Discounted Fee",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        40,
+        50
+      ],
+      "note": "For above services (medical, behavioral health, oral health visits) within 30 days of last visit; Pay Today (with current proof of income)"
+    },
+    {
+      "service": "medical",
+      "item": "Repeat Visit Discounted Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        50,
+        60
+      ],
+      "note": "For above services within 30 days of last visit; Pay Later"
+    },
+    {
+      "service": "behavioral",
+      "item": "Repeat Visit Discounted Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        50,
+        60
+      ],
+      "note": "For above services within 30 days of last visit; Pay Later"
+    },
+    {
+      "service": "dental",
+      "item": "Repeat Visit Discounted Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        50,
+        60
+      ],
+      "note": "For above services within 30 days of last visit; Pay Later"
+    },
+    {
+      "service": "medical",
+      "item": "School-Aged Children: Medical and Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "note": "Pay Today; reduced fees for school-aged children at Teen Center and School-Based Health Centers only"
+    },
+    {
+      "service": "behavioral",
+      "item": "School-Aged Children: Medical and Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        3,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "note": "Pay Today; reduced fees for school-aged children at Teen Center and School-Based Health Centers only"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Group Visits",
+      "type": "flat",
+      "amounts": [
+        5,
+        8,
+        10,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Inpatient Visits & Procedures",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        130,
+        130
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Deliveries",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        130,
+        130
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Ryan White (LHL) Medical, Behavioral Health and Dental Visits",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        20,
+        20,
+        20
+      ],
+      "note": "Ryan White (LHL) program patients"
+    },
+    {
+      "service": "behavioral",
+      "item": "Ryan White (LHL) Medical, Behavioral Health and Dental Visits",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        20,
+        20,
+        20
+      ],
+      "note": "Ryan White (LHL) program patients"
+    },
+    {
+      "service": "dental",
+      "item": "Ryan White (LHL) Medical, Behavioral Health and Dental Visits",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        20,
+        20,
+        20
+      ],
+      "note": "Ryan White (LHL) program patients"
+    }
+  ],
+  "notes": "All inclusive fees include laboratory services and vaccinations delivered on the date of service. 'Pay Today' discount requires proof of one month's income from the last 90 days and family size (paystubs, W-2s, taxes, unemployment letter, employer letter and/or self-attestation, or rental/alimony/social security/disability/retirement income); 'Pay Later' prices are higher. 201%-600% FPL tiers are not provided through federal grant funding. School-aged children fees apply at Teen Center and School-Based Health Centers only. No patient is ever turned away because of an inability to pay. Page 2 'Fees for Other Services' table combined. FPG year is not printed; 2024 assumed because the document is dated 01/08/2025, before the 2025 guidelines were published.",
+  "oid": "053210",
+  "organization": "Erie Family Health Center",
+  "status": "verified",
+  "source_url": "https://www.eriefamilyhealth.org/wp-content/uploads/2025/01/SFS-Program_-PBA-chart-14x8.5-2025-01.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f4876a0b050ef69f6adb4ba61e5af71d397fef6c1e3c5985267f19100944e020",
+  "found_on": "https://www.eriefamilyhealth.org/paying-for-your-visit/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

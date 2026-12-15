@@ -1,0 +1,1824 @@
+{
+  "effective": "2026-04-30",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Level 0 (100% or less)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level 1 (101%-138%)",
+      "max_fpg": 138
+    },
+    {
+      "label": "Level 2 (139%-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level 3 (151%-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Level 4 (176%-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "notes": "Combined the 2026 Medical & Behavioral nominal fee scale (main doc) with the separate 2026 Dental Sliding Scale Fee document (https://www.siumed.org/sites/default/files/2026-04/2026%20Dental%20Sliding%20Scale%20Fee%20-%20ADA%20checked.pdf, 'Effective 4.30.26'), which the main doc refers to for dental costs by procedure. The effective date comes from the dental document; the medical/BH document prints no date. Local specialists and hospitals are not covered and have their own financial assistance. Dental lab fees are built into the dental fee schedule. Page 4 of the dental doc repeats the page 3 restorative table and is transcribed once. Some dental amounts are printed out of sequence (e.g. D1510/D1520 Slide 2 $88 is lower than Slide 1 $100; D1550/D1555 Slide 1 $75) and are transcribed as printed. On the 'cure on' rows the Slide amounts are higher than the full fee (e.g. D5650: full fee $35, Slide 0 $52); these are also as printed. Pre-review fix: D1510/D1520 print $100 then $88 and D1550/D1555 print $75 out of sequence; those cells are left blank (ask the center) instead of transcribed as printed.",
+  "fees": [
+    {
+      "service": "medical",
+      "item": "MEDICAL & BEHAVIORAL CARE",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Nominal fee"
+    },
+    {
+      "service": "behavioral",
+      "item": "MEDICAL & BEHAVIORAL CARE",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Nominal fee"
+    },
+    {
+      "service": "dental",
+      "item": "D0120 Periodic oral evaluation",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        21,
+        30,
+        39
+      ],
+      "primary": true,
+      "note": "Full fee $60"
+    },
+    {
+      "service": "dental",
+      "item": "D0140 Limited oral evaluation",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        21,
+        30,
+        39
+      ],
+      "note": "Full fee $60"
+    },
+    {
+      "service": "dental",
+      "item": "D0150 Comp oral eval-new/estab pat",
+      "type": "flat",
+      "amounts": [
+        3,
+        13,
+        23,
+        33,
+        42
+      ],
+      "note": "Full fee $65"
+    },
+    {
+      "service": "dental",
+      "item": "D0210 Intraoral-complete series (bw)",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        35,
+        50,
+        65
+      ],
+      "note": "Full fee $100"
+    },
+    {
+      "service": "dental",
+      "item": "D0220 Intraoral-periapical-1st film",
+      "type": "flat",
+      "amounts": [
+        1,
+        6,
+        10,
+        15,
+        19
+      ],
+      "note": "Full fee $29"
+    },
+    {
+      "service": "dental",
+      "item": "D0230 Intraoral-periapical-each additional",
+      "type": "flat",
+      "amounts": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ],
+      "note": "Full fee $26"
+    },
+    {
+      "service": "dental",
+      "item": "D0270 Bitewing-single film",
+      "type": "flat",
+      "amounts": [
+        2,
+        7,
+        12,
+        17,
+        21
+      ],
+      "note": "Full fee $33"
+    },
+    {
+      "service": "dental",
+      "item": "D0272 Bitewings-two films",
+      "type": "flat",
+      "amounts": [
+        2,
+        8,
+        15,
+        21,
+        27
+      ],
+      "note": "Full fee $42"
+    },
+    {
+      "service": "dental",
+      "item": "D0273 Bitewings-three films",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        20,
+        29,
+        38
+      ],
+      "note": "Full fee $58"
+    },
+    {
+      "service": "dental",
+      "item": "D0274 Bitewings-four films",
+      "type": "flat",
+      "amounts": [
+        3,
+        13,
+        23,
+        33,
+        43
+      ],
+      "note": "Full fee $66"
+    },
+    {
+      "service": "dental",
+      "item": "D0330 Panoramic film",
+      "type": "flat",
+      "amounts": [
+        6,
+        24,
+        42,
+        60,
+        78
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D1110 Prophylaxis - Adult",
+      "type": "flat",
+      "amounts": [
+        4,
+        16,
+        28,
+        40,
+        52
+      ],
+      "note": "Full fee $80"
+    },
+    {
+      "service": "dental",
+      "item": "D1120 Prophylaxis-child (0-18)",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        21,
+        30,
+        39
+      ],
+      "note": "Full fee $60"
+    },
+    {
+      "service": "dental",
+      "item": "D1206 Topical fluoride varnish (0-18)",
+      "type": "flat",
+      "amounts": [
+        3,
+        11,
+        19,
+        28,
+        36
+      ],
+      "note": "Full fee $55"
+    },
+    {
+      "service": "dental",
+      "item": "D1206 Topical flouride varnish (19-20)",
+      "type": "flat",
+      "amounts": [
+        3,
+        11,
+        19,
+        28,
+        36
+      ],
+      "note": "Full fee $55"
+    },
+    {
+      "service": "dental",
+      "item": "D1208 Topical Appl of Flour Excel Varn (0-18)",
+      "type": "flat",
+      "amounts": [
+        3,
+        11,
+        19,
+        28,
+        36
+      ],
+      "note": "Full fee $55"
+    },
+    {
+      "service": "dental",
+      "item": "D1208 Topical Appl of Four Exclud Propy (19-20)",
+      "type": "flat",
+      "amounts": [
+        3,
+        11,
+        19,
+        28,
+        36
+      ],
+      "note": "Full fee $55"
+    },
+    {
+      "service": "dental",
+      "item": "D1351 Sealant-per tooth",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        21,
+        30,
+        39
+      ],
+      "unit": "per tooth",
+      "note": "Full fee $60"
+    },
+    {
+      "service": "dental",
+      "item": "D1354 SDF - Arresting Medication",
+      "type": "flat",
+      "amounts": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "note": "Full fee $10"
+    },
+    {
+      "service": "dental",
+      "item": "D1510 Space maint-fixed-unilateral",
+      "type": "flat",
+      "amounts": [
+        63,
+        null,
+        null,
+        175,
+        213
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D1516 Space maint-fixed-bilateral,maxillary",
+      "type": "flat",
+      "amounts": [
+        75,
+        150,
+        175,
+        300,
+        375
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D1517 space maint-fixed-bilateral,mandibular",
+      "type": "flat",
+      "amounts": [
+        75,
+        150,
+        175,
+        300,
+        375
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D1520 Space Maintainer Removable Unilateral",
+      "type": "flat",
+      "amounts": [
+        63,
+        null,
+        null,
+        175,
+        213
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D1526 Space maint-removeable-bilat,maxillary",
+      "type": "flat",
+      "amounts": [
+        75,
+        150,
+        175,
+        300,
+        375
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D1527 Space maint-removeable-bilat,madibular",
+      "type": "flat",
+      "amounts": [
+        75,
+        150,
+        175,
+        300,
+        375
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D1550 Re-cement/bnd space maint",
+      "type": "flat",
+      "amounts": [
+        6,
+        null,
+        44,
+        63,
+        81
+      ],
+      "note": "Full fee $125"
+    },
+    {
+      "service": "dental",
+      "item": "D1555 Removal of fixed space maint",
+      "type": "flat",
+      "amounts": [
+        6,
+        null,
+        44,
+        63,
+        81
+      ],
+      "note": "Full fee $125"
+    },
+    {
+      "service": "dental",
+      "item": "D2140 Amalgam-1 surf. prim/perm",
+      "type": "flat",
+      "amounts": [
+        8,
+        30,
+        53,
+        75,
+        98
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D2150 Amalgam-2 surf. prim/perm",
+      "type": "flat",
+      "amounts": [
+        9,
+        35,
+        61,
+        88,
+        114
+      ],
+      "note": "Full fee $175"
+    },
+    {
+      "service": "dental",
+      "item": "D2160 Amalgam-3 surf. prim/perm",
+      "type": "flat",
+      "amounts": [
+        11,
+        45,
+        79,
+        113,
+        146
+      ],
+      "note": "Full fee $225"
+    },
+    {
+      "service": "dental",
+      "item": "D2161 Amalgam-4+ surf. prim/perm",
+      "type": "flat",
+      "amounts": [
+        14,
+        55,
+        96,
+        138,
+        179
+      ],
+      "note": "Full fee $275"
+    },
+    {
+      "service": "dental",
+      "item": "D2330 Resin-one surface, anterior",
+      "type": "flat",
+      "amounts": [
+        8,
+        30,
+        53,
+        75,
+        98
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D2331 Resin-two surfaces, anterior",
+      "type": "flat",
+      "amounts": [
+        9,
+        35,
+        61,
+        88,
+        114
+      ],
+      "note": "Full fee $175"
+    },
+    {
+      "service": "dental",
+      "item": "D2332 Resin-three surfaces, anterior",
+      "type": "flat",
+      "amounts": [
+        11,
+        45,
+        79,
+        113,
+        146
+      ],
+      "note": "Full fee $225"
+    },
+    {
+      "service": "dental",
+      "item": "D2335 Resin-4+ w/incis angle-anterior",
+      "type": "flat",
+      "amounts": [
+        14,
+        55,
+        96,
+        138,
+        179
+      ],
+      "note": "Full fee $275"
+    },
+    {
+      "service": "dental",
+      "item": "D2391 Resin composite-1s, posterior",
+      "type": "flat",
+      "amounts": [
+        8,
+        30,
+        53,
+        75,
+        98
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D2392 Resin composite-2s, posterior",
+      "type": "flat",
+      "amounts": [
+        9,
+        35,
+        61,
+        88,
+        114
+      ],
+      "note": "Full fee $175"
+    },
+    {
+      "service": "dental",
+      "item": "D2393 Resin composite-3s, posterior",
+      "type": "flat",
+      "amounts": [
+        11,
+        45,
+        79,
+        113,
+        146
+      ],
+      "note": "Full fee $225"
+    },
+    {
+      "service": "dental",
+      "item": "D2394 Resin composite-4+s, posterior",
+      "type": "flat",
+      "amounts": [
+        14,
+        55,
+        96,
+        138,
+        179
+      ],
+      "note": "Full fee $275"
+    },
+    {
+      "service": "dental",
+      "item": "D2740 Crown - porcelain/ceramic",
+      "type": "flat",
+      "amounts": [
+        160,
+        340,
+        520,
+        700,
+        880
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D2750 Crown - porc fuse high noble mtl",
+      "type": "flat",
+      "amounts": [
+        190,
+        460,
+        730,
+        1000,
+        1270
+      ],
+      "note": "Full fee $1,800"
+    },
+    {
+      "service": "dental",
+      "item": "D2751 Crown-porc fused to base metal",
+      "type": "flat",
+      "amounts": [
+        160,
+        340,
+        520,
+        700,
+        880
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D2752 Crown - porc fused noble metal",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D2791 Crown - full cast base metal",
+      "type": "flat",
+      "amounts": [
+        160,
+        340,
+        520,
+        700,
+        880
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D2792 Crown-full cast noble metal",
+      "type": "flat",
+      "amounts": [
+        190,
+        460,
+        730,
+        1000,
+        1270
+      ],
+      "note": "Full fee $1,800"
+    },
+    {
+      "service": "dental",
+      "item": "D2920 Re-cement or re-bond crown",
+      "type": "flat",
+      "amounts": [
+        6,
+        25,
+        44,
+        63,
+        81
+      ],
+      "note": "Full fee $125"
+    },
+    {
+      "service": "dental",
+      "item": "D2930 Prefab stain steel crn-primary tooth",
+      "type": "flat",
+      "amounts": [
+        120,
+        180,
+        240,
+        300,
+        360
+      ],
+      "note": "Full fee $400"
+    },
+    {
+      "service": "dental",
+      "item": "D2940 Protective Restoration",
+      "type": "flat",
+      "amounts": [
+        4,
+        17,
+        30,
+        43,
+        55
+      ],
+      "note": "Full fee $85"
+    },
+    {
+      "service": "dental",
+      "item": "D2950 Core buildup, include any pins",
+      "type": "flat",
+      "amounts": [
+        11,
+        45,
+        79,
+        113,
+        146
+      ],
+      "note": "Full fee $225"
+    },
+    {
+      "service": "dental",
+      "item": "D4321 Provisional splinting-extracor",
+      "type": "flat",
+      "amounts": [
+        9,
+        35,
+        61,
+        88,
+        114
+      ],
+      "note": "Full fee $175"
+    },
+    {
+      "service": "dental",
+      "item": "D4341 Perio scale&root pln-4+per quad",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per quad",
+      "note": "Full fee $35; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D4342 Perio scale & root pln-1-3th quad",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Full fee $25; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D4346 Scale, Gingival Inflam-Full Mth",
+      "type": "flat",
+      "amounts": [
+        4,
+        15,
+        26,
+        38,
+        49
+      ],
+      "note": "Full fee $75"
+    },
+    {
+      "service": "dental",
+      "item": "D4355 Full mouth debridemnt,eval/diag",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        35,
+        50,
+        65
+      ],
+      "note": "Full fee $100"
+    },
+    {
+      "service": "dental",
+      "item": "D4910 Periodontal maintenance",
+      "type": "flat",
+      "amounts": [
+        8,
+        30,
+        53,
+        75,
+        98
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D5110 Complete denture - maxillary",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D5120 Complete denture - mandibular",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D5130 Immediate Denture - maxillary",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D5140 Immediate denture - mandibular",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D5211 Maxillary partial - resin base",
+      "type": "flat",
+      "amounts": [
+        143,
+        272,
+        401,
+        530,
+        659
+      ],
+      "note": "Full fee $860"
+    },
+    {
+      "service": "dental",
+      "item": "D5212 Mandibular partial - resin base",
+      "type": "flat",
+      "amounts": [
+        143,
+        272,
+        401,
+        530,
+        659
+      ],
+      "note": "Full fee $860"
+    },
+    {
+      "service": "dental",
+      "item": "D5213 Maxil partial-metal Base W/sdls",
+      "type": "flat",
+      "amounts": [
+        190,
+        460,
+        730,
+        1000,
+        1270
+      ],
+      "note": "Full fee $1,800"
+    },
+    {
+      "service": "dental",
+      "item": "D5214 Mand partial-metal base w/sdls",
+      "type": "flat",
+      "amounts": [
+        190,
+        460,
+        730,
+        1000,
+        1270
+      ],
+      "note": "Full fee $1,800"
+    },
+    {
+      "service": "dental",
+      "item": "D5225 Maxil partial-flex base incl cl",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D5226 Mand partial-flex base incl cl",
+      "type": "flat",
+      "amounts": [
+        175,
+        400,
+        625,
+        850,
+        1075
+      ],
+      "note": "Full fee $1,500"
+    },
+    {
+      "service": "dental",
+      "item": "D5282 Removable unilat part denture 1 pc cast metal,mandibar",
+      "type": "flat",
+      "amounts": [
+        150,
+        300,
+        450,
+        600,
+        750
+      ],
+      "note": "Full fee $1,000"
+    },
+    {
+      "service": "dental",
+      "item": "D5283 Removable unilat part denture 1 pc cast metal,mandibular",
+      "type": "flat",
+      "amounts": [
+        150,
+        300,
+        450,
+        600,
+        750
+      ],
+      "note": "Full fee $1,000"
+    },
+    {
+      "service": "dental",
+      "item": "D5284 Removable unilat part denture 1 pc cast metal,per arch",
+      "type": "flat",
+      "amounts": [
+        130,
+        220,
+        310,
+        400,
+        490
+      ],
+      "unit": "per arch",
+      "note": "Full fee $600"
+    },
+    {
+      "service": "dental",
+      "item": "D5410 Adjust complete denture-maxil",
+      "type": "flat",
+      "amounts": [
+        3,
+        10,
+        18,
+        25,
+        33
+      ],
+      "note": "Full fee $50"
+    },
+    {
+      "service": "dental",
+      "item": "D5411 Adjust complete denture-mand",
+      "type": "flat",
+      "amounts": [
+        3,
+        10,
+        18,
+        25,
+        33
+      ],
+      "note": "Full fee $50"
+    },
+    {
+      "service": "dental",
+      "item": "D5421 Adjust partial denture-maxil",
+      "type": "flat",
+      "amounts": [
+        3,
+        10,
+        18,
+        25,
+        33
+      ],
+      "note": "Full fee $50"
+    },
+    {
+      "service": "dental",
+      "item": "D5422 Adjust partial denture-mand",
+      "type": "flat",
+      "amounts": [
+        3,
+        10,
+        18,
+        25,
+        33
+      ],
+      "note": "Full fee $50"
+    },
+    {
+      "service": "dental",
+      "item": "D5510 Repair complete denture base",
+      "type": "flat",
+      "amounts": [
+        56,
+        74,
+        92,
+        110,
+        128
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D5511 Repair lwr full denture base",
+      "type": "flat",
+      "amounts": [
+        56,
+        74,
+        92,
+        110,
+        128
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D5512 Repair Broken complete denture base - Maxillary",
+      "type": "flat",
+      "amounts": [
+        56,
+        74,
+        92,
+        110,
+        128
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D5520 Replace teeth-comp dent (ea th)",
+      "type": "flat",
+      "amounts": [
+        14,
+        27,
+        40,
+        53,
+        65
+      ],
+      "unit": "each tooth",
+      "note": "Full fee $85"
+    },
+    {
+      "service": "dental",
+      "item": "D5520 Replace teeth-comp dent (ea th) (cure on)",
+      "type": "flat",
+      "amounts": [
+        54,
+        67,
+        80,
+        93,
+        105
+      ],
+      "unit": "each tooth",
+      "note": "Full fee $85"
+    },
+    {
+      "service": "dental",
+      "item": "D5610 Repair resin denture base",
+      "type": "flat",
+      "amounts": [
+        56,
+        74,
+        92,
+        110,
+        128
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D5611 Repair Resin Partial Denture Base, Mandibular",
+      "type": "flat",
+      "amounts": [
+        56,
+        74,
+        92,
+        110,
+        128
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D5612 Repair Broken Complete Denture Base, Maxillary",
+      "type": "flat",
+      "amounts": [
+        56,
+        74,
+        92,
+        110,
+        128
+      ],
+      "note": "Full fee $120"
+    },
+    {
+      "service": "dental",
+      "item": "D5621 Repair Cast Partial Framework, Mandibular",
+      "type": "flat",
+      "amounts": [
+        58,
+        80,
+        103,
+        125,
+        148
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D5622 Repair Cast Partial Framework, Maxillary",
+      "type": "flat",
+      "amounts": [
+        58,
+        80,
+        103,
+        125,
+        148
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D5630 Rpr or rplce brkn clasp, per th",
+      "type": "flat",
+      "amounts": [
+        37,
+        57,
+        77,
+        98,
+        118
+      ],
+      "unit": "per tooth",
+      "note": "Full fee $135"
+    },
+    {
+      "service": "dental",
+      "item": "D5640 Replace broken teeth-per tooth",
+      "type": "flat",
+      "amounts": [
+        17,
+        37,
+        57,
+        78,
+        98
+      ],
+      "unit": "per tooth",
+      "note": "Full fee $135"
+    },
+    {
+      "service": "dental",
+      "item": "D5640 Replace broken teeth-per tooth (cure on)",
+      "type": "flat",
+      "amounts": [
+        57,
+        77,
+        97,
+        118,
+        138
+      ],
+      "unit": "per tooth",
+      "note": "Full fee $135"
+    },
+    {
+      "service": "dental",
+      "item": "D5650 Add tooth to exist part denture",
+      "type": "flat",
+      "amounts": [
+        12,
+        17,
+        22,
+        28,
+        33
+      ],
+      "note": "Full fee $35"
+    },
+    {
+      "service": "dental",
+      "item": "D5650 Add tooth to exist part denture (cure on)",
+      "type": "flat",
+      "amounts": [
+        52,
+        57,
+        62,
+        68,
+        73
+      ],
+      "note": "Full fee $35"
+    },
+    {
+      "service": "dental",
+      "item": "D5710 Rebase complete maxil denture",
+      "type": "flat",
+      "amounts": [
+        118,
+        170,
+        223,
+        275,
+        328
+      ],
+      "note": "Full fee $350"
+    },
+    {
+      "service": "dental",
+      "item": "D5711 Rebase complete mand denture",
+      "type": "flat",
+      "amounts": [
+        118,
+        170,
+        223,
+        275,
+        328
+      ],
+      "note": "Full fee $350"
+    },
+    {
+      "service": "dental",
+      "item": "D5720 Rebase maxil partial denture",
+      "type": "flat",
+      "amounts": [
+        118,
+        170,
+        223,
+        275,
+        328
+      ],
+      "note": "Full fee $350"
+    },
+    {
+      "service": "dental",
+      "item": "D5721 Rebase mand partial denture",
+      "type": "flat",
+      "amounts": [
+        118,
+        170,
+        223,
+        275,
+        328
+      ],
+      "note": "Full fee $350"
+    },
+    {
+      "service": "dental",
+      "item": "D5730 Reline Complete Maxillary Denture, Chairside",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Full fee $100; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D5731 Reline complete man-chairside",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Full fee $100; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D5740 Reline Maxillary Parital Denture, Chairside",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Full fee $100; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D5741 Reline Mandibular Partial Denture, Chairside",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Full fee $100; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D5750 Reline complete maxillary (lab)",
+      "type": "flat",
+      "amounts": [
+        113,
+        150,
+        188,
+        225,
+        263
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D5751 Reline complete mand (lab)",
+      "type": "flat",
+      "amounts": [
+        113,
+        150,
+        188,
+        225,
+        263
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D5760 Reline Maxillary Partial Denture, Laboratory",
+      "type": "flat",
+      "amounts": [
+        113,
+        150,
+        188,
+        225,
+        263
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D5761 Reline Mandibular Partial Denture, Laboratory",
+      "type": "flat",
+      "amounts": [
+        113,
+        150,
+        188,
+        225,
+        263
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D5820 Interim partial denture, Maxillary",
+      "type": "flat",
+      "amounts": [
+        230,
+        320,
+        410,
+        500,
+        590
+      ],
+      "note": "Full fee $600"
+    },
+    {
+      "service": "dental",
+      "item": "D5821 Interim partial denture, Mandibular",
+      "type": "flat",
+      "amounts": [
+        230,
+        320,
+        410,
+        500,
+        590
+      ],
+      "note": "Full fee $600"
+    },
+    {
+      "service": "dental",
+      "item": "D6210 Pontic-cast high noble metal",
+      "type": "flat",
+      "amounts": [
+        160,
+        340,
+        520,
+        700,
+        880
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D6211 Pontic-cast predominantly base",
+      "type": "flat",
+      "amounts": [
+        150,
+        300,
+        450,
+        600,
+        750
+      ],
+      "note": "Full fee $1,000"
+    },
+    {
+      "service": "dental",
+      "item": "D6212 Pontic-cast noble metal",
+      "type": "flat",
+      "amounts": [
+        160,
+        340,
+        520,
+        700,
+        880
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D6751 Retainer cm-porc fuse base met",
+      "type": "flat",
+      "amounts": [
+        110,
+        290,
+        470,
+        650,
+        830
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D6752 Retainer cm-porc fused nob met",
+      "type": "flat",
+      "amounts": [
+        110,
+        290,
+        470,
+        650,
+        830
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D6790 Retainer cm-full cast hi nob",
+      "type": "flat",
+      "amounts": [
+        110,
+        290,
+        470,
+        650,
+        830
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D6791 Retainer cm- full cast base",
+      "type": "flat",
+      "amounts": [
+        100,
+        250,
+        400,
+        550,
+        700
+      ],
+      "note": "Full fee $1,000"
+    },
+    {
+      "service": "dental",
+      "item": "D6792 Retainer cm-full cast nob met",
+      "type": "flat",
+      "amounts": [
+        110,
+        290,
+        470,
+        650,
+        830
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D7140 Extract,erupted th/exposed rt",
+      "type": "flat",
+      "amounts": [
+        9,
+        35,
+        61,
+        88,
+        114
+      ],
+      "note": "Full fee $175"
+    },
+    {
+      "service": "dental",
+      "item": "D7210 Extract, erupted th, rem oth",
+      "type": "flat",
+      "amounts": [
+        13,
+        50,
+        88,
+        125,
+        163
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D7220 Extraction-impacted/soft tis",
+      "type": "flat",
+      "amounts": [
+        30,
+        120,
+        210,
+        300,
+        390
+      ],
+      "note": "Full fee $600"
+    },
+    {
+      "service": "dental",
+      "item": "D7230 Extraction-impacted/part bony",
+      "type": "flat",
+      "amounts": [
+        40,
+        160,
+        280,
+        400,
+        520
+      ],
+      "note": "Full fee $800"
+    },
+    {
+      "service": "dental",
+      "item": "D7240 Extraction-impacted/compl bony",
+      "type": "flat",
+      "amounts": [
+        50,
+        200,
+        350,
+        500,
+        650
+      ],
+      "note": "Full fee $1,000"
+    },
+    {
+      "service": "dental",
+      "item": "D7250 Removal residual tooth roots",
+      "type": "flat",
+      "amounts": [
+        13,
+        50,
+        88,
+        125,
+        163
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D7286 Incisional biop oral tiss-soft",
+      "type": "flat",
+      "amounts": [
+        13,
+        50,
+        88,
+        125,
+        163
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D7291 T/SC Fiberotomy, B/R",
+      "type": "flat",
+      "amounts": [
+        13,
+        50,
+        88,
+        125,
+        163
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D7310 Alveoloplasty w/ext 4+ /quad",
+      "type": "flat",
+      "amounts": [
+        20,
+        80,
+        140,
+        200,
+        260
+      ],
+      "unit": "per quad",
+      "note": "Full fee $400"
+    },
+    {
+      "service": "dental",
+      "item": "D7410 Excision benign lesion<=1.25cm",
+      "type": "flat",
+      "amounts": [
+        20,
+        80,
+        140,
+        200,
+        260
+      ],
+      "note": "Full fee $400"
+    },
+    {
+      "service": "dental",
+      "item": "D7411 Excision benign lesion>1.25cm",
+      "type": "flat",
+      "amounts": [
+        20,
+        80,
+        140,
+        200,
+        260
+      ],
+      "note": "Full fee $400"
+    },
+    {
+      "service": "dental",
+      "item": "D7471 Removal of exostosis-per site",
+      "type": "flat",
+      "amounts": [
+        20,
+        80,
+        140,
+        200,
+        260
+      ],
+      "unit": "per site",
+      "note": "Full fee $400"
+    },
+    {
+      "service": "dental",
+      "item": "D7510 Incis&drain abscess-intra soft",
+      "type": "flat",
+      "amounts": [
+        13,
+        50,
+        88,
+        125,
+        163
+      ],
+      "note": "Full fee $250"
+    },
+    {
+      "service": "dental",
+      "item": "D9110 Emerg treatment, palliative",
+      "type": "flat",
+      "amounts": [
+        6,
+        25,
+        44,
+        63,
+        81
+      ],
+      "note": "Full fee $125"
+    },
+    {
+      "service": "dental",
+      "item": "D9230 Analgesia/Nitrous Guide",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Full fee $10; slide cells blank"
+    },
+    {
+      "service": "dental",
+      "item": "D9310 Consultation-per session",
+      "type": "flat",
+      "amounts": [
+        6,
+        25,
+        44,
+        63,
+        81
+      ],
+      "unit": "per session",
+      "note": "Full fee $125"
+    },
+    {
+      "service": "dental",
+      "item": "D9944 Occlusal guards-hard appliance,full arch",
+      "type": "flat",
+      "amounts": [
+        100,
+        175,
+        250,
+        325,
+        400
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D9945 Occlusal guards-soft appliance, full arch",
+      "type": "flat",
+      "amounts": [
+        100,
+        175,
+        250,
+        325,
+        400
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D9946 Occlusal guards-hard appliance,partial arch",
+      "type": "flat",
+      "amounts": [
+        100,
+        175,
+        250,
+        325,
+        400
+      ],
+      "note": "Full fee $500"
+    },
+    {
+      "service": "dental",
+      "item": "D9995 Teledentisty - Real time",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        21,
+        30,
+        39
+      ],
+      "note": "Full fee $60"
+    },
+    {
+      "service": "dental",
+      "item": "D9996 Teledentisty - Information forwarded",
+      "type": "flat",
+      "amounts": [
+        3,
+        12,
+        21,
+        30,
+        39
+      ],
+      "note": "Full fee $60"
+    },
+    {
+      "service": "dental",
+      "item": "D3220 Therapeutic pulpotomy(exc rest)",
+      "type": "flat",
+      "amounts": [
+        8,
+        30,
+        53,
+        75,
+        98
+      ],
+      "note": "Full fee $150"
+    },
+    {
+      "service": "dental",
+      "item": "D3310 Root canal therapy - anterior",
+      "type": "flat",
+      "amounts": [
+        45,
+        180,
+        315,
+        450,
+        585
+      ],
+      "note": "Full fee $900"
+    },
+    {
+      "service": "dental",
+      "item": "D3320 Root canal therapy - bicuspid",
+      "type": "flat",
+      "amounts": [
+        60,
+        240,
+        420,
+        600,
+        780
+      ],
+      "note": "Full fee $1,200"
+    },
+    {
+      "service": "dental",
+      "item": "D3330 Root canal therapy - molar",
+      "type": "flat",
+      "amounts": [
+        75,
+        300,
+        525,
+        750,
+        975
+      ],
+      "note": "Full fee $1,500"
+    }
+  ],
+  "oid": "05E00466",
+  "organization": "Southern Illinois University School of Medicine",
+  "status": "verified",
+  "source_url": "https://www.siumed.org/sites/default/files/2026-04/2026%20Medical%20and%20bh%20sliding%20fee%20scale%20-%20ADA%20checked.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "e6b5f8c09215ed4f79be05758495752c925e71092800df779c747fca264e1663",
+  "found_on": "https://www.siumed.edu/fqhc-information",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

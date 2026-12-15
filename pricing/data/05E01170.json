@@ -1,0 +1,56 @@
+{
+  "effective": "2024-10-10",
+  "fpg_year": 2024,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "176-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding fee (Non-RW)",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Amounts printed in the 'For Internal Use Only' box of the Sliding Fee Application; the row does not name a service. The form covers medical and behavioral health services."
+    }
+  ],
+  "notes": "Over 200% FPG: full fee (not eligible). The fee levels appear only in the staff-use box of the application form. A separate $0 level for Ryan White Level 1 patients at 0-100% FPG ('$0 - RW L1 0-100%') is left out as a different program. Patients must meet with Benefit Navigation to discuss insurance options. Patients who do not provide income documentation within 60 days are charged the full fee. Eligibility lasts 6 months, then patients must reapply. The FPG year is not printed; 2024 is assumed from the 10/10/2024 effective date. The Spanish version (https://howardbrown.org/wp-content/uploads/2024/12/SlidingScaleFeeApplication_10.10.24-es-US.pdf) is the same form with the same amounts.",
+  "oid": "05E01170",
+  "organization": "Howard Brown Health Center",
+  "status": "verified",
+  "source_url": "https://howardbrown.org/wp-content/uploads/2024/10/SlidingScaleFeeApplication_10.10.24.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b5d0ff32fb1b4c43f1a4065c4cc045a8557c497ec25f6d01c8dbc0b30a697724",
+  "found_on": "https://howardbrown.org/patient-resources/sliding-scale/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

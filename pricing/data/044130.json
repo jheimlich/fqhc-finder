@@ -1,0 +1,142 @@
+{
+  "effective": "2024-02-01",
+  "fpg_year": 2024,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Provider Visit (E&M) and Procedures",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        35,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "A: lower of actual cost or $35 nominal fee; B-E: greater of nominal fee +$1 or 20%/40%/60%/80% of charges",
+      "unit": "per visit (at or below 100% FPG: $35 or actual cost if lower; above 100%: at least $36)"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Visit",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        48,
+        40,
+        30,
+        20,
+        10
+      ],
+      "primary": true,
+      "note": "A: lower of actual cost or $48 nominal fee; B-E: greater of nominal fee +$1 or 60%/70%/80%/90% of charges",
+      "unit": "per visit (at or below 100% FPG: $48 or actual cost if lower; above 100%: at least $49)"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Visit",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        30,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "A: lower of actual cost or $30 nominal fee; B-E: greater of nominal fee +$1 or 20%/40%/60%/80% of charges",
+      "unit": "per visit (at or below 100% FPG: $30 or actual cost if lower; above 100%: at least $31)"
+    },
+    {
+      "service": "other",
+      "item": "Immunizations, Injections, and Radiology",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        28,
+        40,
+        30,
+        20,
+        10
+      ],
+      "note": "A: lower of actual cost or $28 nominal fee; B-E: greater of nominal fee +$1 or 60%/70%/80%/90% of charges"
+    },
+    {
+      "service": "lab",
+      "item": "Comprehensive Laboratory**",
+      "type": "flat",
+      "amounts": [
+        30,
+        36,
+        42,
+        48,
+        54
+      ],
+      "primary": true,
+      "note": "A: lower of actual cost or $30 nominal fee; B-E flat fee. For patients on sliding fee A-E the charge for comprehensive lab services will always be less than the fee charged by the outside lab. Blood draw fees included.",
+      "unit": "(at or below 100% FPG: $30 or actual cost if lower; blood draw included)"
+    }
+  ],
+  "oid": "044130",
+  "organization": "Miami Beach Community Health Center Inc",
+  "status": "verified",
+  "source_url": "https://mymbchc.org/wp-content/uploads/2024/02/Sliding-Fee-Scale-2024-updated.png",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "3ff74217adc28859be1a996802978f522adceea47f397a94254688cf9a8f1114",
+  "found_on": "https://mymbchc.org/fees/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

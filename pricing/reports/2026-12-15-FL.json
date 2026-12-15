@@ -1,0 +1,1045 @@
+{
+  "scope": "FL",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "040210",
+      "organization": "Central Florida Health Care, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040210",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Dental, OB, Other Specialists",
+          "values": null
+        },
+        {
+          "oid": "040210",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Nutrition/Dietician",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "040210",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Radiology",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "040210",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-10-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040210",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slides B, C, D charge the nominal fee PLUS 25%, 50%, 75% of total cost of visit respectively; only the flat nominal fee is captured in amounts (percent portion recorded in row notes); Slide E (at or above 201%): 100% of charges, i.e. full charge",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040210.json",
+      "cost_usd": 0.2901,
+      "headline": {
+        "medical": [
+          25,
+          25,
+          25,
+          25
+        ],
+        "behavioral": [
+          25,
+          25,
+          25,
+          25
+        ],
+        "vision": [
+          25,
+          25,
+          25,
+          25
+        ],
+        "dental": [
+          50,
+          50,
+          50,
+          50
+        ],
+        "lab": [
+          25,
+          25,
+          25,
+          25
+        ],
+        "other": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "040250",
+      "organization": "Project Health, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2887,
+      "headline": {}
+    },
+    {
+      "oid": "040310",
+      "organization": "Borinquen Health Care Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040310",
+          "code": "fpg_income_mismatch",
+          "message": "Document's 100% income for 1 person is $15,560; 2026 guidelines say $15,960.",
+          "row": null,
+          "values": [
+            15560,
+            15960
+          ]
+        },
+        {
+          "oid": "040310",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040310",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Tier B-D minimum dollar amounts on the percent-of-charges rows (kept only in notes); Multiple births: $500 for each additional baby; 1-person 100% limit is printed as $15,560 in column A, but column B starts at $15,960.01",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040310.json",
+      "cost_usd": 0.9042,
+      "headline": {
+        "medical": [
+          25,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          25,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          60,
+          75,
+          50,
+          25
+        ],
+        "lab": [
+          10,
+          75,
+          50,
+          25
+        ],
+        "other": [
+          35,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "040320",
+      "organization": "Community Health of South Florida, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040320",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040320.json",
+      "cost_usd": 0.2139,
+      "headline": {
+        "medical": [
+          45,
+          60,
+          46,
+          33
+        ],
+        "dental": [
+          45,
+          60,
+          46,
+          33
+        ],
+        "behavioral": [
+          35,
+          60,
+          46,
+          33
+        ],
+        "vision": [
+          65,
+          60,
+          46,
+          33
+        ]
+      }
+    },
+    {
+      "oid": "040330",
+      "organization": "Jessie Trice Community Health System Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040340",
+      "organization": "Rural Health Care, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040370",
+      "organization": "Florida Community Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040380",
+      "organization": "North Florida Medical Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0412810",
+      "organization": "Tampa Family Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0412940",
+      "organization": "North Broward Hospital District",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0413190",
+      "organization": "Treasure Coast Community Health, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0413190",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Current Nominal Payment",
+          "values": null
+        },
+        {
+          "oid": "0413190",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "The Current Nominal Payment",
+          "values": null
+        },
+        {
+          "oid": "0413190",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Per-service-line discounts for pay categories B-E are not printed ('Discount Varies with Service Line'); the patient charge for these tiers is unknown, so ask the center",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0413190.json",
+      "cost_usd": 0.2172,
+      "headline": {
+        "other": [
+          25,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "0413580",
+      "organization": "Health Care Center for the Homeless Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0415310",
+      "organization": "Broward Community and Family Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041660",
+      "organization": "Community Health Centers, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.129,
+      "headline": {}
+    },
+    {
+      "oid": "041680",
+      "organization": "Family Health Centers of Southwest Florida, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041700",
+      "organization": "Collier Health Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3143,
+      "headline": {}
+    },
+    {
+      "oid": "041720",
+      "organization": "Central Florida Family Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041750",
+      "organization": "Suncoast Community Health Centers Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041750",
+          "code": "invalid_record",
+          "message": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2824,
+      "headline": {}
+    },
+    {
+      "oid": "042040",
+      "organization": "County of Pinellas",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0420630",
+      "organization": "I.m. Sulzbacher Center for the Homeless, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0423770",
+      "organization": "Northeast Florida Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042400",
+      "organization": "Camillus Health Concern Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "042400",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "042400",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/042400.json",
+      "cost_usd": 0.1773,
+      "headline": {
+        "medical": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "behavioral": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "042710",
+      "organization": "Trenton Medical Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "042710",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2511,
+      "headline": {}
+    },
+    {
+      "oid": "0438180",
+      "organization": "Citrus Health Network Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0438230",
+      "organization": "The Brevard Health Alliance, Inc.",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/0438230.json",
+      "cost_usd": 0.1526,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "behavioral": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "dental": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "pharmacy": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "oid": "044130",
+      "organization": "Miami Beach Community Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "044130",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Immunizations, Injections, and Radiology",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "044130",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "044130",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "044130",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Tiers B-E percent rows are 'greater of Nominal Fee +$1 or X% of charges' — the nominal+$1 floor is captured only in notes; Tier A is 'lower of actual cost or $X nominal fee' — captured as flat $X with the condition in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/044130.json",
+      "cost_usd": 0.2067,
+      "headline": {
+        "medical": [
+          35,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          48,
+          40,
+          30,
+          20,
+          10
+        ],
+        "behavioral": [
+          30,
+          80,
+          60,
+          40,
+          20
+        ],
+        "other": [
+          28,
+          40,
+          30,
+          20,
+          10
+        ],
+        "lab": [
+          30,
+          36,
+          42,
+          48,
+          54
+        ]
+      }
+    },
+    {
+      "oid": "0442450",
+      "organization": "Pancare of Florida, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "0442450",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044310",
+      "organization": "MCR Health Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "044310",
+          "code": "maybe_not_schedule",
+          "message": "One transcription says these files are not a price schedule.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "044310",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "044310",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "044310",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 166, 200, 400]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            166,
+            200,
+            400
+          ]
+        },
+        {
+          "oid": "044310",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Document is a Ryan White Part C program schedule (to 400% FPL); no general sliding fee schedule for the health center was provided",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/044310.json",
+      "cost_usd": 0.1559,
+      "headline": {
+        "medical": [
+          0,
+          80,
+          70,
+          60,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "0452890",
+      "organization": "Escambia Community Clinics, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045500",
+      "organization": "Premier Community Healthcare Group Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048050",
+      "organization": "BOND Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "049070",
+      "organization": "Community Health Centers Of Pinellas, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00012",
+      "organization": "Care Resource Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00013",
+      "organization": "Heart of Florida Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00220",
+      "organization": "Empower \"u\", Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1275,
+      "headline": {}
+    },
+    {
+      "oid": "04E00336",
+      "organization": "Neighborhood Medical Center Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00464",
+      "organization": "Florida Department of Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00465",
+      "organization": "Florida Department of Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00471",
+      "organization": "Genesis Community Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00479",
+      "organization": "Banyan Community Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00517",
+      "organization": "Rural Health Network of Monroe County, Florida, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00551",
+      "organization": "Health Care District of PALM Beach County",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00551",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00551.json",
+      "cost_usd": 0.2232,
+      "headline": {
+        "medical": [
+          30,
+          50,
+          70,
+          90
+        ],
+        "behavioral": [
+          30,
+          50,
+          70,
+          90
+        ],
+        "dental": [
+          30,
+          50,
+          70,
+          90
+        ],
+        "pharmacy": [
+          5,
+          7,
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "oid": "04E01069",
+      "organization": "Foundcare",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01069",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "MAMMOGRAM",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "04E01069",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "X-RAYS",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "04E01069",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01069.json",
+      "cost_usd": 0.2794,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          50,
+          55,
+          60,
+          65,
+          70
+        ],
+        "other": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "lab": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "vision": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "behavioral": [
+          15,
+          25,
+          35,
+          45,
+          55
+        ],
+        "pharmacy": [
+          5,
+          6.25,
+          7.5,
+          8.75,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "04E01089",
+      "organization": "Center for Family & Child Enrichment Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01228",
+      "organization": "Agape Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01256",
+      "organization": "Primary Care Medical Services of Poinciana, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01274",
+      "organization": "Whole Family Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01302",
+      "organization": "Centerplace Health, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01302",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01302.json",
+      "cost_usd": 0.2229,
+      "headline": {
+        "medical": [
+          15,
+          30,
+          45,
+          65
+        ],
+        "behavioral": [
+          20,
+          40,
+          60,
+          90
+        ],
+        "dental": [
+          30,
+          40,
+          55,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "04E01393",
+      "organization": "Metropolitan Charities, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01426",
+      "organization": "Ibis Healthcare, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01428",
+      "organization": "Florida Atlantic University",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01451",
+      "organization": "Space Coast Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01461",
+      "organization": "Sma Healthcare, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01506",
+      "organization": "Citrus County Rural Health Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 1.0446,
+      "headline": {}
+    },
+    {
+      "oid": "04E01540",
+      "organization": "Estella BYRD Whitman Wellness and Community Resource Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

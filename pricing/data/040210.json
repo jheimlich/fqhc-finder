@@ -1,0 +1,160 @@
+{
+  "effective": "2026-10-01",
+  "fpg_year": 2026,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "Slide A: 0% (At or below 100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B: 25% (At 101-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide C: 50% (At 151-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Slide D: 75% (At 175-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical, GYN, Behavioral Health, Optical",
+      "type": "flat",
+      "amounts": [
+        25,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical, GYN, Behavioral Health, Optical",
+      "type": "flat",
+      "amounts": [
+        25,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "vision",
+      "item": "Medical, GYN, Behavioral Health, Optical",
+      "type": "flat",
+      "amounts": [
+        25,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "dental",
+      "item": "Dental, OB, Other Specialists",
+      "type": "flat",
+      "amounts": [
+        50,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "medical",
+      "item": "Dental, OB, Other Specialists",
+      "type": "flat",
+      "amounts": [
+        50,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "other",
+      "item": "Dental, OB, Other Specialists",
+      "type": "flat",
+      "amounts": [
+        50,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "lab",
+      "item": "Lab",
+      "type": "flat",
+      "amounts": [
+        25,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "other",
+      "item": "Radiology",
+      "type": "flat",
+      "amounts": [
+        15,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    },
+    {
+      "service": "other",
+      "item": "Nutrition/Dietician",
+      "type": "flat",
+      "amounts": [
+        5,
+        null,
+        null,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Nominal fee; Slides B, C, D also pay 25%, 50%, 75% of total cost of visit respectively"
+    }
+  ],
+  "oid": "040210",
+  "organization": "Central Florida Health Care, Inc.",
+  "status": "verified",
+  "source_url": "https://cfhc.org/wp-content/uploads/2026/10/CFHC_Updated_Sliding_Fee_Application.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "50338f0738a206b600a73b049d755ee067cbadcc1090f5bb6ddd3bb8a1e8a7b0",
+  "found_on": "https://cfhc.org/sliding-fee-scale/",
+  "notes": "Slides B-D pay the nominal fee plus 25/50/75% of the visit cost; dollar amounts not printed, so left blank (ask the center).",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

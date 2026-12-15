@@ -1,0 +1,1393 @@
+{
+  "scope": "IL",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "050030",
+      "organization": "Community Health & Emergency Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050040",
+      "organization": "Shawnee Health Service and Development Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050060",
+      "organization": "Community Health Partnership of Illinois",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0510220",
+      "organization": "Primecare Community Health Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051030",
+      "organization": "Tca Health, Inc. NFP",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Additional services performed outside the office visit rate (% Pt Pay)",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Medical & Behavioral Health Sliding Fee Scale - fee",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Medical & Behavioral Health Sliding Fee Scale - % Pt Pay",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Office visit fee (Medical & Behavioral Health Sliding Fee Scale)",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Additional services performed outside the office visit rate (% Pt Pay)",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Health Sliding Fee Scale - fee",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Health Sliding Fee Scale - % Pt Pay",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Office visit fee (Dental Health Sliding Fee Scale)",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Additional services performed outside the office visit rate (% Pt Pay)",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical & Behavioral Health Sliding Fee Scale - fee",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical & Behavioral Health Sliding Fee Scale - % Pt Pay",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Office visit fee (Medical & Behavioral Health Sliding Fee Scale)",
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "051030",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/051030.json",
+      "cost_usd": 0.1439,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          45,
+          55,
+          65
+        ],
+        "behavioral": [
+          30,
+          40,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          40,
+          45,
+          50,
+          55,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "051050",
+      "organization": "Chicago Family Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0512480",
+      "organization": "Christian Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2122,
+      "headline": {}
+    },
+    {
+      "oid": "0512780",
+      "organization": "Tapestry 360 Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1457,
+      "headline": {}
+    },
+    {
+      "oid": "0515160",
+      "organization": "Greater Family Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0515160",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Nominal fee ($25 medical/behavioral incl. lab; $35 dental) not captured as a fee row because the schedule does not say which income categories it applies to",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0515160.json",
+      "cost_usd": 0.1437,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "051750",
+      "organization": "Access Community Health Network",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0518270",
+      "organization": "Asian Human Services Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0518330",
+      "organization": "Heartland Community Health Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051900",
+      "organization": "Heartland Alliance Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052130",
+      "organization": "Christopher Greater Area Rural Health Planning Corporation",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/052130.json",
+      "cost_usd": 0.1571,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          60,
+          90
+        ],
+        "behavioral": [
+          10,
+          15,
+          30,
+          45
+        ],
+        "lab": [
+          5,
+          15,
+          25,
+          35
+        ],
+        "other": [
+          5,
+          20,
+          35,
+          50
+        ],
+        "dental": [
+          20,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "052140",
+      "organization": "Henderson County Rural Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "052140",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (lab).",
+          "row": "Medical Lab",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "052140",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 167, 199]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            167,
+            199
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/052140.json",
+      "cost_usd": 0.1898,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          50,
+          65
+        ],
+        "dental": [
+          50,
+          60,
+          75,
+          90
+        ],
+        "lab": [
+          0,
+          60,
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "052180",
+      "organization": "Rural Health Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1138,
+      "headline": {}
+    },
+    {
+      "oid": "0526100",
+      "organization": "Vna Health Care, An Illinois Not-for-profit Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052760",
+      "organization": "Crusaders Central Clinic Association",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "053150",
+      "organization": "Community Health Improvement Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "053150",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "053150",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Asterisk on 'Household Size' definition has no matching footnote text printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/053150.json",
+      "cost_usd": 0.1392,
+      "headline": {
+        "medical": [
+          10,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "053210",
+      "organization": "Erie Family Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "053210",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "053210",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-08 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "053210",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 150, 175, 200, 400, 600]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            150,
+            175,
+            200,
+            400,
+            600
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/053210.json",
+      "cost_usd": 0.2541,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40,
+          65,
+          80
+        ],
+        "behavioral": [
+          25,
+          30,
+          35,
+          40,
+          65,
+          80
+        ],
+        "dental": [
+          35,
+          40,
+          45,
+          50,
+          65,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "053280",
+      "organization": "The Near North Health Service Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "053280",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Primary Care (In-Office or Telehealth)",
+          "values": null
+        },
+        {
+          "oid": "053280",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "053280",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Mental Health ($10) and Dental Visit ($30) are printed only as nominal fees; the schedule does not say what tiers B-E pay for these services, so those tiers are left null; Outside labs and additional services charged per an 'Allowable Schedule' that is not included",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/053280.json",
+      "cost_usd": 0.2715,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "behavioral": [
+          10,
+          null,
+          null,
+          null,
+          null
+        ],
+        "dental": [
+          30,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "053320",
+      "organization": "Southern Illinois Healthcare Foundation, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0535370",
+      "organization": "Beloved Community Family Wellness Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0537670",
+      "organization": "CASS County Public Health Department",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "056420",
+      "organization": "Lawndale Christian Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "056420",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "056420",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "056420",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Self Pay >200% column prices: Medical Visit $80, Dental General Services $100, BH Group $10, BH 1:1 $25, Optometry Exam $120, Immediate Care $100",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/056420.json",
+      "cost_usd": 0.1559,
+      "headline": {
+        "medical": [
+          30,
+          31,
+          32,
+          33
+        ],
+        "dental": [
+          50,
+          51,
+          52,
+          53
+        ],
+        "behavioral": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "vision": [
+          75,
+          76,
+          77,
+          78
+        ]
+      }
+    },
+    {
+      "oid": "056620",
+      "organization": "Alivio Medical Center, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "056620",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-07-07 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/056620.json",
+      "cost_usd": 1.1171,
+      "headline": {
+        "medical": [
+          30,
+          38,
+          45,
+          53,
+          60
+        ],
+        "behavioral": [
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "dental": [
+          35,
+          44,
+          53,
+          61,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "057440",
+      "organization": "PCC Community Wellness Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "057580",
+      "organization": "University of Illinois",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "057880",
+      "organization": "Will County Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "058870",
+      "organization": "Lake County Health Department & Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "059110",
+      "organization": "Friend Family Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0991,
+      "headline": {}
+    },
+    {
+      "oid": "059300",
+      "organization": "Family Christian Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "059700",
+      "organization": "Central Counties Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "059720",
+      "organization": "Aunt Martha's Health & Wellness Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "059840",
+      "organization": "County of Whiteside",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00106",
+      "organization": "Macoupin, County of",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00106",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00106",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Amounts are printed only as 'Minimum Due' per level; the schedule does not print what patients pay above the minimum; Full-fee column references a separate Prompt Pay Policy that is not included",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00106.json",
+      "cost_usd": 0.1568,
+      "headline": {
+        "dental": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "medical": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "behavioral": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "05E00286",
+      "organization": "County of KNOX",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00466",
+      "organization": "Southern Illinois University School of Medicine",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00466",
+          "code": "not_monotonic",
+          "message": "Price moves the wrong way as income rises.",
+          "row": "D1510 Space maint-fixed-unilateral",
+          "values": [
+            63,
+            100,
+            88,
+            175,
+            213
+          ]
+        },
+        {
+          "oid": "05E00466",
+          "code": "not_monotonic",
+          "message": "Price moves the wrong way as income rises.",
+          "row": "D1520 Space Maintainer Removable Unilateral",
+          "values": [
+            63,
+            100,
+            88,
+            175,
+            213
+          ]
+        },
+        {
+          "oid": "05E00466",
+          "code": "not_monotonic",
+          "message": "Price moves the wrong way as income rises.",
+          "row": "D1550 Re-cement/bnd space maint",
+          "values": [
+            6,
+            75,
+            44,
+            63,
+            81
+          ]
+        },
+        {
+          "oid": "05E00466",
+          "code": "not_monotonic",
+          "message": "Price moves the wrong way as income rises.",
+          "row": "D1555 Removal of fixed space maint",
+          "values": [
+            6,
+            75,
+            44,
+            63,
+            81
+          ]
+        },
+        {
+          "oid": "05E00466",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental 'Lab Fees (built into fee schedule)' table on page 9 (e.g. Denture $100 per arch, Crowns $100 each, Cure on Teeth $50 each); these are informational and already included in the procedure fees; Dental full-fee column is kept only in row notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00466.json",
+      "cost_usd": 0.8834,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          3,
+          12,
+          21,
+          30,
+          39
+        ]
+      }
+    },
+    {
+      "oid": "05E00469",
+      "organization": "Esperanza Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00469",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00469",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-31 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00469.json",
+      "cost_usd": 0.2283,
+      "headline": {
+        "medical": [
+          35,
+          40,
+          45,
+          55
+        ],
+        "dental": [
+          35,
+          40,
+          45,
+          55
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E00481",
+      "organization": "Chestnut Health Systems Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00481",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2302,
+      "headline": {}
+    },
+    {
+      "oid": "05E00482",
+      "organization": "Pillars Community Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00482",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Established Patient - Visit fee includes services listed below",
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Established Patient Visit fee",
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Other Dental Services Discount off Charges (See attached)",
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Other Dental Services Discount off Charges",
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (lab).",
+          "row": "Tox screen (SUPR SUD only)",
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (lab).",
+          "row": "Tox screen",
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00482",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide E (>200%) amounts: Dental Preventative Services $147, dental new patient first visit $99, established patient $147, periodontal/restorative E column equal to full charge; Dental page 3 full-charge-only codes included in the established visit fee (D0001-D0603, e.g. D0120 $54, D0150 $95, D1110 $98, D0210 $151), tiers greyed out; D6199 Restoring an Implant Crown listed with no prices; Restorative header 'Discount % off Full Fees' 55/45/40/35/0% (captured as printed flat dollar amounts); Slide A Brief Counseling amount conflicts ($1 vs $0 for household size 6) - left null",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00482.json",
+      "cost_usd": 0.515,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          35,
+          45,
+          50,
+          55
+        ],
+        "behavioral": [
+          2,
+          4,
+          6,
+          10
+        ],
+        "lab": [
+          1,
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "05E01076",
+      "organization": "Hamdard Health Alliance",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01076",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01076",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01076",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Primary Care and Psychiatry",
+          "values": [
+            25,
+            40,
+            80,
+            120
+          ]
+        },
+        {
+          "oid": "05E01076",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Level E (>200% FPL) flat fees: Primary Care and Psychiatry $200, Behavioral Health $75 (an open-ended tier above 200% can't be represented as a tier)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01076.json",
+      "cost_usd": 0.1587,
+      "headline": {
+        "medical": [
+          25,
+          40,
+          80,
+          120
+        ],
+        "behavioral": [
+          10,
+          15,
+          30,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "05E01162",
+      "organization": "Legacy Medical Care",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01162",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Charge / Cobro",
+          "values": null
+        },
+        {
+          "oid": "05E01162",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01162",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-03-19 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01162.json",
+      "cost_usd": 0.1611,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E01170",
+      "organization": "Howard Brown Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01170",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Sliding fee (Non-RW)",
+          "values": null
+        },
+        {
+          "oid": "05E01170",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01170",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: $0 fee for Ryan White Level 1 patients at 0-100% FPG (RW L1), a separate program",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01170.json",
+      "cost_usd": 0.209,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E01230",
+      "organization": "Promise Healthcare NFP",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01299",
+      "organization": "Inner -City Muslim Action Network",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01299",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Category",
+          "values": null
+        },
+        {
+          "oid": "05E01299",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Medical and Behavioral Health Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "05E01299",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Category",
+          "values": null
+        },
+        {
+          "oid": "05E01299",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical and Behavioral Health Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "05E01299",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01299",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01299.json",
+      "cost_usd": 0.2207,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "behavioral": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "05E01354",
+      "organization": "Grand Prairie Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01413",
+      "organization": "Infant Welfare Society of Chicago",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Nominal Fee (Fee Scale for Medical, Behavioral Health and CHAT Services)",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Nominal Fee (Fee Scale for Dental Services)",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "IWS Nominal fee (Family Planning Services)",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal Fee (Fee Scale for Medical, Behavioral Health and CHAT Services)",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "05E01413",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Attachment C (page 3) Family Planning Services fee scale with different income limits (6 tiers up to 250%, full fee 251%+): Title X fee 0%/20%/40%/60%/75%/100% and IWS Nominal fee $0/$30/$45/$60/$75/Full Fee",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01413.json",
+      "cost_usd": 0.3996,
+      "headline": {
+        "medical": [
+          30,
+          45,
+          60,
+          75
+        ],
+        "behavioral": [
+          30,
+          45,
+          60,
+          75
+        ],
+        "dental": [
+          60,
+          70,
+          80,
+          90
+        ]
+      }
+    },
+    {
+      "oid": "05E01427",
+      "organization": "Wabash General Hospital District",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01474",
+      "organization": "MC Dermott Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01490",
+      "organization": "Solvera Healthcare Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01503",
+      "organization": "Midwest Refuah Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1307,
+      "headline": {}
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "effective": "2026-01-15",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Category A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Category B",
+      "max_fpg": 133
+    },
+    {
+      "label": "Category C",
+      "max_fpg": 167
+    },
+    {
+      "label": "Category D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        50,
+        65
+      ],
+      "primary": true,
+      "note": "Category A labeled Nominal Fee; Categories B-D labeled Discounted Charges"
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        75,
+        90
+      ],
+      "primary": true,
+      "note": "Category A labeled Nominal Fee; Categories B-D labeled Discounted Charges"
+    },
+    {
+      "service": "lab",
+      "item": "Medical Lab",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        60,
+        50,
+        40
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Lab",
+      "type": "percent_discount",
+      "amounts": [
+        50,
+        40,
+        30,
+        20
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental Major",
+      "type": "percent_discount",
+      "amounts": [
+        50,
+        40,
+        30,
+        20
+      ]
+    }
+  ],
+  "notes": "Discounts are available for medical, dental, and behavioral health visits at all EVCHS sites. Category E (200%+ of FPL) is not eligible for sliding fee discount and pays full charges. Nominal fees subject to change. Proof of income required; application and documents must be submitted within 15 days of appointment if not processed at visit.",
+  "oid": "052140",
+  "organization": "Henderson County Rural Health Center Inc",
+  "status": "verified",
+  "source_url": "https://www.eagleviewhealth.org/_files/ugd/158775_f4600816129940218b8a062f28ab9955.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "916a5916930013ae37dd02055c02e599ef61f549467a5fcff5a788c18ba8e2b8",
+  "found_on": "https://www.eagleviewhealth.org/copy-of-understanding-insurance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

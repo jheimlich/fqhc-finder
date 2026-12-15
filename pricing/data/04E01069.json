@@ -1,0 +1,184 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Category 0 / Slide A (0-100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Category 1 / Slide B (101-125% FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Category 2 / Slide C (126-150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Category 3 / Slide D (151-175% FPL)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Category 4 / Slide E (176-200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "MEDICAL",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "WOMENS HEALTH",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60,
+        65
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "PSYCHIATRY",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        55,
+        60,
+        65
+      ]
+    },
+    {
+      "service": "other",
+      "item": "MAMMOGRAM",
+      "type": "flat",
+      "amounts": [
+        50,
+        75,
+        100,
+        125,
+        150
+      ]
+    },
+    {
+      "service": "other",
+      "item": "X-RAYS",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "LABORATORY",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "OPTOMETRY",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "BEHAVIORAL HEALTH",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        35,
+        45,
+        55
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "PHARMACY",
+      "type": "cost_plus",
+      "amounts": [
+        5,
+        6.25,
+        7.5,
+        8.75,
+        10
+      ],
+      "unit": "per RX (30 day supply)",
+      "note": "Dispensing fee + 340b drug cost for RX",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "PHARMACY",
+      "type": "cost_plus",
+      "amounts": [
+        10,
+        12.5,
+        15,
+        17.5,
+        20
+      ],
+      "unit": "per RX (90 day supply)",
+      "note": "Dispensing fee + 340b drug cost for RX"
+    }
+  ],
+  "oid": "04E01069",
+  "organization": "Foundcare",
+  "status": "verified",
+  "source_url": "https://foundcare.org/file_download/inline/be310562-512a-4864-bacd-6202a4183134",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "91b5639429626ecf7340ae9a5141fe04761413d515e097fa295969e8ccc0e7f3",
+  "found_on": "https://foundcare.org/patient-resources/sliding-fee.html",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

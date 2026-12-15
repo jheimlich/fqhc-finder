@@ -1,0 +1,13 @@
+{
+  "state": "FL",
+  "date": "2026-12-15",
+  "report": "pricing/reports/2026-12-15-FL.json",
+  "rate": 0.1,
+  "seed": 486352956,
+  "ready": [
+    "0438230"
+  ],
+  "oids": [
+    "0438230"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "effective": "2026-07-07",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "B",
+      "max_fpg": 100
+    },
+    {
+      "label": "C",
+      "max_fpg": 125
+    },
+    {
+      "label": "D",
+      "max_fpg": 150
+    },
+    {
+      "label": "E",
+      "max_fpg": 175
+    },
+    {
+      "label": "F",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        30,
+        38,
+        45,
+        53,
+        60
+      ],
+      "primary": true,
+      "unit": "per visit (includes lab and radiology)"
+    },
+    {
+      "service": "behavioral",
+      "item": "BH",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Oral Health Visits",
+      "type": "flat",
+      "amounts": [
+        35,
+        44,
+        53,
+        61,
+        70
+      ],
+      "primary": true
+    }
+  ],
+  "notes": "Income column G (above F / 200% FPG) pays Full Charges. Tier % bounds are not printed; they come from the 1-person income limits divided by the 2026 FPG base of $15,960 (B=100%, C=125%, D=150%, E=175%, F=200%). The nominal fee is paid at time of service and covers all charges of a single visit, including ancillary services such as laboratory or radiology. The page says 'This payment does cover the cost of pharmaceuticals, or dental services' (as printed; probably means 'does not'). Payments are not collected for lab-only or nurse-only visits; those are billed by the provider of the services. The scale applies to uninsured/underinsured patients who do not qualify for Medicaid/Marketplace plans. Insured patients pay their insurance co-pay, and the sliding discount applies to charges not covered. Payment is expected at time of service. Effective date not printed; page modified date 2026-07-07 used.",
+  "oid": "056620",
+  "organization": "Alivio Medical Center, Inc",
+  "status": "verified",
+  "source_url": "https://alivio.org/payment/",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "7c9b3bc4b58b96d54298a690709fc0e38ba9e8da87245149350bbdff2c99b71b",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}
