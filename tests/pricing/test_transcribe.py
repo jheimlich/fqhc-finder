@@ -222,6 +222,14 @@ class Main(Base):
         transcribe.get_backend = lambda name, model: FakeBackend([BackendError("x")] * 6)
         self.assertEqual(transcribe.main(["--state", "TN"]), 3)
 
+    def test_three_network_errors_in_a_row_stop_with_4(self):
+        """A dropped connection is not a usage limit: exit 4 lets the sweep retry in minutes, not half an hour."""
+        for oid in ("046560", "999999", "888888"):
+            self.write_cand(cand(oid, org=f"ORG {oid}"))
+        err = BackendError("claude error (exit 1): API Error: Connection dropped (ECONNRESET).")
+        transcribe.get_backend = lambda name, model: FakeBackend([err] * 6)
+        self.assertEqual(transcribe.main(["--state", "TN"]), 4)
+
     def test_no_document_org_does_not_stop_batch(self):
         self.write_cand(cand("888888", docs=False, org="NO DOCS"))
         self.write_cand(cand("046560"))

@@ -19,7 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from backends import BackendError, UsageLimitReached, get_backend  # noqa: E402
+from backends import EXIT_NETWORK, BackendError, UsageLimitReached, get_backend, is_network_error  # noqa: E402
 from build_data import title_case  # noqa: E402
 from compare import compare_passes  # noqa: E402
 from concerns import Concern  # noqa: E402
@@ -217,7 +217,7 @@ def main(argv=None) -> int:
         if errors_in_a_row >= MAX_ERRORS_IN_A_ROW:
             print(f"Stopped: {MAX_ERRORS_IN_A_ROW} organizations in a row failed (last: {r['concerns'][0].message}). "
                   "Fix the cause, then re-run the same command; finished work is kept.")
-            code = 3
+            code = EXIT_NETWORK if is_network_error(r["concerns"][0].message) else 3
             break
     md, _ = write_report(scope, results, ROOT / "pricing" / "reports", today)
     print(f"Report: {md.relative_to(ROOT)}")

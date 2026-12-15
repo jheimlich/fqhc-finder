@@ -100,5 +100,16 @@ class ConcernDict(unittest.TestCase):
                                        "row": "Visit", "values": [[1], [2]]})
 
 
+
+class NetworkErrors(unittest.TestCase):
+    def test_is_network_error(self):
+        from backends import is_network_error
+        for msg in ("API Error: Connection dropped (ECONNRESET).", "Can't reach the API server (ENOTFOUND)",
+                    "connect ETIMEDOUT 1.2.3.4:443", "fetch failed: ECONNREFUSED"):
+            self.assertTrue(is_network_error(msg), msg)
+        for msg in ("x", "claude returned no structured output", "5-hour limit reached"):
+            self.assertFalse(is_network_error(msg), msg)
+
+
 if __name__ == "__main__":
     unittest.main()
