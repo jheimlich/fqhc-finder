@@ -1,0 +1,121 @@
+{
+  "effective": "2026-11-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0-100% (Medical A / Dental A)",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-125% (Medical B / Dental B)",
+      "max_fpg": 125
+    },
+    {
+      "label": "126-150% (Medical C / Dental B)",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-175% (Medical C / Dental C)",
+      "max_fpg": 175
+    },
+    {
+      "label": "176-200% (Medical D / Dental D)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Required payment per family member, per visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        20,
+        25
+      ],
+      "unit": "per family member, per visit",
+      "note": "Category A is a nominal fee; above 200% FPG pays full fee",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Preventive dental services (cleanings, debridement, routine X-rays, routine exams, fluoride varnish)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        35,
+        65,
+        65,
+        40,
+        25
+      ],
+      "unit": "per family member, per visit (minimum $40 at 101–150%, $45 at 151–175%, $50 at 176–200% FPG)",
+      "note": "0-100% nominal fee $35; >100-150% 65% discount minimum $40; >150-175% 40% discount minimum $45; >175-200% 25% discount minimum $50; >200% 100% of charges",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Minor restorative (fillings and tooth extractions)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        65,
+        65,
+        40,
+        25
+      ],
+      "unit": "per family member, per visit",
+      "note": "0-100% nominal fee $50; >100-150% 65% discount minimum $60; >150-175% 40% discount minimum $65; >175-200% 25% discount minimum $70; >200% 100% of charges"
+    },
+    {
+      "service": "dental",
+      "item": "Major restorative (crowns, bridges, dentures, root canals)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        60,
+        65,
+        65,
+        40,
+        25
+      ],
+      "unit": "per family member, per visit",
+      "note": "0-100% nominal fee $60; >100-150% 65% discount minimum $70; >150-175% 40% discount minimum $75; >175-200% 25% discount minimum $80; >200% 100% of charges"
+    }
+  ],
+  "notes": "Single PDF with two pages: page 1 Medical sliding fee schedule (tiers 0-100%, 101-125%, 126-175%, 176-200%, >200% full fee) and page 2 Dental schedule (tiers 0-100%, >100-150%, >150-175%, >175-200%, >200% 100% of charges). Because the medical and dental tier boundaries differ, the tiers here are the union of both sets of boundaries. Each printed amount is repeated in every combined tier its original column covers. Fees are per family member, per visit. No effective date is printed. The title says 2026, and the effective date comes from the upload path (2026/11) in the URL.",
+  "oid": "09E01416",
+  "organization": "Community Health Centers of America",
+  "status": "verified",
+  "source_url": "https://www.chcahealth.org/wp-content/uploads/2026/11/CHCA_2026_Sliding_Fee_Schedules.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "e8a20d6f3b2ce8ad659446a7ea5e5c3a106d1349be557766ecd2c9fb750fbdc2",
+  "found_on": "https://www.chcahealth.org/sliding-fee-scale/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

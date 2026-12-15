@@ -1,0 +1,177 @@
+{
+  "effective": "2026-02-16",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0 - 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 - 138%",
+      "max_fpg": 138
+    },
+    {
+      "label": "139 – 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151 – 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Primary care services",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "unit": "fee",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental services - Preventative",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "unit": "fee",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental services - Additional",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        60,
+        40,
+        25
+      ],
+      "unit": "fee",
+      "note": "0-100%: Pay $25 + full lab fee; *Nominal fee plus full lab fee as applicable"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry services",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "unit": "fee",
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Optical Supplies",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        50,
+        45,
+        40
+      ],
+      "unit": "fee",
+      "note": "0-100%: Pay $15 + full lab fee; *Nominal fee plus full lab fee as applicable"
+    },
+    {
+      "service": "medical",
+      "item": "Podiatry services",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55
+      ],
+      "unit": "fee"
+    },
+    {
+      "service": "other",
+      "item": "Acupuncture",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "unit": "fee"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "unit": "fee",
+      "primary": true
+    },
+    {
+      "service": "other",
+      "item": "Medical Nutrition Therapy",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "unit": "fee",
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Lab in-house",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit": "fee",
+      "primary": true
+    }
+  ],
+  "oid": "090660",
+  "organization": "Mission Area Health Associates",
+  "status": "verified",
+  "source_url": "https://www.mnhc.org/documents/sliding-fee-schedule-2026.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5df5e6fa086098dd851ee02dbfc96ec8b9c1fb3f1272631c89ed8a956862bfa8",
+  "found_on": "https://www.mnhc.org/en/patients/sliding-fee",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

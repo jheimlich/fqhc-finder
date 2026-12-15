@@ -1,0 +1,57 @@
+{
+  "effective": "2025-01-01",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide C",
+      "max_fpg": 166
+    },
+    {
+      "label": "Slide D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Pt. Responsibility (Percentage of Established Charges)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        80,
+        60,
+        40
+      ],
+      "primary": true,
+      "note": "Slide A: Nominal Fee $15.00; Slide B/C/D: patient pays 20%/40%/60% of established charge; above 200% FPG: No Slide Given, 100% of established charge"
+    }
+  ],
+  "notes": "Single scale applies to established charges generally (no service breakdown printed). Only the 100% FPG (Slide A) and >200% FPG (No Slide) bounds are printed; Slide B and C upper bounds (133%, 166%) are not labeled and correspond to the printed household income limits. Document marked 'Revised January 2025'; based on HHS FPG effective January 2025. For households with more than 8 members, add $5,500 for each additional member (as printed, although the table lists sizes up to 15).",
+  "oid": "050560",
+  "organization": "Ohio Hills Health Services",
+  "status": "verified",
+  "source_url": "https://ohiohillshealthcenters.com/wp-content/uploads/2026/04/5s_2025_patient_discount_program.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "50ad40050a3e138f494af25ae73d20154f67cbe9bb7eb15e5153f1531fefc7f7",
+  "found_on": "https://ohiohillshealthcenters.com/forms/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

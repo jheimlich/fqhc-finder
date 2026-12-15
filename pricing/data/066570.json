@@ -1,0 +1,139 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A (<=100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (>100%-149% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "C (>150%-179% FPL)",
+      "max_fpg": 180
+    },
+    {
+      "label": "D (>180%-200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        65,
+        85
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Lab",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health/Nutrition",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        75,
+        85,
+        90,
+        100
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "In-Office Surgical Procedures",
+      "type": "flat",
+      "amounts": [
+        90,
+        95,
+        100,
+        105
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "other",
+      "item": "Radiology",
+      "type": "flat",
+      "amounts": [
+        75,
+        80,
+        85,
+        90
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Hospital Surgical Procedures",
+      "type": "flat",
+      "amounts": [
+        500,
+        600,
+        750,
+        900
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Labor & Delivery",
+      "type": "flat",
+      "amounts": [
+        750,
+        900,
+        1100,
+        1300
+      ],
+      "unit": "per visit"
+    }
+  ],
+  "notes": "Above 200% FPL (category F): no discount, 100% of charges. Income guidelines based on 2026 Federal Poverty Guidelines; for households over 10 persons add $5,680 per additional person. No effective date printed; 2026-01-01 used from the FPG year.",
+  "source_page": 1,
+  "oid": "066570",
+  "organization": "La Esperanza Clinic, Inc.",
+  "status": "verified",
+  "source_url": "https://static.wixstatic.com/media/c29437_b15d3648b76f458c964983a5ff8f1847~mv2.png",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5cc127dd184ea7ed92c431eec8242814d5ed64946c5d737f3db68ce00d3bc388",
+  "found_on": "https://www.esperanzahealth.org/faq/sliding-fee-scale",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

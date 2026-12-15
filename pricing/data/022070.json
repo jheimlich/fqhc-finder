@@ -1,0 +1,2217 @@
+{
+  "effective": "2024-01-23",
+  "fpg_year": 2023,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A-5",
+      "max_fpg": 100
+    },
+    {
+      "label": "B-4",
+      "max_fpg": 133.33
+    },
+    {
+      "label": "C-3",
+      "max_fpg": 166.675
+    },
+    {
+      "label": "D-2",
+      "max_fpg": 200
+    }
+  ],
+  "notes": "Based on the 2023 Federal Poverty Guidelines. Above 200% (G-1): full charge, no discount. Add $5,140 for each person over 10. Medical visit at A-5 is a $10 nominal charge. Pharmacy benefits: A-5 pays 25% of dispense fee + 340B cost of drug, B-4 35%, C-3 50% (no D-2 row printed). Dental preventive/restorative columns are headed B4 40%, C3 50%, D2 60% (dollar amounts printed per tier). Non-preventive/non-restorative dental services list a single 'SSD Price' for all sliding fee patients, entered in every tier. A Family Planning Program table with the same income limits and medical visit/medication amounts is also printed. The Spanish version (1-23-24-UPDATE-Jordan-Sliding-Fee-Table-Sp-1.pdf) is a translation of the same schedule and contains typos (e.g. $29, $1); the English version was used. Conflicting: Medications row 25/50/50/75% patient pays vs Pharmacy Benefits 25/35/50% of dispense fee + 340B drug cost (no D-2). Ask the center.",
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "$10 Nominal Charge at A-5"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Medications",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed as amount patient pays: 25%, 50%, 50%, 75%"
+    },
+    {
+      "service": "dental",
+      "item": "D0110 INITIAL ORAL EXAM",
+      "type": "flat",
+      "amounts": [
+        10,
+        14,
+        17.5,
+        21
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "D0120 PERIODIC ORAL EXAM",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0140 EMERGEMCY ORAL EXAMINAT",
+      "type": "flat",
+      "amounts": [
+        10,
+        14,
+        17.5,
+        21
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0145 ORAL EVALUATION FOR PATIENT < 3 YEARS",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0150 Comprehensive Oral Exam",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        22.5,
+        27
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0210 XRAY INTRAORAL COMPLETE",
+      "type": "flat",
+      "amounts": [
+        20,
+        46,
+        57.5,
+        69
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0220 PERIAPICAL FIRST FILM",
+      "type": "flat",
+      "amounts": [
+        5,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0230 PERIAPICAL EACH ADDL FI",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7.5,
+        9
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0240 XRAY INTRAORAL OCCL FILM",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0270 XRAY BITEWING 1ST FILM",
+      "type": "flat",
+      "amounts": [
+        5,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0272 XRAY BITEWING 2 FILMS",
+      "type": "flat",
+      "amounts": [
+        10,
+        12.4,
+        15.5,
+        18.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0273 BITEWINGS - THREE FILMS",
+      "type": "flat",
+      "amounts": [
+        15,
+        19.2,
+        24,
+        28.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0274 XRAY BITEWING 4 FILMS",
+      "type": "flat",
+      "amounts": [
+        20,
+        24,
+        30,
+        36
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D0990 FOLLOW UP VISIT",
+      "type": "flat",
+      "amounts": [
+        20,
+        47.2,
+        59,
+        70.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1110 PROPHY ADULT",
+      "type": "flat",
+      "amounts": [
+        20,
+        27.6,
+        34.5,
+        41.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1120 PROPHYLAXIS CHILD",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1206 TOPICAL FLUORIDE VARVISH",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        22.5,
+        27
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1208 TOPICAL APPLICATION OF FLUORIDE",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1351 SEALANT PER TOOTH",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        22.5,
+        27
+      ],
+      "unit": "per tooth"
+    },
+    {
+      "service": "dental",
+      "item": "D1510 SPACE MAINTFIXED UNILAT",
+      "type": "flat",
+      "amounts": [
+        20,
+        71.6,
+        89.5,
+        107.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1515 SPACE MAINTFIXED BILAT",
+      "type": "flat",
+      "amounts": [
+        20,
+        120.8,
+        151,
+        181.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D1550 SPACE MAINT RECEMENT",
+      "type": "flat",
+      "amounts": [
+        20,
+        26,
+        32.5,
+        39
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2110 AMALGAM 1 SURF PRIMARY",
+      "type": "flat",
+      "amounts": [
+        20,
+        26.8,
+        33.5,
+        40.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2120 AMALGAM 2 SURF PRIMARY",
+      "type": "flat",
+      "amounts": [
+        20,
+        42.4,
+        53,
+        63.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2130 AMALGAM 3 SURF PRIMARY",
+      "type": "flat",
+      "amounts": [
+        20,
+        53.6,
+        67,
+        80.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2131 AMALGAM 4 SURF PRIMARY",
+      "type": "flat",
+      "amounts": [
+        20,
+        53.6,
+        67,
+        80.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2140 AMALGAM 1 SURF PERMANENT",
+      "type": "flat",
+      "amounts": [
+        20,
+        34.8,
+        43.5,
+        52.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2150 AMALGAN 2 SURF PERMANENT",
+      "type": "flat",
+      "amounts": [
+        20,
+        42.4,
+        53,
+        63.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2160 AMALGAM 3 SURF PERMANENT",
+      "type": "flat",
+      "amounts": [
+        20,
+        53.6,
+        67,
+        80.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2161 AMALGAM 4 SURF PERM",
+      "type": "flat",
+      "amounts": [
+        20,
+        57.2,
+        71.5,
+        85.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2330 COMPOSITE RESIN 1 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        34.4,
+        43,
+        51.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2331 COMPOSITE RESIN 2 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        49.6,
+        62,
+        74.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2332 COMPOSITE RESIN 3 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        60.8,
+        76,
+        91.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2335 COMP RESIN 4 WINC ANGL",
+      "type": "flat",
+      "amounts": [
+        20,
+        74.4,
+        93,
+        111.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2336 COMPOSITE CROWN ANTE PRI",
+      "type": "flat",
+      "amounts": [
+        20,
+        26.4,
+        33,
+        39.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2380 COMPOSITE 1 SURF POST PR",
+      "type": "flat",
+      "amounts": [
+        15,
+        17.6,
+        22,
+        26.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2381 RESIN POSTERIOR 2 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        23.6,
+        29.5,
+        35.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2382 RESIN POSTERIOR 3 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        29.2,
+        36.5,
+        43.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2385 RESIN POSTERIOR PERM 1",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        37.5,
+        45
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2386 RESIN POSTERIOR PERM 2",
+      "type": "flat",
+      "amounts": [
+        20,
+        36,
+        45,
+        54
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2387 RESIN POSTERIOR PERM 3",
+      "type": "flat",
+      "amounts": [
+        20,
+        42.8,
+        53.5,
+        64.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2388 RESIN POSTERIOR PERM 4",
+      "type": "flat",
+      "amounts": [
+        20,
+        57.2,
+        71.5,
+        85.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2390 CROWN COMPOSITE",
+      "type": "flat",
+      "amounts": [
+        20,
+        72,
+        90,
+        108
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2391 RESIN POSTERIOR 1 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        33.6,
+        42,
+        50.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2392 RESIN POSTERIOR 2 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        66.4,
+        83,
+        99.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2393 RESIN POSTERIOR 3 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        77.2,
+        96.5,
+        115.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2394 RESIN POSTERIOR 4 SURF",
+      "type": "flat",
+      "amounts": [
+        20,
+        77.2,
+        96.5,
+        115.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2920 RECEMENT CROWNS",
+      "type": "flat",
+      "amounts": [
+        20,
+        27.6,
+        34.5,
+        41.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2940 FILLINGSSEDATIVE",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2950 CROWN BUILD UP",
+      "type": "flat",
+      "amounts": [
+        20,
+        62,
+        77.5,
+        93
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2951 PIN RETENTION",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2952 CAST POST CORE",
+      "type": "flat",
+      "amounts": [
+        20,
+        88.8,
+        111,
+        133.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2954 PREFAB POSTCORE BUILDUP",
+      "type": "flat",
+      "amounts": [
+        20,
+        72.4,
+        90.5,
+        108.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2999 UNSPEC RESTORATIVE PROCEDURE REPORT",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3110 PULP CAP DIRECT",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3220 VITAL PULPOTOMY",
+      "type": "flat",
+      "amounts": [
+        20,
+        35.2,
+        44,
+        52.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3230 PUPAL RES FILL PRIM ANT",
+      "type": "flat",
+      "amounts": [
+        20,
+        70,
+        87.5,
+        105
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3240 PULPAT RES FILL PRIM POS",
+      "type": "flat",
+      "amounts": [
+        20,
+        100,
+        125,
+        150
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3310 ANTERIOR 1 CANAL",
+      "type": "flat",
+      "amounts": [
+        20,
+        223.6,
+        279.5,
+        335.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3320 ROOT CANAL 2 CANALS",
+      "type": "flat",
+      "amounts": [
+        20,
+        325.6,
+        407,
+        488.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3330 MOLAR 3 CANALS",
+      "type": "flat",
+      "amounts": [
+        20,
+        400,
+        500,
+        600
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3346 RETREAT ANTERIOR",
+      "type": "flat",
+      "amounts": [
+        20,
+        180,
+        225,
+        270
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3347 RETREAT BICUSPID",
+      "type": "flat",
+      "amounts": [
+        20,
+        200,
+        250,
+        300
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3348 RETREAT MOLAR",
+      "type": "flat",
+      "amounts": [
+        20,
+        280,
+        350,
+        420
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3351 INITIAL APEXRECAL",
+      "type": "flat",
+      "amounts": [
+        20,
+        34.8,
+        43.5,
+        52.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3352 INTERIM APEXRECALC",
+      "type": "flat",
+      "amounts": [
+        20,
+        34.8,
+        43.5,
+        52.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3353 FINAL APEXRECAL VISIT",
+      "type": "flat",
+      "amounts": [
+        20,
+        46.4,
+        58,
+        69.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3410 APICOECTOMYANTERIOR",
+      "type": "flat",
+      "amounts": [
+        20,
+        160,
+        200,
+        240
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3410 APICOECTOMY-ANTERIOR",
+      "type": "flat",
+      "amounts": [
+        20,
+        160,
+        200,
+        240
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3421 APICOECTOMY BICUSPID",
+      "type": "flat",
+      "amounts": [
+        20,
+        200,
+        250,
+        300
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3425 APICPERI SURG MOLAR",
+      "type": "flat",
+      "amounts": [
+        20,
+        92.8,
+        116,
+        139.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3426 APICPERI SURG AADDL",
+      "type": "flat",
+      "amounts": [
+        20,
+        28.8,
+        36,
+        43.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3430 RETROGADE FILLING",
+      "type": "flat",
+      "amounts": [
+        20,
+        152,
+        190,
+        228
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D3450 ROOT AMPUTATION PER ROOT",
+      "type": "flat",
+      "amounts": [
+        20,
+        95.6,
+        119.5,
+        143.4
+      ],
+      "unit": "per root"
+    },
+    {
+      "service": "dental",
+      "item": "D3920 HEMISECTION",
+      "type": "flat",
+      "amounts": [
+        20,
+        95.6,
+        119.5,
+        143.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D4210 GINGIVECGINGIVOP QUAD",
+      "type": "flat",
+      "amounts": [
+        20,
+        201.6,
+        252,
+        302.4
+      ],
+      "unit": "per quadrant"
+    },
+    {
+      "service": "dental",
+      "item": "D4211 GINGIVECGINGIVOP PR TTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        48,
+        60,
+        72
+      ],
+      "unit": "per tooth"
+    },
+    {
+      "service": "dental",
+      "item": "D4320 PROVISIONAL SPLINTINTRA",
+      "type": "flat",
+      "amounts": [
+        20,
+        56,
+        70,
+        84
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D4321 PROVISIONAL SPLINT EXTRA",
+      "type": "flat",
+      "amounts": [
+        20,
+        56,
+        70,
+        84
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D4341 PERIOSCL CASE TYPE IIII",
+      "type": "flat",
+      "amounts": [
+        20,
+        52.4,
+        65.5,
+        78.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D4342 Periondontal scaling and root planing- one to three teeth per quadrant",
+      "type": "flat",
+      "amounts": [
+        15,
+        20.4,
+        25.5,
+        30.6
+      ],
+      "unit": "per quadrant"
+    },
+    {
+      "service": "dental",
+      "item": "D4345 PERIO SCALG WGING INFL",
+      "type": "flat",
+      "amounts": [
+        20,
+        24,
+        30,
+        36
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D4910 PERIO MAINT PROCEDURE",
+      "type": "flat",
+      "amounts": [
+        20,
+        36,
+        45,
+        54
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D4910 PERIO MAINT PROCEDURE",
+      "type": "flat",
+      "amounts": [
+        20,
+        36,
+        45,
+        54
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5421 ADJUST PARTIAL DENTURE MAX lower",
+      "type": "flat",
+      "amounts": [
+        20,
+        24,
+        30,
+        36
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5422 ADJUST PARTIAL DENTURE MAX UPPER",
+      "type": "flat",
+      "amounts": [
+        20,
+        24,
+        30,
+        36
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5710 REBASE UPR COMPL DENTURE",
+      "type": "flat",
+      "amounts": [
+        20,
+        120.8,
+        151,
+        181.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5711 REBASE LWR COMPL DENTURE",
+      "type": "flat",
+      "amounts": [
+        20,
+        120.8,
+        151,
+        181.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5720 REBASE UPR PARTL DENTURE",
+      "type": "flat",
+      "amounts": [
+        20,
+        120.8,
+        151,
+        181.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5721 REBASE LWR PARTL DENTURE",
+      "type": "flat",
+      "amounts": [
+        20,
+        120.8,
+        151,
+        181.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5730 RELINE UPR COMPL DENT0OF",
+      "type": "flat",
+      "amounts": [
+        20,
+        110.4,
+        138,
+        165.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5731 RELINE LWR COMPL DENTOF",
+      "type": "flat",
+      "amounts": [
+        20,
+        110.4,
+        138,
+        165.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5740 RELINE UPR PARTL DENTOF",
+      "type": "flat",
+      "amounts": [
+        20,
+        58,
+        72.5,
+        87
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5741 RELINE LWR PARTL DENTOF",
+      "type": "flat",
+      "amounts": [
+        20,
+        46.4,
+        58,
+        69.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5850 TISS CONDITIONG PR ARCH",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ],
+      "unit": "per arch"
+    },
+    {
+      "service": "dental",
+      "item": "D5851 TISSUE COND MANDIBULAR",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5861 OVERDENTURE PARTIAL UPR",
+      "type": "flat",
+      "amounts": [
+        20,
+        60.4,
+        75.5,
+        90.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5911 FACIAL MOULAGE SECTION",
+      "type": "flat",
+      "amounts": [
+        20,
+        46.4,
+        58,
+        69.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D5912 FACIAL MOULAGE COMPLETE",
+      "type": "flat",
+      "amounts": [
+        20,
+        69.6,
+        87,
+        104.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7110 EXTRACTION SINGLE TOOTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        26,
+        32.5,
+        39
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7111 CORONAL REMNANTSDED TH",
+      "type": "flat",
+      "amounts": [
+        20,
+        36.4,
+        45.5,
+        54.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7120 EXTRACTION EA ADDL TOOTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        24,
+        30,
+        36
+      ],
+      "unit": "each additional tooth"
+    },
+    {
+      "service": "dental",
+      "item": "D7130 ROOT REMOVALEXPOSED",
+      "type": "flat",
+      "amounts": [
+        20,
+        24,
+        30,
+        36
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7140 EXTRACTION SINGLE TOOTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        48.8,
+        61,
+        73.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7210 SURG EXTRACT ERUPTED TTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        85.6,
+        107,
+        128.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7220 SRG EXTRACT SFT TISIMPC",
+      "type": "flat",
+      "amounts": [
+        20,
+        107.2,
+        134,
+        160.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7230 SRG EXT PARTL BONY IMPAC",
+      "type": "flat",
+      "amounts": [
+        20,
+        114.8,
+        143.5,
+        172.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7240 SURG EXT COMPL BONY IMPC",
+      "type": "flat",
+      "amounts": [
+        20,
+        152.4,
+        190.5,
+        228.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7241 SURG EXT COMPL BONY IMPC",
+      "type": "flat",
+      "amounts": [
+        20,
+        122,
+        152.5,
+        183
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7250 SRG RMVLRESID TTH ROOTS",
+      "type": "flat",
+      "amounts": [
+        20,
+        60.8,
+        76,
+        91.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7260 ORAL ANTRAL FISTULA CLSR",
+      "type": "flat",
+      "amounts": [
+        20,
+        139.2,
+        174,
+        208.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7270 TOOTH REIMPLANTSTABILIZ",
+      "type": "flat",
+      "amounts": [
+        20,
+        58,
+        72.5,
+        87
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7272 TOOTH TRANSPLANT",
+      "type": "flat",
+      "amounts": [
+        20,
+        69.6,
+        87,
+        104.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7280 SURG EXP IMPUNERUPT TTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        138,
+        172.5,
+        207
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7281 SURG EXP IMPUNERPT TTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        46.4,
+        58,
+        69.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7285 BIOPSY ORAL TISSUEHARD",
+      "type": "flat",
+      "amounts": [
+        20,
+        46.4,
+        58,
+        69.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7286 BIOPSY ORAL TISSUESOFT",
+      "type": "flat",
+      "amounts": [
+        20,
+        76.8,
+        96,
+        115.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7310 ALVEO PER QECONJ WEXTR",
+      "type": "flat",
+      "amounts": [
+        20,
+        54.4,
+        68,
+        81.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7320 ALVEOQD NOT CONJWEXTR",
+      "type": "flat",
+      "amounts": [
+        20,
+        58,
+        72.5,
+        87
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7340 VESTIBULOPLASTY",
+      "type": "flat",
+      "amounts": [
+        20,
+        174,
+        217.5,
+        261
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7350 VESTIBULOPLASTYRIDGE",
+      "type": "flat",
+      "amounts": [
+        20,
+        348,
+        435,
+        522
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7410 RADICAL EXCISION 125CM",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        50,
+        60
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7450 REM ODON TUMORCYST",
+      "type": "flat",
+      "amounts": [
+        20,
+        34.8,
+        43.5,
+        52.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7460 REM NONODON 125",
+      "type": "flat",
+      "amounts": [
+        20,
+        76,
+        95,
+        114
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7461 REM NONODON 125CM",
+      "type": "flat",
+      "amounts": [
+        20,
+        105.6,
+        132,
+        158.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7471 REM OF EXCSLOSIA PER SIT",
+      "type": "flat",
+      "amounts": [
+        20,
+        71.2,
+        89,
+        106.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7498 BONE GRAF OF MANDIBLE",
+      "type": "flat",
+      "amounts": [
+        20,
+        232,
+        290,
+        348
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7510 ID ABSCESS INTRAORAL",
+      "type": "flat",
+      "amounts": [
+        20,
+        46,
+        57.5,
+        69
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7520 ID ABSCESS EXTRAONAL",
+      "type": "flat",
+      "amounts": [
+        20,
+        69.6,
+        87,
+        104.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7540 REMOVAL REACTIONFOREIGN",
+      "type": "flat",
+      "amounts": [
+        20,
+        174,
+        217.5,
+        261
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7550 SEGUESTRECIOMY",
+      "type": "flat",
+      "amounts": [
+        20,
+        116,
+        145,
+        174
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7560 REMOVAL OF TOOTH FRAG",
+      "type": "flat",
+      "amounts": [
+        20,
+        174,
+        217.5,
+        261
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7610 FX MAXOPEN REDUC IMMOB",
+      "type": "flat",
+      "amounts": [
+        20,
+        464,
+        580,
+        696
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7620 FX MAXCLSD REDUCT IMMOB",
+      "type": "flat",
+      "amounts": [
+        20,
+        174,
+        217.5,
+        261
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7630 FX MANOPEN REDUC IMMOB",
+      "type": "flat",
+      "amounts": [
+        20,
+        522,
+        652.5,
+        783
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7640 FX MANDCLSD REDUCIMMOB",
+      "type": "flat",
+      "amounts": [
+        20,
+        174,
+        217.5,
+        261
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7720 FX CMPNDMAX CLOSED RED",
+      "type": "flat",
+      "amounts": [
+        20,
+        232,
+        290,
+        348
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7740 FX CMPNDMANDCLOSED RED",
+      "type": "flat",
+      "amounts": [
+        20,
+        232,
+        290,
+        348
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7820 CLSD REDUC OF DISLOCATN",
+      "type": "flat",
+      "amounts": [
+        20,
+        69.6,
+        87,
+        104.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7910 SUTURE RECENT WOUND 5CM",
+      "type": "flat",
+      "amounts": [
+        20,
+        46.4,
+        58,
+        69.6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7941 OSTEOTOMYMANDIBULAR",
+      "type": "flat",
+      "amounts": [
+        20,
+        580,
+        725,
+        870
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7943 OSTEOTOMY MAND WGRAFT",
+      "type": "flat",
+      "amounts": [
+        20,
+        870,
+        1087.5,
+        1305
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7944 OSTEOTOMY MAND SEGSUB",
+      "type": "flat",
+      "amounts": [
+        20,
+        464,
+        580,
+        696
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7960 FRENULECTOMYOTOMY",
+      "type": "flat",
+      "amounts": [
+        20,
+        81.2,
+        101.5,
+        121.8
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7970 EXCIS HYPERPLASTIC TISS",
+      "type": "flat",
+      "amounts": [
+        20,
+        92.8,
+        116,
+        139.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7971 SRG EXC PERICORONAL GING",
+      "type": "flat",
+      "amounts": [
+        20,
+        28.8,
+        36,
+        43.2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7990 EMERGENCY TRACHEOTOMY",
+      "type": "flat",
+      "amounts": [
+        20,
+        290,
+        362.5,
+        435
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D7999 UNS ORAL SURG PROC BY REPORT",
+      "type": "flat",
+      "amounts": [
+        20,
+        33.6,
+        42,
+        50.4
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D9110 PALLIATIVE TREATMENT",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        22.5,
+        27
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "D2710 crown - resin (indirect)",
+      "type": "flat",
+      "amounts": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "note": "Non-preventative/non-restorative: single SSD price (standard price $300)"
+    },
+    {
+      "service": "dental",
+      "item": "D2750 crown - porcelain fused to high noble metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $871)"
+    },
+    {
+      "service": "dental",
+      "item": "D2751 crown - porcelain fused to predominantly base metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $871)"
+    },
+    {
+      "service": "dental",
+      "item": "D2752 crown - porcelain fused to noble metal",
+      "type": "flat",
+      "amounts": [
+        600,
+        600,
+        600,
+        600
+      ],
+      "note": "Single SSD price (standard $600)"
+    },
+    {
+      "service": "dental",
+      "item": "D2790 crown - full cast high noble metal",
+      "type": "flat",
+      "amounts": [
+        970,
+        970,
+        970,
+        970
+      ],
+      "note": "Single SSD price (standard $970)"
+    },
+    {
+      "service": "dental",
+      "item": "D2791 crown - full cast predominantly base metal",
+      "type": "flat",
+      "amounts": [
+        218,
+        218,
+        218,
+        218
+      ],
+      "note": "Single SSD price (standard $435)"
+    },
+    {
+      "service": "dental",
+      "item": "D2792 crown - full cast noble metal",
+      "type": "flat",
+      "amounts": [
+        218,
+        218,
+        218,
+        218
+      ],
+      "note": "Single SSD price (standard $435)"
+    },
+    {
+      "service": "dental",
+      "item": "D5110 complete denture - maxillary",
+      "type": "flat",
+      "amounts": [
+        621,
+        621,
+        621,
+        621
+      ],
+      "note": "Single SSD price (standard $1,242)"
+    },
+    {
+      "service": "dental",
+      "item": "D5120 complete denture - mandibular",
+      "type": "flat",
+      "amounts": [
+        621,
+        621,
+        621,
+        621
+      ],
+      "note": "Single SSD price (standard $1,242)"
+    },
+    {
+      "service": "dental",
+      "item": "D5130 immediate denture - maxillary",
+      "type": "flat",
+      "amounts": [
+        537,
+        537,
+        537,
+        537
+      ],
+      "note": "Single SSD price (standard $1,073)"
+    },
+    {
+      "service": "dental",
+      "item": "D5140 immediate denture - mandibular",
+      "type": "flat",
+      "amounts": [
+        537,
+        537,
+        537,
+        537
+      ],
+      "note": "Single SSD price (standard $1,073)"
+    },
+    {
+      "service": "dental",
+      "item": "D5211 maxillary partial denture - resin base (including any conventional clasps, rests and teeth)",
+      "type": "flat",
+      "amounts": [
+        400,
+        400,
+        400,
+        400
+      ],
+      "note": "Single SSD price (standard $805)"
+    },
+    {
+      "service": "dental",
+      "item": "D5212 mandibular partial denture - resin base (including any conventional clasps, rests and teeth)",
+      "type": "flat",
+      "amounts": [
+        400,
+        400,
+        400,
+        400
+      ],
+      "note": "Single SSD price (standard $805)"
+    },
+    {
+      "service": "dental",
+      "item": "D213 maxillary partial denture (upper)- cast metal framework with resin denture bases (including any conventional clasps, rests and teeth)",
+      "type": "flat",
+      "amounts": [
+        630,
+        630,
+        630,
+        630
+      ],
+      "note": "Single SSD price (standard $1,261)"
+    },
+    {
+      "service": "dental",
+      "item": "D5214 mandibular partial denture (lower) - cast metal framework with resin denture bases (including any conventional clasps, rests and teeth)",
+      "type": "flat",
+      "amounts": [
+        630,
+        630,
+        630,
+        630
+      ],
+      "note": "Single SSD price (standard $1,261)"
+    },
+    {
+      "service": "dental",
+      "item": "D5510 repair broken complete denture base",
+      "type": "flat",
+      "amounts": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "note": "Single SSD price (standard $138)"
+    },
+    {
+      "service": "dental",
+      "item": "D5520 replace missing or broken teeth - complete denture (each tooth)",
+      "type": "flat",
+      "amounts": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "unit": "each tooth",
+      "note": "Single SSD price (standard $138)"
+    },
+    {
+      "service": "dental",
+      "item": "D5610 repair resin denture base",
+      "type": "flat",
+      "amounts": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "note": "Single SSD price (standard $90)"
+    },
+    {
+      "service": "dental",
+      "item": "D5620 repair cast framework",
+      "type": "flat",
+      "amounts": [
+        175,
+        175,
+        175,
+        175
+      ],
+      "note": "Single SSD price (standard $175)"
+    },
+    {
+      "service": "dental",
+      "item": "D5630 repair or replace broken clasp",
+      "type": "flat",
+      "amounts": [
+        175,
+        175,
+        175,
+        175
+      ],
+      "note": "Single SSD price (standard $175)"
+    },
+    {
+      "service": "dental",
+      "item": "D5640 replace broken teeth - per tooth",
+      "type": "flat",
+      "amounts": [
+        125,
+        125,
+        125,
+        125
+      ],
+      "unit": "per tooth",
+      "note": "Single SSD price (standard $125)"
+    },
+    {
+      "service": "dental",
+      "item": "D5650 add tooth to existing partial denture",
+      "type": "flat",
+      "amounts": [
+        152,
+        152,
+        152,
+        152
+      ],
+      "note": "Single SSD price (standard $152)"
+    },
+    {
+      "service": "dental",
+      "item": "D5660 add clasp to existing partial denture",
+      "type": "flat",
+      "amounts": [
+        152,
+        152,
+        152,
+        152
+      ],
+      "note": "Single SSD price (standard $152)"
+    },
+    {
+      "service": "dental",
+      "item": "D5670 replace all teeth and acrylic on cast metal framework (maxillary)",
+      "type": "flat",
+      "amounts": [
+        274,
+        274,
+        274,
+        274
+      ],
+      "note": "Single SSD price (standard $274)"
+    },
+    {
+      "service": "dental",
+      "item": "D5671 replace all teeth and acrylic on cast metal framework (mandibular)",
+      "type": "flat",
+      "amounts": [
+        274,
+        274,
+        274,
+        274
+      ],
+      "note": "Single SSD price (standard $274)"
+    },
+    {
+      "service": "dental",
+      "item": "D5750 reline complete maxillary denture (laboratory)",
+      "type": "flat",
+      "amounts": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "note": "Single SSD price (standard $414)"
+    },
+    {
+      "service": "dental",
+      "item": "D5751 reline complete mandibular denture (laboratory)",
+      "type": "flat",
+      "amounts": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "note": "Single SSD price (standard $414)"
+    },
+    {
+      "service": "dental",
+      "item": "D5760 reline maxillary partial denture (laboratory)",
+      "type": "flat",
+      "amounts": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "note": "Single SSD price (standard $240)"
+    },
+    {
+      "service": "dental",
+      "item": "D5761 reline mandibular partial denture (laboratory)",
+      "type": "flat",
+      "amounts": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "note": "Single SSD price (standard $240)"
+    },
+    {
+      "service": "dental",
+      "item": "D5820 interim partial denture (maxillary) FLIPPER",
+      "type": "flat",
+      "amounts": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "note": "Single SSD price (standard $300)"
+    },
+    {
+      "service": "dental",
+      "item": "D5821 interim partial denture (mandibular) FLIPPER",
+      "type": "flat",
+      "amounts": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "note": "Single SSD price (standard $300)"
+    },
+    {
+      "service": "dental",
+      "item": "D6212 pontic - cast noble metal",
+      "type": "flat",
+      "amounts": [
+        290,
+        290,
+        290,
+        290
+      ],
+      "note": "Single SSD price (standard $290)"
+    },
+    {
+      "service": "dental",
+      "item": "D6240 pontic - porcelain fused to high noble metal",
+      "type": "flat",
+      "amounts": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "note": "Single SSD price (standard $690)"
+    },
+    {
+      "service": "dental",
+      "item": "D6241 pontic - porcelain fused to predominantly base metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $435)"
+    },
+    {
+      "service": "dental",
+      "item": "D6242 pontic - porcelain fused to noble metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $435)"
+    },
+    {
+      "service": "dental",
+      "item": "D6750 crown - porcelain fused to high noble metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $665)"
+    },
+    {
+      "service": "dental",
+      "item": "D6751 crown - porcelain fused to predominantly base metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $580)"
+    },
+    {
+      "service": "dental",
+      "item": "D6790 crown - full cast high noble metal",
+      "type": "flat",
+      "amounts": [
+        485,
+        485,
+        485,
+        485
+      ],
+      "note": "Single SSD price (standard $690)"
+    },
+    {
+      "service": "dental",
+      "item": "D6791 crown - full cast predominantly base metal",
+      "type": "flat",
+      "amounts": [
+        435,
+        435,
+        435,
+        435
+      ],
+      "note": "Single SSD price (standard $435)"
+    },
+    {
+      "service": "dental",
+      "item": "D6930 recement fixed partial denture",
+      "type": "flat",
+      "amounts": [
+        58,
+        58,
+        58,
+        58
+      ],
+      "note": "Single SSD price (standard $58)"
+    },
+    {
+      "service": "dental",
+      "item": "D9940 occlusal guard, by report",
+      "type": "flat",
+      "amounts": [
+        280,
+        280,
+        280,
+        280
+      ],
+      "note": "Single SSD price (standard $280)"
+    },
+    {
+      "service": "dental",
+      "item": "D9941 fabrication of athletic mouthguard",
+      "type": "flat",
+      "amounts": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "note": "Single SSD price (standard $100)"
+    }
+  ],
+  "oid": "022070",
+  "organization": "Anthony L. Jordan Health Corporation",
+  "status": "verified",
+  "source_url": "https://jordanhealth.org/wp-content/uploads/2024/02/Sliding-Fee-Table-1.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "7c77a745aad9685e2776aad2a8896842204bf3ebd6f130293526a855a3311d3c",
+  "found_on": "https://jordanhealth.org/insurance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

@@ -1,0 +1,737 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "G1 Nominal (100% or less)",
+      "max_fpg": 100
+    },
+    {
+      "label": "G2 Discount (>100%)",
+      "max_fpg": 133
+    },
+    {
+      "label": "G3 Discount (>133%)",
+      "max_fpg": 167
+    },
+    {
+      "label": "G4 Discount (>167%)",
+      "max_fpg": 200
+    }
+  ],
+  "notes": "Combined three parts of one schedule (Board approved 2026.03.26, effective April 1, 2026): General Fee Codes (chosen_doc), Dental Fee Codes (https://cdn.prod.website-files.com/65525600ad11f5d8bc8c3450/6a67b3bb1b851fcd4786b269_4.%202026%20CBWCHC%20Dental%20Fee%20Codes%20(Board%20approved%202026.03.26).pdf) and Prenatal/OB Package Fee Codes (https://cdn.prod.website-files.com/65525600ad11f5d8bc8c3450/6a67b39cc1ef35ada7999131_3.%202026%20CBWCHC%20Prenatal%20Fee%20Codes%20(Board%20approved%202026.03.26).pdf). Above 200% FPL (G6) is full fee. The fee schedule is a general guide based on family size and income; patients get services regardless of their ability to pay. OB package fee covers all prenatal care services done within the Charles B. Wang Community Health Center.",
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Initial/APE - Provider fee only",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        50
+      ],
+      "note": "Provider fee only"
+    },
+    {
+      "service": "medical",
+      "item": "Subsequent Visit - Provider fee only",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        30,
+        45
+      ],
+      "note": "Provider fee only",
+      "primary": true,
+      "unit": "per visit, provider fee only"
+    },
+    {
+      "service": "lab",
+      "item": "Laboratory",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        20
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Electrocardiogram (EKG)",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "X-Ray (Plain)",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "vision",
+      "item": "Primary Eye Care Procedure",
+      "type": "flat",
+      "amounts": [
+        0,
+        15,
+        30,
+        40
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Cystoscopy",
+      "type": "flat",
+      "amounts": [
+        15,
+        100,
+        125,
+        145
+      ],
+      "note": "Provider fee included"
+    },
+    {
+      "service": "medical",
+      "item": "Colposcopy",
+      "type": "flat",
+      "amounts": [
+        15,
+        170,
+        200,
+        300
+      ],
+      "note": "Provider fee included"
+    },
+    {
+      "service": "medical",
+      "item": "Leep",
+      "type": "flat",
+      "amounts": [
+        15,
+        250,
+        300,
+        450
+      ],
+      "note": "Provider fee included"
+    },
+    {
+      "service": "medical",
+      "item": "Hysteroscopy, Surgical--58558",
+      "type": "flat",
+      "amounts": [
+        300,
+        500,
+        700,
+        900
+      ],
+      "note": "Provider fee included"
+    },
+    {
+      "service": "medical",
+      "item": "Hysteroscopy, Surgical--58562",
+      "type": "flat",
+      "amounts": [
+        100,
+        150,
+        200,
+        300
+      ],
+      "note": "Provider fee included"
+    },
+    {
+      "service": "medical",
+      "item": "Hysteroscopy, Diagnostic--58555",
+      "type": "flat",
+      "amounts": [
+        50,
+        100,
+        150,
+        200
+      ],
+      "note": "Provider fee included"
+    },
+    {
+      "service": "medical",
+      "item": "Liletta IUD",
+      "type": "flat",
+      "amounts": [
+        50,
+        90,
+        120,
+        150
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Paraguard IUD",
+      "type": "flat",
+      "amounts": [
+        100,
+        125,
+        150,
+        200
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Mirena IUD",
+      "type": "flat",
+      "amounts": [
+        270,
+        330,
+        400,
+        500
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Kyleena IUD",
+      "type": "flat",
+      "amounts": [
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Nexplanon",
+      "type": "flat",
+      "amounts": [
+        200,
+        370,
+        450,
+        550
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "COVID-19 (Moderna)",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        80
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Hepatitis A Vaccine",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        25,
+        35
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Hepatitis B Vaccine",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        30,
+        40
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Heplisav-B",
+      "type": "flat",
+      "amounts": [
+        30,
+        50,
+        70,
+        90
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "HPV Vaccine",
+      "type": "flat",
+      "amounts": [
+        40,
+        65,
+        95,
+        120
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Influenza Vaccine",
+      "type": "flat",
+      "amounts": [
+        5,
+        8,
+        12,
+        15
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Influenza Vaccine (High Dose)",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "IPV Vaccine",
+      "type": "flat",
+      "amounts": [
+        5,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Menveo",
+      "type": "flat",
+      "amounts": [
+        40,
+        70,
+        100,
+        130
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Meningococcal Serogroup B (MenB)",
+      "type": "flat",
+      "amounts": [
+        50,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "MMR Vaccine",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        35,
+        50
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Pneumococcal (PCV20)",
+      "type": "flat",
+      "amounts": [
+        90,
+        120,
+        150,
+        180
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Pneumococcal (PCV21)",
+      "type": "flat",
+      "amounts": [
+        120,
+        160,
+        200,
+        240
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Respiratory syncytial virus (RSV)",
+      "type": "flat",
+      "amounts": [
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Shingrix",
+      "type": "flat",
+      "amounts": [
+        100,
+        120,
+        140,
+        160
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Td/Tdap",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Varivax",
+      "type": "flat",
+      "amounts": [
+        50,
+        80,
+        100,
+        120
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostics",
+      "type": "flat",
+      "amounts": [
+        60,
+        80,
+        110,
+        140
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Preventive",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        55,
+        70
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Restorative",
+      "type": "flat",
+      "amounts": [
+        45,
+        60,
+        80,
+        105
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Periodontics",
+      "type": "flat",
+      "amounts": [
+        60,
+        80,
+        95,
+        115
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Denture Adj",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        85
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Oral Surgery",
+      "type": "flat",
+      "amounts": [
+        95,
+        125,
+        170,
+        225
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Adjunctive General Services",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        85
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Space Maintainer",
+      "type": "flat",
+      "amounts": [
+        225,
+        285,
+        360,
+        460
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Other Restorative Services",
+      "type": "flat",
+      "amounts": [
+        125,
+        165,
+        220,
+        295
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Crowns",
+      "type": "flat",
+      "amounts": [
+        525,
+        605,
+        700,
+        815
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Endodontics",
+      "type": "flat",
+      "amounts": [
+        375,
+        450,
+        740,
+        900
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Other Specialist Periodontics",
+      "type": "flat",
+      "amounts": [
+        375,
+        450,
+        540,
+        650
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Denture",
+      "type": "flat",
+      "amounts": [
+        575,
+        665,
+        775,
+        905
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Denture Repair",
+      "type": "flat",
+      "amounts": [
+        150,
+        185,
+        225,
+        285
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Denture Rebase",
+      "type": "flat",
+      "amounts": [
+        150,
+        250,
+        300,
+        385
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Denture Reline",
+      "type": "flat",
+      "amounts": [
+        150,
+        250,
+        300,
+        385
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Interim (Flipper)",
+      "type": "flat",
+      "amounts": [
+        250,
+        325,
+        390,
+        480
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Implant Supported",
+      "type": "flat",
+      "amounts": [
+        450,
+        480,
+        575,
+        690
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Implant Crowns",
+      "type": "flat",
+      "amounts": [
+        1075,
+        1265,
+        1495,
+        1765
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Other Implant Services",
+      "type": "flat",
+      "amounts": [
+        350,
+        380,
+        410,
+        440
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Prostho fixed",
+      "type": "flat",
+      "amounts": [
+        1275,
+        1475,
+        1715,
+        2005
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Therapeutic appliances",
+      "type": "flat",
+      "amounts": [
+        225,
+        275,
+        340,
+        430
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Arestin",
+      "type": "flat",
+      "amounts": [
+        40,
+        80,
+        120,
+        160
+      ],
+      "unit": "per tooth"
+    },
+    {
+      "service": "dental",
+      "item": "Nitrous oxide",
+      "type": "flat",
+      "amounts": [
+        40,
+        60,
+        90,
+        120
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental case management special health care needs",
+      "type": "flat",
+      "amounts": [
+        60,
+        80,
+        150,
+        200
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal and postnatal provider visits (Including lab)",
+      "type": "flat",
+      "amounts": [
+        700,
+        900,
+        1100,
+        1300
+      ],
+      "note": "OB package fee; includes all prenatal care services done within the Charles B. Wang Community Health Center"
+    },
+    {
+      "service": "medical",
+      "item": "NSVD",
+      "type": "flat",
+      "amounts": [
+        1000,
+        1200,
+        1400,
+        1600
+      ],
+      "note": "OB package fee"
+    },
+    {
+      "service": "medical",
+      "item": "C-Section",
+      "type": "flat",
+      "amounts": [
+        1200,
+        1400,
+        1600,
+        1800
+      ],
+      "note": "OB package fee"
+    }
+  ],
+  "oid": "021390",
+  "organization": "Charles B. WANG Community Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://cdn.prod.website-files.com/65525600ad11f5d8bc8c3450/6a67b3ad67eb8b869c164b7a_1.%202026%20CBWCHC%20General%20Fee%20Codes%20(Board%20approved%202026.03.26).pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "ad78326758adb6126b8c7592673d3c22c35286259435bf15f40e663e6bdad30e",
+  "found_on": "https://www.cbwchc.org/health-insurance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

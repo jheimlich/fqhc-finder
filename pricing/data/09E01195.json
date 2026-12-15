@@ -1,0 +1,134 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 133
+    },
+    {
+      "label": "C",
+      "max_fpg": 166
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical/Chiro Visit",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        55,
+        65
+      ],
+      "primary": true,
+      "note": "Includes: In-House Lab's, Ear Lavage, Vision test, Audiometry, EKG. Excludes: items ** below"
+    },
+    {
+      "service": "medical",
+      "item": "Send out Diagnosis X-Ray (Medical)",
+      "type": "flat",
+      "amounts": [
+        85,
+        100,
+        110,
+        115
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Services (Mental & Substance Abuse) and Psychiatry",
+      "type": "flat",
+      "amounts": [
+        40,
+        55,
+        65,
+        75
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental: Preventative & Additional",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        37.5,
+        25,
+        12.5
+      ],
+      "primary": true,
+      "note": "Excludes items below**: Send out lab for dentures, crowns, bridges, implants, etc. Includes: In-house Dental X-ray"
+    },
+    {
+      "service": "dental",
+      "item": "Orthodontic Specialty Visits",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        60,
+        37.5,
+        25,
+        12.5
+      ],
+      "note": "Excludes: send out X-Rays and items below **"
+    },
+    {
+      "service": "medical",
+      "item": "Women's Health",
+      "type": "flat",
+      "amounts": [
+        60,
+        70,
+        80,
+        95
+      ],
+      "note": "Include: Basic Ultrasound. ** exclusions apply"
+    },
+    {
+      "service": "medical",
+      "item": "Labor and Delivery (Vaginal or C-section)",
+      "type": "flat",
+      "amounts": [
+        700,
+        750,
+        800,
+        850
+      ]
+    }
+  ],
+  "notes": "Above 200% FPL: no discount, 100% charges. ** Excludes: Send out Diagnostic Labs, Vaccines (which the Center has to pay for), Medications not administered with office visit, IUD supplies, Dental send out Lab work, etc. are not included in the amounts; patients are notified before services and asked to sign an ABN form or Dental/Orthodontic Treatment Contract or Proposed Treatment Plan. For households over 8 persons, add $5,680 per additional person. Minor Consent Services per Title 22 Section 51473.2. Based on FPL published Jan 15, 2026. BOD approval February 21, 2026. A Monthly-income version of the same schedule (https://www.cffhae.org/wp-content/uploads/2026/04/2026-Monthly-Sliding-fee-scale-BOD-approval-2-21-26-Effective-4-1-26.pdf) has identical fees.",
+  "oid": "09E01195",
+  "organization": "Center for Family Health & Education Inc.",
+  "status": "verified",
+  "source_url": "https://www.cffhae.org/wp-content/uploads/2026/04/2026-Annual-Sliding-fee-scale-BOD-approval-2-21-26-Effective-4-1-26.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "70e8406b538105813a8ca3ebb82e987b77e0a33bdec48c82bb09424137f45698",
+  "found_on": "https://www.cffhae.org/insurance-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

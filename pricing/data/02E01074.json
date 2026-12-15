@@ -1,0 +1,451 @@
+{
+  "effective": "2026-01-13",
+  "fpg_year": 2026,
+  "source_page": 10,
+  "tiers": [
+    {
+      "label": "Category A: FPL 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Category B: FPL 101%-138%",
+      "max_fpg": 138
+    },
+    {
+      "label": "Category C: FPL 139%-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "Category D: FPL 151%-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical, Behavioral Health, Physical Therapy Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        45
+      ],
+      "primary": true,
+      "note": "Nominal Charge; above 200% FPL pays 100% of charges"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical, Behavioral Health, Physical Therapy Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        45
+      ],
+      "primary": true,
+      "note": "Nominal Charge; above 200% FPL pays 100% of charges"
+    },
+    {
+      "service": "other",
+      "item": "Medical, Behavioral Health, Physical Therapy Fee",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        45
+      ],
+      "primary": true,
+      "note": "Physical therapy. Nominal Charge; above 200% FPL pays 100% of charges",
+      "unit": "per visit (physical therapy)"
+    },
+    {
+      "service": "dental",
+      "item": "Comprehensive Exam",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Comprehensive Exam & Xrays (FMX or PANO)",
+      "type": "flat",
+      "amounts": [
+        60,
+        65,
+        70,
+        75
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Periodic Exam",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Periodic Exam & Xrays (4 Bite Wing (BW))",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Child Periodic Exam & Xrays (BW) & Prophy & Fluoride & Sealants",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Adult Periodic Exam & Xrays (4BW) & Adult Prophy & Fluoride",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        null,
+        65
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Limited Exam",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Limited Exam & Xrays (1BW & 1PA)",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "1 Bite Wing",
+      "type": "flat",
+      "amounts": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "2 Bite Wing",
+      "type": "flat",
+      "amounts": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "4 Bite Wing",
+      "type": "flat",
+      "amounts": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "FMX",
+      "type": "flat",
+      "amounts": [
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "PA",
+      "type": "flat",
+      "amounts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Add PA",
+      "type": "flat",
+      "amounts": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Panoramic",
+      "type": "flat",
+      "amounts": [
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Topical Fluoride",
+      "type": "flat",
+      "amounts": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Adult Prophy",
+      "type": "flat",
+      "amounts": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Child Prophy",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Sealants (unlimited)",
+      "type": "flat",
+      "amounts": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Perio Maintenance",
+      "type": "flat",
+      "amounts": [
+        45,
+        55,
+        65,
+        75
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "SRP 4+Teeth per quad",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80
+      ],
+      "unit": "per quad"
+    },
+    {
+      "service": "dental",
+      "item": "SRP 1-3 Teeth per quad",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        50,
+        60
+      ],
+      "unit": "per quad"
+    },
+    {
+      "service": "dental",
+      "item": "Anterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80
+      ],
+      "unit": "per tooth",
+      "note": "1 surface"
+    },
+    {
+      "service": "dental",
+      "item": "Anterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        70,
+        80,
+        90,
+        100
+      ],
+      "unit": "per tooth",
+      "note": "2 surfaces"
+    },
+    {
+      "service": "dental",
+      "item": "Anterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        80,
+        90,
+        100,
+        110
+      ],
+      "unit": "per tooth",
+      "note": "3 surfaces"
+    },
+    {
+      "service": "dental",
+      "item": "Anterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        90,
+        100,
+        110,
+        120
+      ],
+      "unit": "per tooth",
+      "note": "4 surfaces"
+    },
+    {
+      "service": "dental",
+      "item": "Posterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        45,
+        55,
+        65,
+        75
+      ],
+      "unit": "per tooth",
+      "note": "1 surface"
+    },
+    {
+      "service": "dental",
+      "item": "Posterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        75,
+        90
+      ],
+      "unit": "per tooth",
+      "note": "2 surfaces"
+    },
+    {
+      "service": "dental",
+      "item": "Posterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        60,
+        70,
+        90,
+        110
+      ],
+      "unit": "per tooth",
+      "note": "3 surfaces"
+    },
+    {
+      "service": "dental",
+      "item": "Posterior Fills (1/2/3/4 surface) per tooth",
+      "type": "flat",
+      "amounts": [
+        80,
+        100,
+        110,
+        130
+      ],
+      "unit": "per tooth",
+      "note": "4 surfaces"
+    },
+    {
+      "service": "dental",
+      "item": "Simple Extraction per tooth",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80
+      ],
+      "unit": "per tooth"
+    },
+    {
+      "service": "dental",
+      "item": "Surgical Extraction per tooth",
+      "type": "flat",
+      "amounts": [
+        85,
+        95,
+        105,
+        115
+      ],
+      "unit": "per tooth"
+    }
+  ],
+  "notes": "Combined Appendix E (Medical, Behavioral Health, Physical Therapy sliding fee scale) and Appendix E.1 (Dental Sliding Fee Scale by Procedure), both effective 1/13/26, printed in the Sliding-Fee-Discount-Application.pdf; policy FIS-REV-002 (reviewed May 2026) gives the program rules. Incomes above 200% FPL (Category E) are ineligible and pay 100% of charges. Services and/or cost of supplies not covered under sliding fee: adult vaccines, LARC devices, deliveries, dentures and cosmetic services. Nominal fee may be waived in certain situations (documented per policy 6.5 Waiver or Reduction of Fees); no one is denied services for inability to pay. Discount may not apply to services received outside JRCHC (lab testing, drugs, x-rays, other specialists). Dental table header labels Category B as FPL 101%-150% while Appendix E labels it 101%-138%. Dental 'Adult Periodic Exam & Xrays & Prophy & Fluoride' Category C printed as $35 (lower than Category B $60), transcribed as printed. Fill rows printed as slash-separated 1/2/3/4-surface prices in one cell were split into one row per surface count. Adult Periodic Exam & Xrays & Prophy & Fluoride: Category C printed as $35, out of sequence between $60 and $65; left blank (ask the center).",
+  "oid": "02E01074",
+  "organization": "Jericho Road Ministries Inc",
+  "status": "verified",
+  "source_url": "https://jrchc.org/wp-content/uploads/2026/06/Sliding-Fee-Discount-Application.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "7512b97a808985b4fd0791d7e441e849577a09d8751ae0ebc1940e5853f27f88",
+  "found_on": "https://jrchc.org/insurance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

@@ -1,0 +1,138 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Self Pay I (0%-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Self Pay II (>101%-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Self Pay III (>126%-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Self Pay IV (>151%-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Self Pay V (>176%-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true,
+      "note": "$10 nominal fee at Self Pay I"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true,
+      "note": "$10 nominal fee at Self Pay I"
+    },
+    {
+      "service": "other",
+      "item": "Chiropractic/Acupuncture",
+      "type": "flat",
+      "amounts": [
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "primary": true,
+      "note": "$30 nominal fee at Self Pay I"
+    },
+    {
+      "service": "dental",
+      "item": "Dental (Evaluation & X-Rays)",
+      "type": "flat",
+      "amounts": [
+        40,
+        55,
+        70,
+        85,
+        100
+      ],
+      "primary": true,
+      "note": "$40 nominal fee at Self Pay I"
+    },
+    {
+      "service": "vision",
+      "item": "Vision Services (Retinal Screening)",
+      "type": "flat",
+      "amounts": [
+        40,
+        55,
+        70,
+        85,
+        100
+      ],
+      "primary": true,
+      "note": "$40 nominal fee at Self Pay I"
+    },
+    {
+      "service": "dental",
+      "item": "Additional Dental Procedures",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        55,
+        45,
+        35,
+        25
+      ],
+      "note": "Printed as patient pays 40%/45%/55%/65%/75% of Fee Schedule"
+    },
+    {
+      "service": "lab",
+      "item": "Outside Laboratory Services",
+      "type": "cost_plus",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "primary": true,
+      "note": "Printed as \"cost\" in every tier (including above 201%)"
+    }
+  ],
+  "oid": "09E01313",
+  "organization": "Serenity Care Health Group",
+  "status": "verified",
+  "source_url": "https://img1.wsimg.com/blobby/go/911c515a-df8f-4b1a-971a-889090f80610/downloads/d0fe1f7d-5a82-4d92-8828-788aa96edfe3/SCHG%202026%20Sliding%20Fee%20Scale%20(pdf).pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "6769166d8d5d9334a99bad6edb51518249558c97efb09948aa8baaafc2778316",
+  "found_on": "https://serenitycarehealthgroup.org/patients",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

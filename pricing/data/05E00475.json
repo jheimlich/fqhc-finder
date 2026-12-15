@@ -1,0 +1,113 @@
+{
+  "effective": "2026-02-28",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0 - 100% FPL",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 - 125% FPL",
+      "max_fpg": 125
+    },
+    {
+      "label": "126 - 150% FPL",
+      "max_fpg": 150
+    },
+    {
+      "label": "151 - 175% FPL",
+      "max_fpg": 175
+    },
+    {
+      "label": "176 - 200% FPL",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical/Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical/Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        55,
+        65,
+        75
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "cost_plus",
+      "amounts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "unit": "30 days",
+      "note": "$4 + cost of drug",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Prescription",
+      "type": "cost_plus",
+      "amounts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "unit": "90 days",
+      "note": "$10 + cost of drug"
+    }
+  ],
+  "notes": "Sliding fee schedule based on income and family size per 2026 FPG; above 200% FPL is full charge. Patients may request a free, confidential insurance eligibility review with the benefits team. Income table contains apparent typos (1-person 125% limit printed as $19,9500.00; 2-person 126-150% 'From' printed as $27,930.01). File name dated 08/17/26 but printed effective date is 02/28/2026.",
+  "oid": "05E00475",
+  "organization": "Circle Health Services",
+  "status": "verified",
+  "source_url": "https://thecentersohio.org/wp-content/uploads/2026/08/Sliding-Fee-Scale-Letter-Size-FINAL-081726.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "4dd15c8415054957647f49be97efab1fe10a13b341825448bd3a8547ecdfe4f5",
+  "found_on": "https://www.thecentersohio.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

@@ -1,0 +1,114 @@
+{
+  "effective": "2026-01-13",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit (*)",
+      "type": "flat",
+      "amounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Includes primary care appointment with primary care providers or nurses, CLIA-waived labs, vaccines, and medications administered or dispensed during the visit, ultrasounds, EKGs, electrolysis and laser, unless specifically excluded in Exhibit G (currently none)."
+    },
+    {
+      "service": "other",
+      "item": "Acupuncture Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "other",
+      "item": "Speech & Physical Therapy Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "other",
+      "item": "Nutrition Counseling",
+      "type": "flat",
+      "amounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "Mental Health Visit (Therapy or Case Mgmt)",
+      "type": "flat",
+      "amounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Specialty Services: Psychiatrist Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unit": "per visit"
+    }
+  ],
+  "notes": "2026 Sliding Fee Scale. Tier E (>200% FPL) pays 100% of charges (full fee schedule). No one will be turned away for lack of ability to pay; no one will be sent to collections for failure to pay a bill. Healthcare services received at organizations outside Lyon-Martin (including outside laboratories like Quest or Labcorp) are not subject to Lyon-Martin's sliding fee program. Exhibit G (excluded services, currently none) provided on request; patients notified and asked to sign an ABN before excluded services. For households over 8 persons, add $5,680 per additional person. Based on FPG effective January 13, 2026; no separate schedule effective date printed (date used is the FPG effective date).",
+  "oid": "09E01489",
+  "organization": "Lyon-martin Community Health Services",
+  "status": "verified",
+  "source_url": "https://images.squarespace-cdn.com/content/v1/66de04c58d77987dfcb3d3e5/d6b17224-598e-4c9c-a59b-b013e6a97005/Lyon-Martin-Insurance-Sliding-Scale.jpg",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "08c3940dd574210e793ef35d4aad73cb3718baea1cc0500f718974447112567d",
+  "found_on": "https://www.lyon-martin.org/insurance-coverage",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

@@ -1,0 +1,52 @@
+{
+  "effective": "2025-06-01",
+  "fpg_year": 2025,
+  "tiers": [
+    {
+      "label": "A (0-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (>100-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "C (>150-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "D (>175-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Fee per family member, per visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per family member, per visit",
+      "primary": true,
+      "note": "Tier A labeled 'Nominal Fee $10'; tiers B-D 'Patient Pays $15/$20/$25'. Service type not specified on the schedule."
+    }
+  ],
+  "notes": "Sliding Fee Scale - 2025. Above 200% FPG patients pay 100% of charges. The discount applies to services received at the facility, but not to services or equipment purchased from outside, including reference laboratory testing, drugs, and x-ray interpretation by a consulting radiologist. Patients who will not provide documentation pay 100% of charges. Payment is due at time of service. A Spanish version of the same packet (Sliding-Fee-Packet-Spanish.pdf) has the same schedule.",
+  "source_page": 6,
+  "oid": "05E01521",
+  "organization": "Meridian Healthcare",
+  "status": "verified",
+  "source_url": "https://meridianhealthcare.net/wp-content/uploads/2025/06/Sliding-Fee-Packet.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2282c9a08b5b663f30877ea6f825968eccd4c3f2dcb80bbb3d85fbc0f9c332ab",
+  "found_on": "https://meridianhealthcare.net/payment-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

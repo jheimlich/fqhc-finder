@@ -1,0 +1,8158 @@
+{
+  "scope": "NY",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "oid": "020010",
+      "organization": "Neighborhood Health Care of Wny, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020020",
+      "organization": "Care for the Homeless",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020110",
+      "organization": "Whitney M Young JR Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "020110",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-30 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "020110",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medical over-200% (no discount) column amount of $130",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/020110.json",
+      "cost_usd": 0.3064,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          55,
+          75,
+          100
+        ],
+        "dental": [
+          30,
+          60,
+          80,
+          85,
+          100
+        ],
+        "behavioral": [
+          20,
+          25,
+          35,
+          45,
+          55
+        ],
+        "other": [
+          10,
+          13,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "020130",
+      "organization": "Heritage Health & Housing Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020160",
+      "organization": "Syracuse Community Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020180",
+      "organization": "Oak Orchard Community Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2807,
+      "headline": {}
+    },
+    {
+      "oid": "020390",
+      "organization": "East Harlem Council for Human Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020490",
+      "organization": "William F. Ryan Community Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020560",
+      "organization": "Mosaic Health, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "020560",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Laboratory and X-Ray Fee Schedule",
+          "values": null
+        },
+        {
+          "oid": "020560",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "020560",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-02-04 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "020560",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental procedure categories 1-10 are printed without saying which procedures fall in each category; Pharmacy footnote: charges calculated from supply cost of medication plus inventory and dispensing fees (relationship to the flat per-prescription amounts unclear)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/020560.json",
+      "cost_usd": 0.5801,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "pharmacy": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "behavioral": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "lab": [
+          10,
+          80,
+          70,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "020620",
+      "organization": "Cornerstone Family Healthcare",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020800",
+      "organization": "Montefiore Medical Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020870",
+      "organization": "Northern Oswego County Health Services, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "020870",
+          "code": "tier_mismatch",
+          "message": "The income tiers (% of poverty level) differ.",
+          "row": null,
+          "values": [
+            [
+              100,
+              133.33,
+              166.67,
+              200
+            ],
+            [
+              100,
+              133,
+              167,
+              200
+            ]
+          ]
+        },
+        {
+          "oid": "020870",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Sliding Fee Scale Program",
+          "values": null
+        },
+        {
+          "oid": "020870",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Sliding fee scale",
+          "values": null
+        },
+        {
+          "oid": "020870",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Sliding Fee Scale Program",
+          "values": null
+        },
+        {
+          "oid": "020870",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Sliding fee scale",
+          "values": null
+        },
+        {
+          "oid": "020870",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding Fee Scale Program",
+          "values": null
+        },
+        {
+          "oid": "020870",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding fee scale",
+          "values": null
+        },
+        {
+          "oid": "020870",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Lab and pharmacy discounts for uninsured patients (the share covered per tier is not printed); EPIC annual fee and co-pay reimbursement at the patient's discount level",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/020870.json",
+      "cost_usd": 0.4013,
+      "headline": {
+        "medical": [
+          15,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          15,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          15,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "021080",
+      "organization": "Settlement Health & Med",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021200",
+      "organization": "Betances Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1264,
+      "headline": {}
+    },
+    {
+      "oid": "021210",
+      "organization": "Oda Primary Health Care Network, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021240",
+      "organization": "Family Health Network",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1579,
+      "headline": {}
+    },
+    {
+      "oid": "021390",
+      "organization": "Charles B. WANG Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "021390",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "X-Ray (Plain)",
+          "values": [
+            "medical",
+            "other"
+          ]
+        },
+        {
+          "oid": "021390",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Initial/APE - Provider fee only",
+          "values": null
+        },
+        {
+          "oid": "021390",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Initial/APE",
+          "values": null
+        },
+        {
+          "oid": "021390",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Subsequent Visit - Provider fee only",
+          "values": null
+        },
+        {
+          "oid": "021390",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Subsequent Visit",
+          "values": null
+        },
+        {
+          "oid": "021390",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Prescription",
+          "values": null
+        },
+        {
+          "oid": "021390",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Diagnostics",
+          "values": [
+            60,
+            80,
+            110,
+            140
+          ]
+        },
+        {
+          "oid": "021390",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Prescription row (all tiers): '50% of prescription cost and the Health Center will cover up to a maximum of $30 per prescription' (a 50% share with a $30 cap); G6 Full fee column (>200% FPL) dollar amounts for every service, e.g. Initial/APE $300, Subsequent Visit $230",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/021390.json",
+      "cost_usd": 0.3923,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          30,
+          45
+        ],
+        "lab": [
+          0,
+          10,
+          15,
+          20
+        ],
+        "vision": [
+          0,
+          15,
+          30,
+          40
+        ],
+        "dental": [
+          60,
+          80,
+          110,
+          140
+        ]
+      }
+    },
+    {
+      "oid": "021500",
+      "organization": "Mount Vernon Neighborhood Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021510",
+      "organization": "Sun River Health, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "021510",
+          "code": "tier_mismatch",
+          "message": "The income tiers (% of poverty level) differ.",
+          "row": null,
+          "values": [
+            [
+              100,
+              133,
+              167,
+              200,
+              250,
+              1000
+            ],
+            [
+              100,
+              133,
+              167,
+              200,
+              250
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99201 Problem focused, straightforward 10 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99202 Expanded problem, straightforward 20 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99203 Detailed, low complexity 30 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99204 Comprehensive, moderate complexity 45 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99205 Comprehensive, high complexity 60 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99211 Brief Visit 5 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99212 Problem focused, straightforward 10 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99213 Expanded problem, low complexity 15 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99214 Detailed, moderate complexity 25 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "99215 Comprehensive, high complexity 40 min",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "V2780 OVERSIZE LENS PER LENS",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "V2783 Lens, >= 1.66 p/>=1.80 g",
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90785 Interactive Group Psychotherapy (add on)",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90785 Interactive Group Psychotherapy (add on)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90791 Psychiatric Interview",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              370,
+              370
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              370
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90791 Psychiatric Interview",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90832 Individual Psychotherapy (30 minutes)",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              240,
+              240
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              240
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90832 Individual Psychotherapy (30 minutes)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90833 Individual Psychotherapy (with medical E & M) 30 minutes",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              210,
+              210
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              210
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90833 Individual Psychotherapy (with medical E & M) 30 minutes",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90834 Individual Psychotherapy (45 minutes)",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              270,
+              270
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              270
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90834 Individual Psychotherapy (45 minutes)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90836 Individual Psychotherapy (with medical E & M) 45 minutes",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              250,
+              250
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              250
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90836 Individual Psychotherapy (with medical E & M) 45 minutes",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90837 Individual Psychotherapy (60 minutes)",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              325,
+              325
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              325
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90837 Individual Psychotherapy (60 minutes)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90838 Individual Psychotherapy (with medical E & M) 60 minutes",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              310,
+              310
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              310
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90838 Individual Psychotherapy (with medical E & M) 60 minutes",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90845 Psychoanalysis",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              260,
+              260
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              260
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90845 Psychoanalysis",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90846 Family Psychotherapy (without patient present)",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              260,
+              260
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              260
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90846 Family Psychotherapy (without patient present)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90847 Family Psychotherapy (with patient present)",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              280,
+              280
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              280
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90847 Family Psychotherapy (with patient present)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90849 Multi-Family Psychotherapy",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              200,
+              200
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              200
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90849 Multi-Family Psychotherapy",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90853 Group Psychotherapy",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90853 Group Psychotherapy",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90863 Pharmacologic Management",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              150,
+              150
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              150
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90863 Pharmacologic Management",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90875 Individual Psychophysiological Therapy (with Psychotherapy) 20-30 minutes",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              255,
+              255
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              255
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90875 Individual Psychophysiological Therapy (with Psychotherapy) 20-30 minutes",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90876 Individual Psychophysiological Therapy (with Psychotherapy) 45-50 minutes",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              305,
+              305
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              305
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90876 Individual Psychophysiological Therapy (with Psychotherapy) 45-50 minutes",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90882 Environmental intervention on Pyschiatric patients behalf with agencies, employers and institutions",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              150,
+              150
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              150
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90882 Environmental intervention on Pyschiatric patients behalf with agencies, employers and institutions",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90885 Psychiatric evaluation of Records",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              220,
+              220
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              220
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90885 Psychiatric evaluation of Records",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90887 Interpretation or Explanation of Psychiatric Assessment",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              280,
+              280
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              280
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90887 Interpretation or Explanation of Psychiatric Assessment",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90889 Report Preparation",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              150,
+              150
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              150
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90889 Report Preparation",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "90899 Unlisted Psychiatric Service",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              150,
+              150
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              150
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "90899 Unlisted Psychiatric Service",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (lab).",
+          "row": "86703 HIV Test",
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (lab).",
+          "row": "86703 HIV Test",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "10060 Incision & drainage simple",
+          "values": [
+            [
+              0,
+              17,
+              19,
+              23,
+              120,
+              120
+            ],
+            [
+              0,
+              17,
+              19,
+              23,
+              120
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "10060 Incision & drainage simple",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "10120 Removl of foreign body - Sub q",
+          "values": [
+            [
+              0,
+              16,
+              18,
+              22,
+              115,
+              115
+            ],
+            [
+              0,
+              16,
+              18,
+              22,
+              115
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "10120 Removl of foreign body - Sub q",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "11200 Removal of skin tags (up to 15)",
+          "values": [
+            [
+              0,
+              14,
+              16,
+              19,
+              100,
+              100
+            ],
+            [
+              0,
+              14,
+              16,
+              19,
+              100
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "11200 Removal of skin tags (up to 15)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "11981 Insertion Implanon/Nexplanon",
+          "values": [
+            [
+              0,
+              120,
+              140,
+              160,
+              180,
+              200
+            ],
+            [
+              0,
+              120,
+              140,
+              160,
+              180
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "11981 Insertion Implanon/Nexplanon",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "11982 Removal Implanon/Nexplanon",
+          "values": [
+            [
+              0,
+              120,
+              140,
+              160,
+              180,
+              200
+            ],
+            [
+              0,
+              120,
+              140,
+              160,
+              180
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "11982 Removal Implanon/Nexplanon",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "11983 Removal and Insertion Implanon/Nexplanon",
+          "values": [
+            [
+              0,
+              210,
+              245,
+              280,
+              315,
+              350
+            ],
+            [
+              0,
+              210,
+              245,
+              280,
+              315
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "11983 Removal and Insertion Implanon/Nexplanon",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "17000 Wart Destruction (common planter)",
+          "values": [
+            [
+              0,
+              12,
+              14,
+              16,
+              86,
+              86
+            ],
+            [
+              0,
+              12,
+              14,
+              16,
+              86
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "17000 Wart Destruction (common planter)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "54150 Circumcision",
+          "values": [
+            [
+              25,
+              110,
+              160,
+              210,
+              260,
+              260
+            ],
+            [
+              25,
+              110,
+              160,
+              210,
+              260
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "54150 Circumcision",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "58300 IUD Insertion",
+          "values": [
+            [
+              0,
+              150,
+              225,
+              240,
+              265,
+              300
+            ],
+            [
+              0,
+              150,
+              225,
+              240,
+              265
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "58300 IUD Insertion",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "58301 IUD Removal",
+          "values": [
+            [
+              0,
+              125,
+              185,
+              200,
+              225,
+              250
+            ],
+            [
+              0,
+              125,
+              185,
+              200,
+              225
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "58301 IUD Removal",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "69210 Ear lavage",
+          "values": [
+            [
+              0,
+              18,
+              20,
+              24,
+              125,
+              125
+            ],
+            [
+              0,
+              18,
+              20,
+              24,
+              125
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "69210 Ear lavage",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90620 A-Meningococcal Group B",
+          "values": [
+            [
+              159,
+              159,
+              159,
+              159,
+              159,
+              159
+            ],
+            [
+              159,
+              159,
+              159,
+              159,
+              159
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90620 A-Meningococcal Group B",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90632 A-HepA",
+          "values": [
+            [
+              64,
+              64,
+              64,
+              64,
+              64,
+              64
+            ],
+            [
+              64,
+              64,
+              64,
+              64,
+              64
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90632 A-HepA",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90636 A-Hep A/B (Twinrix)",
+          "values": [
+            [
+              96,
+              96,
+              96,
+              96,
+              96,
+              96
+            ],
+            [
+              96,
+              96,
+              96,
+              96,
+              96
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90636 A-Hep A/B (Twinrix)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90647 A-Hib",
+          "values": [
+            [
+              34,
+              34,
+              34,
+              34,
+              34,
+              34
+            ],
+            [
+              34,
+              34,
+              34,
+              34,
+              34
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90647 A-Hib",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90649 A-HPV-Gardisal (over 18 yrs old)",
+          "values": [
+            [
+              0,
+              93,
+              140,
+              160,
+              186,
+              186
+            ],
+            [
+              0,
+              93,
+              140,
+              160,
+              186
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90649 A-HPV-Gardisal (over 18 yrs old)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90649 P-HPV-Gardisal (0-18 yrs old)",
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90649 P-HPV-Gardisal (0-18 yrs old)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90651 A-HPV Nonavalent 9 Strains 3 dose",
+          "values": [
+            [
+              219,
+              219,
+              219,
+              219,
+              219,
+              219
+            ],
+            [
+              219,
+              219,
+              219,
+              219,
+              219
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90651 A-HPV Nonavalent 9 Strains 3 dose",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90670 A-Pneumococcal 13",
+          "values": [
+            [
+              235,
+              235,
+              235,
+              235,
+              235,
+              235
+            ],
+            [
+              235,
+              235,
+              235,
+              235,
+              235
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90670 A-Pneumococcal 13",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90675,A P-Rabies (Imovax)",
+          "values": [
+            [
+              326,
+              326,
+              326,
+              326,
+              326,
+              326
+            ],
+            [
+              326,
+              326,
+              326,
+              326,
+              326
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90675,A P-Rabies (Imovax)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90675 A-Rabies",
+          "values": [
+            [
+              326,
+              326,
+              326,
+              326,
+              326,
+              326
+            ],
+            [
+              326,
+              326,
+              326,
+              326,
+              326
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90675 A-Rabies",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90686 A-Influenza Quadrivalent",
+          "values": [
+            [
+              18,
+              18,
+              18,
+              18,
+              18,
+              18
+            ],
+            [
+              18,
+              18,
+              18,
+              18,
+              18
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90686 A-Influenza Quadrivalent",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90691,A P-Typhoid",
+          "values": [
+            [
+              113,
+              113,
+              113,
+              113,
+              113,
+              113
+            ],
+            [
+              113,
+              113,
+              113,
+              113,
+              113
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90691,A P-Typhoid",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90691 A-Typhoid, IM",
+          "values": [
+            [
+              138,
+              138,
+              138,
+              138,
+              138,
+              138
+            ],
+            [
+              138,
+              138,
+              138,
+              138,
+              138
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90691 A-Typhoid, IM",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90707 A-MMR",
+          "values": [
+            [
+              92,
+              92,
+              92,
+              92,
+              92,
+              92
+            ],
+            [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90707 A-MMR",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90710 A-MMRV Proquad",
+          "values": [
+            [
+              264,
+              264,
+              264,
+              264,
+              264,
+              264
+            ],
+            [
+              264,
+              264,
+              264,
+              264,
+              264
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90710 A-MMRV Proquad",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90713 A-IPV",
+          "values": [
+            [
+              358,
+              358,
+              358,
+              358,
+              358,
+              358
+            ],
+            [
+              358,
+              358,
+              358,
+              358,
+              358
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90713 A-IPV",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90714 A-Td (>7 Yrs)",
+          "values": [
+            [
+              29,
+              29,
+              29,
+              29,
+              29,
+              29
+            ],
+            [
+              29,
+              29,
+              29,
+              29,
+              29
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90714 A-Td (>7 Yrs)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90715 A-Tdap",
+          "values": [
+            [
+              34,
+              34,
+              34,
+              34,
+              34,
+              34
+            ],
+            [
+              34,
+              34,
+              34,
+              34,
+              34
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90715 A-Tdap",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90716 A-Varicella",
+          "values": [
+            [
+              159,
+              159,
+              159,
+              159,
+              159,
+              159
+            ],
+            [
+              159,
+              159,
+              159,
+              159,
+              159
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90716 A-Varicella",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90717,A P - Yellow Fever",
+          "values": [
+            [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            [
+              115,
+              115,
+              115,
+              115,
+              115
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90717,A P - Yellow Fever",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90717 A-Yellow Fever",
+          "values": [
+            [
+              115,
+              115,
+              115,
+              115,
+              115,
+              115
+            ],
+            [
+              115,
+              115,
+              115,
+              115,
+              115
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90717 A-Yellow Fever",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90732 A-Pneumococcal",
+          "values": [
+            [
+              124,
+              124,
+              124,
+              124,
+              124,
+              124
+            ],
+            [
+              124,
+              124,
+              124,
+              124,
+              124
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90732 A-Pneumococcal",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90734 A-Meningococcal",
+          "values": [
+            [
+              135,
+              135,
+              135,
+              135,
+              135,
+              135
+            ],
+            [
+              135,
+              135,
+              135,
+              135,
+              135
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90734 A-Meningococcal",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90736 A-Zostavax (Herpes Zoster)",
+          "values": [
+            [
+              235,
+              235,
+              235,
+              235,
+              235,
+              235
+            ],
+            [
+              235,
+              235,
+              235,
+              235,
+              235
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90736 A-Zostavax (Herpes Zoster)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90746 A-Hep B (20 and above)",
+          "values": [
+            [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15,
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90746 A-Hep B (20 and above)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "90750 A-Shingrix",
+          "values": [
+            [
+              154,
+              154,
+              154,
+              154,
+              154,
+              154
+            ],
+            [
+              154,
+              154,
+              154,
+              154,
+              154
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "90750 A-Shingrix",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "93000 EKG w/ interpretation",
+          "values": [
+            [
+              0,
+              9,
+              10,
+              12,
+              65,
+              65
+            ],
+            [
+              0,
+              9,
+              10,
+              12,
+              65
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "93000 EKG w/ interpretation",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "93040 Rhythm strip",
+          "values": [
+            [
+              0,
+              5,
+              6,
+              7,
+              35,
+              35
+            ],
+            [
+              0,
+              5,
+              6,
+              7,
+              35
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "93040 Rhythm strip",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "93224 Holter monitor",
+          "values": [
+            [
+              0,
+              53,
+              60,
+              71,
+              376,
+              376
+            ],
+            [
+              0,
+              53,
+              60,
+              71,
+              376
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "93224 Holter monitor",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "94010 Spirometry",
+          "values": [
+            [
+              0,
+              9,
+              10,
+              12,
+              61,
+              61
+            ],
+            [
+              0,
+              9,
+              10,
+              12,
+              61
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "94010 Spirometry",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "94060 Spirometry pre and post",
+          "values": [
+            [
+              0,
+              16,
+              18,
+              21,
+              113,
+              113
+            ],
+            [
+              0,
+              16,
+              18,
+              21,
+              113
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "94060 Spirometry pre and post",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "94640 Inhalation treatment",
+          "values": [
+            [
+              0,
+              2,
+              4,
+              5,
+              25,
+              25
+            ],
+            [
+              0,
+              2,
+              4,
+              5,
+              25
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "94640 Inhalation treatment",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "94760 Pulse Oxymmetry",
+          "values": [
+            [
+              0,
+              2,
+              3,
+              4,
+              20,
+              20
+            ],
+            [
+              0,
+              2,
+              3,
+              4,
+              20
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "94760 Pulse Oxymmetry",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "97811 Acupuncture w/ stimulation",
+          "values": [
+            [
+              0,
+              11,
+              12,
+              14,
+              75,
+              75
+            ],
+            [
+              0,
+              11,
+              12,
+              14,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "97811 Acupuncture w/ stimulation",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99201 Problem focused, straightforward 10 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              215,
+              215
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              215
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99201 Problem focused, straightforward 10 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99202 Expanded problem, straightforward 20 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              260,
+              260
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              260
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99202 Expanded problem, straightforward 20 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99203 Detailed, low complexity 30 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              310,
+              310
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              310
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99203 Detailed, low complexity 30 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99204 Comprehensive, moderate complexity 45 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              390,
+              390
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              390
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99204 Comprehensive, moderate complexity 45 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99205 Comprehensive, high complexity 60 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              450,
+              450
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              450
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99205 Comprehensive, high complexity 60 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99211 Brief Visit 5 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              180,
+              180
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              180
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99211 Brief Visit 5 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99212 Problem focused, straightforward 10 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              215,
+              215
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              215
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99212 Problem focused, straightforward 10 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99213 Expanded problem, low complexity 15 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              255,
+              255
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              255
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99213 Expanded problem, low complexity 15 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99214 Detailed, moderate complexity 25 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              305,
+              305
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              305
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99214 Detailed, moderate complexity 25 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99215 Comprehensive, high complexity 40 min",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              360,
+              360
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              360
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99215 Comprehensive, high complexity 40 min",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99381 <1 year",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99381 <1 year",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99382 1-4 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99382 1-4 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99383 5-11years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99383 5-11years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99384 12-17 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              215,
+              215
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              215
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99384 12-17 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99385 18-39 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              240,
+              240
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              240
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99385 18-39 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99386 40-64 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              270,
+              270
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              270
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99386 40-64 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99387 >65 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              300,
+              300
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              300
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99387 >65 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99391 <1 year",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99391 <1 year",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99392 1-4 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99392 1-4 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99393 5-11 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              185,
+              185
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              185
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99393 5-11 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99394 12-17 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              215,
+              215
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              215
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99394 12-17 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99395 18-39 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              240,
+              240
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              240
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99395 18-39 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99396 40-64 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              270,
+              270
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              270
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99396 40-64 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99397 >65 years",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              300,
+              300
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              300
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99397 >65 years",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99401 Pre-test HIV counseling",
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99401 Pre-test HIV counseling",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99402 Post-test HIV counseling negative",
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99402 Post-test HIV counseling negative",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "99403 post-test HIV counseling positive",
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "99403 post-test HIV counseling positive",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J1050 Depoprovera",
+          "values": [
+            [
+              0,
+              16,
+              19,
+              23,
+              25,
+              27
+            ],
+            [
+              0,
+              16,
+              19,
+              23,
+              25
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J1050 Depoprovera",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J3490 Emergency Contraception",
+          "values": [
+            [
+              0,
+              2,
+              3,
+              4,
+              5,
+              5
+            ],
+            [
+              0,
+              2,
+              3,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J3490 Emergency Contraception",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7297 Liletta",
+          "values": [
+            [
+              0,
+              63,
+              74,
+              84,
+              95,
+              105
+            ],
+            [
+              0,
+              63,
+              74,
+              84,
+              95
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7297 Liletta",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7298 Mirena IUD",
+          "values": [
+            [
+              0,
+              198,
+              231,
+              264,
+              297,
+              330
+            ],
+            [
+              0,
+              198,
+              231,
+              264,
+              297
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7298 Mirena IUD",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7300 Paragard IUD",
+          "values": [
+            [
+              0,
+              156,
+              182,
+              208,
+              234,
+              260
+            ],
+            [
+              0,
+              156,
+              182,
+              208,
+              234
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7300 Paragard IUD",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7301 Skyla",
+          "values": [
+            [
+              null,
+              300,
+              350,
+              400,
+              450,
+              450
+            ],
+            [
+              null,
+              300,
+              350,
+              400,
+              450
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7301 Skyla",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7303 Vaginal Ring",
+          "values": [
+            [
+              0,
+              3,
+              4,
+              4,
+              5,
+              14
+            ],
+            [
+              0,
+              3,
+              4,
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7303 Vaginal Ring",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7304 Harmone Patch",
+          "values": [
+            [
+              null,
+              50,
+              58,
+              66,
+              74,
+              82
+            ],
+            [
+              null,
+              50,
+              58,
+              66,
+              74
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7304 Harmone Patch",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "J7307 Etonogestrel implant (Implanon/Nexplanon)",
+          "values": [
+            [
+              0,
+              240,
+              280,
+              320,
+              360,
+              400
+            ],
+            [
+              0,
+              240,
+              280,
+              320,
+              360
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "J7307 Etonogestrel implant (Implanon/Nexplanon)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "S4993 Oral Contraceptive Pills-under age 19",
+          "values": [
+            [
+              0,
+              7,
+              10,
+              12,
+              13,
+              14
+            ],
+            [
+              0,
+              7,
+              10,
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "S4993 Oral Contraceptive Pills-under age 19",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "S4993 Oral Contraceptive Pills",
+          "values": [
+            [
+              0,
+              7,
+              10,
+              12,
+              13,
+              14
+            ],
+            [
+              0,
+              7,
+              10,
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "S4993 Oral Contraceptive Pills",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "65205 REMOVE FOREIGN BODY FROM EYE",
+          "values": [
+            [
+              40,
+              40,
+              40,
+              40,
+              40,
+              85
+            ],
+            [
+              40,
+              40,
+              40,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "65205 REMOVE FOREIGN BODY FROM EYE",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "65222 REMOVE FOREIGN BODY FROM EYE",
+          "values": [
+            [
+              40,
+              40,
+              40,
+              40,
+              40,
+              85
+            ],
+            [
+              40,
+              40,
+              40,
+              40,
+              40
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "65222 REMOVE FOREIGN BODY FROM EYE",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92002 New-Intermediate",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              75,
+              75
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92002 New-Intermediate",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92004 New-Comprehensive",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              75,
+              75
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92004 New-Comprehensive",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92012 Established-Intermediate",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              75,
+              75
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92012 Established-Intermediate",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92014 Established-Comprehensive",
+          "values": [
+            [
+              15,
+              25,
+              30,
+              35,
+              75,
+              75
+            ],
+            [
+              15,
+              25,
+              30,
+              35,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92014 Established-Comprehensive",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92082 VISUAL FIELD EXAMINATION(S)",
+          "values": [
+            [
+              25,
+              25,
+              25,
+              25,
+              25,
+              25
+            ],
+            [
+              25,
+              25,
+              25,
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92082 VISUAL FIELD EXAMINATION(S)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92083 VISUAL FIELD EXAMINATION(S)",
+          "values": [
+            [
+              25,
+              25,
+              25,
+              25,
+              25,
+              25
+            ],
+            [
+              25,
+              25,
+              25,
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92083 VISUAL FIELD EXAMINATION(S)",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92340 FITTING OF SPECTACLES",
+          "values": [
+            [
+              0,
+              null,
+              0,
+              0,
+              0,
+              160
+            ],
+            [
+              0,
+              null,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92340 FITTING OF SPECTACLES",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92341 FITTING OF SPECTACLES",
+          "values": [
+            [
+              0,
+              null,
+              0,
+              0,
+              0,
+              160
+            ],
+            [
+              0,
+              null,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92341 FITTING OF SPECTACLES",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92342 FITTING OF SPECTACLES",
+          "values": [
+            [
+              0,
+              null,
+              0,
+              0,
+              0,
+              160
+            ],
+            [
+              0,
+              null,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92342 FITTING OF SPECTACLES",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "92370 REPAIR of SPECTACLES",
+          "values": [
+            [
+              0,
+              null,
+              0,
+              0,
+              0,
+              160
+            ],
+            [
+              0,
+              null,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "92370 REPAIR of SPECTACLES",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2020,15 15 FRAMES PURCHASES",
+          "values": [
+            [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15,
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2020,15 15 FRAMES PURCHASES",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2020,25 25 FRAMES PURCHASES",
+          "values": [
+            [
+              25,
+              25,
+              25,
+              25,
+              25,
+              25
+            ],
+            [
+              25,
+              25,
+              25,
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2020,25 25 FRAMES PURCHASES",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2100 Single Lens",
+          "values": [
+            [
+              30,
+              30,
+              30,
+              30,
+              30,
+              30
+            ],
+            [
+              30,
+              30,
+              30,
+              30,
+              30
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2100 Single Lens",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2200 BIFOCAL LENS",
+          "values": [
+            [
+              45,
+              45,
+              45,
+              45,
+              45,
+              45
+            ],
+            [
+              45,
+              45,
+              45,
+              45,
+              45
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2200 BIFOCAL LENS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2399 Progressive",
+          "values": [
+            [
+              70,
+              70,
+              70,
+              70,
+              70,
+              70
+            ],
+            [
+              70,
+              70,
+              70,
+              70,
+              70
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2399 Progressive",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2744,25 25 TINT PHOTOCHROMATIC PER LENS",
+          "values": [
+            [
+              25,
+              25,
+              25,
+              25,
+              25,
+              25
+            ],
+            [
+              25,
+              25,
+              25,
+              25,
+              25
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2744,25 25 TINT PHOTOCHROMATIC PER LENS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2744,70 70 TINT PHOTOCHROMATIC PER LENS",
+          "values": [
+            [
+              70,
+              70,
+              70,
+              70,
+              70,
+              70
+            ],
+            [
+              70,
+              70,
+              70,
+              70,
+              70
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2744,70 70 TINT PHOTOCHROMATIC PER LENS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2745 Tint, any color/solid/grad",
+          "values": [
+            [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15,
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2745 Tint, any color/solid/grad",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2750 ANTIREFLECTIVE COATING PER LENS",
+          "values": [
+            [
+              60,
+              60,
+              60,
+              60,
+              60,
+              60
+            ],
+            [
+              60,
+              60,
+              60,
+              60,
+              60
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2750 ANTIREFLECTIVE COATING PER LENS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2755 U-V LENS PER LENS",
+          "values": [
+            [
+              20,
+              20,
+              20,
+              20,
+              20,
+              20
+            ],
+            [
+              20,
+              20,
+              20,
+              20,
+              20
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2755 U-V LENS PER LENS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2760 SCRATCH RESISTANT COATING PER LENS",
+          "values": [
+            [
+              15,
+              15,
+              15,
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15,
+              15,
+              15
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2760 SCRATCH RESISTANT COATING PER LENS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2782 Lens, 1.54-1.65 p/1.60-1.79g",
+          "values": [
+            [
+              70,
+              70,
+              70,
+              70,
+              70,
+              70
+            ],
+            [
+              70,
+              70,
+              70,
+              70,
+              70
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2782 Lens, 1.54-1.65 p/1.60-1.79g",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2784 Lens polycarb or equal",
+          "values": [
+            [
+              70,
+              70,
+              70,
+              70,
+              70,
+              70
+            ],
+            [
+              70,
+              70,
+              70,
+              70,
+              70
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2784 Lens polycarb or equal",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "amount_mismatch",
+          "message": "Prices differ (vision).",
+          "row": "V2799 VISION SERVICE MISCELLANEOUS",
+          "values": [
+            [
+              70,
+              70,
+              70,
+              70,
+              70,
+              70
+            ],
+            [
+              70,
+              70,
+              70,
+              70,
+              70
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "type_mismatch",
+          "message": "Fee type differs (vision).",
+          "row": "V2799 VISION SERVICE MISCELLANEOUS",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "fpg_year_behind",
+          "message": "Uses 2022 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "fpg_income_mismatch",
+          "message": "No 2022 poverty guidelines in pricing/fpg.json to check against.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2022-03-04 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021510",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 167, 200, 250, 1000]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            167,
+            200,
+            250,
+            1000
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "99213 Expanded problem, low complexity 15 min",
+          "values": [
+            15,
+            25,
+            30,
+            35,
+            255,
+            255
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "90834 Individual Psychotherapy (45 minutes)",
+          "values": [
+            15,
+            25,
+            30,
+            35,
+            270,
+            270
+          ]
+        },
+        {
+          "oid": "021510",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Standard Fee column for all rows; Supply Fee column for immunizations and Title X birth control (recorded only in row notes); General Medical birth control method rows (S4993, J1050, 58300, 58301, J7300, J7301, J7298, J7303, J7297, 11981, 11982, 11983, J7304, J7307, J3490) printed with standard fee only; refers to Title X schedule; Title X schedule E/M visit rows 99201-99215 and wellness 99381-99397 (site-specific: $0 nominal, $25, $30, $35, $45 at 201-250%, full fee at 251-1000%) not captured to avoid duplicating the general medical rows; Chlamydia test: no charge for uninsured under 200% of poverty (no fee row)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/021510.json",
+      "cost_usd": 0.9489,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          30,
+          35,
+          255,
+          255
+        ],
+        "behavioral": [
+          15,
+          25,
+          30,
+          35,
+          270,
+          270
+        ],
+        "vision": [
+          15,
+          25,
+          30,
+          35,
+          75,
+          75
+        ],
+        "lab": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "021520",
+      "organization": "Open Door Family Medical Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "021520",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Specialty (includes Podiatry and Optometry)",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "021520",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Behavioral Health and Nutrition",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "021520",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021520",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-07-09 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021520",
+          "code": "tier_bounds",
+          "message": "Tiers [100]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100
+          ]
+        },
+        {
+          "oid": "021520",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental nominal fee printed as a range ($35 to $95 based on type of service), not a single amount; Fees for income levels above 100% FPL are not printed on the page; Sliding fee discounts for insured patients on copays and deductibles are mentioned, but no amounts are given",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/021520.json",
+      "cost_usd": 0.766,
+      "headline": {
+        "medical": [
+          25
+        ],
+        "dental": [
+          null
+        ],
+        "other": [
+          25
+        ],
+        "behavioral": [
+          15
+        ],
+        "vision": [
+          25
+        ]
+      }
+    },
+    {
+      "oid": "021610",
+      "organization": "Morris Heights Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "021610",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-03 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021610",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical and Specialty",
+          "values": [
+            0,
+            45,
+            75,
+            105,
+            135
+          ]
+        },
+        {
+          "oid": "021610",
+          "code": "headline_high",
+          "message": "Headline other price is over $100.",
+          "row": "Physical Therepy",
+          "values": [
+            15,
+            35,
+            60,
+            90,
+            120
+          ]
+        },
+        {
+          "oid": "021610",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Diagnostics",
+          "values": [
+            15,
+            25,
+            55,
+            80,
+            110
+          ]
+        },
+        {
+          "oid": "021610",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Column F (201%+, 'Max') full-price amounts per row, kept only in row notes; Dental supplies and equipment cost added on top of dental fees (noted, not modeled as cost_plus); Pharmacy fees and other lab/radiology fees not listed ('please see front desk staff')",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/021610.json",
+      "cost_usd": 0.1911,
+      "headline": {
+        "medical": [
+          0,
+          45,
+          75,
+          105,
+          135
+        ],
+        "behavioral": [
+          15,
+          30,
+          45,
+          65,
+          85
+        ],
+        "other": [
+          15,
+          35,
+          60,
+          90,
+          120
+        ],
+        "lab": [
+          10,
+          15,
+          20,
+          40,
+          50
+        ],
+        "dental": [
+          15,
+          25,
+          55,
+          80,
+          110
+        ]
+      }
+    },
+    {
+      "oid": "021630",
+      "organization": "Community Healthcare Network, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021770",
+      "organization": "Under 21",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021790",
+      "organization": "Hudson Headwaters Health Network",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "021790",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "*Pharmacy (i.e epinephine, insulin)",
+          "values": null
+        },
+        {
+          "oid": "021790",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "*Pharmacy",
+          "values": null
+        },
+        {
+          "oid": "021790",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-10-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/021790.json",
+      "cost_usd": 0.1775,
+      "headline": {
+        "medical": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "pharmacy": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "other": [
+          10,
+          87,
+          78,
+          69,
+          60
+        ],
+        "dental": [
+          10,
+          23,
+          33,
+          43,
+          53
+        ]
+      }
+    },
+    {
+      "oid": "021830",
+      "organization": "Schenectady Family Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0218870",
+      "organization": "Sunset Park Health Council, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0219440",
+      "organization": "United Cerebral Palsy Association of the North Country, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0219440",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Care (Expanded Dental Procedures) Sealants, Fillings, Periodontics, Extractions, Endodontics, Crowns, Bridges, Partials, Dentures, Prosthetic Repairs, Space Maintainers, Occlusal Guards and Hard/Soft Tissue Modifications",
+          "values": null
+        },
+        {
+          "oid": "0219440",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Care (Expanded Dental Procedures)",
+          "values": null
+        },
+        {
+          "oid": "0219440",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-13 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0219440",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Supplies, equipment and lab charges billed at cost plus administrative fees (no amount printed)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0219440.json",
+      "cost_usd": 0.2915,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          55,
+          80
+        ],
+        "behavioral": [
+          20,
+          35,
+          55,
+          80
+        ],
+        "dental": [
+          20,
+          35,
+          55,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "021960",
+      "organization": "Brownsville Community Development Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "021960",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "021960",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Office Visit",
+          "values": [
+            0,
+            67,
+            85,
+            127,
+            177,
+            215
+          ]
+        },
+        {
+          "oid": "021960",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Column G (201%+, 0% discount) full-fee amounts, kept only in the row notes: Office Visit $250, Nutrition Visit $180, dental D0140 $57, D0120/D0150 $78, D0160 $138, D0180 $63, D1110 $66, D1120 $51, D1206 $45, D1351 $39",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/021960.json",
+      "cost_usd": 0.8429,
+      "headline": {
+        "medical": [
+          0,
+          67,
+          85,
+          127,
+          177,
+          215
+        ],
+        "dental": [
+          0,
+          21,
+          27,
+          40,
+          55,
+          67
+        ]
+      }
+    },
+    {
+      "oid": "021980",
+      "organization": "Brooklyn Plaza Medical Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "022070",
+      "organization": "Anthony L. Jordan Health Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D213 maxillary partial denture (upper)- cast metal framework with resin denture bases (including any conventional clasps, rests and teeth)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2710 crown - resin (indirect)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2750 crown - porcelain fused to high noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2751 crown - porcelain fused to predominantly base metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2752 crown - porcelain fused to noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2790 crown - full cast high noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2791 crown - full cast predominantly base metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D2792 crown - full cast noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5110 complete denture - maxillary",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5120 complete denture - mandibular",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5130 immediate denture - maxillary",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5140 immediate denture - mandibular",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5211 maxillary partial denture - resin base (including any conventional clasps, rests and teeth)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5212 mandibular partial denture - resin base (including any conventional clasps, rests and teeth)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5214 mandibular partial denture (lower) - cast metal framework with resin denture bases (including any conventional clasps, rests and teeth)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5510 repair broken complete denture base",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5520 replace missing or broken teeth - complete denture (each tooth)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5610 repair resin denture base",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5620 repair cast framework",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5630 repair or replace broken clasp",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5640 replace broken teeth - per tooth",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5650 add tooth to existing partial denture",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5660 add clasp to existing partial denture",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5670 replace all teeth and acrylic on cast metal framework (maxillary)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5671 replace all teeth and acrylic on cast metal framework (mandibular)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5750 reline complete maxillary denture (laboratory)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5751 reline complete mandibular denture (laboratory)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5760 reline maxillary partial denture (laboratory)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5761 reline mandibular partial denture (laboratory)",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5820 interim partial denture (maxillary) FLIPPER",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D5821 interim partial denture (mandibular) FLIPPER",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6212 pontic - cast noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6240 pontic - porcelain fused to high noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6241 pontic - porcelain fused to predominantly base metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6242 pontic - porcelain fused to noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6750 crown - porcelain fused to high noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6751 crown - porcelain fused to predominantly base metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6790 crown - full cast high noble metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6791 crown - full cast predominantly base metal",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6930 recement fixed partial denture",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D9940 occlusal guard, by report",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D9941 fabrication of athletic mouthguard",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "row_missing",
+          "message": "Row appears 2 time(s) in the first transcription and 1 in the second (dental).",
+          "row": "D4910 PERIO MAINT PROCEDURE",
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-01-23 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "022070",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy Benefits table: patient pays 25% (A-5), 35% (B-4), 50% (C-3) of dispense fee + 340B cost of drug; no D-2 row printed (percent-of-dispense-fee plus cost does not fit cost_plus format); Family Planning Program - Medical Services table (same income limits; Medical Visit $10/$15/$20/$25, Medications pays 25%/50%/50%/75%) duplicating the main table; Family Planning Program - Pharmacy Benefits: patient pays A5 25%, B4 50%, C3 50%, D2 75%, FP1 75%, FP2 75%, Family Planning Rx 0%; Standard (full) prices for preventive/restorative dental codes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/022070.json",
+      "cost_usd": 1.3966,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "pharmacy": [
+          75,
+          50,
+          50,
+          25
+        ],
+        "dental": [
+          10,
+          14,
+          17.5,
+          21
+        ]
+      }
+    },
+    {
+      "oid": "022110",
+      "organization": "The Joseph P. Addabbo Family Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "022120",
+      "organization": "Bedford Stuyvesant Family Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "023600",
+      "organization": "Urban Health PLAN, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "023710",
+      "organization": "The Institute for Family Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "024260",
+      "organization": "Bronxcare Health Integrated Services System Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "024270",
+      "organization": "Bronx Community Health Network, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "024580",
+      "organization": "Project Renewal, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "024690",
+      "organization": "Community Health Center of Buffalo, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1677,
+      "headline": {}
+    },
+    {
+      "oid": "025500",
+      "organization": "Floating Hospital Incorporated the",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "027260",
+      "organization": "Refuah Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "027370",
+      "organization": "Community Medical and Dental Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "028210",
+      "organization": "Finger Lakes Community Health, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "028210",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 101%-200% tier fees are printed as dollar ranges, not single amounts (Medical Visit $40-$80, Family Planning Funded Visit $40-$80, Behavioral Health Counseling $20-$40, Preventive Care $40-$60, Restorative $60-$100, Minor Prostodontic $30-$50 + Lab Cost, Major Prostodontic $70-$110 + Lab Cost, 340B Drugs $10.90-$13.50 + Drug Cost); stored as null; Nominal-tier fees are printed as 'As low as' amounts (minimums)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/028210.json",
+      "cost_usd": 0.4947,
+      "headline": {
+        "medical": [
+          20,
+          null
+        ],
+        "behavioral": [
+          10,
+          null
+        ],
+        "dental": [
+          25,
+          null
+        ],
+        "pharmacy": [
+          9.6,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "028480",
+      "organization": "Damian Family Care Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00028",
+      "organization": "Beacon Christian Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00091",
+      "organization": "Community Health Center of Richmond Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00093",
+      "organization": "Upper Room Aids Ministry, Inc Adult Day Health Care Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00100",
+      "organization": "Healthcare Choices Ny, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "02E00100",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00291",
+      "organization": "La Casa de Salud Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00340",
+      "organization": "North Country Family Heal",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E00340",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-13 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E00340.json",
+      "cost_usd": 0.2535,
+      "headline": {
+        "medical": [
+          15,
+          30,
+          45,
+          60,
+          75
+        ],
+        "behavioral": [
+          15,
+          30,
+          45,
+          60,
+          75
+        ],
+        "dental": [
+          15,
+          30,
+          45,
+          60,
+          75
+        ],
+        "pharmacy": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "oid": "02E00487",
+      "organization": "Aizer Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00488",
+      "organization": "Southern Tier Community Health Center Network, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E00488",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Patient Pays (Medical and Behavioral Health Services)",
+          "values": null
+        },
+        {
+          "oid": "02E00488",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Patient Pays",
+          "values": null
+        },
+        {
+          "oid": "02E00488",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Patient Pays (Medical and Behavioral Health Services)",
+          "values": null
+        },
+        {
+          "oid": "02E00488",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Patient Pays",
+          "values": null
+        },
+        {
+          "oid": "02E00488",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-07 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "02E00488",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Family Planning Only columns: G (201%-250%, Approved Family Planning Services Only) patient pays $100.00; H (>250%) No Discount — separate family planning program with higher income limit; Dental covered services list (PV bundle and Categories 1-10) with no dollar amounts or per-tier fees printed; 50% down for bold procedures and lab fees for asterisked procedures",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E00488.json",
+      "cost_usd": 0.6043,
+      "headline": {
+        "medical": [
+          0,
+          20,
+          40,
+          60,
+          80
+        ],
+        "behavioral": [
+          0,
+          20,
+          40,
+          60,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "02E00509",
+      "organization": "East Hill Family Medical Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "02E00509",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00510",
+      "organization": "L'refuah Medical & Rehabilitation Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00511",
+      "organization": "The Chautauqua Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E00511",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "340B Acquisition Cost + Dispensing Fee Per Script",
+          "values": null
+        },
+        {
+          "oid": "02E00511",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "340B Acquisition Cost + Dispensing Fee",
+          "values": null
+        },
+        {
+          "oid": "02E00511",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Page 2 separate sliding fee schedule (Pay Codes 0-5: 100%/80%/60%/40%/20%/0% discount at ≤100%, 101-125%, 126-150%, 151-200%, 201-250%, ≥251% FPG), apparently a family planning program schedule with different income limits; states no charges for chlamydia testing, HIV testing/counseling, pregnancy testing/counseling, emergency contraception or condoms, and that visit fees include all services and supplies/devices; Over-200% minimum collection amounts for Established ($80.00) and New ($96.00) patients (kept in notes only); Unexplained asterisk on dental restorative '$40 per visit*'",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E00511.json",
+      "cost_usd": 0.2267,
+      "headline": {
+        "medical": [
+          15,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          15,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          15,
+          30,
+          30,
+          50,
+          60
+        ],
+        "pharmacy": [
+          0,
+          2.5,
+          5,
+          5,
+          7.5
+        ],
+        "other": [
+          15,
+          25,
+          25,
+          35,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "02E00868",
+      "organization": "New York City Health and Hospitals Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01036",
+      "organization": "Housing Works Health Services III, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1908,
+      "headline": {}
+    },
+    {
+      "oid": "02E01074",
+      "organization": "Jericho Road Ministries Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E01074",
+          "code": "not_monotonic",
+          "message": "Price moves the wrong way as income rises.",
+          "row": "Adult Periodic Exam & Xrays (4BW) & Adult Prophy & Fluoride",
+          "values": [
+            55,
+            60,
+            35,
+            65
+          ]
+        },
+        {
+          "oid": "02E01074",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Category E (over 200% FPL) full-charge prices per procedure (e.g. Comprehensive Exam $100, Child Periodic package $355 with 1 sealant included, Sealants $70 per tooth)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E01074.json",
+      "cost_usd": 0.6255,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          35,
+          45
+        ],
+        "behavioral": [
+          20,
+          30,
+          35,
+          45
+        ],
+        "other": [
+          20,
+          30,
+          35,
+          45
+        ],
+        "dental": [
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "02E01143",
+      "organization": "Union Community Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1276,
+      "headline": {}
+    },
+    {
+      "oid": "02E01157",
+      "organization": "Community Health Initiatives Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01163",
+      "organization": "Community Health Project, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E01163",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-08-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "02E01163",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Lab fee discount handled case-by-case by financial counselors (external lab), no amounts printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E01163.json",
+      "cost_usd": 0.21,
+      "headline": {
+        "medical": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "behavioral": [
+          13,
+          26,
+          39,
+          52
+        ],
+        "pharmacy": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "02E01173",
+      "organization": "Apicha Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1211,
+      "headline": {}
+    },
+    {
+      "oid": "02E01217",
+      "organization": "Vocational Instruction Project Community Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01238",
+      "organization": "Tri-county Family Medicine Program, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01239",
+      "organization": "Trillium Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01283",
+      "organization": "Upstate Family Health Center, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.266,
+      "headline": {}
+    },
+    {
+      "oid": "02E01288",
+      "organization": "Lasante Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01296",
+      "organization": "His Branches Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E01296",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-20 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E01296.json",
+      "cost_usd": 0.3707,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "02E01377",
+      "organization": "Regional Health Reach Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01412",
+      "organization": "Ehs, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "02E01412",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "02E01412",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/02E01412.json",
+      "cost_usd": 0.2191,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "02E01469",
+      "organization": "Hudson Valley Regional Community Health Centers, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01480",
+      "organization": "Liberty Resources Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01487",
+      "organization": "HASC Diagnostic and Treatment Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01516",
+      "organization": "Premium Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01539",
+      "organization": "Samaritan Daytop Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

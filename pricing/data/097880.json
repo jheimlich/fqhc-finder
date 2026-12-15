@@ -1,0 +1,156 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Nominal Fee (At or Below 100% of FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Sliding Scale - B (100.01%-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Sliding Scale - C (125.01%-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Sliding Scale - D (150.01%-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Sliding Scale - E (175.01%-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        40,
+        50,
+        60
+      ],
+      "unit": "per office visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        65,
+        50,
+        40,
+        30,
+        20
+      ],
+      "unit": "per office visit",
+      "note": "Printed as $65 nominal, then 50%/60%/70%/80% of Charge (patient pays). Levels B and above will not pay less than the Nominal Fee.",
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Single Vision Package",
+      "type": "flat",
+      "amounts": [
+        50,
+        54,
+        56,
+        59,
+        61
+      ],
+      "note": "No Prompt Pay Discount for Eye Glasses Packages.",
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Bifocal Package",
+      "type": "flat",
+      "amounts": [
+        57,
+        60,
+        62,
+        65,
+        68
+      ],
+      "note": "No Prompt Pay Discount for Eye Glasses Packages."
+    },
+    {
+      "service": "vision",
+      "item": "Trifocal Package",
+      "type": "flat",
+      "amounts": [
+        78,
+        81,
+        85,
+        88,
+        92
+      ],
+      "note": "No Prompt Pay Discount for Eye Glasses Packages."
+    },
+    {
+      "service": "vision",
+      "item": "Progressives Package",
+      "type": "flat",
+      "amounts": [
+        137,
+        143,
+        150,
+        157,
+        164
+      ],
+      "note": "No Prompt Pay Discount for Eye Glasses Packages."
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Dispense Fee (NCS)",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Dispense Fee (CS)",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ]
+    }
+  ],
+  "notes": "Above 200% FPG (Sliding Scale - F): no discount. Services not covered by a specific category default to the 'Medical' category. Prompt Pay Discount $5.00 if paid at time of service (not for eyeglass packages). Levels B and above will not pay less than the Nominal Fee. Sliding scale lasts 1 year with proof of income, 1 month without. Medical: all services, supplies, medications and procedures included, including acupuncture and chiropractic. Dental excludes medications dispensed/injected, outside laboratory fees and supplies (charged at PHC cost) and out-of-scope services. Spanish version (Spanish-Sliding-Fee-Scale.pdf) is an identical translation; conditions taken from Sliding_Fee_Enrollment_English.pdf. Date from 'Rev Mar 2026'; FPG effective January 13, 2026.",
+  "oid": "097880",
+  "organization": "Petaluma Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://phealthcenter.org/wp-content/uploads/2026/05/Sliding_Fee_Scale_English.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "58b512f70f2d7ac37f085d8a3fba82578f2ef07cebec9493e69b3fa35171c8bb",
+  "found_on": "https://phealthcenter.org/insurance-and-costs/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

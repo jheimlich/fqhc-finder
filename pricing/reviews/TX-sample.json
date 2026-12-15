@@ -1,0 +1,13 @@
+{
+  "state": "TX",
+  "date": "2026-12-14",
+  "report": "pricing/reports/2026-12-14-TX.json",
+  "rate": 0.1,
+  "seed": 964208387,
+  "ready": [
+    "060670"
+  ],
+  "oids": [
+    "060670"
+  ]
+}

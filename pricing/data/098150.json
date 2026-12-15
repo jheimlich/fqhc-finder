@@ -1,0 +1,153 @@
+{
+  "effective": "2025-01-01",
+  "fpg_year": 2023,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "SFS A",
+      "max_fpg": 100
+    },
+    {
+      "label": "SFS B",
+      "max_fpg": 133
+    },
+    {
+      "label": "SFS C",
+      "max_fpg": 166
+    },
+    {
+      "label": "SFS D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical/Optometry /Podiatry (excluding eyeglasses)",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "per visit",
+      "note": "SFS A is the nominal fee; excludes eyeglasses",
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Medical/Optometry /Podiatry (excluding eyeglasses)",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "per visit",
+      "note": "SFS A is the nominal fee; excludes eyeglasses",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Integrated Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        20,
+        30
+      ],
+      "unit": "per month",
+      "note": "SFS A is the nominal fee",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        60,
+        40,
+        20
+      ],
+      "unit": "per visit",
+      "note": "SFS A: $40 nominal fee per visit + lab fees; SFS B-D pay 40%/60%/80% of dental fees + lab fees",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy (Discount 340B Prescriptions) < 30d",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "unit": "per prescription",
+      "note": "30-day or less supply; SFS A is nominal fee",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy (Discount 340B Prescriptions) >30d",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per prescription",
+      "note": "more than 30-day supply; SFS A is nominal fee"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy (Discount 340B Prescriptions) RX$100+",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "per prescription",
+      "note": "high-cost prescriptions (acquisition cost over $100); SFS A is nominal fee"
+    },
+    {
+      "service": "medical",
+      "item": "Medical Visit Sliding Fee Schedule (day of)",
+      "type": "flat",
+      "amounts": [
+        18,
+        27,
+        36,
+        45
+      ],
+      "unit": "per visit",
+      "note": "10% discount if paid at time of visit"
+    }
+  ],
+  "notes": "Ravenswood Family Health Network 2025 Sliding Fee Scale, based on 2023 FPL. Medical visit 10% discount if paid at time of visit. Dental: lab fees (bridges, crowns, dentures, partials, other appliances/prosthetics) are not discounted and are charged at cost; percentages are of procedure fees in the RFHN Dental Fee Schedule; visit fees due at time of visit. Pharmacy: applies to prescription medications only (not OTC, DME, supplies); SFS B-D <30d/>30d fees are or the lesser of acquisition cost and dispensing fee; patients on high-cost meds asked to apply to RAP program within 30 days. Older dental (2020) and pharmacy (rev. 10/05/20) flyers show the same amounts and were used only for these conditions.",
+  "oid": "098150",
+  "organization": "South County Community Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://ravenswoodfhn.org/wp-content/uploads/2018/10/SFS-2025.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f2e1be74169ba059505a9374f74c6a10379f37fe32ee2e03078c4c84f1d961c5",
+  "found_on": "https://ravenswoodfhn.org/patient-info/health-coverage-insurance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

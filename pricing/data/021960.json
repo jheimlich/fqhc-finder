@@ -1,0 +1,217 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A (0–100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B 101–133%",
+      "max_fpg": 133
+    },
+    {
+      "label": "C 134–150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "D 151–170%",
+      "max_fpg": 170
+    },
+    {
+      "label": "E 171–185%",
+      "max_fpg": 185
+    },
+    {
+      "label": "F 186–200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Discount",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        73,
+        66,
+        49,
+        29,
+        14
+      ],
+      "note": "From the '2026 Sliding Fee Discount – Affordable Medical and Dental Services' income table; G (201%+) 0%"
+    },
+    {
+      "service": "dental",
+      "item": "Discount",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        73,
+        66,
+        49,
+        29,
+        14
+      ],
+      "note": "From the '2026 Sliding Fee Discount – Affordable Medical and Dental Services' income table; G (201%+) 0%"
+    },
+    {
+      "service": "medical",
+      "item": "Office Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        67,
+        85,
+        127,
+        177,
+        215
+      ],
+      "primary": true,
+      "note": "Urgent Care Services table; G (201%+) $250",
+      "unit": "per office visit, labs not included"
+    },
+    {
+      "service": "medical",
+      "item": "Nutrition Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        49,
+        61,
+        92,
+        128,
+        155
+      ],
+      "note": "Urgent Care Services table; G (201%+) $180"
+    },
+    {
+      "service": "dental",
+      "item": "Limited Oral Evaluation (D0140)",
+      "type": "flat",
+      "amounts": [
+        0,
+        15,
+        19,
+        29,
+        40,
+        49
+      ],
+      "note": "G (201%+) $57"
+    },
+    {
+      "service": "dental",
+      "item": "Detailed Oral Evaluation (D0120/D0150)",
+      "type": "flat",
+      "amounts": [
+        0,
+        21,
+        27,
+        40,
+        55,
+        67
+      ],
+      "primary": true,
+      "note": "G (201%+) $78",
+      "unit": "exam only; other services extra"
+    },
+    {
+      "service": "dental",
+      "item": "Extensive Oral Evaluation (D0160)",
+      "type": "flat",
+      "amounts": [
+        0,
+        37,
+        47,
+        70,
+        98,
+        119
+      ],
+      "note": "G (201%+) $138"
+    },
+    {
+      "service": "dental",
+      "item": "Comprehensive Periodontal Eval (D0180)",
+      "type": "flat",
+      "amounts": [
+        0,
+        17,
+        21,
+        32,
+        45,
+        54
+      ],
+      "note": "G (201%+) $63"
+    },
+    {
+      "service": "dental",
+      "item": "Prophylaxis – Adult (D1110)",
+      "type": "flat",
+      "amounts": [
+        0,
+        18,
+        22,
+        34,
+        47,
+        57
+      ],
+      "note": "G (201%+) $66"
+    },
+    {
+      "service": "dental",
+      "item": "Prophylaxis – Child (D1120)",
+      "type": "flat",
+      "amounts": [
+        0,
+        14,
+        17,
+        26,
+        36,
+        44
+      ],
+      "note": "G (201%+) $51"
+    },
+    {
+      "service": "dental",
+      "item": "Topical Fluoride (D1206)",
+      "type": "flat",
+      "amounts": [
+        0,
+        12,
+        15,
+        23,
+        32,
+        39
+      ],
+      "note": "G (201%+) $45"
+    },
+    {
+      "service": "dental",
+      "item": "Sealant – per tooth (D1351)",
+      "type": "flat",
+      "unit": "per tooth",
+      "amounts": [
+        0,
+        11,
+        13,
+        20,
+        28,
+        34
+      ],
+      "note": "G (201%+) $39"
+    }
+  ],
+  "notes": "Web page headings '2026 Sliding Fee Discount – Affordable Medical and Dental Services' (income brackets + discount row) and '2026 Sliding Fee Discount – Urgent Care Services' (flat fees for office/nutrition visits and dental items). Extensive dental procedures may require additional deposits. Add $5,500 for each family member over eight. Valid photo ID and proof of income required; no documentation = full fee. Income above 200% FPL charged full fee. Services provided regardless of ability to pay. Laboratory and ancillary charges not included. Dental visits may include multiple services. Enrollment lasts six months; one visit may be extended before documentation is received.",
+  "oid": "021960",
+  "organization": "Brownsville Community Development Corporation",
+  "status": "verified",
+  "source_url": "https://bmsfamilyhealth.org/sliding-fee-schedule-2/",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "1e997641c6d2c31bb0923f69046f0930c639c6e153356797e19cb83349e29c9a",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

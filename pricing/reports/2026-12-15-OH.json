@@ -1,0 +1,1374 @@
+{
+  "scope": "OH",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "03E01481",
+      "organization": "Ovp Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050560",
+      "organization": "Ohio Hills Health Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "050560",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Patient Discount Program Scale: Percentage of Established Charges",
+          "values": null
+        },
+        {
+          "oid": "050560",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Pt. Responsibility (Percentage of Established Charges)",
+          "values": null
+        },
+        {
+          "oid": "050560",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "050560",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/050560.json",
+      "cost_usd": 0.1662,
+      "headline": {
+        "medical": [
+          15,
+          80,
+          60,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "050580",
+      "organization": "Northeast Ohio Neighborhood Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050640",
+      "organization": "Family Health Services of Darke County, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050920",
+      "organization": "Neighborhood Health Care Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "050920",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (pharmacy).",
+          "row": "Pharmacy",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "050920",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Behavioral Health/Medical self-pay $75 (plus all lab costs) and Dental self-pay $100 flat amounts not tied to an FPL tier (captured in notes only)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/050920.json",
+      "cost_usd": 0.188,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ],
+        "pharmacy": [
+          2,
+          3,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "050960",
+      "organization": "Community & Rural Health Services",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2113,
+      "headline": {}
+    },
+    {
+      "oid": "050990",
+      "organization": "Healthsource of Ohio Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051570",
+      "organization": "The Cincinnati Health Network, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0516210",
+      "organization": "Winton Hills Med & Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0516380",
+      "organization": "Health Partners of Western Ohio",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0516380",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0516380",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Per-service discounted fee ranges ($5-$25 medical/behavioral/dental at medical visit; $15-$35 dental maintenance and procedures) that are not assigned to individual income levels A-E; Undiscounted full-charge ranges (e.g., Medical $95-$350, Behavioral $150-$200, Dental $33-$730); Vision $5-$10 plus cost of glasses (range, not tied to a tier)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0516380.json",
+      "cost_usd": 0.2974,
+      "headline": {
+        "medical": [
+          null,
+          10,
+          null,
+          null,
+          null
+        ],
+        "behavioral": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "dental": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "vision": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "051660",
+      "organization": "Ironton and Lawrence County Area Community Action Organization",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051780",
+      "organization": "Neighborhood Health Association of Toledo Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "051780",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "051780",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental",
+          "values": [
+            35,
+            50,
+            75,
+            90,
+            105
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/051780.json",
+      "cost_usd": 0.378,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          50,
+          65,
+          80
+        ],
+        "behavioral": [
+          10,
+          25,
+          40,
+          55,
+          70
+        ],
+        "dental": [
+          35,
+          50,
+          75,
+          90,
+          105
+        ]
+      }
+    },
+    {
+      "oid": "051820",
+      "organization": "Care Alliance Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "051820",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Additional LARC/device fees based on family size and income (amounts not printed)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/051820.json",
+      "cost_usd": 0.2285,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "0518310",
+      "organization": "Heart of Ohio Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052270",
+      "organization": "Hopewell Health Centers Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052900",
+      "organization": "Community Action Committee of Pike County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0530860",
+      "organization": "Lifecare Family Health & Dental Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0534830",
+      "organization": "Butler County Community Health Consortium",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0537630",
+      "organization": "Muskingum Valley Health Centers",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1101,
+      "headline": {}
+    },
+    {
+      "oid": "056440",
+      "organization": "Ohio North East Health Systems, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "056440",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Sliding fee scale adjustment",
+          "values": null
+        },
+        {
+          "oid": "056440",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "056440",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Sliding fee scale adjustment",
+          "values": null
+        },
+        {
+          "oid": "056440",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "056440",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding fee scale adjustment",
+          "values": null
+        },
+        {
+          "oid": "056440",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "056440",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Nominal fee dollar amount for the lowest tier is not printed (only '100% Adjustment')",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/056440.json",
+      "cost_usd": 0.189,
+      "headline": {
+        "medical": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          100,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "056820",
+      "organization": "Community Action Agency Of Columbiana County, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "056820",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy Slide F (>200% FPG): $23.00 + medication cost per prescription (above the last tier, not representable)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/056820.json",
+      "cost_usd": 0.3366,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          50,
+          65,
+          80
+        ],
+        "behavioral": [
+          20,
+          35,
+          50,
+          65,
+          80
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ],
+        "pharmacy": [
+          5,
+          8,
+          11,
+          15,
+          19
+        ]
+      }
+    },
+    {
+      "oid": "057110",
+      "organization": "Third Street Community Clinic Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1124,
+      "headline": {}
+    },
+    {
+      "oid": "057270",
+      "organization": "Axess Family Services, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Add clasp to partial",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Add tooth to partial",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Complete denture base repair",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Core build up",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Crowns: Metal",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Crowns: Porcelain",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Denture adjustment",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Flipper",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Full Denture – lower",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Full Denture – upper",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Immediate dentures-lower",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Immediate dentures-upper",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Occlusal Guard",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Partial Denture – Metal",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Partial Denture – Resin",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Post and core build up",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Reline",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Repair missing / broken tooth",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Repair partial denture base",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Teeth Whitening",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "IUD",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Nexplanon",
+          "values": null
+        },
+        {
+          "oid": "057270",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (pharmacy).",
+          "row": "Pharmacy Clinical Services",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "057270",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (pharmacy).",
+          "row": "Pharmacy Dispensing Fee* PLUS cost of medication",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "057270",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Page 2 Expanded Services single prices not broken out by tier: Add clasp to partial $100; Add tooth to partial $110; Repair missing/broken tooth $110; Complete denture base repair $150; Repair partial denture base $150; Denture adjustment $75; Core build up $100; Post and core build up $150; Full Denture upper $720; Full Denture lower $720; Immediate dentures upper $690; Immediate dentures lower $690; Partial Denture Metal $690; Partial Denture Resin $640; Reline $200; Teeth Whitening $300; Crown Porcelain $775; Crown Metal $825; Occlusal Guard $250; Flipper $250; Nexplanon $500; IUD $500",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/057270.json",
+      "cost_usd": 0.2338,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          50,
+          75
+        ],
+        "behavioral": [
+          15,
+          25,
+          50,
+          75
+        ],
+        "vision": [
+          15,
+          25,
+          50,
+          75
+        ],
+        "pharmacy": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          15,
+          35,
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "058470",
+      "organization": "Columbus Neighborhood Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "059880",
+      "organization": "Healthcare Connection Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00029",
+      "organization": "Community Health Centers of Greater Dayton",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00030",
+      "organization": "Lorain County Health & Dentistry",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E00030",
+          "code": "error",
+          "message": "claude timed out after 600s",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00031",
+      "organization": "Rocking Horse Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00032",
+      "organization": "Fairfield Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00032",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00032",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 150, 175, 201]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            150,
+            175,
+            201
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00032.json",
+      "cost_usd": 0.1585,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          35,
+          45
+        ],
+        "behavioral": [
+          15,
+          25,
+          35,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "05E00033",
+      "organization": "Lower Lights Christian Health Center, INC.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00033",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00033",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00033.json",
+      "cost_usd": 0.1548,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40
+        ],
+        "vision": [
+          20,
+          30,
+          40
+        ],
+        "dental": [
+          30,
+          50,
+          70
+        ],
+        "pharmacy": [
+          10,
+          15,
+          20
+        ],
+        "behavioral": [
+          10,
+          15,
+          20
+        ],
+        "other": [
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "05E00058",
+      "organization": "Center Street Community Clinic, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00101",
+      "organization": "Southeast Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00131",
+      "organization": "Allied Services in Action Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00131",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00131",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-01-19 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00131",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Separate acupuncture sliding fee scale referenced as available on request (not in document)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00131.json",
+      "cost_usd": 0.1317,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          40,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "05E00167",
+      "organization": "City of Cincinnati",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00167",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E00167",
+          "code": "fpg_income_mismatch",
+          "message": "Document's 100% income for 1 person is $15,660; 2025 guidelines say $15,650.",
+          "row": null,
+          "values": [
+            15660,
+            15650
+          ]
+        },
+        {
+          "oid": "05E00167",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Reproductive Health and Wellness services free ($0) at 0-100% FPG (excluding medication); captured only in notes; Discount percentages are column headers, not tied to specific services; applied to each service row",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00167.json",
+      "cost_usd": 0.5846,
+      "headline": {
+        "medical": [
+          20,
+          75,
+          50,
+          25
+        ],
+        "vision": [
+          20,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          20,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E00475",
+      "organization": "Circle Health Services",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/05E00475.json",
+      "cost_usd": 0.1513,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ],
+        "pharmacy": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "oid": "05E00533",
+      "organization": "Metrohealth System, the",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E00533",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01026",
+      "organization": "Christian Community Health Services",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01026",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01059",
+      "organization": "Talbert House Health Center D/b/a Centerpoint Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01081",
+      "organization": "Wood, County of",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01097",
+      "organization": "Community Health & Wellness Partners of Logan County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01100",
+      "organization": "Five Rivers Health Centers",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01100",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01136",
+      "organization": "Erie, County of",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01138",
+      "organization": "Springvale Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01148",
+      "organization": "Family Health Services of Erie County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01175",
+      "organization": "Compass Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01176",
+      "organization": "Family Health Care of Northwest Ohio Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01236",
+      "organization": "Highland Health Providers CORP",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01236",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01246",
+      "organization": "County of KNOX",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01247",
+      "organization": "Signature Health, Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01247",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01251",
+      "organization": "Lutheran Social Services of Central Ohio",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01251",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01269",
+      "organization": "Ohio State University, the",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01284",
+      "organization": "Equitas Health Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01284",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01292",
+      "organization": "Community Support Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01314",
+      "organization": "County of Medina",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01314",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01317",
+      "organization": "My Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01319",
+      "organization": "Alliance Family Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01325",
+      "organization": "Shawnee Mental Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01417",
+      "organization": "Compassion Health Toledo",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01472",
+      "organization": "Crossroads Health",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01472",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01493",
+      "organization": "ZEPF Center",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01493",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01521",
+      "organization": "Meridian Healthcare",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01521",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01521",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-06-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01521.json",
+      "cost_usd": 0.5895,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E01544",
+      "organization": "Riveon Mental Health and Recovery",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

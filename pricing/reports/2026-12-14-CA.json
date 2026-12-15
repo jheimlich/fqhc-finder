@@ -1,0 +1,3397 @@
+{
+  "scope": "CA",
+  "date": "2026-12-14",
+  "results": [
+    {
+      "oid": "090200",
+      "organization": "South Central Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090210",
+      "organization": "Gardner Family Health Network, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090250",
+      "organization": "Clinicas de Salud del Pueblo, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090350",
+      "organization": "West County Health Centers, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "090350",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "090350",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "090350",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 166, 199]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            166,
+            199
+          ]
+        },
+        {
+          "oid": "090350",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy: 'Discounted 340B pricing at select pharmacies' – no amounts printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/090350.json",
+      "cost_usd": 0.2292,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          5,
+          15,
+          25,
+          35
+        ],
+        "dental": [
+          50,
+          30,
+          20,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "090390",
+      "organization": "Clinica Sierra Vista",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090470",
+      "organization": "Golden Valley Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090530",
+      "organization": "Equity Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090540",
+      "organization": "The West Oakland Health Council",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090560",
+      "organization": "United Health Centers of the San Joaquin Valley",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090660",
+      "organization": "Mission Area Health Associates",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "090660",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Acupuncture",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "090660",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Medical Nutrition Therapy",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "090660",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental additional services sliding scale example: Dentures",
+          "values": null
+        },
+        {
+          "oid": "090660",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Optical Supplies: Black Frames & bifocal lenses CR-39",
+          "values": null
+        },
+        {
+          "oid": "090660",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Worked example table: Dental additional services (Dentures) – full charge $1,462.50; patient's portion $525.00 / $585.00 / $877.50 / $1,096.88 by tier; lab cost $500.00; total cost $910.50; Worked example table: Optical Supplies (Black frames & bifocal lenses CR-39) – full charge $179.27; patient's portion $45.14 / $89.64 / $98.60 / $107.56 by tier; lab cost $59.14; total cost $89.28; Page 2 poverty guideline table also lists 200-300% and 300-400% income bands, but the fee schedule has no tiers for them (over 200% pays 100% of all charges)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/090660.json",
+      "cost_usd": 0.2181,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "dental": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "vision": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "other": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "lab": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "090670",
+      "organization": "North East Medical Services",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3392,
+      "headline": {}
+    },
+    {
+      "oid": "090710",
+      "organization": "Community Health Centers of the Central Coast Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090720",
+      "organization": "North County Health Project Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090780",
+      "organization": "Community Medical Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090800",
+      "organization": "Sacramento County Primary",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090830",
+      "organization": "County of Santa Barbara",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090850",
+      "organization": "Ampla Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090870",
+      "organization": "Alameda, County of",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090880",
+      "organization": "County of Santa CRUZ",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "090880",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-03 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/090880.json",
+      "cost_usd": 0.1476,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          45,
+          55
+        ]
+      }
+    },
+    {
+      "oid": "091000",
+      "organization": "Northeast Valley Health Corporation",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "091000",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0910240",
+      "organization": "Gracelight Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0910250",
+      "organization": "Mendocino Coast Clinics Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091030",
+      "organization": "Asian Health Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "091030",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Nominal Fee (per visit)",
+          "values": null
+        },
+        {
+          "oid": "091030",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal Fee",
+          "values": null
+        },
+        {
+          "oid": "091030",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 200.01-300% FPG income bracket (reserved for programs other than Section 330 health center program) appears in the eligibility table but has no fees printed; not included as a tier",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/091030.json",
+      "cost_usd": 0.1907,
+      "headline": {
+        "medical": [
+          0,
+          1,
+          10,
+          15
+        ],
+        "dental": [
+          25,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "0910370",
+      "organization": "St. John's Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091040",
+      "organization": "Asian Pacific Health Care Venture, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1403,
+      "headline": {}
+    },
+    {
+      "oid": "091050",
+      "organization": "Clinica de Salud del Valle de Salinas",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3026,
+      "headline": {}
+    },
+    {
+      "oid": "091070",
+      "organization": "San Francisco Community Clinic Consortium",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "091070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental (Share of Cost COPC)",
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental",
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Emergency Room & Outpatient (Share of Cost Amt.)",
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Emergency Room & Outpatient",
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Inpatient, Come & Go Procedures (Share of Cost Amt.)",
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Inpatient, Come & Go Procedures",
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "091070",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 110, 120, 133, 138, 140, 160, 200, 240, 280, 300, 320, 350, 360, 400, 440, 500]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            110,
+            120,
+            133,
+            138,
+            140,
+            160,
+            200,
+            240,
+            280,
+            300,
+            320,
+            350,
+            360,
+            400,
+            440,
+            500
+          ]
+        },
+        {
+          "oid": "091070",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medi-Cal Share of Cost maintenance-need table (1 person $600; 2 persons adult+child $750; 2 adults $934; 3 persons $934; 4 persons $1,100; 5 persons $1,259) used to compute income for Medi-Cal SOC patients; Copay fee added to share of cost when applicable (amount not printed)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/091070.json",
+      "cost_usd": 0.1813,
+      "headline": {
+        "dental": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "medical": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "091080",
+      "organization": "Centro de Salud de la Comunidad de San Ysidro, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091100",
+      "organization": "Valley Health Team, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0911100",
+      "organization": "San Diego Family Care",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091120",
+      "organization": "County of Contra Costa",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0911320",
+      "organization": "School Health Clinics of Santa Clara County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091140",
+      "organization": "San Mateo County Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091160",
+      "organization": "Salud Para la Gente",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0911800",
+      "organization": "Shingletown Medical Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0911810",
+      "organization": "County of Santa Clara",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0911950",
+      "organization": "Aria Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.202,
+      "headline": {}
+    },
+    {
+      "oid": "0912090",
+      "organization": "Indian Health Center of Santa Clara Valley",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091220",
+      "organization": "Bay Area Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091230",
+      "organization": "La Clinica de la Raza, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "091230",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091250",
+      "organization": "San Bernardino Public Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091540",
+      "organization": "Open Door Community Health Centers",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1681,
+      "headline": {}
+    },
+    {
+      "oid": "091600",
+      "organization": "Omni Family Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.244,
+      "headline": {}
+    },
+    {
+      "oid": "091620",
+      "organization": "El Proyecto del Barrio, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091650",
+      "organization": "LONG Valley Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091670",
+      "organization": "Vista Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091700",
+      "organization": "Redwoods Rural Health Center, Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "091700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (lab).",
+          "row": "Lab Only for Active SFS Pts",
+          "values": null
+        },
+        {
+          "oid": "091700",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (lab).",
+          "row": "Lab Only",
+          "values": null
+        },
+        {
+          "oid": "091700",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/091700.json",
+      "cost_usd": 0.1934,
+      "headline": {
+        "medical": [
+          20,
+          40,
+          75,
+          100
+        ],
+        "dental": [
+          30,
+          65,
+          55,
+          45
+        ],
+        "behavioral": [
+          10,
+          30,
+          60,
+          75
+        ],
+        "other": [
+          20,
+          30,
+          60,
+          75
+        ],
+        "lab": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "091750",
+      "organization": "Mountain Valleys Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091800",
+      "organization": "San Benito Health Foundation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091850",
+      "organization": "Children's Hospital & Research Center at Oakland",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091940",
+      "organization": "Mendocino Community Health Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "091960",
+      "organization": "Northeastern Rural Health Clinics",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1557,
+      "headline": {}
+    },
+    {
+      "oid": "0919630",
+      "organization": "Lumira Healthcare",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0920440",
+      "organization": "Hill Country Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092080",
+      "organization": "Alliance Medical Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0921240",
+      "organization": "Karuk Tribe of California",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0921340",
+      "organization": "Pediatric and Family Medical Foundation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0921350",
+      "organization": "Solano County Health & Social Services Department",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0921430",
+      "organization": "Los Angeles Christian Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0921760",
+      "organization": "Western Sierra Medical Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0921760",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-09-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0921760.json",
+      "cost_usd": 0.3203,
+      "headline": {
+        "behavioral": [
+          10,
+          15,
+          20,
+          30,
+          40
+        ],
+        "medical": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "092240",
+      "organization": "Shasta Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0922930",
+      "organization": "Winters Healthcare Foundation Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0922930",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental schedule: it is unclear whether the printed percent discounts (75/50/25%) and the nominal charges ($65/$75/$85) apply together or as alternatives; both are recorded as printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0922930.json",
+      "cost_usd": 0.1395,
+      "headline": {
+        "medical": [
+          35,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          55,
+          65,
+          75,
+          85
+        ]
+      }
+    },
+    {
+      "oid": "0923660",
+      "organization": "El Dorado County Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3661,
+      "headline": {}
+    },
+    {
+      "oid": "092420",
+      "organization": "Ole Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092440",
+      "organization": "The Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0924800",
+      "organization": "Greater Fresno Health Organization, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092500",
+      "organization": "Imperial Beach Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0925360",
+      "organization": "JWCH Institute, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0925380",
+      "organization": "Sonoma Valley Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092640",
+      "organization": "County of Monterey",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092880",
+      "organization": "Lifelong Medical Care",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0928860",
+      "organization": "Centro Medico Community Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0928870",
+      "organization": "Chinatown Service Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0929830",
+      "organization": "Mission City Community Network, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0930080",
+      "organization": "Westside Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093080",
+      "organization": "University of California Irvine",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093110",
+      "organization": "Altamed Health Services Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093120",
+      "organization": "Family Health Centers of San Diego Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093160",
+      "organization": "Arroyo Vista Family Health Foundation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093190",
+      "organization": "Tiburcio Vasquez Health Center, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093210",
+      "organization": "Camarena Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093540",
+      "organization": "Neighborhood Healthcare",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093640",
+      "organization": "Family Healthcare Network",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093650",
+      "organization": "Clinicas del Camino Real, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093660",
+      "organization": "Community Health Systems, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "094890",
+      "organization": "Venice Family Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "095320",
+      "organization": "Valley Community Healthcare",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "095340",
+      "organization": "Altura Centers for Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "095380",
+      "organization": "Marin Community Clinic",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2049,
+      "headline": {}
+    },
+    {
+      "oid": "095440",
+      "organization": "La Maestra Family Clinic, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1552,
+      "headline": {}
+    },
+    {
+      "oid": "096030",
+      "organization": "Redwood Coast Medical Services, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1752,
+      "headline": {}
+    },
+    {
+      "oid": "097180",
+      "organization": "Peach Tree Healthcare",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "097210",
+      "organization": "The WeCare Group",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "097880",
+      "organization": "Petaluma Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "097880",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "097880",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: $5.00 prompt pay discount (not applicable to eyeglass packages); Dental minimum: Levels B and above will not pay less than the $65 nominal fee",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/097880.json",
+      "cost_usd": 0.4393,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          40,
+          50,
+          60
+        ],
+        "dental": [
+          65,
+          50,
+          40,
+          30,
+          20
+        ],
+        "vision": [
+          50,
+          54,
+          56,
+          59,
+          61
+        ],
+        "pharmacy": [
+          5,
+          6,
+          7,
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "098150",
+      "organization": "South County Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "098150",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Discount 340B Prescriptions - Pharmacy < 30d",
+          "values": null
+        },
+        {
+          "oid": "098150",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Discount 340B Prescriptions - Pharmacy RX$100+",
+          "values": null
+        },
+        {
+          "oid": "098150",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy (Discount 340B Prescriptions) < 30d",
+          "values": null
+        },
+        {
+          "oid": "098150",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy (Discount 340B Prescriptions) RX$100+",
+          "values": null
+        },
+        {
+          "oid": "098150",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "098150",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "098150",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy flyer self-pay price: acquisition cost + $15 dispensing fee (not by income tier); Pharmacy flyer insurance co-pay table (Medi-Cal $0, San Mateo County ACE $7, etc.)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/098150.json",
+      "cost_usd": 0.3432,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "vision": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          0,
+          10,
+          20,
+          30
+        ],
+        "dental": [
+          40,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          5,
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "098480",
+      "organization": "County of Ventura",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "098620",
+      "organization": "Inland Behavioral and Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "098790",
+      "organization": "Santa Rosa Community Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "098790",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medical Visit Discounts* row: $5 discount at every level (A-D and F) if paid at time of service (captured in notes only)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/098790.json",
+      "cost_usd": 0.316,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          50,
+          50,
+          40,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "098820",
+      "organization": "The Children's Clinic, Serving Children And Their Families",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "098820",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "X-Ray",
+          "values": null
+        },
+        {
+          "oid": "098820",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental X-Ray printed as \"included\" (no separate charge) in every category; recorded as null with a note; Category F (≥201% FPL): 0% discount, full standard fee (above the last tier)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/098820.json",
+      "cost_usd": 2.0452,
+      "headline": {
+        "other": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "medical": [
+          15,
+          20,
+          30,
+          45,
+          65
+        ],
+        "lab": [
+          10,
+          12,
+          13,
+          14,
+          15
+        ],
+        "pharmacy": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "dental": [
+          15,
+          20,
+          30,
+          45,
+          65
+        ],
+        "behavioral": [
+          15,
+          20,
+          30,
+          45,
+          65
+        ],
+        "vision": [
+          15,
+          20,
+          30,
+          45,
+          65
+        ]
+      }
+    },
+    {
+      "oid": "099000",
+      "organization": "East Valley Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "099000",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "099000",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental procedure color categories (Yellow/Red/Green/White) are not listed with specific procedures in the documents",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/099000.json",
+      "cost_usd": 0.3108,
+      "headline": {
+        "medical": [
+          20,
+          75,
+          65,
+          55,
+          45
+        ],
+        "dental": [
+          30,
+          50,
+          40,
+          30,
+          30
+        ],
+        "behavioral": [
+          20,
+          75,
+          65,
+          55,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "099410",
+      "organization": "Clinica MSR. Oscar A Romero",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "099480",
+      "organization": "Watts Healthcare CORP",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "099480",
+          "code": "invalid_record",
+          "message": "transcription 1: fpg_year must be an integer >= 2020; transcription 1: tiers[1].max_fpg must increase (got 200 after 200); transcription 1: tiers[2].max_fpg must increase (got 200 after 200); transcription 1: tiers[3].max_fpg must increase (got 200 after 200); transcription 1: tiers[4].max_fpg must increase (got 200 after 200); transcription 2: fpg_year must be an integer >= 2020",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.3378,
+      "headline": {}
+    },
+    {
+      "oid": "09E00003",
+      "organization": "Wellspace Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00003",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E00003",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Above 200% FPG (Category F): full charge, with a $50.00 deposit collected up front and the rest billed. The format has no tier for this, so it is described in notes only.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00003.json",
+      "cost_usd": 0.2602,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "09E00004",
+      "organization": "Northeast Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00005",
+      "organization": "Family Health Care Centers of Greater Los Angeles Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00006",
+      "organization": "Hurtt Family Health Clinic, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "09E00006",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00007",
+      "organization": "Axis Community Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00008",
+      "organization": "All for Health, Health for All, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00064",
+      "organization": "St. Vincent de Paul Village, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00065",
+      "organization": "Comprehensive Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00066",
+      "organization": "Central City Community Health Center, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00066",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Ultrasounds",
+          "values": null
+        },
+        {
+          "oid": "09E00066",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E00066",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental",
+          "values": [
+            40,
+            65,
+            90,
+            115,
+            140
+          ]
+        },
+        {
+          "oid": "09E00066",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ultrasounds: $50 flat fee if performed on-site in Orange or LA Counties (not broken out by tier)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00066.json",
+      "cost_usd": 0.1237,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          40,
+          65,
+          90,
+          115,
+          140
+        ]
+      }
+    },
+    {
+      "oid": "09E00067",
+      "organization": "University Muslim Medical Association, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00102",
+      "organization": "Anderson Valley Health Center Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "09E00102",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00105",
+      "organization": "Marin City Health and Wellness Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00107",
+      "organization": "Bartz-altadonna Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00123",
+      "organization": "All-inclusive Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00153",
+      "organization": "Castle Family Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00205",
+      "organization": "De Novo Health Care, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00280",
+      "organization": "Kedren Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00352",
+      "organization": "Operation Samahan, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3222,
+      "headline": {}
+    },
+    {
+      "oid": "09E00422",
+      "organization": "The Achievable Foundation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00427",
+      "organization": "Los Angeles Free Clinic., the",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1726,
+      "headline": {}
+    },
+    {
+      "oid": "09E00476",
+      "organization": "Mccloud Healthcare Clinic, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00477",
+      "organization": "Elica Health Ctr",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.187,
+      "headline": {}
+    },
+    {
+      "oid": "09E00478",
+      "organization": "Santa CRUZ Community Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00498",
+      "organization": "Samuel Dixon Family Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00520",
+      "organization": "Camino Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00521",
+      "organization": "Friends of Family Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00521",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental procedures (% of procedure codes U&C)",
+          "values": null
+        },
+        {
+          "oid": "09E00521",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Procedure codes U&C",
+          "values": null
+        },
+        {
+          "oid": "09E00521",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-15 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E00521",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Full-charge (above 200% FPL) column amounts are kept only in notes, not as a tier; The single printed dental row (the $30 evaluation/X-ray nominal fee in the label and percent-of-U&C procedure charges) was split into two rows",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00521.json",
+      "cost_usd": 0.3889,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          60,
+          80,
+          100
+        ],
+        "behavioral": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "dental": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "09E00524",
+      "organization": "Share Our Selves Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00524",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Ancillary Visit",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "09E00524",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ancillary Visit $0 for patients over 200% of FPL (above last tier; captured only in note); Asterisk on 'Brand Name & Other Generics*' refers to a footnote that is not printed on the document",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00524.json",
+      "cost_usd": 0.1591,
+      "headline": {
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "medical": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "other": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pharmacy": [
+          6,
+          8,
+          10,
+          12,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "09E00526",
+      "organization": "Wilmington Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00641",
+      "organization": "Garfield Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00647",
+      "organization": "Health and Life Organization, Inc. (h.a.l.o)",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00703",
+      "organization": "County of Stanislaus",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00864",
+      "organization": "Tulare, County of",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00942",
+      "organization": "North Orange County Regional Health Foundation",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "09E00942",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01046",
+      "organization": "Coppertower Family Medical Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01051",
+      "organization": "Herald Christian Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01052",
+      "organization": "Apla Health & Wellness",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01052",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01052.json",
+      "cost_usd": 0.23,
+      "headline": {
+        "medical": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "behavioral": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "09E01056",
+      "organization": "St. Jude Neighborhood Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01065",
+      "organization": "Greenville Rancheria Tribal Health Program",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01068",
+      "organization": "Ritter Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01073",
+      "organization": "Via Care Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.4642,
+      "headline": {}
+    },
+    {
+      "oid": "09E01079",
+      "organization": "Korean Health, Education, Information and Research Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01080",
+      "organization": "Pomona Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01087",
+      "organization": "Los Angeles LGBT Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01091",
+      "organization": "The Asian Americans for Community Involvement of Santa Clara County, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01091",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Fees",
+          "values": null
+        },
+        {
+          "oid": "09E01091",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Discount Pay Class fee",
+          "values": null
+        },
+        {
+          "oid": "09E01091",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01091.json",
+      "cost_usd": 0.1418,
+      "headline": {
+        "medical": [
+          20,
+          40,
+          60,
+          70,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "09E01092",
+      "organization": "NHAN Hoa Comprehensive Health Care Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01093",
+      "organization": "Benevolence Industries Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01096",
+      "organization": "Hi-desert Memorial Health Care District",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01102",
+      "organization": "Santa Barbara Neighborhood Clinics",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01103",
+      "organization": "Serve the People, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01121",
+      "organization": "San Joaquin County Health Services Employees Guild",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01121",
+          "code": "fpg_year_behind",
+          "message": "Uses 2022 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01121.json",
+      "cost_usd": 0.1308,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "09E01141",
+      "organization": "Southern California Medical Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01142",
+      "organization": "Southland Integrated Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01144",
+      "organization": "Tri-state Community Healthcare Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01151",
+      "organization": "Harbor Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01152",
+      "organization": "St. Anthony Medical Centers, A Nonprofit Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01155",
+      "organization": "Cares Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01159",
+      "organization": "Unicare Community Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01174",
+      "organization": "Asian and Pacific Islander Wellness Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01183",
+      "organization": "Complete Care Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01184",
+      "organization": "Riverside, County of",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01184",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Dental Preventative",
+          "values": [
+            [
+              30,
+              35,
+              40,
+              45,
+              50
+            ],
+            [
+              null,
+              35,
+              40,
+              45,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "09E01184",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Dental Restorative",
+          "values": [
+            [
+              30,
+              35,
+              40,
+              45,
+              50
+            ],
+            [
+              null,
+              35,
+              40,
+              45,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "09E01184",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Medical",
+          "values": [
+            [
+              30,
+              35,
+              40,
+              45,
+              50
+            ],
+            [
+              null,
+              35,
+              40,
+              45,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "09E01184",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01184.json",
+      "cost_usd": 0.2801,
+      "headline": {
+        "medical": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "dental": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "09E01185",
+      "organization": "Sac Health System",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01189",
+      "organization": "The Davis Street Community Center Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01190",
+      "organization": "San Diego American Indian Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.6197,
+      "headline": {}
+    },
+    {
+      "oid": "09E01191",
+      "organization": "Community Medical Wellness Centers, Usa",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01191",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01191",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Khmer version shows \"$30+\" in the preventive/restorative dental row label; meaning unclear and absent from Spanish version",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01191.json",
+      "cost_usd": 0.2745,
+      "headline": {
+        "medical": [
+          30,
+          45,
+          55,
+          65,
+          75
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "09E01195",
+      "organization": "Center for Family Health & Education Inc.",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/09E01195.json",
+      "cost_usd": 0.2485,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          55,
+          65
+        ],
+        "behavioral": [
+          40,
+          55,
+          65,
+          75
+        ],
+        "dental": [
+          40,
+          37.5,
+          25,
+          12.5
+        ]
+      }
+    },
+    {
+      "oid": "09E01200",
+      "organization": "American Indian Health & Services Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01201",
+      "organization": "Harmony Health Medical Clinic and Family Resource Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01204",
+      "organization": "San Fernando Community Hospital",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01207",
+      "organization": "Dap Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01208",
+      "organization": "The R.o.a.d.s. Foundation, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01211",
+      "organization": "Aaa Comprehensive Healthcare Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01214",
+      "organization": "Central Neighborhood Health Foundation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01214",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01214",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medical/behavioral 'Slide' row lowest tier printed '0% - Slide A' (conflicts with $25 nominal); left null; Dental 'Discount' row (0% - Slide A, 80%, 60%, 40%, 20%) duplicates the Pay % row and was not captured separately; its '0%' at lowest tier conflicts with $25 nominal; Separate minimum fees for outside labs/additional services referenced on CNHF fee schedule (not provided)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01214.json",
+      "cost_usd": 0.3053,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "behavioral": [
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "09E01219",
+      "organization": "Behavioral Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01225",
+      "organization": "Brighter Beginnings",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01231",
+      "organization": "Yehowa Medical Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01237",
+      "organization": "KCS, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01237",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Complementary & Alternative Medicine — Acupuncture & Chiropractic",
+          "values": [
+            "other",
+            "medical"
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01237.json",
+      "cost_usd": 1.1081,
+      "headline": {
+        "medical": [
+          30,
+          50,
+          70,
+          90
+        ],
+        "behavioral": [
+          30,
+          50,
+          70,
+          90
+        ],
+        "other": [
+          30,
+          50,
+          70,
+          90
+        ],
+        "dental": [
+          40,
+          60,
+          80,
+          100
+        ],
+        "vision": [
+          30,
+          50,
+          70,
+          90
+        ]
+      }
+    },
+    {
+      "oid": "09E01245",
+      "organization": "Universal Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01250",
+      "organization": "Families Together of Orange County",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01250",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Wellness",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "09E01250",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Basic & Major $50+",
+          "values": null
+        },
+        {
+          "oid": "09E01250",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Basic & Major",
+          "values": null
+        },
+        {
+          "oid": "09E01250",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Radiology",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "09E01250",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01250",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Radiology Premium: '+ Pill Cost' added to the percent discount at each tier is captured only in the note; Dental Basic & Major: the '$50+' qualifier is unclear and is kept only in the item label and note",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01250.json",
+      "cost_usd": 0.1774,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          60,
+          80
+        ],
+        "vision": [
+          20,
+          30,
+          40,
+          60,
+          80
+        ],
+        "behavioral": [
+          1,
+          3,
+          5,
+          7,
+          10
+        ],
+        "dental": [
+          20,
+          30,
+          40,
+          60,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "09E01263",
+      "organization": "Healthright 360",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01270",
+      "organization": "Aghaby Comprehensive Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01272",
+      "organization": "Livingstone Community Development Corporation",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "09E01272",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01293",
+      "organization": "Community Medicine Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01295",
+      "organization": "White Memorial Community Health Center, A California Nonprofit Public Benefit Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01300",
+      "organization": "Health Access for All Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01313",
+      "organization": "Serenity Care Health Group",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01313",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01313.json",
+      "cost_usd": 0.1727,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "other": [
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "dental": [
+          40,
+          55,
+          70,
+          85,
+          100
+        ],
+        "vision": [
+          40,
+          55,
+          70,
+          85,
+          100
+        ],
+        "lab": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "09E01323",
+      "organization": "Laguna Beach Community Clinic, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01360",
+      "organization": "Todos Para la Salud",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01363",
+      "organization": "Health Service Alliance",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01373",
+      "organization": "Peninsula Healthcare Connection, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01375",
+      "organization": "Tender Care Community Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01380",
+      "organization": "Amh Comprehensive Medical Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01391",
+      "organization": "Beverlycare",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "09E01391",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01392",
+      "organization": "San Judas Community Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01398",
+      "organization": "Buddhist Tzu Chi Medical Foundation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01411",
+      "organization": "Tarzana Treatment Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01416",
+      "organization": "Community Health Centers of America",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01416",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01416",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental per-tier minimum payments ($40/$45/$50 preventive, $60/$65/$70 minor restorative, $70/$75/$80 major restorative) with the percent discounts are kept only in the row notes; Medical and dental use different income tier boundaries (medical 125/175, dental 150/175), merged into one combined tier set",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01416.json",
+      "cost_usd": 0.2325,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          20,
+          25
+        ],
+        "dental": [
+          35,
+          65,
+          65,
+          40,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "09E01425",
+      "organization": "Celebrating Life Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01425",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01425.json",
+      "cost_usd": 0.2344,
+      "headline": {
+        "medical": [
+          50,
+          60,
+          70,
+          80
+        ],
+        "dental": [
+          50,
+          50,
+          25,
+          15
+        ],
+        "behavioral": [
+          10,
+          20,
+          35,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "09E01450",
+      "organization": "Saint Youstina",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.191,
+      "headline": {}
+    },
+    {
+      "oid": "09E01460",
+      "organization": "Precision Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01463",
+      "organization": "Kwang He Won Health Ctr",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01467",
+      "organization": "3C Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01475",
+      "organization": "Anphon Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01477",
+      "organization": "Cali Med Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01478",
+      "organization": "SFV Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01483",
+      "organization": "Beverly Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01489",
+      "organization": "Lyon-martin Community Health Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01489",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-13 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01489.json",
+      "cost_usd": 0.1753,
+      "headline": {
+        "medical": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "other": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "behavioral": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "oid": "09E01491",
+      "organization": "Blessing Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01492",
+      "organization": "Access Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01498",
+      "organization": "Aids Services Foundation Orange County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01500",
+      "organization": "Prime Wellness Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01504",
+      "organization": "Noalab Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01505",
+      "organization": "Santo Nino Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01509",
+      "organization": "So-cal Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01512",
+      "organization": "TL Health Care Foundation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01530",
+      "organization": "KERN County Hospital Authority",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1586,
+      "headline": {}
+    },
+    {
+      "oid": "09E01532",
+      "organization": "Bienestar Human Services, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

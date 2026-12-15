@@ -1,0 +1,261 @@
+{
+  "effective": "2025-02-04",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (0% - 100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (100% - 119%)",
+      "max_fpg": 119
+    },
+    {
+      "label": "C (120% - 139%)",
+      "max_fpg": 139
+    },
+    {
+      "label": "D (140% - 159%)",
+      "max_fpg": 159
+    },
+    {
+      "label": "E (160% - 179%)",
+      "max_fpg": 179
+    },
+    {
+      "label": "F (180% - 200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Fee Schedule - Patient Pays",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "primary": true,
+      "note": "**Nominal fee ($10, schedule A) waived for patients at the school based health centers"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Fee Schedule - Patient Pays",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unit": "per prescription ($30/month max at lowest level)",
+      "primary": true,
+      "note": "Schedule A: $5.00 fee per prescription with a $30.00 maximum paid per month. †Patient charges are calculated based on the supply cost of the medication plus inventory fees and dispensing fees. No schedule (None): patient pays 100% of charges."
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Fee Schedule - Patient Pays",
+      "type": "flat",
+      "amounts": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "primary": true,
+      "note": "**Nominal fee ($10, schedule A) waived for patients at the school based health centers"
+    },
+    {
+      "service": "lab",
+      "item": "Laboratory and X-Ray Fee Schedule",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        80,
+        70,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Schedule A pays **$10 (100% discount listed); B-F patient pays 20%/30%/40%/60%/80%. If the patient has labs done at a Mosaic Health owned site or at Lab Corps, fees are fully covered; labs completed elsewhere are subject to the sliding fee.",
+      "unit": "labs done outside Mosaic Health sites or LabCorp (labs there are covered)"
+    },
+    {
+      "service": "dental",
+      "item": "Bundled Per Visit (PV) Category",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 1",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        15,
+        20,
+        30,
+        45
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 2",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        40,
+        50,
+        75,
+        100
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 3",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        55,
+        75,
+        110,
+        150
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 4",
+      "type": "flat",
+      "amounts": [
+        50,
+        50,
+        75,
+        100,
+        150,
+        200
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 5",
+      "type": "flat",
+      "amounts": [
+        100,
+        125,
+        150,
+        200,
+        225,
+        250
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 6",
+      "type": "flat",
+      "amounts": [
+        150,
+        175,
+        200,
+        225,
+        275,
+        325
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 7",
+      "type": "flat",
+      "amounts": [
+        235,
+        250,
+        275,
+        300,
+        325,
+        350
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 8",
+      "type": "flat",
+      "amounts": [
+        275,
+        300,
+        325,
+        350,
+        375,
+        400
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 9",
+      "type": "flat",
+      "amounts": [
+        450,
+        525,
+        600,
+        675,
+        775,
+        900
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Procedures Category 10",
+      "type": "flat",
+      "amounts": [
+        550,
+        700,
+        800,
+        900,
+        1000,
+        1200
+      ]
+    }
+  ],
+  "notes": "Single 4-page 2025 schedule: medical + pharmacy (p1), behavioral health (p2), laboratory and X-ray (p3), dental (p4). Approved by BOD on 2/4/2025 (no separate effective date printed). **Nominal fee is waived for patients at the school based health centers. Above 200% FPG: patient pays 100% of charges. The two linked application forms (English, Arabic) contain no fees.",
+  "oid": "020560",
+  "organization": "Mosaic Health, Inc.",
+  "status": "verified",
+  "source_url": "https://mosaichealth.org/wp-content/uploads/2025/05/Sliding-Fee-Discount-Program-Income-Guidelines-2025.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "04251e0984e062d170d72f0ef2142ebd58913b2e836b9550ebe17daf7bc9db69",
+  "found_on": "https://mosaichealth.org/sliding-fee-scale/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

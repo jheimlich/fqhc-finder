@@ -1,0 +1,114 @@
+{
+  "effective": "2024-04-22",
+  "fpg_year": 2024,
+  "tiers": [
+    {
+      "label": "A (100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101%-150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "C (151%-175% FPL)",
+      "max_fpg": 175
+    },
+    {
+      "label": "D (176%-200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Provider Visit (with/without Procedure)",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true,
+      "note": "$15 at A is the nominal fee; above 200% FPL not eligible for sliding fee, Good Faith Estimates available"
+    },
+    {
+      "service": "lab",
+      "item": "Send out/In house labs",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        7,
+        10
+      ],
+      "unit": "for 1 lab (2 or more: $0/$10/$14/$20)",
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Send out/In house labs",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        14,
+        20
+      ],
+      "unit": "qty 2 or more"
+    },
+    {
+      "service": "medical",
+      "item": "Inj/Vaccine",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Psychiatry and Counseling Services",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "per session",
+      "primary": true,
+      "note": "$15 at A is the nominal fee"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Services Provided Eff. 2/21/23: Oral Exams, Cleanings, X-Rays, Extractions, Fillings, Application of Fluorides, Application of Sealants, Treatment of Dental Pain",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "$15 at A is the nominal fee; above 200% FPL: Please See Fee Schedule"
+    }
+  ],
+  "notes": "Medical sliding fee excludes DME, circumcisions, hospital and/or delivery charges. Dental specialty services excluded (referred to outside dental specialists). Above 200% FPL not eligible for sliding fee (Good Faith Estimates available). Insured patients who qualify pay the lower of their insurance copay and the sliding fee amount. No effective date printed for the schedule (only 'Eff. 2/21/23' within the dental row label); effective date taken from the timestamp encoded in the file name (nav-41-662685390fe1f -> hex 66268539 = 2024-04-22). Income table uses 2024 FPG ($15,060 for 1 person).",
+  "oid": "06E01037",
+  "organization": "Tyler Family Circle of Care",
+  "status": "verified",
+  "source_url": "https://www.tylercircleofcare.org/uploads/cms/nav-41-662685390fe1f.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "db89ef6c0c5bb2e2c87d04b071045463c6df0313c3aae4dc4a21a272d143df92",
+  "found_on": "https://www.tylercircleofcare.org/for-patients/affordable-care-for-all/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

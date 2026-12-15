@@ -1,0 +1,120 @@
+{
+  "effective": "2026-03-02",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Nominal Fee =< 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Sliding Fee 101% - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit",
+      "type": "flat",
+      "amounts": [
+        20,
+        null
+      ],
+      "primary": true,
+      "note": "Nominal tier printed as 'As low as $20'; 101%-200% tier printed as a range '$40-$80'",
+      "unit": "per visit (\"as low as\": may be more)"
+    },
+    {
+      "service": "medical",
+      "item": "Family Planning Funded Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        null
+      ],
+      "note": "Nominal tier printed as 'As low as $0'; 101%-200% tier printed as a range '$40-$80'"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Counseling",
+      "type": "flat",
+      "amounts": [
+        10,
+        null
+      ],
+      "primary": true,
+      "note": "Listed under Medical Services. Nominal tier printed as 'As low as $10'; 101%-200% tier printed as a range '$20-$40'",
+      "unit": "per visit (\"as low as\": may be more)"
+    },
+    {
+      "service": "dental",
+      "item": "Preventive Care",
+      "type": "flat",
+      "amounts": [
+        25,
+        null
+      ],
+      "primary": true,
+      "note": "Exam, Prophy/Fluoride/Varnish, X-Ray (Bitewing/PA, Panorex), Sealants and Silver Diamine, Periodontics. Nominal tier printed as 'As low as $25'; 101%-200% tier printed as a range '$40-$60'",
+      "unit": "(\"as low as\": may be more)"
+    },
+    {
+      "service": "dental",
+      "item": "Restorative",
+      "type": "flat",
+      "amounts": [
+        40,
+        null
+      ],
+      "note": "Filling, Extractions. Nominal tier printed as 'As low as $40'; 101%-200% tier printed as a range '$60-$100'"
+    },
+    {
+      "service": "dental",
+      "item": "Minor Prostodontic",
+      "type": "cost_plus",
+      "amounts": [
+        20,
+        null
+      ],
+      "note": "Prosthetic Repair, Flippers, Nightguard/Space Maintainer. Nominal tier printed as 'As low as $20 + Lab Cost'; 101%-200% tier printed as a range '$30-$50 + Lab Cost'",
+      "unit": "+ Lab Cost"
+    },
+    {
+      "service": "dental",
+      "item": "Major Prostodontic",
+      "type": "cost_plus",
+      "amounts": [
+        50,
+        null
+      ],
+      "note": "Other Surgical Procedures, Dentures (Complete Upper/Lower), Partials (Acrylic, Metal, DuraFlex - Upper/Lower), Crown, Major Prosthetic Repair, Root Canal. Nominal tier printed as 'As low as $50 + Lab Cost'; 101%-200% tier printed as a range '$70-$110 + Lab Cost'",
+      "unit": "+ Lab Cost"
+    },
+    {
+      "service": "pharmacy",
+      "item": "340B Drugs",
+      "type": "cost_plus",
+      "amounts": [
+        9.6,
+        null
+      ],
+      "primary": true,
+      "note": "Nominal tier printed as 'As low as $9.60 + Drug Cost'; 101%-200% tier printed as a range '$10.90-$13.50 + Drug Cost'",
+      "unit": "+ drug cost (\"as low as\": may be more)"
+    }
+  ],
+  "notes": "Available to everyone, even with insurance; households within 200% FPG may qualify. Overtime is not counted in income. Renew annually or when income/family size changes. Minors 12-18 receiving family planning funded services: only the minor's income counts. Hardship discount, possibly up to 100% off, available after completing a short form. Nominal-tier amounts are printed as 'As low as'. Spanish version (2026.03-Sliding-Fee-Program-Information-Spanish.pdf) is the same schedule; the 2025.05 file is only an application form.",
+  "oid": "028210",
+  "organization": "Finger Lakes Community Health, Inc",
+  "status": "verified",
+  "source_url": "https://www.localcommunityhealth.com/wp-content/uploads/2026/03/2026.03-Sliding-Fee-Program-Information.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "ac1bd848ab2eff07889d1145b45d7d46690776cd5f564d4266b5263624fe12a0",
+  "found_on": "https://www.localcommunityhealth.com/for-patients/sliding-fee-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

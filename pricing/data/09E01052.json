@@ -1,0 +1,120 @@
+{
+  "effective": "2024-03-01",
+  "fpg_year": 2024,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0% - 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101% - 125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126% - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151% - 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "176% - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding Fee",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Sliding Fee",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Sliding Fee",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Crowns",
+      "type": "flat",
+      "amounts": [
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "note": "Dental lab fee charged in addition to the sliding fee; one amount printed, not varying by income level"
+    },
+    {
+      "service": "dental",
+      "item": "Dentures",
+      "type": "flat",
+      "amounts": [
+        300,
+        300,
+        300,
+        300,
+        300
+      ],
+      "note": "Dental lab fee charged in addition to the sliding fee; one amount printed, not varying by income level"
+    },
+    {
+      "service": "dental",
+      "item": "Stayplates",
+      "type": "flat",
+      "amounts": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "note": "Dental lab fee charged in addition to the sliding fee; one amount printed, not varying by income level"
+    }
+  ],
+  "notes": "Fees and discounts apply to medical, dental and behavioral health services provided directly by APLA Health & Wellness. Scale based on monthly income. Greater than 200% FPL: full pay. For certain dental procedures a nominal lab fee (crowns, dentures, stayplates) applies in addition to the sliding fee. Page 2 is a Spanish version of the same schedule.",
+  "oid": "09E01052",
+  "organization": "Apla Health & Wellness",
+  "status": "verified",
+  "source_url": "https://aplahealth.org/wp-content/uploads/2023/01/APLA-Health-Sliding-Fee-Discount-Schedule-March-2024.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "3a71131c0ce825d91774ddaba1adb658582a5c1181151363089e972dab68f828",
+  "found_on": "https://aplahealth.org/services/affordable-care/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

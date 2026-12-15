@@ -1,0 +1,128 @@
+{
+  "effective": "2026-01-23",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A - Nominal Fee (Under 100% of FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101-125% of FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126-150% of FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151-175% of FPL)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176-200% of FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Visit",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Medical Visit",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ],
+      "primary": true
+    },
+    {
+      "service": "other",
+      "item": "Ancillary Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "primary": false,
+      "note": "$0 also for patients over 200% of FPL"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Eligible Generics",
+      "type": "flat",
+      "amounts": [
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Brand Name & Other Generics*",
+      "type": "cost_plus",
+      "types": [
+        "flat",
+        "cost_plus",
+        "cost_plus",
+        "cost_plus",
+        "cost_plus"
+      ],
+      "amounts": [
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "note": "Tiers B-E: $X + 340B / Acquisition Drug Cost; tier A: $6 flat. Asterisk footnote not printed on the document."
+    }
+  ],
+  "notes": "Federal Poverty Levels as published in the Federal Register January 2026. Over 200% of FPL pays full charges for visits and pharmacy (Ancillary Visit is $0 at all levels, including over 200%).",
+  "oid": "09E00524",
+  "organization": "Share Our Selves Corporation",
+  "status": "verified",
+  "source_url": "https://shareourselves.org/wp-content/uploads/2026/05/Sliding-Fee-Scale-Updated-January-2026.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "14c519c3a766c93e45990dca08be6ffe0c98ba1aa68594163012eaccccd48e90",
+  "found_on": "https://shareourselves.org/patient-resources/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

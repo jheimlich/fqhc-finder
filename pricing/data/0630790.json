@@ -1,0 +1,184 @@
+{
+  "effective": "2026-06-26",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Sliding Fee Scale 100 (FPG ≤ 100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Sliding Fee Scale 150 (FPG 101% to 150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Sliding Fee Scale 175 (FPG 151% to 185%)",
+      "max_fpg": 185
+    },
+    {
+      "label": "Sliding Fee Scale 200 (FPG 186% to 200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Primary Care",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        25,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Medical Specialty Care* SFS/Map Basic",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        45,
+        55
+      ],
+      "note": "* Medical Specialty Care includes: Cardiology, Dermatology, Endocrinology, Gastroenterology, Pulmonology, Podiatry, Nephrology, Infusions"
+    },
+    {
+      "service": "medical",
+      "item": "Medical Specialty Care* Map",
+      "type": "flat",
+      "amounts": [
+        10,
+        null,
+        null,
+        null
+      ],
+      "note": "Only offered at the ≤100% FPG level; other cells greyed out"
+    },
+    {
+      "service": "other",
+      "item": "Therapy Services (OT, PT, Speech)",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental Primary Care",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        25,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Specialty Care**",
+      "type": "percent_discount",
+      "amounts": [
+        90,
+        75,
+        50,
+        25
+      ],
+      "note": "Printed as percentage due (10%, 25%, 50%, 75%) of the charge for the specific procedure. ** Dental Specialty includes: Endodontics, Oral Surgery, Dentures, Partials/Replacements"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Ambulatory Surgical Center",
+      "type": "percent_discount",
+      "amounts": [
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Printed as 20%, 40%, 60%, 80%, read as percentage due like the dental specialty row"
+    },
+    {
+      "service": "pharmacy",
+      "item": "In-house Pharmacy",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Formulary",
+      "primary": true,
+      "unit": "Formulary (non-formulary $10-$13)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "In-house Pharmacy",
+      "type": "flat",
+      "amounts": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "note": "Non-Formulary"
+    },
+    {
+      "service": "pharmacy",
+      "item": "In-house Pharmacy",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "unit": "monthly cap",
+      "note": "Monthly cap on in-house pharmacy costs"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Network Pharmacy",
+      "type": "flat",
+      "amounts": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Formulary"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Network Pharmacy",
+      "type": "flat",
+      "amounts": [
+        10,
+        13,
+        14,
+        15
+      ],
+      "note": "Non-Formulary"
+    }
+  ],
+  "notes": "Above 200% FPG: not eligible, full charge. Fee table (Screen-Shot-2023-01-17-at-2-1.webp) combined with the income-limit table by household size (Screenshot-2026-06-26-at-1.58.45-PM.png, Income groups 1-4, matching ≤100%, 101-150%, 151-175/185%, 186-200%). Neither image prints an effective date; the date comes from the 2026 income table's file name, and the fee table's file name is dated 2023-01-17. The tier 3 header reads 'FPG 151% to 185%' but its label is 'Sliding Fee Scale 175', and income group 3 ends at 175% (e.g. $27,930 for 1 person). Income group 4 starts at $29,527 (185%).",
+  "oid": "0630790",
+  "organization": "Travis County Healthcare District",
+  "status": "verified",
+  "source_url": "https://communitycaretx.org/wp-content/uploads/2023/04/Screen-Shot-2023-01-17-at-2-1.webp",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2e8e33da965c7278fc2dda0236c49784fd98ff5c5e0d2933b7a6625270d030b5",
+  "found_on": "https://communitycaretx.org/estimate-your-cost/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

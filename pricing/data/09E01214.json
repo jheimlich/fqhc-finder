@@ -1,0 +1,118 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "≤ 100% (Slide A)",
+      "max_fpg": 100
+    },
+    {
+      "label": "> 100% ≤ 125% (Slide B)",
+      "max_fpg": 125
+    },
+    {
+      "label": "> 125% ≤ 150% (Slide C)",
+      "max_fpg": 150
+    },
+    {
+      "label": "> 150% ≤ 175% (Slide D)",
+      "max_fpg": 175
+    },
+    {
+      "label": "> 175% ≤ 200% (Slide E)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "S/P Nominal",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ],
+      "primary": true,
+      "note": "Nominal Fee is inclusive of office visit (new or established) and basic in-house labs"
+    },
+    {
+      "service": "behavioral",
+      "item": "S/P Nominal",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ],
+      "primary": true,
+      "note": "Nominal Fee is inclusive of office visit (new or established) and basic in-house labs"
+    },
+    {
+      "service": "medical",
+      "item": "Slide",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Printed as '0% - Slide A', '80% - Slide B', '60% - Slide C', '40% - Slide D', '20% - Slide E'; outside labs and additional services are based on percentage discount and/or separate minimum fees listed on CNHF fee schedule. Lowest tier '0%' left null as ambiguous."
+    },
+    {
+      "service": "behavioral",
+      "item": "Slide",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Printed as '0% - Slide A', '80% - Slide B', '60% - Slide C', '40% - Slide D', '20% - Slide E'; outside labs and additional services are based on percentage discount and/or separate minimum fees listed on CNHF fee schedule. Lowest tier '0%' left null as ambiguous."
+    },
+    {
+      "service": "dental",
+      "item": "S/P Nominal",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "unit": "per visit",
+      "note": "Printed: $25 - Nominal, Pay 20%, Pay 40%, Pay 60%, Pay 80%. Nominal Fee is inclusive of office visit (new or established); nominal charge is per visit and not by procedure/CDT; many dental procedures require multiple visits."
+    }
+  ],
+  "notes": "Combined medical/behavioral schedule (CNHF Sliding Fee 2026 (7)) with dental schedule (https://irp.cdn-website.com/65832137/files/uploaded/CNHF+Sliding+Fee+Dental+2026+%285%29+-+Copy.pdf). Full fee per procedure code based on locally prevailing rates. Medical nominal fee includes office visit and basic in-house labs; outside labs and additional services are based on percentage discount and/or separate minimum fees listed on CNHF fee schedule. Preventive dental includes basic diagnostic exam screening, oral prophylaxis, topical fluoride and sealants. No discounts for patients over 200% FPG (full fee). No effective date printed; schedule applies from date of Board approval (signature lines blank).",
+  "oid": "09E01214",
+  "organization": "Central Neighborhood Health Foundation",
+  "status": "verified",
+  "source_url": "https://irp.cdn-website.com/65832137/files/uploaded/CNHF+Sliding+Fee+2026+%287%29.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "a09b0a53fdd2766b76da642e0c7dc7b4e6408b204f4c521972817b2844dad47c",
+  "found_on": "https://www.cnhfclinics.org/for-patients",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

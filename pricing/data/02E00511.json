@@ -1,0 +1,203 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A (0-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "MEDICAL/BEHAVIORAL HEALTH per visit** All services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        80,
+        60,
+        40,
+        20
+      ],
+      "unit": "per visit (minimum collected at visit: $15 / $16.20 / $32 / $48 / $64; new patients $15 / $19.20 / $38.40 / $57.60 / $76.80; you may be billed the difference)",
+      "note": "Over 200%: Full Fee. Tiers B-E printed as 'Pay 20/40/60/80% of Charges'. **See minimum collection amounts below.",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "MEDICAL/BEHAVIORAL HEALTH per visit** All services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        80,
+        60,
+        40,
+        20
+      ],
+      "unit": "per visit (minimum collected at visit: $15 / $16.20 / $32 / $48 / $64; new patients $15 / $19.20 / $38.40 / $57.60 / $76.80; you may be billed the difference)",
+      "note": "Over 200%: Full Fee. Tiers B-E printed as 'Pay 20/40/60/80% of Charges'. **See minimum collection amounts below.",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostic & Preventative",
+      "type": "flat",
+      "amounts": [
+        15,
+        30,
+        30,
+        50,
+        60
+      ],
+      "unit": "per visit",
+      "note": "Over 200%: Full Fee",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Restorative, Endo & Major Restorative",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        80,
+        80,
+        40,
+        20
+      ],
+      "note": "Tier A printed as '$40 per visit*' (asterisk not explained). Over 200%: Full Fee"
+    },
+    {
+      "service": "pharmacy",
+      "item": "340B Acquisition Cost + Dispensing Fee Per Script",
+      "type": "cost_plus",
+      "amounts": [
+        0,
+        2.5,
+        5,
+        5,
+        7.5
+      ],
+      "unit": "per script",
+      "note": "340B acquisition cost plus dispensing fee. Over 200%: Full Fee",
+      "primary": true
+    },
+    {
+      "service": "other",
+      "item": "PT/ OT/ST All services",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        25,
+        35,
+        45
+      ],
+      "note": "Physical & Occupational Therapy / Speech Therapy. Over 200%: Full Fee",
+      "primary": true,
+      "unit": "per visit (physical, occupational or speech therapy)"
+    },
+    {
+      "service": "medical",
+      "item": "Established Patients",
+      "type": "flat",
+      "amounts": [
+        15,
+        16.2,
+        32,
+        48,
+        64
+      ],
+      "note": "Minimum collected at each Medical/BH visit; patients at 100% and above may get a bill for the difference based on provider billings. Over 200%: $80.00"
+    },
+    {
+      "service": "behavioral",
+      "item": "Established Patients",
+      "type": "flat",
+      "amounts": [
+        15,
+        16.2,
+        32,
+        48,
+        64
+      ],
+      "note": "Minimum collected at each Medical/BH visit; patients at 100% and above may get a bill for the difference based on provider billings. Over 200%: $80.00"
+    },
+    {
+      "service": "medical",
+      "item": "NEW Patients",
+      "type": "flat",
+      "amounts": [
+        15,
+        19.2,
+        38.4,
+        57.6,
+        76.8
+      ],
+      "note": "Minimum collected at each Medical/BH visit; patients at 100% and above may get a bill for the difference based on provider billings. Over 200%: $96.00"
+    },
+    {
+      "service": "behavioral",
+      "item": "NEW Patients",
+      "type": "flat",
+      "amounts": [
+        15,
+        19.2,
+        38.4,
+        57.6,
+        76.8
+      ],
+      "note": "Minimum collected at each Medical/BH visit; patients at 100% and above may get a bill for the difference based on provider billings. Over 200%: $96.00"
+    }
+  ],
+  "notes": "Page 1 schedule (updated 01/19/26). Over 200% FPG pays full fee. TCC collects the minimum amounts (Established/New patient rows) at each Medical/BH visit; patients at 100% and above may receive a bill for the difference based on provider billings. Page 2 is a separate schedule (Pay Codes 0-5 up to 250% FPG, with no charges for chlamydia testing, HIV testing/counseling, pregnancy testing/counseling, emergency contraception or condoms), apparently for a family planning program; it was not combined.",
+  "source_page": 1,
+  "oid": "02E00511",
+  "organization": "The Chautauqua Center, Inc.",
+  "status": "verified",
+  "source_url": "https://www.tcchealth.org/2026-slide%20grids%20FPG.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5e3e45f5372a85e90a72d99f24722643a4357639f726248f19c5bc1f223b2dd7",
+  "found_on": "https://www.tcchealth.org/patient-forms",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

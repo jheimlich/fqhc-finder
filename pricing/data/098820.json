@@ -1,0 +1,179 @@
+{
+  "effective": "2026-05-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A (≤100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101–125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126–150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151–175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176–200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        45,
+        65
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Laboratory",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "unit": "per visit",
+      "note": "Medical table",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "X-Ray",
+      "type": "flat",
+      "amounts": [
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "unit": "per visit",
+      "note": "Medical table"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Dispensary",
+      "type": "flat",
+      "amounts": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Preventative Dental",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        45,
+        65
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Additional Dental",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        75,
+        100,
+        125
+      ],
+      "unit": "per visit",
+      "note": "Additional Dental discounted fee shall not be below $50."
+    },
+    {
+      "service": "dental",
+      "item": "Laboratory",
+      "type": "cost_plus",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Dental table; printed as \"at cost\" in every category"
+    },
+    {
+      "service": "dental",
+      "item": "X-Ray",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Dental table; printed as \"included\" in every category"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        45,
+        65
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Optometry",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        45,
+        65
+      ],
+      "unit": "per visit",
+      "primary": true
+    }
+  ],
+  "oid": "098820",
+  "organization": "The Children's Clinic, Serving Children And Their Families",
+  "status": "verified",
+  "source_url": "https://www.tccfamilyhealth.org/#costs",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "c10eb18c47f7b406a04221af976d900060df81abd63c3c3c985ddd546731b603",
+  "notes": "Category F (201% FPL and above): no discount, full standard fee. Categories B-E pay the nominal fee plus reduced charges (80/60/40/20% discount). Nominal fee may be waived under the Hardship Waiver policy.",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

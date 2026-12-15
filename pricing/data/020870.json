@@ -1,0 +1,98 @@
+{
+  "effective": "2026-08-12",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Medicaid Eligible (0-100% FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "75% discount",
+      "max_fpg": 133.33
+    },
+    {
+      "label": "50% discount",
+      "max_fpg": 166.67
+    },
+    {
+      "label": "25% discount",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding Fee Scale Program",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        75,
+        50,
+        25
+      ],
+      "unit": "per visit",
+      "note": "0% to 100% FPG: Nominal Fee $15.00; 101-200% FPG: discounted charges greater than the nominal fee",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Sliding Fee Scale Program",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        75,
+        50,
+        25
+      ],
+      "unit": "per visit",
+      "note": "Sliding fee covers mental health services (Quick Facts sheet)",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Sliding Fee Scale Program",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        75,
+        50,
+        25
+      ],
+      "unit": "per visit",
+      "note": "Sliding fee covers most dental services (Quick Facts sheet)",
+      "primary": true
+    }
+  ],
+  "notes": "Main document: FIN038.01 updated 8/12/2026 (id=1429). Also consulted: Quick Facts sheet updated 4/16/2026 (id=1428), which says sliding fee covers medical, mental health and most dental services, applies to balances after insurance, and for the uninsured applies to prescriptions and lab bills (Oswego Hospital Lab; contracted local pharmacies). The older FIN 038.01 revised 01/24/2024 (id=1410, 2024 guidelines, $15 nominal visit fee) was superseded. Conditions: if insured, discount applies to the patient-responsibility portion; coverage valid one year, re-certify annually; lab work must go through Oswego Hospital Laboratories, and a ConnextCare provider must order labs and prescriptions; patients eligible for medication assistance programs must apply; Medicare patients 65+ must enroll in EPIC, and EPIC annual fee and co-pays are reimbursed at the patient's discount level (paid quarterly). Above 200% FPG: may get a reduced discount or pay full charges. The tier bounds 133.33 and 166.67 are not printed. They are the printed 1-person income limits (21,281 and 26,602) divided by 15,960. Only 100% and 200% FPG are printed.",
+  "oid": "020870",
+  "organization": "Northern Oswego County Health Services, Inc.",
+  "status": "verified",
+  "source_url": "https://www.connextcare.org/DownloadFile.aspx?type=D&id=1429",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b1cf7dfbc39b06cbf681315015b9d36d3485cfee4fa4ff4097de19a35d4f7290",
+  "found_on": "https://www.connextcare.org/InsuranceAndBilling/SlidingFee",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

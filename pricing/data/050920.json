@@ -1,0 +1,118 @@
+{
+  "effective": "2026-05-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "0 - 100% FPL",
+      "max_fpg": 100
+    },
+    {
+      "label": "101% - 125% FPL",
+      "max_fpg": 125
+    },
+    {
+      "label": "126% - 150% FPL",
+      "max_fpg": 150
+    },
+    {
+      "label": "151% - 175% FPL",
+      "max_fpg": 175
+    },
+    {
+      "label": "176 - 200% FPL",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Behavioral Health/Medical Charge/OBGYN/Podiatry",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health/Medical Charge/OBGYN/Podiatry",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Charge",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        55,
+        65,
+        75
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Specialty Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        65
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Midwifery",
+      "type": "flat",
+      "amounts": [
+        300,
+        475,
+        500,
+        550,
+        600
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "cost_plus",
+      "amounts": [
+        2,
+        3,
+        3,
+        4,
+        5
+      ],
+      "primary": true
+    }
+  ],
+  "notes": "No one will be denied access to service due to an inability to pay. Behavioral Health/Medical self-pay: $75 (plus all lab costs) must be paid at the time of service or patient will receive a bill for the total cost of the visit. Dental self-pay: $100 (due at the time of service). Separate Ryan White sliding fee discount (up to 500% FPL, 2025) was excluded as a different program.",
+  "oid": "050920",
+  "organization": "Neighborhood Health Care Incorporated",
+  "status": "verified",
+  "source_url": "https://www.nfpmedcenter.org/wp-content/uploads/2026/05/NFP-2026-Sliding-Fee-Scale.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "3376a0868f6ca3b6a858076cebd81302d56648f8d16ca2ba6bdf121eca548f35",
+  "found_on": "https://www.nfpmedcenter.org/financial-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

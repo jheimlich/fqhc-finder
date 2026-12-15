@@ -1,0 +1,95 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "Slide A 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B 100%-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "Slide C 125%-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide D 150%-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "Slide E 175%-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical-BH",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        50,
+        65,
+        80
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical-BH",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        50,
+        65,
+        80
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        55,
+        65,
+        75
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Nominal Fee + Medication Cost (MC) per Prescription",
+      "type": "cost_plus",
+      "amounts": [
+        5,
+        8,
+        11,
+        15,
+        19
+      ],
+      "unit": "per prescription",
+      "primary": true
+    }
+  ],
+  "notes": "Slide F (>200% FPG) is 0% discount (full charge) for medical, behavioral health and dental. Services will not be denied due to inability to pay. Based on 2026 poverty guidelines published in the Federal Register January 15, 2026; approved by CAA Board of Directors March 26, 2026. Pharmacy sliding fee scale (page 3 of the same document) combined. For family units over 8 members, add $5,680 per additional member.",
+  "oid": "056820",
+  "organization": "Community Action Agency Of Columbiana County, Inc.",
+  "status": "verified",
+  "source_url": "https://caaofcc.org/wp-content/uploads/2026/04/New-Patient-Paperwork-for-2026.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "daec14ad6faaad1061ee71c2a7f0bf193d167ab199a0d74120ab8b6d5a230535",
+  "found_on": "https://caaofcc.org/health/patient-resources/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

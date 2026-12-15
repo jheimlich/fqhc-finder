@@ -1,0 +1,13 @@
+{
+  "state": "OH",
+  "date": "2026-12-15",
+  "report": "pricing/reports/2026-12-15-OH.json",
+  "rate": 0.1,
+  "seed": 545362065,
+  "ready": [
+    "05E00475"
+  ],
+  "oids": [
+    "05E00475"
+  ]
+}

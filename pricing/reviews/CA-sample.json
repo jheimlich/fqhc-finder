@@ -1,0 +1,13 @@
+{
+  "state": "CA",
+  "date": "2026-12-14",
+  "report": "pricing/reports/2026-12-14-CA.json",
+  "rate": 0.1,
+  "seed": 351527759,
+  "ready": [
+    "09E01195"
+  ],
+  "oids": [
+    "09E01195"
+  ]
+}

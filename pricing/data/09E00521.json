@@ -1,0 +1,127 @@
+{
+  "effective": "2026-04-15",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "@ or below 100% (FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "101% to 125% (FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "126% to 150% (FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "151% to 175% (FPL)",
+      "max_fpg": 175
+    },
+    {
+      "label": "176% to 200% (FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Amount",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Full charge above 200% FPL: $220.00"
+    },
+    {
+      "service": "behavioral",
+      "item": "Individual Therapy",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Full charge above 200% FPL: $220.00"
+    },
+    {
+      "service": "behavioral",
+      "item": "Group Therapy",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "unit": "per visit",
+      "note": "Full charge above 200% FPL: $10.00"
+    },
+    {
+      "service": "behavioral",
+      "item": "Clinical Psychiatry",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80,
+        100
+      ],
+      "unit": "per visit",
+      "note": "Full charge above 200% FPL: $220.00"
+    },
+    {
+      "service": "dental",
+      "item": "$30 Nominal fee for all income levels for evaluations & Xrays",
+      "type": "flat",
+      "amounts": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "primary": true,
+      "note": "Printed as the row label of the dental table: $30 nominal fee for all income levels for evaluations & X-rays"
+    },
+    {
+      "service": "dental",
+      "item": "Dental procedures (% of procedure codes U&C)",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        55,
+        45,
+        35,
+        25
+      ],
+      "note": "Printed as patient pays 40% / 45% / 55% / 65% / 75% of procedure codes U&C; above 200% FPL pays 100% of procedure codes U&C"
+    }
+  ],
+  "notes": "Schedule is based on 2026 Federal Poverty Level, with monthly income limits by family size (1 person at or below 100% FPL: $0-$1330/month). Above 200% FPL pays full charge (medical $220, individual therapy and psychiatry $220, group therapy $10, dental 100% of U&C). The FQHC does not refuse services because of inability to pay. Apply at the front desk or call (562) 690-0400. Pages 4-6 are Spanish versions of the English medical, behavioral health and dental pages 1-3. No effective date is printed; the date comes from the file name (rev 04_15_26).",
+  "oid": "09E00521",
+  "organization": "Friends of Family Health Center",
+  "status": "verified",
+  "source_url": "https://fofhealthcenter.org/files/galleries/Sliding_Fee_2026_rev_04_15_26_all_departments_Eng-Span-0001.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "44148761bf6a2d296928564a790cb5aea55d2e41e0f1c6611112c16f3b1ab640",
+  "found_on": "https://fofhealthcenter.org/Insurance-Options",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-14",
+  "review_method": "individual"
+}

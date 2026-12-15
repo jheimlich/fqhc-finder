@@ -1,0 +1,218 @@
+{
+  "effective": "2026-03-03",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A (0% to 100%) Nominal Fee",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101% to 125%) 20%",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126% to 150%) 40%",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151% to 175%) 60%",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176% to 200%) 80%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical and Specialty",
+      "type": "flat",
+      "amounts": [
+        0,
+        45,
+        75,
+        105,
+        135
+      ],
+      "primary": true,
+      "note": "Max (F, 201%+): $200"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        15,
+        30,
+        45,
+        65,
+        85
+      ],
+      "primary": true,
+      "note": "Max (F, 201%+): $150"
+    },
+    {
+      "service": "other",
+      "item": "Physical Therepy",
+      "type": "flat",
+      "amounts": [
+        15,
+        35,
+        60,
+        90,
+        120
+      ],
+      "primary": true,
+      "note": "Max (F, 201%+): $200"
+    },
+    {
+      "service": "other",
+      "item": "Radiology (In-House)",
+      "type": "flat",
+      "amounts": [
+        10,
+        50,
+        100,
+        140,
+        190
+      ],
+      "note": "Max (F, 201%+): $320"
+    },
+    {
+      "service": "lab",
+      "item": "Laboratory (In-House)",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        40,
+        50
+      ],
+      "primary": true,
+      "note": "Max (F, 201%+): $80",
+      "unit": "in-house lab"
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostics",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        55,
+        80,
+        110
+      ],
+      "primary": true,
+      "note": "Max (F, 201%+): $140. Cost of supplies and equipment added to the fees.",
+      "unit": "plus cost of supplies/equipment"
+    },
+    {
+      "service": "dental",
+      "item": "Preventative",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        50,
+        60
+      ],
+      "note": "Max (F, 201%+): $165. Cost of supplies and equipment added to the fees."
+    },
+    {
+      "service": "dental",
+      "item": "Restorative",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        80,
+        110,
+        150
+      ],
+      "note": "Max (F, 201%+): $155. Cost of supplies and equipment added to the fees."
+    },
+    {
+      "service": "dental",
+      "item": "Endodontics",
+      "type": "flat",
+      "amounts": [
+        30,
+        130,
+        260,
+        380,
+        510
+      ],
+      "note": "Max (F, 201%+): $850. Cost of supplies and equipment added to the fees."
+    },
+    {
+      "service": "dental",
+      "item": "Periodontics",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        80,
+        120,
+        160
+      ],
+      "note": "Max (F, 201%+): $270. Cost of supplies and equipment added to the fees."
+    },
+    {
+      "service": "dental",
+      "item": "Prosthodontics",
+      "type": "flat",
+      "amounts": [
+        30,
+        270,
+        540,
+        810,
+        1080
+      ],
+      "note": "Max (F, 201%+): $1,800. Cost of supplies and equipment added to the fees."
+    },
+    {
+      "service": "dental",
+      "item": "Oral and Maxillofacial Surgery",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        80,
+        110,
+        150
+      ],
+      "note": "Max (F, 201%+): $250. Cost of supplies and equipment added to the fees."
+    },
+    {
+      "service": "dental",
+      "item": "Adjunctive General",
+      "type": "flat",
+      "amounts": [
+        30,
+        50,
+        90,
+        140,
+        180
+      ],
+      "note": "Max (F, 201%+): $300. Cost of supplies and equipment added to the fees."
+    }
+  ],
+  "notes": "Column F (201%+) is labeled 'Max' (full price); its amounts are recorded in each row's note. For pharmacy, laboratory and radiology fees, please see front desk staff. *For all dental procedures involving supplies and equipment, the cost of such supplies and equipment will be added to the fees. **Fees above are based on the discount percentage of the full price in the applicable categories. Document dated 'Revised 3/3/2026'; no effective date printed.",
+  "source_page": 1,
+  "oid": "021610",
+  "organization": "Morris Heights Health Center Inc",
+  "status": "verified",
+  "source_url": "https://www.mhhc.org/documents/content/Sliding-Fee-Discount-Sheet-Medical-and-Specialty-2026-v2.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "75a4df6c0204c5979fa2338cc515e84edccec9b68539f87a76bfe087ba7e53cc",
+  "found_on": "https://www.mhhc.org/our-services/health-insurance-enrollment/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

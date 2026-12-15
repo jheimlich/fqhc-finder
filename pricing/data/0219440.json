@@ -1,0 +1,95 @@
+{
+  "effective": "2026-02-13",
+  "fpg_year": 2026,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "Group E",
+      "max_fpg": 100
+    },
+    {
+      "label": "Group D",
+      "max_fpg": 133
+    },
+    {
+      "label": "Group C",
+      "max_fpg": 166
+    },
+    {
+      "label": "Group B",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Behavioral Health / Dermatology / Foot Care / Pediatrics / Physical Therapy / Primary Care / Women's Health",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        55,
+        80
+      ],
+      "primary": true,
+      "unit": "plus supplies/lab at cost"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health / Dermatology / Foot Care / Pediatrics / Physical Therapy / Primary Care / Women's Health",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        55,
+        80
+      ],
+      "primary": true,
+      "unit": "plus supplies/lab at cost"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Care (Preventative Services/Emergencies)",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        55,
+        80
+      ],
+      "primary": true,
+      "unit": "plus supplies/lab at cost"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Care (Expanded Dental Procedures) Sealants, Fillings, Periodontics, Extractions, Endodontics, Crowns, Bridges, Partials, Dentures, Prosthetic Repairs, Space Maintainers, Occlusal Guards and Hard/Soft Tissue Modifications",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        60,
+        30,
+        10
+      ],
+      "note": "$40*: If applicable, additional out-of-pocket costs for lab fees will apply. ^Discount applied to total service fees."
+    }
+  ],
+  "notes": "Group A (201%+ FPG) receives no discount. Supplies, equipment and lab charges above and beyond the sliding fee charges are the patient's responsibility; they are calculated based on cost plus administrative fees. Spanish-language version (2026S Sliding Fee Scale Application SPANISH) is a translation of the same schedule. Document date 'LLM 02.13.2026'; no effective date printed.",
+  "oid": "0219440",
+  "organization": "United Cerebral Palsy Association of the North Country, Inc.",
+  "status": "verified",
+  "source_url": "https://irp.cdn-website.com/08f25be0/files/uploaded/2026+Sliding+Fee+Scale+Application-2a657299.pdf",
+  "retrieved": "2026-12-14",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "ae89b0ec77dd2b0391057847680299581da950641683e913c108783d67dc77dd",
+  "found_on": "https://www.chcnorthcountry.org/financial-assistance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}
