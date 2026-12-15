@@ -27,6 +27,15 @@ class ClaudeCode(unittest.TestCase):
         self.assertEqual(argv[argv.index("--allowedTools") + 1], "WebSearch,WebFetch")
         self.assertEqual(argv[argv.index("--system-prompt") + 1], "S")
 
+    def test_allowed_tools_can_be_narrower_than_tools(self):
+        """The verifier gets Bash, but may only run pdftotext and pdftoppm with it."""
+        calls = []
+        ClaudeCodeBackend(runner=fake(OK, calls=calls), tools=("Read", "Bash"),
+                          allowed=("Read", "Bash(pdftotext:*)", "Bash(pdftoppm:*)")).run("p", {})
+        argv = calls[0]
+        self.assertEqual(argv[argv.index("--tools") + 1], "Read,Bash")
+        self.assertEqual(argv[argv.index("--allowedTools") + 1], "Read,Bash(pdftotext:*),Bash(pdftoppm:*)")
+
     def test_returns_structured_output_and_cost(self):
         r = ClaudeCodeBackend(runner=fake(OK)).run("p", {"type": "object"})
         self.assertEqual(r, {"output": {"a": 1}, "cost_usd": 0.12})

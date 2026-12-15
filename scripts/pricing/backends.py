@@ -42,15 +42,17 @@ class PassResult(TypedDict):
 
 
 class ClaudeCodeBackend:
-    def __init__(self, model: str = "opus", runner=subprocess.run, tools=("Read",), system_prompt: str = SYSTEM_PROMPT):
+    def __init__(self, model: str = "opus", runner=subprocess.run, tools=("Read",), system_prompt: str = SYSTEM_PROMPT,
+                 allowed=None):
         self.model = model
         self.runner = runner
         self.tools = ",".join(tools)
+        self.allowed = ",".join(allowed) if allowed else self.tools  # permission rules, e.g. Bash(pdftotext:*)
         self.system_prompt = system_prompt
 
     def run(self, prompt: str, schema: dict) -> PassResult:
         argv = ["claude", "-p", prompt, "--output-format", "json", "--json-schema", json.dumps(schema),
-                "--allowedTools", self.tools, "--tools", self.tools, "--strict-mcp-config", "--disable-slash-commands",
+                "--allowedTools", self.allowed, "--tools", self.tools, "--strict-mcp-config", "--disable-slash-commands",
                 "--system-prompt", self.system_prompt, "--no-session-persistence", "--model", self.model]
         try:
             proc = self.runner(argv, capture_output=True, text=True, timeout=TIMEOUT_S, cwd=ROOT)
