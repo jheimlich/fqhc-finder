@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import register  # noqa: E402
-from backends import BackendError, ClaudeCodeBackend, UsageLimitReached  # noqa: E402
+from backends import EXIT_NETWORK, BackendError, ClaudeCodeBackend, UsageLimitReached, is_network_error  # noqa: E402
 from build_data import title_case  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]  # tests point this at a temporary tree
@@ -285,7 +285,7 @@ def main(argv=None, backend=None, fetch_factory=make_fetch, today=None) -> int:
         if errors_in_a_row >= MAX_ERRORS_IN_A_ROW:
             print(f"Stopped: {MAX_ERRORS_IN_A_ROW} organizations in a row failed (last: {r['notes']}). "
                   "Fix the cause, then re-run the same command; finished work is kept.")
-            code = 3
+            code = EXIT_NETWORK if is_network_error(r["notes"]) else 3
             break
     path = write_discovery_report(scope, results, today)
     print(f"Report: {path.relative_to(ROOT)}")

@@ -27,6 +27,15 @@ class ClaudeCode(unittest.TestCase):
         self.assertEqual(argv[argv.index("--allowedTools") + 1], "WebSearch,WebFetch")
         self.assertEqual(argv[argv.index("--system-prompt") + 1], "S")
 
+    def test_allowed_tools_can_be_narrower_than_tools(self):
+        """The verifier gets Bash, but may only run pdftotext and pdftoppm with it."""
+        calls = []
+        ClaudeCodeBackend(runner=fake(OK, calls=calls), tools=("Read", "Bash"),
+                          allowed=("Read", "Bash(pdftotext:*)", "Bash(pdftoppm:*)")).run("p", {})
+        argv = calls[0]
+        self.assertEqual(argv[argv.index("--tools") + 1], "Read,Bash")
+        self.assertEqual(argv[argv.index("--allowedTools") + 1], "Read,Bash(pdftotext:*),Bash(pdftoppm:*)")
+
     def test_returns_structured_output_and_cost(self):
         r = ClaudeCodeBackend(runner=fake(OK)).run("p", {"type": "object"})
         self.assertEqual(r, {"output": {"a": 1}, "cost_usd": 0.12})
@@ -98,6 +107,17 @@ class ConcernDict(unittest.TestCase):
         c = Concern("046560", "amount_mismatch", "differs", row="Visit", values=[[1], [2]])
         self.assertEqual(c.to_dict(), {"oid": "046560", "code": "amount_mismatch", "message": "differs",
                                        "row": "Visit", "values": [[1], [2]]})
+
+
+
+class NetworkErrors(unittest.TestCase):
+    def test_is_network_error(self):
+        from backends import is_network_error
+        for msg in ("API Error: Connection dropped (ECONNRESET).", "Can't reach the API server (ENOTFOUND)",
+                    "connect ETIMEDOUT 1.2.3.4:443", "fetch failed: ECONNREFUSED"):
+            self.assertTrue(is_network_error(msg), msg)
+        for msg in ("x", "claude returned no structured output", "5-hour limit reached"):
+            self.assertFalse(is_network_error(msg), msg)
 
 
 if __name__ == "__main__":

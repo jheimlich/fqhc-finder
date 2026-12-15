@@ -121,7 +121,8 @@ def _print_sample(s: dict):
           f"  python3 scripts/pricing/review.py --approve-ready {s['state']} --by <you>")
 
 
-def approve(root: Path, oid: str, by: str, method: str = "individual", sample_file=None, today=None) -> dict:
+def approve(root: Path, oid: str, by: str, method: str = "individual", sample_file=None, today=None,
+            verify_file=None) -> dict:
     """Mark a draft verified and move it to pricing/data/. The one code path for single and bulk approval."""
     d = _dirs(root)
     path = d["drafts"] / f"{oid}.json"
@@ -134,6 +135,8 @@ def approve(root: Path, oid: str, by: str, method: str = "individual", sample_fi
                review_method=method)
     if sample_file:
         rec["review_sample"] = sample_file
+    if verify_file:
+        rec["review_verify"] = verify_file
     errs = check(rec, published=True)
     if errs:
         sys.exit(f"Cannot approve {oid}; fix these first:\n  - " + "\n  - ".join(errs))

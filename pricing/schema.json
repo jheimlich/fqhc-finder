@@ -86,12 +86,20 @@
     },
     "review_method": {
       "type": "string",
-      "enum": ["individual", "sample"],
-      "description": "How the record was verified: 'individual' (a person checked every number) or 'sample' (approved in bulk after a random sample of the same state's ready group was checked individually and all passed)"
+      "enum": [
+        "individual",
+        "sample",
+        "verify"
+      ],
+      "description": "How the record was verified: 'individual' (a person checked every number), 'sample' (approved in bulk after a random sample of the same state's ready group was checked individually and all passed), or 'verify' (approved by a person in the daily batch after verify.py checked every number against the cached source)"
     },
     "review_sample": {
       "type": "string",
       "description": "With review_method 'sample': the sample file that approval relied on, e.g. pricing/reviews/KY-sample.json"
+    },
+    "review_verify": {
+      "type": "string",
+      "description": "With review_method 'verify': the verify file that approval relied on, e.g. pricing/reviews/PA-verify.json"
     },
     "revised": {
       "type": "string",

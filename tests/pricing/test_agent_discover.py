@@ -310,6 +310,14 @@ class Main(Temp):
         code, _ = self.run_main(["--state", "KY"], b)
         self.assertEqual((code, b.calls), (3, 3))
 
+    def test_three_network_errors_in_a_row_stop_with_4(self):
+        for i in range(4):
+            self.write_cand(cand(f"000{i}"))
+        err = BackendError("agent failed: claude error (exit 1): API Error: Can't reach the API server (ENOTFOUND)")
+        b = FakeBackend([err] * 4)
+        code, _ = self.run_main(["--state", "KY"], b)
+        self.assertEqual((code, b.calls), (4, 3))
+
 
 if __name__ == "__main__":
     unittest.main()

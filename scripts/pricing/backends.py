@@ -19,6 +19,13 @@ SYSTEM_PROMPT = ("You transcribe health center sliding fee schedules into JSON e
 # Several phrasings seen across Claude Code versions ("usage limit reached", "5-hour limit reached ∙ resets 3pm",
 # "You've hit your limit", "Weekly limit reached").
 _LIMIT = re.compile(r"usage limit|rate limit|limit reached|hit your limit|limit will reset|\bresets\b", re.I)
+# A dropped connection or DNS failure: worth a retry in minutes, not a wait for the usage limit to reset.
+_NETWORK = re.compile(r"ENOTFOUND|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|can't reach|connection dropped", re.I)
+EXIT_NETWORK = 4  # batch scripts exit with this when they stop on network errors (sweep.sh retries soon)
+
+
+def is_network_error(text) -> bool:
+    return bool(_NETWORK.search(str(text or "")))
 
 
 class BackendError(Exception):
@@ -35,15 +42,17 @@ class PassResult(TypedDict):
 
 
 class ClaudeCodeBackend:
-    def __init__(self, model: str = "opus", runner=subprocess.run, tools=("Read",), system_prompt: str = SYSTEM_PROMPT):
+    def __init__(self, model: str = "opus", runner=subprocess.run, tools=("Read",), system_prompt: str = SYSTEM_PROMPT,
+                 allowed=None):
         self.model = model
         self.runner = runner
         self.tools = ",".join(tools)
+        self.allowed = ",".join(allowed) if allowed else self.tools  # permission rules, e.g. Bash(pdftotext:*)
         self.system_prompt = system_prompt
 
     def run(self, prompt: str, schema: dict) -> PassResult:
         argv = ["claude", "-p", prompt, "--output-format", "json", "--json-schema", json.dumps(schema),
-                "--allowedTools", self.tools, "--tools", self.tools, "--strict-mcp-config", "--disable-slash-commands",
+                "--allowedTools", self.allowed, "--tools", self.tools, "--strict-mcp-config", "--disable-slash-commands",
                 "--system-prompt", self.system_prompt, "--no-session-persistence", "--model", self.model]
         try:
             proc = self.runner(argv, capture_output=True, text=True, timeout=TIMEOUT_S, cwd=ROOT)
