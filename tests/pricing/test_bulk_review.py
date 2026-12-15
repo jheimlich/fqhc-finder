@@ -222,6 +222,12 @@ class Validate(unittest.TestCase):
     def test_sample_method_needs_the_sample_file(self):
         self.assertTrue(check(self.rec(review_method="sample"), published=True))
 
+    def test_verify_method_needs_the_verify_file(self):
+        """Approved in the daily batch after verify.py checked it: the record names the verify file."""
+        self.assertEqual(check(self.rec(review_method="verify", review_verify="pricing/reviews/PA-verify.json"),
+                               published=True), [])
+        self.assertTrue(check(self.rec(review_method="verify"), published=True))
+
 
 class Html(unittest.TestCase):
     def test_page_lists_sample_then_concerns_with_commands(self):
