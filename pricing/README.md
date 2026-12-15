@@ -28,7 +28,47 @@ python3 scripts/pricing/review.py 046560 --approve --by <github-name>
 git add pricing && git commit -m "Verify <org> fee schedule" && git push   # site rebuilds with it
 ```
 
-## Reviewing a whole state: sample, then bulk (option B)
+## Nationwide sweep and the daily batch (current flow)
+
+`sweep.sh` runs each state through four steps: crawl (`discover.py`), discovery agent (`agent_discover.py`),
+two-pass transcription (`transcribe.py`) and **verify** (`verify.py`). It is resumable (`.cache/pricing/sweep/done_<ST>`),
+waits out the subscription's usage limit (exit 3, `SWEEP_WAIT`, 30 min) and retries dropped connections soon
+(exit 4, `SWEEP_NET_WAIT` 120 s, up to `SWEEP_NET_TRIES` 10 times).
+
+```bash
+nohup scripts/pricing/sweep.sh > .cache/pricing/sweep/log.txt 2>&1 &
+python3 scripts/pricing/digest.py                          # once a day: what is ready, what was fixed, what waits
+python3 scripts/pricing/publish.py --by <you> --dry-run    # then, after reading it, without --dry-run
+python3 scripts/pricing/outreach.py --month                # monthly: email drafts for "Contact the center" items
+```
+
+**verify.py** runs `autofix.py` on every draft, then one verifier check (Opus, subscription) against the cached
+source. Autofix only rounds obvious tier cutoffs (199 -> 200, 149.99 -> 150), blanks cells that break a row's
+order, and demotes an "Other" headline that reads "$0" or "100% off". The verifier may only propose four fixes:
+`set_unit`, `null_cells`, `demote_primary`, `set_tier_max` (a round-up within 1). It can never change one number
+into another; any other fix, or one that doesn't fit the draft, applies nothing and goes to a person.
+
+Verdicts and the owner's standing rules (2026-12-15):
+
+| Verdict | When | What happens |
+|---|---|---|
+| APPROVE / FIXED | everything matches (after the allowed fixes) | published in the daily batch |
+| REJECT | printed end date passed (R1); older than 3 years with no end date (R2); Title X, Ryan White, county program scale (R3) | not published; re-checked next sweep |
+| CONTACT | prices but no income ranges, or no service named (R4); nothing clear left after blanking (R5) | `outreach.py` drafts an email |
+| SCHEMA_GAP | our format can't hold it, e.g. a separate "No income" level (R6) | collected for a format change |
+| NEEDS_HUMAN | none of the rules settles it | a person decides with `review.py` |
+
+R1 and R2 are also enforced in code, whatever the verifier says. A partly clear schedule (R5) is published with the
+unclear cells blank ("ask the center") and the reason in the row's `unit`.
+
+Outputs: `pricing/reviews/<ST>-verify.json` (verdicts, reasons, fixes; committed), `.cache/pricing/triage_<ST>/<oid>.md`
+(one note per draft) and `pricing/reviews/queue.md` (every open item, grouped: Contact the center / Schema gaps /
+Needs human / Rejected). **publish.py** approves only APPROVE/FIXED drafts of unpublished states
+(`review_method: "verify"`, `review_verify`), holds back any draft edited after verify, validates, runs both test
+suites, commits, pushes and confirms the deploy serves the new record count. A person runs it; nothing
+auto-publishes.
+
+## Reviewing a whole state: sample, then bulk (option B, earlier flow)
 
 For a state's sweep results, a person checks a random sample of the **Ready to approve** group (both passes agree,
 no rule concerns) against the source documents. If every sampled draft is right, the rest of that group is approved
