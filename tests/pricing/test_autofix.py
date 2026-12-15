@@ -170,8 +170,7 @@ class Safety(unittest.TestCase):
         self.assertEqual(check(out, published=False), [])
 
     def test_published_records_need_no_autofix(self):
-        """Every reviewed record in pricing/data is already in the shape autofix produces.
-        04E01545 (Kentucky, approved before this rule) shows 'Other: 100% off' and is the one known exception."""
+        """Every reviewed record in pricing/data is already in the shape autofix produces."""
         changed = []
         for p in sorted(glob.glob(str(ROOT / "pricing" / "data" / "*.json"))):
             with open(p, encoding="utf-8") as fh:
@@ -179,7 +178,7 @@ class Safety(unittest.TestCase):
             _, applied = autofix.autofix(as_draft(rec))
             if applied:
                 changed.append(rec["oid"])
-        self.assertEqual(changed, ["04E01545"])
+        self.assertEqual(changed, [])
 
 
 if __name__ == "__main__":
