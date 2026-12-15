@@ -1,0 +1,138 @@
+{
+  "effective": "2025-09-01",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (≤100% FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101-125% FPG)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126-150% FPG)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151-175% FPG)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176-200% FPG)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Services",
+      "type": "flat",
+      "amounts": [
+        40,
+        80,
+        100,
+        120,
+        140
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Chiropractic Services",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ]
+    },
+    {
+      "service": "other",
+      "item": "Non-Provider Services",
+      "type": "flat",
+      "amounts": [
+        5,
+        15,
+        20,
+        25,
+        30
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Preventive",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Restorative **",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        45,
+        35,
+        25,
+        15
+      ],
+      "unit": "per service (tier A)",
+      "note": "** Lab fees not included. Printed as 55%/65%/75%/85% in tiers B-E; read as the percent of charges the patient pays (rises with income), converted to discount."
+    },
+    {
+      "service": "other",
+      "item": "Legal Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        45,
+        65,
+        85,
+        105
+      ],
+      "note": "Not qualified: Full Fee/No Discount $140"
+    }
+  ],
+  "oid": "03E00495",
+  "organization": "LCH Health & Community Services",
+  "status": "verified",
+  "source_url": "https://lchcommunityhealth.org/wp-content/uploads/2025/09/Sliding-Scale-One-sheet-Sep-25-2.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "17a12cf0b9c5287d5399bf549b356912283b711e116297e8131fa424ae88f5dd",
+  "found_on": "https://lchcommunityhealth.org/patient-resources/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

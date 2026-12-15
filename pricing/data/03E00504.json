@@ -1,0 +1,163 @@
+{
+  "effective": "2026-04-28",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "SFS Level A (0% – 100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "SFS Level B (101% - 125% FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "SFS Level C (126% – 150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "SFS Level D (151% - 200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical or Behavioral Health visit",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        45,
+        55
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical or Behavioral Health visit",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        45,
+        55
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Visit as 2nd Service on Same Day",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "BHI-COE as single Service",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Nurse Visits: Level One",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "note": "Printed once in a side box, not per income level"
+    },
+    {
+      "service": "medical",
+      "item": "Nurse Visits: Level Two",
+      "type": "flat",
+      "amounts": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "note": "Printed once in a side box, not per income level; *This is not for income over 200%"
+    },
+    {
+      "service": "dental",
+      "item": "Preventative Services (Exams, X-rays, Prophy, Fluoride, Sealants, SDF)",
+      "type": "flat",
+      "amounts": [
+        35,
+        50,
+        60,
+        70
+      ],
+      "unit": "per Dental Visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Restorative: Basic Services (Fillings, Extractions, Deep Cleanings)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        45,
+        80,
+        60,
+        40
+      ],
+      "unit": "per Dental Visit",
+      "note": "Level A $45 per Dental Visit; Levels B-D printed as patient pays 20%/40%/60% of fee schedule"
+    },
+    {
+      "service": "dental",
+      "item": "Major Services (Crowns, Dentures, Root Canal Anterior)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        55,
+        80,
+        60,
+        40
+      ],
+      "unit": "per Dental Visit",
+      "note": "Plus lab fee if applicable. Level A $55 per Dental Visit; Levels B-D printed as patient pays 20%/40%/60% of fee schedule"
+    }
+  ],
+  "notes": "Patients making over 200% of the FPL will be billed the full price of the visit at time of check-in. Medical/behavioral/BHI-COE schedule (pages 1-2) effective 02/13/2026; dental schedules (pages 3-6, preventative and full services) effective 4/28/2026. Pages 2, 5, 6 are Spanish versions of the same tables. Based on Federal Poverty Guidelines Jan 13, 2026.",
+  "oid": "03E00504",
+  "organization": "Neighborhood Health Centers of Lehigh Valley",
+  "status": "verified",
+  "source_url": "https://www.nhclv.org/wp-content/uploads/2026/06/Sliding-Fee-Discount-Schedule-June-2026.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "fbba2addea4f000c75d4ba0045721c6a42aed3cf5c5ced0a7314aee53aceb655",
+  "found_on": "https://www.nhclv.org/sliding-fee-discount-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

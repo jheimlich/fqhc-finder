@@ -1,0 +1,153 @@
+{
+  "effective": "2025-01-28",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "100% poverty level or below",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-125% poverty level",
+      "max_fpg": 125
+    },
+    {
+      "label": "126-150% poverty level",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-175% poverty level",
+      "max_fpg": 175
+    },
+    {
+      "label": "176-200% poverty level",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "MEDICAL",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        35,
+        45,
+        55
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "BEHAVIORAL HEALTH",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "New patient limited office visit 99203",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        35,
+        45,
+        55
+      ],
+      "note": "Example chart (estimates only); full price $231.00"
+    },
+    {
+      "service": "medical",
+      "item": "Established patient limited office visit 99213",
+      "type": "flat",
+      "amounts": [
+        15,
+        null,
+        null,
+        45,
+        null
+      ],
+      "note": "Example chart (estimates only); full price $173.00. Chart prints $15.00/$15.00/$30.00/$45.00/$60.00, which conflicts with the $15/$25/$35/$45/$55 medical summary; conflicting tiers left null."
+    },
+    {
+      "service": "behavioral",
+      "item": "45-50 Therapy Session 90806",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "note": "Example chart (estimates only); full price $120.00"
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Visit 4-6 59425",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        35,
+        45,
+        55
+      ],
+      "note": "Example chart (estimates only); full price $209.00"
+    },
+    {
+      "service": "dental",
+      "item": "Comprehensive Oral Exam with Complete X-ray D0150 & D0210",
+      "type": "flat",
+      "amounts": [
+        25,
+        40.2,
+        80.4,
+        120.6,
+        160.8
+      ],
+      "note": "Example chart (estimates only); full price $201.00"
+    }
+  ],
+  "notes": "Taken from the 2025 English Sliding Scale Application (board approved 1/28/25); the Spanish version is a translation of it. The 2021 application is an older version and is not used; it also listed a pharmacy column ($3.00 fixed fee per prescription, then 20/40/60/80% of the cost of drugs & dispensing fee) that is not on the 2025 version. Households above 200% of poverty pay full charges. There may be additional charges for some services that are considered non-covered or elective. Children are eligible only if they are ineligible for or were denied Medical Assistance/CHIP. Patients pay the minimum nominal fee at each visit while the application is in process and are billed the difference later if they qualify for a higher level. Patients who fail to complete the application are responsible for 100% of charges. All patients can get an interest-free payment plan. The example chart of common charges gives estimates only; additional fees and charges may apply.",
+  "oid": "0318410",
+  "organization": "Squirrel Hill Health Center",
+  "status": "verified",
+  "source_url": "https://squirrelhillhealthcenter.org/wp-content/uploads/2025/04/2025-Sliding-Scale-Application.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "cc0137161f0eca756e7f9e3d345c0ecadb7fc23137c66692fe64250ec5309300",
+  "found_on": "https://squirrelhillhealthcenter.org/for-patients/patient-forms/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

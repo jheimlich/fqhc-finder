@@ -1,0 +1,2055 @@
+{
+  "scope": "PA",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "030220",
+      "organization": "The Broad Top Area Medical Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030290",
+      "organization": "Hamilton Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030340",
+      "organization": "Union Community Care",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030440",
+      "organization": "Primary Care Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030480",
+      "organization": "B-K Health Center Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030560",
+      "organization": "Rural Health Corporation of Northeastern Pennsylvania",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030750",
+      "organization": "East Liberty Family Health Care Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "030750",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "030750",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Podiatry is covered by the medical/behavioral nominal fee row; there is no separate service category for it, so it is included under medical",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/030750.json",
+      "cost_usd": 0.2644,
+      "headline": {
+        "medical": [
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "behavioral": [
+          25,
+          25,
+          25,
+          25,
+          25
+        ],
+        "dental": [
+          35,
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "031160",
+      "organization": "Family First Health Corporation",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3767,
+      "headline": {}
+    },
+    {
+      "oid": "031220",
+      "organization": "North Penn Comprehensive Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031670",
+      "organization": "Public Health Management CORP",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031700",
+      "organization": "Centerville Clinics, INCORPORATED",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0318390",
+      "organization": "Esperanza Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0318400",
+      "organization": "Sayre Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0318410",
+      "organization": "Squirrel Hill Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0318410",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Established patient limited office visit 99213",
+          "values": [
+            [
+              15,
+              null,
+              null,
+              45,
+              null
+            ],
+            [
+              15,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "0318410",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0318410",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-28 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0318410",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Full-price column of the example chart ($231.00, $173.00, $120.00, $209.00, $201.00), recorded only in notes; Established patient visit 99213: printed chart values $15.00 (80% discount), $30.00 (60%) and $60.00 (20%) conflict with the medical summary ($25/$35/$55) and were left null; ask the center",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0318410.json",
+      "cost_usd": 0.6417,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          35,
+          45,
+          55
+        ],
+        "dental": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "oid": "032220",
+      "organization": "Covenant House Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0322290",
+      "organization": "Wayne Memorial Community Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "032300",
+      "organization": "Keystone Rural Health Consortia, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "032300",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "032300",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Lab Services tier A nominal fee printed as a range '$35-$300' (no single amount)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/032300.json",
+      "cost_usd": 0.3451,
+      "headline": {
+        "medical": [
+          5,
+          35,
+          50,
+          65
+        ],
+        "behavioral": [
+          5,
+          35,
+          50,
+          65
+        ],
+        "dental": [
+          10,
+          75,
+          60,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "032430",
+      "organization": "Glendale Area Medical Associations Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "032440",
+      "organization": "Hyndman Area Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "032440",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-22 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "032440",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Discount amounts or fees for Tiers A-D (133%, 150%, 175%, 200%) are not printed on the page; Income limits printed under each tier column do not match the column percent labels (e.g. Tier A size 1 $16,119.60 ≈ 101% FPL)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/032440.json",
+      "cost_usd": 0.2743,
+      "headline": {
+        "medical": [
+          20,
+          null,
+          null,
+          null,
+          null
+        ],
+        "dental": [
+          20,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "032560",
+      "organization": "Scranton Primary Health Care Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "032560",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Center Only Sliding Fee Scale (Nominal Fee / Discount)",
+          "values": null
+        },
+        {
+          "oid": "032560",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Center Only sliding fee scale",
+          "values": null
+        },
+        {
+          "oid": "032560",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Scale (Nominal Fee / Discount)",
+          "values": null
+        },
+        {
+          "oid": "032560",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding fee scale",
+          "values": null
+        },
+        {
+          "oid": "032560",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/032560.json",
+      "cost_usd": 0.2875,
+      "headline": {
+        "medical": [
+          10,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          30,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "032700",
+      "organization": "Keystone Rural Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "032900",
+      "organization": "Delaware Valley Community Health, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Alveoloplasty with Extraction D7310",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Alveoloplasty with Extraction",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Alveoloplasty without Extraction D7320",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Alveoloplasty without Extraction",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Amalg. Four Surface Permanent D2161",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Amalg. Four Surface Permanent",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Amalg. One Surface Permanent D2140",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Amalg. One Surface Permanent",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Amalg. Three Surface Permanent D2160",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Amalg. Three Surface Permanent",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Amalg. Two Surface Permanent D2150",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Amalg. Two Surface Permanent",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Apply Desensitizing Medicament D9910",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Apply Desensitizing Medicament",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "B.W. Four Films D0274",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "B.W. Four Films",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "B.W. Two Films D0272",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "B.W. Two Films",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Prophylaxis Adult D1110",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Prophylaxis Adult",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Prophylaxis Primary Teeth D1120",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Prophylaxis Primary Teeth",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Prophylaxis Secondary Teeth D1110",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Prophylaxis Secondary Teeth",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Emergency Exam D0140 D9110",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Emergency Exam",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Emergency Palliative Treatment D9110",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Emergency Palliative Treatment",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Exam-comprehensive (NPA) D0150",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Exam-comprehensive (NPA)",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Exam – periodic (6 mos.) D0120",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Exam – periodic (6 mos.)",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Extraction-Coronal Remnents D7111",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Extraction-Coronal Remnets",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Extraction, Coronial Remnants D7111",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Extraction, Coronial Remnants",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Extraction-Erupted Tooth D7140",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Extraction-Erupted Tooth",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Fluoride Treatment D1206",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Fluoride Treatment",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Full Mouth Series D0210",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Full Mouth Series",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Incision & Drainage abscess-Extraoral D7520",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Incision & Drainage abscess-Extraoral",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Incision & Drainage Abscess-Intraoral D7510",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Incision & Drainage Abscess-Intraoral",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Occlusal guard D9940",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Occlusal guard",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Periapical Additional Film D0230",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Periapical Additional Film",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Periapical First Film D0220",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Periapical First Film",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Pit & Fissure Sealant D1351",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Pit & Fissure Sealant",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Pulp Cap Direct D3110",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Pulp Cap Direct",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Pulp Cap Indirect D3120",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Pulp Cap Indirect",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin- base composite crown, anterior D2390",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin- base composite crown, anterior",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Four Surface, Ant D2394",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Four Surface, Ant",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Four Surface, Post D2335",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Four Surface, Post",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin One Surface, Ant D2391",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin One Surface, Ant",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin One Surface D2391",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin One Surface, Post D2330",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin One Surface, Post",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin One Surface",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Three Surface, Post D2332",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Three Surface, Post",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Three Surfaces, Ant D2393",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Three Surfaces, Ant",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Three Surfaces D2393",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Three Surfaces",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Two Surface, Post D2331",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Two Surface, Post",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Two Surfaces, Ant D2392",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Two Surfaces, Ant",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Resin Two Surfaces D2392",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Resin Two Surfaces",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Surgical Removal Residual Roots D7140",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Surgical Removal Residual Roots",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Treatment of Complications D9930",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Treatment of Complications",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "0509T PATTERN ERG W/I&R",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "76514 ECHO EXAM OF EYE THICKNESS",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92015 DETERMINE REFRACTIVE STATE",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92020 GONIOSCOPY",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92060 SENSORIMOTOR EXAMINATION",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92065 ORTHOP TRAING PFRMD PHYS/QHP",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92071 CONTACT LENS FITTING FOR TX",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92072 FITG C-LENS KERATOCONUS 1ST",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92081 LIMITED VISUAL FIELD XM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92082 INTERMEDIATE VISUAL FIELD XM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92083 EXTENDED VISUAL FIELD XM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92132 CPTRZD OPH DX IMG ANT SGM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92133 CPTRZD OPH DX IMG PST SGM ON",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92134 CPTRZ OPH DX IMG PST SGM RTA",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92137 CPTRZ OPH IMG PST SG RTA OCT",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92145 CORNEAL HYSTERESIS DETER",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92228 IMG RTA DETC/MNTR DS PHY/QHP",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92229 IMG RTA DETC/MNTR DS POC ALY",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92250 FUNDUS PHOTOGRAPHY W/I&R",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92273 FULL FIELD ERG W/I&R",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92283 COLOR VISION EXAMINATION",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "92310 CONTACT LENS FITTING OU",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "COLOR VISION EXAMINATION",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CONTACT LENS FITTING FOR TX",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CONTACT LENS FITTING OU",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CORNEAL HYSTERESIS DETER",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CPTRZ OPH DX IMG PST SGM RTA",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CPTRZ OPH IMG PST SG RTA OCT",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CPTRZD OPH DX IMG ANT SGM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "CPTRZD OPH DX IMG PST SGM ON",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "DETERMINE REFRACTIVE STATE",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "ECHO EXAM OF EYE THICKNESS",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "EXTENDED VISUAL FIELD XM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "FITG C-LENS KERATOCONUS 1ST",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "FULL FIELD ERG W/I&R",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "FUNDUS PHOTOGRAPHY W/I&R",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "GONIOSCOPY",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "IMG RTA DETC/MNTR DS PHY/QHP",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "IMG RTA DETC/MNTR DS POC ALY",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "INTERMEDIATE VISUAL FIELD XM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "LIMITED VISUAL FIELD XM",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "ORTHOP TRAING PFRMD PHYS/QHP",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "PATTERN ERG W/I&R",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "SENSORIMOTOR EXAMINATION",
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "032900",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Sixth sliding level F (over 200% FPG) column with reduced fees on every row (e.g. visit $60/$55/$65, optometry $110/$90, all per-procedure optometry and dental amounts); only summarized in notes because tiers cannot have an open upper bound; Fee per Rx is '340b cost plus dispensing fee (X% discount)'; dispensing fee amount not printed, captured as percent discount",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/032900.json",
+      "cost_usd": 1.0101,
+      "headline": {
+        "medical": [
+          35,
+          40,
+          45,
+          50,
+          55
+        ],
+        "pharmacy": [
+          30,
+          25,
+          20,
+          15,
+          10
+        ],
+        "lab": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "vision": [
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        "dental": [
+          40,
+          45,
+          50,
+          54,
+          54
+        ]
+      }
+    },
+    {
+      "oid": "033090",
+      "organization": "Cornerstone Care Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "033200",
+      "organization": "Greater Philadelphia Health Action Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "033930",
+      "organization": "Chespenn Health Services, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "034060",
+      "organization": "Primary Health Network",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "034060",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Service Fee",
+          "values": null
+        },
+        {
+          "oid": "034060",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (dental).",
+          "row": "Exclusions - Category 0-3: Dentures, Crowns, Oral Surgery, Other Cosmetic Dental Procedures",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "034060",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "034060",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 149.99, 174.99, 199.99]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            149.99,
+            174.99,
+            199.99
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/034060.json",
+      "cost_usd": 0.4084,
+      "headline": {
+        "medical": [
+          0,
+          10,
+          20,
+          30
+        ],
+        "dental": [
+          60,
+          50,
+          40,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "034140",
+      "organization": "Spectrum Health Services",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "034140",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "034230",
+      "organization": "Community Health Net",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "034230",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-08-11 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "034230",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Prescriptions filled at Community Health Net are listed as included in the program (see Pharmacy for restrictions), but the page prints no pharmacy price per level, so no pharmacy row was created",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/034230.json",
+      "cost_usd": 1.7847,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "vision": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "dental": [
+          25,
+          35,
+          45,
+          55
+        ]
+      }
+    },
+    {
+      "oid": "03E00037",
+      "organization": "Community Health Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00038",
+      "organization": "North Side Christian Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1372,
+      "headline": {}
+    },
+    {
+      "oid": "03E00360",
+      "organization": "City of Philadelphia",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00460",
+      "organization": "The Wright Center Medical Group",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Medical and Behavioral Health services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Medical and Behavioral Health Sliding-Fee Discount (% of discount on balances due)",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Basic Services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Major Services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Nominal Fee Basic Services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Nominal Fee Major Services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Nominal Fee Preventive Services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Preventive Services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical and Behavioral Health services",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical and Behavioral Health Sliding-Fee Discount (% of discount on balances due)",
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00460",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Specialty Clinic sliding fee/caps on charges program (500% FPL eligibility, $75,300 threshold) — application form only, no fee amounts",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E00460.json",
+      "cost_usd": 0.4576,
+      "headline": {
+        "medical": [
+          0,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          0,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          0,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "03E00493",
+      "organization": "Berks Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00494",
+      "organization": "Community Health and Dental Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00495",
+      "organization": "LCH Health & Community Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E00495",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Chiropractic Services",
+          "values": [
+            "medical",
+            "other"
+          ]
+        },
+        {
+          "oid": "03E00495",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00495",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-09-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00495",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical Services",
+          "values": [
+            40,
+            80,
+            100,
+            120,
+            140
+          ]
+        },
+        {
+          "oid": "03E00495",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Family Planning Sliding Fee Discount Program (separate program to 250% FPG, tiers A-F): Family Planning $0/$70/$90/$110/$130/$150; LARC Devices 0%/10%/20%/30%/40%/50%; Column F (201-250% FPG) shown as '-' for main services; not captured as a tier; Dental Restorative percents (55-85%) not explicitly labeled as paid vs discount; interpreted as patient-pays from income direction",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E00495.json",
+      "cost_usd": 0.1681,
+      "headline": {
+        "medical": [
+          40,
+          80,
+          100,
+          120,
+          140
+        ],
+        "behavioral": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "03E00504",
+      "organization": "Neighborhood Health Centers of Lehigh Valley",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/03E00504.json",
+      "cost_usd": 0.4181,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          20,
+          35,
+          45,
+          55
+        ],
+        "dental": [
+          35,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "03E00505",
+      "organization": "River Valley Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00566",
+      "organization": "Metro Family Practice, Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "03E00566",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00937",
+      "organization": "Sharon Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01047",
+      "organization": "Philadelphia Fight",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01047",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E01047",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: FPG percentage bounds for Slides A–E are not printed; tier max_fpg values are placeholders, not printed values; FPG year is not printed; Slide F 'Full Fee' column (no dollar amount for General/Specialty); FIGHT full fee and customary fee columns in the price comparison table (put in row notes only)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01047.json",
+      "cost_usd": 0.9569,
+      "headline": {
+        "dental": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "03E01107",
+      "organization": "Project Home",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01182",
+      "organization": "Sadler Health Center CORP",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1647,
+      "headline": {}
+    },
+    {
+      "oid": "03E01355",
+      "organization": "Multi-cultural Health Evaluation Delivery System, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01355",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Pay",
+          "values": null
+        },
+        {
+          "oid": "03E01355",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Slide fee (Pay)",
+          "values": null
+        },
+        {
+          "oid": "03E01355",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-30 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E01355",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide 5 (above 200% FPL) Prompt Pay Discount: patient pays $75 at the time of visit (above the last tier, so it has no tier column)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01355.json",
+      "cost_usd": 1.4469,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          55
+        ]
+      }
+    },
+    {
+      "oid": "03E01415",
+      "organization": "Caring Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01415",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding Fee Discount Pay Class fee",
+          "values": null
+        },
+        {
+          "oid": "03E01415",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Discount Pay Class",
+          "values": null
+        },
+        {
+          "oid": "03E01415",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E01415",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Eyewear charged at 100% with no discount (recorded in notes only, not as a fee row)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01415.json",
+      "cost_usd": 0.3164,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "03E01433",
+      "organization": "Valley Health Partners Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2484,
+      "headline": {}
+    },
+    {
+      "oid": "03E01482",
+      "organization": "Mazzoni Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01482",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-05-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01482.json",
+      "cost_usd": 0.1649,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          55,
+          75
+        ],
+        "behavioral": [
+          25,
+          35,
+          55,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "03E01517",
+      "organization": "The Children's Service Center of Wyoming Valley",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01518",
+      "organization": "Johnstown Free Medical Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01523",
+      "organization": "Fair Hill Community Physi",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1367,
+      "headline": {}
+    },
+    {
+      "oid": "03E01526",
+      "organization": "Family Practice & Counseling Services Network Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "state": "PA",
+  "date": "2026-12-15",
+  "report": "pricing/reports/2026-12-15-PA.json",
+  "rate": 0.1,
+  "seed": 821816087,
+  "ready": [
+    "03E00504"
+  ],
+  "oids": [
+    "03E00504"
+  ]
+}

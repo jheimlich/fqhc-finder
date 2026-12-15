@@ -1,0 +1,1381 @@
+{
+  "effective": "2025-03-01",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (100% and below)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "notes": "English and Spanish PDFs are translations of the same 2025 schedule (both 'Updated/Revisado 03/01/2025'); English version transcribed (Spanish: https://dvch.org/wp-content/uploads/2025/07/SlidingFee25ENG.pdf counterpart SlidingFee25ESP.pdf; a few Spanish dental cells differ, e.g. adult exams). Schedule combines department pages: Adult & GYN Medicine, Pediatric & OB Medicine, Podiatric Medicine, Optometry (plus Optometry per-procedure table and CPT visit table), Dental (plus Adult and Pediatric (age 0-21) dental fee schedules). A sixth level F (over 200% FPG) still has reduced fees: Adult/GYN visit $60, Peds/OB visit $55, Podiatry visit $65, procedures full fee max $50 per procedure (medical/podiatry), Optometry new visit $110 / return $90 / 50% discount on procedures, Dental full fee max $80 per procedure, Rx 340b cost plus dispensing fee (0% discount), lab $2 per test. Optometry CPT visit table (99202-99205, 92002, 92004, 92225 new = New Initial Visit fees; 99212-99215, 92012, 92014 established = Return Est Visit fees) matches the visit rows. Adult dental: Emergency Exam includes two free X-rays. Pediatric dental: Exam and Emergency Exam include no charge for x-ray. English and Spanish copies disagree on several dental amounts at the upper tiers; those cells are left blank (ask the center).",
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Discount Rate on Procedures",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        85,
+        75,
+        75,
+        50
+      ],
+      "note": "Adult & GYN Medicine; over 200%: full fee (max of $50 per procedure)"
+    },
+    {
+      "service": "medical",
+      "item": "Fee for Visits",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        55
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Adult & GYN Medicine; over 200%: $60"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Fee per Rx",
+      "type": "percent_discount",
+      "amounts": [
+        30,
+        25,
+        20,
+        15,
+        10
+      ],
+      "unit": "discount on 340B drug cost plus dispensing fee, per Rx",
+      "primary": true,
+      "note": "Printed as '340b cost plus dispensing fee (X% discount)'; same on medical, podiatric and dental pages; over 200%: 0% discount"
+    },
+    {
+      "service": "lab",
+      "item": "Lab Fee",
+      "type": "flat",
+      "amounts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "unit": "per test",
+      "primary": true,
+      "note": "Same on Adult & GYN and Pediatric & OB pages; over 200%: $2 per test"
+    },
+    {
+      "service": "medical",
+      "item": "Discount Rate on Procedures",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        85,
+        75,
+        75,
+        50
+      ],
+      "note": "Pediatric & OB Medicine; printed 'OB - 85%', 'OB- 75%', 'OB - 75%', 'OB - 50%' (100% at lowest level without OB label); over 200%: OB full fee (max of $50 per procedure)"
+    },
+    {
+      "service": "medical",
+      "item": "Fee for Visits",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "unit": "per visit",
+      "note": "Pediatric & OB Medicine; over 200%: $55"
+    },
+    {
+      "service": "medical",
+      "item": "Discount Rate on Procedures",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        85,
+        75,
+        75,
+        50
+      ],
+      "note": "Podiatric Medicine; over 200%: full fee (max of $50 per procedure)"
+    },
+    {
+      "service": "medical",
+      "item": "Fee for Visits",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "unit": "per visit",
+      "note": "Podiatric Medicine; over 200%: $65"
+    },
+    {
+      "service": "vision",
+      "item": "Discount Rate on Procedures",
+      "type": "percent_discount",
+      "amounts": [
+        75,
+        70,
+        65,
+        60,
+        55
+      ],
+      "note": "Optometry; over 200%: 50%"
+    },
+    {
+      "service": "vision",
+      "item": "New Initial Visit",
+      "type": "flat",
+      "amounts": [
+        60,
+        70,
+        80,
+        90,
+        100
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Optometry; over 200%: $110"
+    },
+    {
+      "service": "vision",
+      "item": "Return Est Visit",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70,
+        80
+      ],
+      "unit": "per visit",
+      "note": "Optometry; over 200%: $90"
+    },
+    {
+      "service": "vision",
+      "item": "92015 DETERMINE REFRACTIVE STATE",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Charge $43.00"
+    },
+    {
+      "service": "vision",
+      "item": "0509T PATTERN ERG W/I&R",
+      "type": "flat",
+      "amounts": [
+        36,
+        43,
+        50,
+        58,
+        65
+      ],
+      "note": "Charge $144.00"
+    },
+    {
+      "service": "vision",
+      "item": "92020 GONIOSCOPY",
+      "type": "flat",
+      "amounts": [
+        16,
+        19,
+        22,
+        25,
+        28
+      ],
+      "note": "Charge $63.00"
+    },
+    {
+      "service": "vision",
+      "item": "92060 SENSORIMOTOR EXAMINATION",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        21,
+        24,
+        27
+      ],
+      "note": "Charge $60.00"
+    },
+    {
+      "service": "vision",
+      "item": "92065 ORTHOP TRAING PFRMD PHYS/QHP",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        21,
+        24,
+        27
+      ],
+      "note": "Charge $60.00"
+    },
+    {
+      "service": "vision",
+      "item": "92071 CONTACT LENS FITTING FOR TX",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "note": "Charge $100.00"
+    },
+    {
+      "service": "vision",
+      "item": "92072 FITG C-LENS KERATOCONUS 1ST",
+      "type": "flat",
+      "amounts": [
+        29,
+        35,
+        40,
+        46,
+        52
+      ],
+      "note": "Charge $115.00"
+    },
+    {
+      "service": "vision",
+      "item": "92081 LIMITED VISUAL FIELD XM",
+      "type": "flat",
+      "amounts": [
+        19,
+        23,
+        27,
+        30,
+        34
+      ],
+      "note": "Charge $76.00"
+    },
+    {
+      "service": "vision",
+      "item": "92082 INTERMEDIATE VISUAL FIELD XM",
+      "type": "flat",
+      "amounts": [
+        27,
+        32,
+        38,
+        43,
+        49
+      ],
+      "note": "Charge $108.00"
+    },
+    {
+      "service": "vision",
+      "item": "92083 EXTENDED VISUAL FIELD XM",
+      "type": "flat",
+      "amounts": [
+        36,
+        43,
+        50,
+        58,
+        65
+      ],
+      "note": "Charge $144.00"
+    },
+    {
+      "service": "vision",
+      "item": "92132 CPTRZD OPH DX IMG ANT SGM",
+      "type": "flat",
+      "amounts": [
+        18,
+        21,
+        25,
+        28,
+        32
+      ],
+      "note": "Charge $71.00"
+    },
+    {
+      "service": "vision",
+      "item": "92133 CPTRZD OPH DX IMG PST SGM ON",
+      "type": "flat",
+      "amounts": [
+        21,
+        25,
+        29,
+        34,
+        38
+      ],
+      "note": "Charge $84.00"
+    },
+    {
+      "service": "vision",
+      "item": "92134 CPTRZ OPH DX IMG PST SGM RTA",
+      "type": "flat",
+      "amounts": [
+        23,
+        28,
+        33,
+        37,
+        42
+      ],
+      "note": "Charge $93.00"
+    },
+    {
+      "service": "vision",
+      "item": "92137 CPTRZ OPH IMG PST SG RTA OCT",
+      "type": "flat",
+      "amounts": [
+        19,
+        23,
+        26,
+        30,
+        34
+      ],
+      "note": "Charge $75.00"
+    },
+    {
+      "service": "vision",
+      "item": "92145 CORNEAL HYSTERESIS DETER",
+      "type": "flat",
+      "amounts": [
+        15,
+        18,
+        21,
+        24,
+        27
+      ],
+      "note": "Charge $60.00"
+    },
+    {
+      "service": "vision",
+      "item": "92228 IMG RTA DETC/MNTR DS PHY/QHP",
+      "type": "flat",
+      "amounts": [
+        8,
+        9,
+        11,
+        12,
+        14
+      ],
+      "note": "Charge $30.00"
+    },
+    {
+      "service": "vision",
+      "item": "92229 IMG RTA DETC/MNTR DS POC ALY",
+      "type": "flat",
+      "amounts": [
+        4,
+        5,
+        5,
+        6,
+        7
+      ],
+      "note": "Charge $15.00"
+    },
+    {
+      "service": "vision",
+      "item": "92250 FUNDUS PHOTOGRAPHY W/I&R",
+      "type": "flat",
+      "amounts": [
+        58,
+        69,
+        81,
+        92,
+        104
+      ],
+      "note": "Charge $231.00"
+    },
+    {
+      "service": "vision",
+      "item": "92273 FULL FIELD ERG W/I&R",
+      "type": "flat",
+      "amounts": [
+        44,
+        53,
+        61,
+        70,
+        79
+      ],
+      "note": "Charge $175.00"
+    },
+    {
+      "service": "vision",
+      "item": "92283 COLOR VISION EXAMINATION",
+      "type": "flat",
+      "amounts": [
+        36,
+        43,
+        50,
+        58,
+        65
+      ],
+      "note": "Charge $144.00"
+    },
+    {
+      "service": "vision",
+      "item": "76514 ECHO EXAM OF EYE THICKNESS",
+      "type": "flat",
+      "amounts": [
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "Charge $25.00"
+    },
+    {
+      "service": "vision",
+      "item": "92310 CONTACT LENS FITTING OU",
+      "type": "flat",
+      "amounts": [
+        90,
+        90,
+        90,
+        90,
+        90
+      ],
+      "note": "Charge $231.00"
+    },
+    {
+      "service": "dental",
+      "item": "Fee per Procedure",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        50,
+        55,
+        60
+      ],
+      "unit": "per procedure",
+      "note": "Dental summary page; over 200%: full fee, max $80 per procedure"
+    },
+    {
+      "service": "dental",
+      "item": "Exam-comprehensive (NPA) D0150",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Adult dental; charge $54",
+      "unit": "adult comprehensive exam; other procedures priced separately"
+    },
+    {
+      "service": "dental",
+      "item": "Exam – periodic (6 mos.) D0120",
+      "type": "flat",
+      "amounts": [
+        40,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Adult dental; charge $40"
+    },
+    {
+      "service": "dental",
+      "item": "Emergency Exam D0140 D9110",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        null,
+        null
+      ],
+      "note": "Adult dental; charge $54; includes two free X-rays"
+    },
+    {
+      "service": "dental",
+      "item": "Full Mouth Series D0210",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        65,
+        70,
+        75
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Periapical First Film D0220",
+      "type": "flat",
+      "amounts": [
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Periapical Additional Film D0230",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "note": "Adult dental; charge $13"
+    },
+    {
+      "service": "dental",
+      "item": "B.W. Two Films D0272",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        null,
+        null
+      ],
+      "note": "Adult dental; charge $32"
+    },
+    {
+      "service": "dental",
+      "item": "B.W. Four Films D0274",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "note": "Adult dental; charge $54"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Prophylaxis Adult D1110",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Adult dental; charge $81"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. One Surface Permanent D2140",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. Two Surface Permanent D2150",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "note": "Adult dental; charge $118"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. Three Surface Permanent D2160",
+      "type": "flat",
+      "amounts": [
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
+      "note": "Adult dental; charge $145"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. Four Surface Permanent D2161",
+      "type": "flat",
+      "amounts": [
+        70,
+        75,
+        80,
+        85,
+        90
+      ],
+      "note": "Adult dental; charge $177"
+    },
+    {
+      "service": "dental",
+      "item": "Resin One Surface D2391",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Two Surfaces D2392",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        65,
+        70,
+        75
+      ],
+      "note": "Adult dental; charge $215"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Three Surfaces D2393",
+      "type": "flat",
+      "amounts": [
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
+      "note": "Adult dental; charge $290"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Four Surface, Ant D2394",
+      "type": "flat",
+      "amounts": [
+        70,
+        75,
+        80,
+        85,
+        90
+      ],
+      "note": "Adult dental; charge $306"
+    },
+    {
+      "service": "dental",
+      "item": "Resin- base composite crown, anterior D2390",
+      "type": "flat",
+      "amounts": [
+        150,
+        155,
+        160,
+        165,
+        170
+      ],
+      "note": "Adult dental; charge $207"
+    },
+    {
+      "service": "dental",
+      "item": "Resin One Surface, Post D2330",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Two Surface, Post D2331",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "note": "Adult dental; charge $123"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Three Surface, Post D2332",
+      "type": "flat",
+      "amounts": [
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
+      "note": "Adult dental; charge $215"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Four Surface, Post D2335",
+      "type": "flat",
+      "amounts": [
+        70,
+        75,
+        80,
+        85,
+        90
+      ],
+      "note": "Adult dental; charge $215"
+    },
+    {
+      "service": "dental",
+      "item": "Pulp Cap Direct D3110",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Adult dental; charge $67"
+    },
+    {
+      "service": "dental",
+      "item": "Pulp Cap Indirect D3120",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        54,
+        54
+      ],
+      "note": "Adult dental; charge $54"
+    },
+    {
+      "service": "dental",
+      "item": "Extraction, Coronial Remnants D7111",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Extraction-Erupted Tooth D7140",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        65,
+        70,
+        75
+      ],
+      "note": "Adult dental; charge $118"
+    },
+    {
+      "service": "dental",
+      "item": "Alveoloplasty with Extraction D7310",
+      "type": "flat",
+      "amounts": [
+        160,
+        165,
+        170,
+        175,
+        180
+      ],
+      "note": "Adult dental; charge $218"
+    },
+    {
+      "service": "dental",
+      "item": "Alveoloplasty without Extraction D7320",
+      "type": "flat",
+      "amounts": [
+        160,
+        165,
+        170,
+        175,
+        180
+      ],
+      "note": "Adult dental; charge $218"
+    },
+    {
+      "service": "dental",
+      "item": "Emergency Palliative Treatment D9110",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        65,
+        70
+      ],
+      "note": "Adult dental; charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Apply Desensitizing Medicament D9910",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Adult dental; charge $48"
+    },
+    {
+      "service": "dental",
+      "item": "Occlusal guard D9940",
+      "type": "flat",
+      "amounts": [
+        293,
+        295,
+        300,
+        305,
+        310
+      ],
+      "note": "Adult dental; charge $322"
+    },
+    {
+      "service": "dental",
+      "item": "Exam – comprehensive (NPA) D0150",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental (age 0-21); charge $54; no charge for x-ray"
+    },
+    {
+      "service": "dental",
+      "item": "Exam – periodic (6 mos.) D0120",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental (age 0-21); charge $40; no charge for x-ray"
+    },
+    {
+      "service": "dental",
+      "item": "Emergency Exam D0140 D9110",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental (age 0-21); charge $54; no charge for x-ray"
+    },
+    {
+      "service": "dental",
+      "item": "Full Mouth Series D0210",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Periapical First Film D0220",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Periapical Additional Film D0230",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "note": "Pediatric dental (age 0-21); charge $13"
+    },
+    {
+      "service": "dental",
+      "item": "B.W. Two Films D0272",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental; children under age 12; charge $32"
+    },
+    {
+      "service": "dental",
+      "item": "B.W. Four Films D0274",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental; age 12 and older; charge $54"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Prophylaxis Secondary Teeth D1110",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Pediatric dental; age 12 and older; charge $81"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Prophylaxis Primary Teeth D1120",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "note": "Pediatric dental (age 0-21); charge $54"
+    },
+    {
+      "service": "dental",
+      "item": "Fluoride Treatment D1206",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "note": "Pediatric dental (age 0-21); charge $32"
+    },
+    {
+      "service": "dental",
+      "item": "Pit & Fissure Sealant D1351",
+      "type": "flat",
+      "amounts": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "note": "Pediatric dental (age 0-21); charge $43"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. One Surface Permanent D2140",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. Two Surface Permanent D2150",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "note": "Pediatric dental (age 0-21); charge $118"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. Three Surface Permanent D2160",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Pediatric dental (age 0-21); charge $145"
+    },
+    {
+      "service": "dental",
+      "item": "Amalg. Four Surface Permanent D2161",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "note": "Pediatric dental (age 0-21); charge $177"
+    },
+    {
+      "service": "dental",
+      "item": "Resin One Surface, Ant D2391",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Two Surfaces, Ant D2392",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "note": "Pediatric dental (age 0-21); charge $215"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Three Surfaces, Ant D2393",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Pediatric dental (age 0-21); charge $290"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Four Surface, Ant D2394",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "note": "Pediatric dental (age 0-21); charge $306"
+    },
+    {
+      "service": "dental",
+      "item": "Resin- base composite crown, anterior D2390",
+      "type": "flat",
+      "amounts": [
+        155,
+        160,
+        165,
+        170,
+        175
+      ],
+      "note": "Pediatric dental (age 0-21); charge $207"
+    },
+    {
+      "service": "dental",
+      "item": "Resin One Surface, Post D2330",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Two Surface, Post D2331",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        55
+      ],
+      "note": "Pediatric dental (age 0-21); charge $123"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Three Surface, Post D2332",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        60
+      ],
+      "note": "Pediatric dental (age 0-21); charge $215"
+    },
+    {
+      "service": "dental",
+      "item": "Resin Four Surface, Post D2335",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "note": "Pediatric dental (age 0-21); charge $215"
+    },
+    {
+      "service": "dental",
+      "item": "Pulp Cap Direct D3110",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60,
+        65
+      ],
+      "note": "Pediatric dental (age 0-21); charge $67"
+    },
+    {
+      "service": "dental",
+      "item": "Pulp Cap Indirect D3120",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        54,
+        54
+      ],
+      "note": "Pediatric dental (age 0-21); charge $54"
+    },
+    {
+      "service": "dental",
+      "item": "Extraction-Coronal Remnents D7111",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Surgical Removal Residual Roots D7140",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        65,
+        70,
+        75
+      ],
+      "note": "Pediatric dental (age 0-21); charge $118"
+    },
+    {
+      "service": "dental",
+      "item": "Alveoloplasty with Extraction D7310",
+      "type": "flat",
+      "amounts": [
+        165,
+        170,
+        175,
+        180,
+        185
+      ],
+      "note": "Pediatric dental (age 0-21); charge $218"
+    },
+    {
+      "service": "dental",
+      "item": "Alveoloplasty without Extraction D7320",
+      "type": "flat",
+      "amounts": [
+        165,
+        170,
+        175,
+        180,
+        185
+      ],
+      "note": "Pediatric dental (age 0-21); charge $218"
+    },
+    {
+      "service": "dental",
+      "item": "Incision & Drainage Abscess-Intraoral D7510",
+      "type": "flat",
+      "amounts": [
+        85,
+        90,
+        95,
+        100,
+        105
+      ],
+      "note": "Pediatric dental (age 0-21); charge $145"
+    },
+    {
+      "service": "dental",
+      "item": "Incision & Drainage abscess-Extraoral D7520",
+      "type": "flat",
+      "amounts": [
+        185,
+        190,
+        195,
+        200,
+        205
+      ],
+      "note": "Pediatric dental (age 0-21); charge $246"
+    },
+    {
+      "service": "dental",
+      "item": "Emergency Palliative Treatment D9110",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental (age 0-21); charge $107"
+    },
+    {
+      "service": "dental",
+      "item": "Apply Desensitizing Medicament D9910",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Pediatric dental (age 0-21); charge $48"
+    },
+    {
+      "service": "dental",
+      "item": "Treatment of Complications D9930",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        65,
+        70,
+        70
+      ],
+      "note": "Pediatric dental (age 0-21); charge $70"
+    },
+    {
+      "service": "dental",
+      "item": "Occlusal guard D9940",
+      "type": "flat",
+      "amounts": [
+        295,
+        300,
+        305,
+        310,
+        315
+      ],
+      "note": "Pediatric dental (age 0-21); charge $322"
+    }
+  ],
+  "oid": "032900",
+  "organization": "Delaware Valley Community Health, Inc.",
+  "status": "verified",
+  "source_url": "https://dvch.org/wp-content/uploads/2025/07/SlidingFee25ENG.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f4199f2e97ad23533b8bd4a038480e09b3e13ac81c117a413eedad01dd494dbd",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

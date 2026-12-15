@@ -1,0 +1,99 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "source_page": 3,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 133
+    },
+    {
+      "label": "C",
+      "max_fpg": 167
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical & Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        35,
+        50,
+        65
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical & Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        35,
+        50,
+        65
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL Preventive, Diagnostic, Low Restorative, High Restorative",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        75,
+        60,
+        40
+      ],
+      "note": "Tiers B-D printed as patient pays 25% / 40% / 60% of KRHC Fees",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL Lab Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        35,
+        30,
+        25
+      ],
+      "note": "Tier A printed as Nominal Fee $35-$300 (range, not captured); tiers B-D printed as patient pays 65% / 70% / 75% of KRHC Fee"
+    }
+  ],
+  "notes": "2026 Keystone Rural Health Consortia Sliding Fee Table, Rev 02/26 (no effective date printed). Above 200% FPG is full charge. Income ceiling for the minimum fee class equals the federal poverty level. Nominal charge is $5 for medical services and $10 for dental preventive, diagnostic and restorative services. Lesser fees apply if the nominal fee is less than the standard fee; patient pays the determined charge or the actual charge, whichever is less. Payment is expected at each visit. Income must be verified annually. The same file also contains the sliding fee application form (pp. 1-2, Rev 11/2024) and a duplicate copy of the schedule as the FY2027 Service Area Competition Attachment 10 (pp. 5-6).",
+  "oid": "032300",
+  "organization": "Keystone Rural Health Consortia, Inc.",
+  "status": "verified",
+  "source_url": "https://storage.googleapis.com/treatspace-prod-media/pracf/u-2845/sliding_fee.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "9362896b40d1864b375e178f622712b9d9d74015a6ca380e9d519711ae4a0bcc",
+  "found_on": "https://www.keystoneruralhealth.com/resources/patient-forms",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}

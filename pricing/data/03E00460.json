@@ -1,0 +1,148 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "notes": "Combined the 2026 Medical and Behavioral Health schedule (main) with the 2026 Dental schedule (https://thewrightcenter.org/wp-content/uploads/2026/02/Sliding-Fee-Dental-2026_11x17.pdf). The percentages are discounts on the balance due. Above 200% FPL patients are not eligible. Medical/BH: other charges for certain known out-of-pocket costs may apply and cannot be discounted. Dental: outside dental lab supplies, equipment and lab fees cannot be discounted, and the patient is told about them before service. For households over 8, add $5,680 per extra member. All patients get care regardless of ability to pay. Neither schedule prints an effective date, so the date comes from the upload path (2026/02). The Specialty Clinic document is only an application form for a separate program with a 500% FPL cutoff, so it was left out.",
+  "tiers": [
+    {
+      "label": "Nominal Fee (≤100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "80% Discount (>100% to ≤125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "60% Discount (>125% to ≤150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "40% Discount (>150% to ≤175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "20% Discount (>175% to ≤200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical and Behavioral Health services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Nominal fee of $0 for patients under 100% FPG; percentages are discount on balances due",
+      "primary": true,
+      "unit": "certain known out-of-pocket costs are not discountable"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical and Behavioral Health services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Nominal fee of $0 for patients under 100% FPG; percentages are discount on balances due",
+      "primary": true,
+      "unit": "certain known out-of-pocket costs are not discountable"
+    },
+    {
+      "service": "dental",
+      "item": "Preventive Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Cleanings, exams, radiographs, fluoride treatments, dental sealants, and oral health instruction; nominal fee $0 at ≤100% FPG",
+      "primary": true,
+      "unit": "preventive care (cleanings, exams, x-rays); at Level 1 fillings/extractions cost $25 and major work $50 plus outside lab fees"
+    },
+    {
+      "service": "dental",
+      "item": "Basic Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Fillings, extractions, and periodontal treatment; nominal fee $25 at ≤100% FPG"
+    },
+    {
+      "service": "dental",
+      "item": "Major Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        80,
+        60,
+        40,
+        20
+      ],
+      "note": "Complex, extensive treatment and surgical procedures; nominal fee $50 at ≤100% FPG; dental lab fee charged separately and not discountable"
+    }
+  ],
+  "oid": "03E00460",
+  "organization": "The Wright Center Medical Group",
+  "status": "verified",
+  "source_url": "https://thewrightcenter.org/wp-content/uploads/2026/02/Sliding-Fee-Medical-and-BH-2026_11x17.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b8e6ab69834c4a219602d272d3d128133f42c7cf27df0f0956cad9b36ff7b79c",
+  "found_on": "https://thewrightcenter.org/es/sliding-fee-discount-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "individual"
+}
