@@ -1,0 +1,308 @@
+{
+  "state": "MA",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-MA.json",
+  "published": null,
+  "results": {
+    "010030": {
+      "oid": "010030",
+      "organization": "Holyoke Health Center, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Sliding Discount Fee Schedule for Medica: unit \"per visit; $20 nominal fee at 100% FPL; above that you pay 20%/40%/60%/80% of the full fee, minimum $21/$22/$23/$24; outside lab, drug and radiology reads not discounted\"",
+        "fees[1] Sliding Discount Fee Schedule for Medica: unit \"per visit; $20 nominal fee at 100% FPL; above that you pay 20%/40%/60%/80% of the full fee, minimum $21/$22/$23/$24\"",
+        "fees[2] Sliding Discount Fee Schedule for Medica: unit \"per visit, required dental; $20 nominal fee at 100% FPL; above that you pay 20%/40%/60%/80% of the full fee, minimum $21/$22/$23/$24; restorative and ortho priced separately\"",
+        "fees[3] Sliding Discount Fee Schedule for Dental: unit \"$100 nominal fee at 100% FPL; above that you pay 50%/65%/80%/95%, minimum $101/$102/$103/$104; appliances and lab/supply costs billed at HHC cost\"",
+        "fees[4] Sliding Discount Fee Schedule for Dental: unit \"$100 nominal fee at 100% FPL; above that you pay 50%/65%/80%/95%, minimum $101/$102/$103/$104; appliances and lab/supply costs billed at HHC cost\"",
+        "fees[5] Sliding Discount Fee Schedule for Dental: unit \"$1,500 nominal fee at 100% FPL; above that you pay 50%/65%/80%/95%, minimum $1,501/$1,502/$1,503/$1,504; appliances and lab/supply costs billed at HHC cost\""
+      ],
+      "notes": "I read all four pages of 2d50d55725.pdf (scanned images, turned sideways). I also checked the policy PDF's revision dates and nominal-fee list.\n\n- **Income levels:** 100%, 101–125%, 126–150%, 151–175% and 176–200% match. Over 200% pays the full fee.\n- **Medical, Behavioral Health & Dental (Required):** $20 at 100%, then the patient pays 20%/40%/60%/80%, or a minimum of $21/$22/$23/$24. The draft's 80/60/40/20% off is correct.\n- **Restorative and Ortho Ancillary:** $100 at 100%, then 50%/65%/80%/95% pay (minimum $101–$104), which is 50/35/20/5% off. Correct.\n- **Ortho Treatment:** $1,500 at 100%, then minimums of $1,501–$1,504 and the same percentages. Correct.\n- The policy's nominal-fee list ($20/$100/$100/$1,500) agrees with the schedule.\n- **Rows and headlines:** services are filed correctly. Only rows 0–2 are headlines.\n\n**Fixes:** the \"or minimum $X\" conditions were only in the notes, so I added them to each row's unit. Only rows 0–2 are shown on the site; the units for rows 3–5 are there for completeness.\n\n**Date and age:** the schedule prints no date. It says \"Based on 2023 HHS Poverty Guidelines\", and the policy's last revision is 9/19/2023. The effective date is a little over 3 years old, but FPG year 2023 is within 3 years of 2026. That makes it acceptable under R2, labeled \"may be out of date\". This is borderline, and it moves past the R2 cutoff at the next yearly sweep.\n\n**Other checks:**\n- There is no printed end date.\n- This is the center's general schedule. Title X is mentioned only as a waiver of the minimum fee, so R3 does not apply.\n- Nothing contradicts the draft's claim that the same four tables are attached to the policy PDF, but I did not check that copy table by table.\n\nI could not save page images to the triage pages folder: creating that folder needs your approval, so the shell was not allowed to write it. I read the PDF directly instead.",
+      "triage": ".cache/pricing/triage_MA/010030.md",
+      "cost_usd": 0.2057,
+      "checked": "2026-12-15",
+      "reason": "Tiers and amounts match the source. Headline rows were missing the printed per-tier minimums ($21–$24); fixed by adding unit text.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "c055ce911422a4b165c6be50126b20e767c4b379b069692d2688ba83a4289a5a"
+    },
+    "010330": {
+      "oid": "010330",
+      "organization": "Hilltown Community Health Centers, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Discount Allowed: unit \"% off clinic visit; outside services (reference lab, drugs, consulting radiologist x-ray reads) not discounted, charged at cost\"",
+        "fees[1] Discount Allowed: unit \"% off clinic visit; outside dental lab charges and hardware such as dentures not discounted, charged at cost even at or below 100% FPL\"",
+        "fees[2] Discount Allowed: unit \"% off clinic visit; services purchased outside HCHC not discounted\"",
+        "fees[3] Discount Allowed: unit \"% off optometry visit; outside optometry lab charges and hardware such as eyeglasses not discounted, charged at cost even at or below 100% FPL\""
+      ],
+      "notes": "I checked Sliding_Fee_Schedule_2026.pdf (text layer). It is titled \"2026 Federal Income Poverty Guidelines.\" The tiers match the source: 100%, 101-115%, 116-125%, 126-187.5% and 187.6-200%. The dollar limits for a family of 1 are $15,960 / $18,354 / $19,950 / $29,925 / $31,920, consistent with 2026 FPL. The discounts are printed as 100/80/60/40/20%, with the patient paying 0/20/40/60/80%. No nominal fee is printed, so showing 100% off at the lowest level is accurate. Under the policy text, third-party dental and optometry lab charges are charged at actual cost even to patients at or below 100% FPG. The application form says hardware (dentures, eyeglasses), reference lab testing, drugs and consulting-radiologist x-ray interpretation are also excluded. I added these conditions to each row's unit. The application also confirms the discount covers medical, dental, optometry and behavioral health clinic visits, so all four service rows are supported. The second table (MA Health Safety Net, up to 300%) is a separate state program with no patient charges printed, so leaving it out is correct. No effective or end date is printed. The only date is \"Source: Mass Legal Services - Dated 1/20/26\", which supports the 2026-01-20 guess. Guideline year 2026 is current, so the schedule is not stale or expired (expires ''). This is the center's general Section 330 schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_MA/010330.md",
+      "cost_usd": 0.1,
+      "checked": "2026-12-15",
+      "reason": "Tiers and discounts match the 2026 schedule. Added the printed exclusions to each row's unit: outside lab, hardware and drug charges are not discounted.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "f01c55391c206a573f0cf4099ff3fdbde84f2cfd60be272d26b2008bc6e11b16"
+    },
+    "010710": {
+      "oid": "010710",
+      "organization": "South Cove Community Health Center, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[5] 340B Pharmaceuticals: unit \"per prescription, plus drug cost\""
+      ],
+      "notes": "I checked the draft against the source PDF (SCCHC sliding fee policy, effective 1/14/2026, revised 02/03/2026, CY 2026 FPIG Attachment A).\n\n- **Tiers:** <100%, 100-125%, 126-150%, 151-175% and 176-200% FPIG, with no discount above 200%. They match max_fpg 100/125/150/175/200.\n- **Amounts:** These match the printed schedule exactly. Medical is 0/45/65/85/105 per visit. Behavioral Health is 0/45/65/85/105 per visit. Optometry is 0/35/45/55/65 per visit. Dental Preventive (including fillings) is 0/45/55/65/75 per procedure. Cosmetic dental is 300/350/400/450/500 per procedure plus material cost; it is not a headline, which is correct. 340B pharmacy is $0/$3/$4/$5/$5 per prescription plus drug cost.\n- **The headline_high flags:** The $105 top-tier fee for medical and behavioral is what the source prints, so both flags are false alarms.\n- **The fix:** \"Plus drug cost\" was only in the row's note, which patients never see. I put it in the pharmacy row's unit. Without it, the $0 headline would suggest free prescriptions.\n- **Dates:** The effective date (2026-01-14) and the FPG year (2026) are correct. No end date is printed; the policy only says it is reviewed annually.\n- **Schedule type:** This is the center's own general schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_MA/010710.md",
+      "cost_usd": 0.1279,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match the source. The $105 headlines are printed correctly. The pharmacy unit needed \"plus drug cost\", which only appeared in notes.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "e8a2003e37f16fe3e123f10b422169cafbcab7c602b5dd0e9c3645f3f0758329"
+    },
+    "010720": {
+      "oid": "010720",
+      "organization": "Neighborhealth Corporation",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Health Center Services: unit \"discount off gross charges; third-party supplies (e.g., dentures, eyeglass frames) charged at cost\"",
+        "fees[1] Pharmacy Services: unit \"101-200% FPL: pay drug acquisition cost + $10 dispensing fee\""
+      ],
+      "notes": "Checked against PDF pages 18-19 (Attachment C). Health Center Services tiers are <100, 101-125, 126-150, 151-175 and 176-200, with discounts of 100/80/60/40/20%. Over 200% gets 0%. This matches the draft. The page 18 summary table prints '125 to 150%', which overlaps 125. That is a cosmetic boundary typo and doesn't change any amount. Pharmacy: <100% gets a 100% discount. 101-200% pays 'Discount to acquisition cost + $10 dispensing fee'. Over 200% gets 0%. The draft's 100 then 10 x4 matches. Third-party supplies: the source says 'the nominal fee charged to patients will include the cost of these supplies'. No nominal fee amount is printed anywhere, so the 100% headline at <100% stays. I put the supplies-at-cost condition in the unit. Dates: the income table is 'As of January 17, 2024' and uses 2024 FPG. The policy was revised 10/21/2024. There is no printed end date, and it is within 3 years of today, so R2 keeps it ('may be out of date'). This is the center's own general SFDP, not a special program. The Health Safety Net and Medical Hardship material is the state program and was correctly left out.",
+      "triage": ".cache/pricing/triage_MA/010720.md",
+      "cost_usd": 0.1186,
+      "checked": "2026-12-15",
+      "reason": "Tiers and amounts match Attachment C. The 2024 FPG is within 3 years. Added units noting third-party supplies are charged at cost and the pharmacy cost-plus structure.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "424afcd57841f3f7a1be9a88476ba583d29ecdd2109288adfd6ecd8dcf1328fd"
+    },
+    "010800": {
+      "oid": "010800",
+      "organization": "Family Health Center of Worcester Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical, BH & Lab: unit \"per visit; some supplies and outside lab fees are not discounted\"",
+        "fees[1] Medical, BH & Lab: unit \"per visit\"",
+        "fees[2] Medical, BH & Lab: unit \"some lab fees are not discounted\"",
+        "fees[3] Dental: unit \"per visit, plus the cost of supplies and labs (payment plan offered)\"",
+        "fees[4] Pharmacy: unit \"per prescription; you pay the drug's cost instead if it is lower\""
+      ],
+      "notes": "What I checked: the PDF text and an image of page 8 (Attachment A-2). I couldn't save the page image under triage_MA/pages because creating files there needs approval, so I read the page straight from the PDF.\n\n**Matches the source:**\n- **Income levels:** 0-100, 101-133, 134-166 and 167-200% FPL, the same on page 5, page 8 and both office-use tables on page 11. The dollar ranges on page 8 match the 2026 poverty guidelines.\n- **Medical, behavioral health and lab:** $10 nominal fee at 0-100%, then the patient pays 20%, 40% and 60% of the full charge. The draft stores these as 80%, 60% and 40% off, which is correct.\n- **Dental:** $40 nominal fee per visit, then 20%, 40% and 60% of the full charge, plus the cost of supplies and labs.\n- **Pharmacy:** No Charge at 0-100%, then $10, $20 and $25.\n- **Dates:** effective January 1, 2026, using the 2026 poverty guidelines. Board approved 5/19/2026. No end date is printed, and it isn't stale.\n- **General schedule:** this is the center's own Federal Sliding Fee Scale, not a special program's scale.\n\n**Omitted SRH tier:** the 201-250% FPL level (80% of full charge for medical and dental, $30 for pharmacy) applies only to Title X / SRH services. It is a special-program add-on, so leaving it out of the general schedule is correct.\n\n**Two inconsistencies in the source, neither changing a draft cell:**\n- The nominal-fee footnote says pharmacy is \"$10 to $30\". Every table and the policy text say \"No Charge\" at 0-100%, so I kept 0.\n- One office-use copy on page 11 reads \"$40 of full charge\" for dental at 0-100%, apparently a typo. Page 8, page 5 and the other office-use copy all say a $40 nominal fee.\n\n**Conditions added to `unit`:**\n- **Dental:** supplies and labs are extra.\n- **Pharmacy:** the patient pays the prescription's cost instead if it is lower than the fee.\n- **Medical and lab:** the application's exclusions list \"certain supplies\" and \"medical labs fees\", and page 9 says \"There is a minimum charge for some procedures\".\n\nThe nominal fee is waived if it would be higher than the 101-133% level's fee; this didn't need a fix.",
+      "triage": ".cache/pricing/triage_MA/010800.md",
+      "cost_usd": 0.2733,
+      "checked": "2026-12-15",
+      "reason": "All amounts, bounds and dates match the source. Fixes add the printed conditions: dental supplies and labs extra, pharmacy cost cap, medical supply and lab exclusions.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "528d9353b5ae0278b2b220392133a5831b10da3ed4c6b49e3dd8435f86547d47"
+    },
+    "011210": {
+      "oid": "011210",
+      "organization": "Boston Health Care for the Homeless Program",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against Table 1 on page 4 of the 2026-01 PDF. The Payment row is $0 / $5 / $10 / $15 / Full cost for <100%, 101-150%, 151-170%, 171-200% and >200%. The income limit for a household of one is $15,650 / $23,475 / $26,605 / $31,300. These equal 100%, 150%, 170% and 200% of the 2025 poverty guideline ($15,650). The draft's tier bounds and amounts match.\n\nThe <100% level is printed as $0, not a nominal fee. The policy says nominal charges 'may' be collected at that level, but the table charges none, so the $0 headline is accurate.\n\nThe table applies to all services in scope and is not broken out by service. Filing it under 'medical' as the only headline is reasonable. No conditions are printed beside the price. The source never says 'per visit', so leaving `unit` empty is fine.\n\nDates: effective 12/2025, last approved 12/2025. 'Next Review: 12/2026' is a review date, not an expiry date, so `expires` is left blank. The 2025 poverty guidelines are within 3 years of today, so this is not stale under R2. The site will show it as possibly out of date.\n\nLeaving out Table 2 (the Ryan White/RWCA scale) is correct under R3. Table 1 is BHCHP's general schedule.\n\nSmall typos in the source don't affect the draft. The >200% column reads '$42,3001' and '$53,001'. The 'each additional person' amount is $5,500 in Table 1 but $5,550 in Table 2.",
+      "triage": ".cache/pricing/triage_MA/011210.md",
+      "cost_usd": 0.1255,
+      "checked": "2026-12-15",
+      "reason": "Table 1 tiers (100/150/170/200%) and fees $0/$5/$10/$15 match the source. Uses 2025 FPG, effective 12/2025. It is the center's general schedule.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "6ea5f975535488c531722828336ec3f191334a60c67628c78400c5a1a881c9b5"
+    },
+    "011430": {
+      "oid": "011430",
+      "organization": "Lynn Community Health, Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the PDF (6 language versions, all identical) against the draft. The tier columns are printed as 100%, 125%, 150%, 175% and 200%, so the bounds match exactly. Each level is printed as the share the patient pays: No Charge, then Charge 20%, 40%, 60% and 80%. The draft's discounts of 100, 80, 60, 40 and 20 are converted correctly. 'Over 200% of Poverty = Full Fee' is printed. No nominal or minimum fee is printed anywhere (none found in the web page either), so 100% off at the lowest level is accurate. The income limits ($15,960 for 1 person, $5,680 for each additional person) match the 2026 federal poverty guidelines, so fpg_year 2026 is correct. No effective date or end date is printed, so expires is blank. The 2026-04-01 date comes from the upload path, and the schedule is current under R2. This is the center's own general 'Notice of Availability of Full or Partial Free Care' scale, not a special program's scale. The two 'row_missing' warnings were only differences between the two transcriptions. The source has one scale for all services, so a single medical headline row is right. I couldn't fully read the web page text; I only searched it for nominal, minimum, flat-fee and copay wording and found none. The draft says the web page shows the same table.",
+      "triage": ".cache/pricing/triage_MA/011430.md",
+      "cost_usd": 0.1623,
+      "checked": "2026-12-15",
+      "reason": "The 2026 general sliding scale matches the source: 100/80/60/40/20% off at 100–200% FPG, with full fee above 200%. No nominal fee or end date.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "2892b1e0eb12213e76737d723b62b4d26b668a51cecba56bd3ba6a140f1911ae"
+    },
+    "0114410": {
+      "oid": "0114410",
+      "organization": "Community Health Center of Cape Cod, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[4] Pharmacy Co-Pays: unit \"co-pay; GLP-1 diabetes prescriptions only (other Rx: average cost + $30 dispensing fee)\"",
+        "fees[2] Per Visit Sliding Fee Scale (all service: unit \"per visit; dentures, crowns, endodontic care not included (separate dental schedule)\"",
+        "fees[3] Per Visit Sliding Fee Scale (all service: unit \"per visit (optometry); glasses priced separately\""
+      ],
+      "notes": "I checked the 1-page source, 'Community Health Center Sliding Fees Scale 2026', which uses the 2026 federal poverty guidelines (FPG).\n\nIncome levels: the columns are 100/133/150/185/200% FPL. The dollar amounts for a family of 4 (33,000 / 43,890 / 49,500 / 61,050 / 66,000) match those percentages, and above 200% pays 100%.\n\nVisit fees: the source prints the share the patient pays per visit as 0%/20%/40%/60%/80%. As discounts that is 100/80/60/40/20, so the draft's percent_discount amounts are correct. At 100% FPL no nominal fee is printed. The $30 'Pending Fee' only applies while MassHealth approval is pending, so '100% off' at that level is not misleading. Medical and behavioral units ('per visit') are fine as they are.\n\nPharmacy co-pays: the source prints 0 / $8 / $10 / $12 / $15, which match the draft. The 'GLP-1 Rxs for Diabetes only' wording comes right after 'Pharmacy noted above' in the Pending Fee line. I read it as limiting the co-pays to GLP-1 prescriptions, with other prescriptions at average cost plus a $30 dispensing fee. That wording is somewhat ambiguous, so the reviewer may want to check it.\n\nNon-headline rows: row 5 (other prescriptions, cost plus $30) and row 6 (select glasses: $0 at 100% FPL, $30 at 133–200% FPL) match the source. Neither is shown to patients.\n\nThe two transcriptions disagreed about which pharmacy row each one captured. That is resolved, since both pharmacy rows are in the draft and match the source.\n\nDates: no effective date or end date is printed. The 2026 guidelines are current, so nothing is expired or stale. The 2026-07-01 date is a guess taken from the upload path.\n\nThis is the center's own general schedule, not a special program's scale, even though the file is named 'Staff Form'. The separate dental schedule it mentions was not provided.",
+      "triage": ".cache/pricing/triage_MA/0114410.md",
+      "cost_usd": 0.1037,
+      "checked": "2026-12-15",
+      "reason": "Tiers and amounts match the source. Added the printed conditions to the units for the pharmacy (GLP-1 only), dental (excluded items) and optometry (glasses) headline rows.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "16b9dbed177f8dd70da06f6a260262455402cd22832fac257e3b2d35ca6ea338"
+    },
+    "011450": {
+      "oid": "011450",
+      "organization": "Massachusetts League of Community Health Centers Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] medical, behavioral health and dental vi: unit \"per visit; outside lab tests, drugs and x-ray reading not discounted\"",
+        "fees[1] medical, behavioral health and dental vi: unit \"per visit; outside lab tests, drugs and x-ray reading not discounted\"",
+        "fees[2] medical, behavioral health and dental vi: unit \"per visit; outside lab tests, drugs and x-ray reading not discounted\""
+      ],
+      "notes": "Checked the CHCFC 2025 Sliding Fee Discount brochure (d30d6140c4) and both application forms.\n\n**What matches the brochure**\n- The brochure says: \"CHCFC charges a nominal fee of $20 for medical, behavioral health and dental visits if patients fall below 100% of the Federal Poverty Guideline.\"\n- For 100%-200% it says only \"offers discounts\", with no amount or percentage printed. So level 1 is correctly blank and will show \"ask the center\".\n- Tier bounds of 100 and 200 match the brochure's 2025 income table, which runs from 100% to 200% (family of 1: $15,650-$31,300).\n- All three rows are headlines and are filed under the right service.\n- FPG year 2025 is correct. No effective or end date is printed, so `expires` is blank. 2025 is within 3 years of today, so R2 allows it (the site will label it \"may be out of date\").\n- This is the center's general sliding fee program, not Title X, Ryan White or a county program.\n\n**What I fixed**\n- Both application forms say the discount doesn't cover services bought from outside: reference lab testing, drugs and x-ray interpretation by a consulting radiologist. I added that to each row's `unit`.\n- The forms also say discounts are for \"established patients\". I left that out of `unit` to keep it short. The reviewer may want to add it.\n\n**For the reviewer**\n- The organization is listed as the Massachusetts League of Community Health Centers (oid 011450), but the source is Community Health Center of Franklin County's own site. Please confirm this is the right organization to list it under.\n- Since the only price is at level 0 and level 1 is blank, it may be worth adding CHCFC to the monthly contact list to ask for the discount amounts at 100%-200% FPG.",
+      "triage": ".cache/pricing/triage_MA/011450.md",
+      "cost_usd": 0.1138,
+      "checked": "2026-12-15",
+      "reason": "The $20 nominal fee below 100% FPG matches the brochure. The 100–200% discount isn't printed, so it stays blank. Units now note that outside labs, drugs and x-ray reads are excluded.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "51d817359c06645ae71eb6b78ea908bdc2e5c28a0ca6b97c2a76a57824f7a785"
+    },
+    "011460": {
+      "oid": "011460",
+      "organization": "Lowell Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Vision Care Visits: unit \"per visit; contact lens evaluation and optical products at full fee (eyewear packages/family fund available)\""
+      ],
+      "notes": "I checked the draft against the PDF text, which is one page titled 'CY2026 Sliding Fee Schedule Table'.\n\nTier bounds: the PDF prints 0-100, 101-125, 126-150, 151-175 and 176-200%, with over 200% paying full fee. The draft's max_fpg values of 100, 125, 150, 175 and 200 match. The family-of-1 limits are 15,960 / 19,950 / 23,940 / 27,930 / 31,920, which are the 2026 HHS poverty guidelines, so fpg_year 2026 is right.\n\nHeadline amounts match exactly:\n- Medical/Behavioral: $20/30/40/45/50.\n- Vision: $20/30/40/45/50.\n- Preventive/diagnostic dental: $25/40/45/50/55.\n\nNon-headline dental rows:\n- Emergency: $35/50/55/60/65, matches.\n- Routine: $50 at the lowest level, then the greater of 20/40/60/80% of full fee or $51-$54. The draft stores this as discounts of 80/60/40/20%, which is correct.\n- Root canal: $60 at the lowest level, then the same pattern with floors of $61-$64. Also correct.\n- Outside lab: full lab fee plus 10/20/40/60/80% of the difference. All amounts are null, which is correct.\n\nService filing and headline flags are correct. Behavioral shares the Medical/Behavioral row.\n\nFix: the PDF's footnote says contact lens evaluation and optical products are charged at full fee. I put that in the vision headline's unit so patients don't assume the $20-$50 visit covers eyewear.\n\nDates: no effective date or end date is printed. 2026-03-01 comes from the file name ('Final-March-2026'); the PDF is a CY2026 schedule using 2026 poverty guidelines, so it is current under R2.\n\nThis is the center's general schedule, not a special program's scale. The 'row_missing' concern looks resolved: all eight rows appear in both the source and the draft.",
+      "triage": ".cache/pricing/triage_MA/011460.md",
+      "cost_usd": 0.0975,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match the CY2026 source. Added a vision unit noting that eyewear and contacts are charged at full fee.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "343e2729535f12ea22ac70d7d0310a86a9f25fc2f11f0b1e756bdf3ef0b42731"
+    },
+    "011930": {
+      "oid": "011930",
+      "organization": "Greater New Bedford Community Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Fixed Fee Payment (Medical and Behaviora: unit \"per visit; fixed payment equal to or less than this amount\"",
+        "fees[1] Fixed Fee Payment (Medical and Behaviora: unit \"per visit; fixed payment equal to or less than this amount\"",
+        "fees[2] Fixed Fee Payment (Dental): unit \"per visit; fixed payment equal to or less than this amount\""
+      ],
+      "notes": "The PDFs are scanned images, so pdftotext found no text. I read them as images through the Read tool. I couldn't save page images under triage_MA/pages because creating that folder needed approval.\n\nMedical/BH PDF (87d14db17f): \"Sliding Fee Discount Schedule - Medical and Behavioral Health\", based on 2026 FPL, effective 3/25/26, no end date printed.\n- Slide A 0-100% has a $10 nominal fixed fee. Slides B-E are $20/$25/$30/$35. Slide F, over 200%, gets no discount and pays charges.\n- Tier headers are 100/125/150/175/200, and the dollar limits match: 1-person annual 15,960 / 19,950 / 23,940 / 27,930 / 31,920. 31,920 is exactly 200% of 15,960.\n- The printed \"175-200%\" label for Slide E overlaps Slide D, but the 200 bound is right.\n\nDental PDF (287251e66f): same income table and same dates, with $35/$45/$55/$65/$75.\n\nThe draft's amounts, service filing, headline flags, effective date 2026-03-25, FPL year 2026 and the +$5,680 per extra family member note all match the source. Both copies print the same amounts, and they are in increasing order.\n\nEach fixed fee is printed as \"= to or less than\" the amount. That condition was only in the hidden note, so I added it to each row's unit. \"Per visit\" isn't printed but fits a fixed visit fee.\n\nThe Ryan White schedule was correctly left out as a separate program (R3); I didn't need to open it.\n\nNot expired, not stale.",
+      "triage": ".cache/pricing/triage_MA/011930.md",
+      "cost_usd": 0.1647,
+      "checked": "2026-12-15",
+      "reason": "All tiers, amounts and dates match both 2026 schedules. Units now carry the printed \"= to or less than\" condition on each fixed fee.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "8a9846b7af6aabb8b25db078901045eb9e2c66debeac8326f33cce557a82856b"
+    },
+    "012070": {
+      "oid": "012070",
+      "organization": "Whittier Street Health Center",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against the one-page PDF text ('Appendix A: Sliding Fee Discount Schedule (SFDS)', effective January 15, 2025, 2025 FPG). Levels 100/125/150/175/200% match the tier bounds. The 'w/o' (write-off) row reads 100/80/60/40/20%. The 'pays' row reads nominal payment/20/40/60/80%. The footnote says the nominal payment is $30 for dental and $35 for all other services. The draft's lowest level shows a flat $30 or $35 instead of '100% off', which is correct. Levels 1-4 are percent discounts of 80/60/40/20, matching the write-off row. Dental and medical ('all other services') are filed correctly, and both are headlines. There are no printed conditions (minimums, labs extra, etc.) and no printed end date. This is the center's general SFDS, not a program-specific scale. fpg_year_behind is only informational: the 2025 schedule falls within R2's 3-year window, so the site will label it 'may be out of date'.",
+      "triage": ".cache/pricing/triage_MA/012070.md",
+      "cost_usd": 0.0703,
+      "checked": "2026-12-15",
+      "reason": "Tiers, nominal fees ($30 dental, $35 other) and 80/60/40/20% write-offs match the source; 2025 FPG is within 3 years.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "23a1ec75f329e309b47fc150d54cd8e5598ba8e227add219e374a03423560a5e"
+    },
+    "012120": {
+      "oid": "012120",
+      "organization": "Healthfirst Family Care Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] DENTAL: unit \"Level A: $20 flat. Levels B-E: you pay 20%, 25%, 35% or 40% of charges, never less than the nominal fee\""
+      ],
+      "notes": "I checked the draft against the single-page flyer (3609f966a4.jpg).\n\n- **Tiers:** The levels print as Below 100%, 101-125%, 126-150%, 151-175% and 176-200%, so the draft's bounds of 100, 125, 150, 175 and 200 are right. The 1-person dollar limits ($15,960 / $19,950 / $23,940 / $27,930 / $31,920) work out to 100%, 125%, 150%, 175% and 200% of $15,960, which matches FPG year 2026.\n- **Medical:** $20 / $30 / $40 / $50 / $60 under \"Eligible patient pays\" match. No conditions are printed.\n- **Dental:** A is $20.00. B-E print 20%*, 25%*, 35%*, 40%*. The header says these are what the patient pays, so the draft's 80 / 75 / 65 / 60 percent discounts are correct. The asterisk note (\"Not to be discount below nominal rate\") puts a minimum on that price, but the dental row had no unit. I added a unit explaining it. Both rows are filed under the right service, and each is the only headline for its service.\n- **Date:** The flyer has no effective date, only \"Revised February 2026\", so 2026-02-01 is reasonable. It is within 3 years and no end date is printed (`expires` left blank).\n- **Scope:** This is the center's own general schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_MA/012120.md",
+      "cost_usd": 0.1069,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match. Dental percentages carry a printed \"not below nominal rate\" minimum, so I added it to the dental unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "f1ffc6beb8dfa9754793cf2212953e23e609433b1e5bf5117323f678742c12c4"
+    },
+    "012160": {
+      "oid": "012160",
+      "organization": "Greater Lawrence Family Health Center, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Patient Responsibility: unit \"% off GLFHC's standard fee (you pay 0%/20%/40%/60%); due at time of visit\""
+      ],
+      "notes": "I checked the draft against the source JPG. It's GLFHC's general Sliding Fee Income Scale, effective January 15, 2025, with no printed end date. The 1-person 100% limit is $15,650, which is the 2025 poverty guideline, so fpg_year 2025 is right. Under R2 the schedule is within 3 years, so the site will label it \"may be out of date\".\n\nTier bounds 100/133/150/200 match the source. The source prints patient responsibility as 0%, 20%, 40% and 60%, which the draft correctly turns into discounts of 100/80/60/40. No nominal fee is printed at the 0-100% level, so showing 100% off is not misleading.\n\nThe schedule names no specific service; it is a percent of GLFHC's standard fee. Filing it under \"medical\" is reasonable for this primary-care center. If you read R4 strictly (\"no service named\"), you could choose CONTACT instead.\n\nAbove 200%, patients pay the full fee (Self Pay). The HSN note (20% of the HSN payment until the deductible is met) applies to Health Safety Net patients, so I left it in notes only. The row_missing concerns don't show up in the final draft; it has the single row the source supports. A 2026 version may exist on the site; check it next sweep.",
+      "triage": ".cache/pricing/triage_MA/012160.md",
+      "cost_usd": 0.0783,
+      "checked": "2026-12-15",
+      "reason": "Tiers and percentages match the source. Added a unit explaining the discount is off GLFHC's standard fee. Effective 2025 schedule, no end date.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "e1f3bdeef420bf287643f7f3c18a4c83c8e74a4323709989f1b595c80b8d8161"
+    },
+    "013260": {
+      "oid": "013260",
+      "organization": "Community Health Center of Franklin County Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Nominal fee for medical, behavioral heal: unit \"per visit; discount excludes outside lab tests, drugs and outside radiologist x-ray reads\"",
+        "fees[1] Nominal fee for medical, behavioral heal: unit \"per visit; discount excludes outside lab tests, drugs and outside radiologist x-ray reads\"",
+        "fees[2] Nominal fee for medical, behavioral heal: unit \"per visit; discount excludes outside lab tests, drugs and outside radiologist x-ray reads\""
+      ],
+      "notes": "I checked the draft against the 2025 brochure (d30d6140c4.pdf). It says: 'CHCFC charges a nominal fee of $20 for medical, behavioral health and dental visits if patients fall below 100% of the Federal Poverty Guideline' and 'offers discounts for visits if patients fall between 100%-200%'. No discount amount is printed for 100–200%, so leaving that level blank ('ask the center') is right (R5). Tier bounds of 100 and 200 match. All three rows correctly show $20 as a headline under medical, behavioral and dental.\n\nThe brochure's guideline table is the 2025 FPG (100% = $15,650 for a household of 1, 200% = $31,300). No effective date or end date is printed. 2025 is within 3 years of today, so R2 lets it publish as 'may be out of date'. The 2026 guidelines are out, but that's no reason to reject.\n\nThis is the center's own general sliding fee program, not Title X, Ryan White or a county program.\n\nBoth application forms (575a336edd, 3214b1d9a7) have no fees. They say the discount covers services at this clinic only, not outside reference lab testing, drugs or x-ray reading by a consulting radiologist. I added that condition to each row's unit.\n\nThe forms also say discounts are for 'established patients'. I left that out of the unit because the brochure doesn't say it. The reviewer may want to add it.\n\nThe row_missing flags came from the two transcriptions giving the same rows different names. The draft has exactly one row per service, which matches the source.",
+      "triage": ".cache/pricing/triage_MA/013260.md",
+      "cost_usd": 0.113,
+      "checked": "2026-12-15",
+      "reason": "$20 nominal fee below 100% FPG matches; 100–200% discount isn't printed, so it stays blank. Added the outside-services exclusion to the unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "8e6e962f529658aaf0640ddc4c6e2dc04c8e803188ec02e266f2e6c7d559e3ab"
+    },
+    "013600": {
+      "oid": "013600",
+      "organization": "South Boston Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Blocking problem: all three cached PDFs belong to Southeast Community Health Systems (SCHS), PO Box 770, Zachary, LA, www.shchc.org. The draft's found_on page is also shchc.org. None of them is South Boston Community Health Center, Inc. (MA, oid 013600). None of the four fix types can correct this. Someone needs to find South Boston CHC's own site or schedule and re-run the extraction, and fix the oid-to-site mapping so the next sweep doesn't pick up shchc.org again. If no South Boston schedule turns up, this goes on the contact list.\n\nChecked against the SCHS PDF in case the transcription is reused for SCHS:\n- Tier bounds are right: <=100, 101-138, 139-164, 165-<=200. The dollar limits match 2026 FPG (1 person: $15,960 at 100%, $31,920 at 200%). The fpg_year of 2026 is right.\n- The PDF has no effective date. The only date is the board president's signature, 06/02/2026. There is no end date, so expires is \"\".\n- Amounts match the PDF: New Pt $30 and Established Pt $25 at Slide A; B-D patient pays 50%/65%/80% of charges, entered as 50/35/20 off. Procedures and Labs are included in the nominal fee at A. Dermatology pays 20% of charges at A (80 off). CCM is $0. Dental is $50. 340B pharmacy is $8/$10/$12/$14 plus drug cost, and $15 plus drug cost at Slide E.\n- If this is re-filed under SCHS, these headline rows would need fixes:\n  - Medical and behavioral: the unit should say \"new patients $30 at lowest level; minimum $40\".\n  - Lab: the Slide A cell is blank, but the unit should explain that labs are included in the nominal visit fee.\n  - Dental: the unit needs the $55 minimum.\n  - Pharmacy: the unit must say \"nominal fee + 340B drug cost\", since the flat amounts alone mislead (rule 4).",
+      "triage": ".cache/pricing/triage_MA/013600.md",
+      "cost_usd": 0.1195,
+      "checked": "2026-12-15",
+      "reason": "The source is Southeast Community Health Systems' schedule (Zachary, LA; shchc.org), not South Boston Community Health Center's. The site match is wrong, so the source must be re-matched.",
+      "ask": "",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": "56c282c2809a791a0b56a26a5cb03c8bc79563979dd853f8f156157b9bec0c1d"
+    },
+    "013840": {
+      "oid": "013840",
+      "organization": "Community Health Programs, Incorporated",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] % of Charge Patient Pays: unit \"$10 nominal fee at or below 100% FPG (can be waived for hardship); other levels are % off the full charge; no discount above 200% FPG\""
+      ],
+      "notes": "Checked against ec80d5e161.pdf (2026 English schedule), page 1.\n- Tier bounds: 100, 125, 150, 175 and 200 all match. The household-size dollar limits fit the 2026 poverty guideline ($15,960 for a household of 1, $33,000 for 4).\n- Amounts: the source prints the share of the charge the patient pays: a $10.00 nominal fee, then 20%, 40%, 60% and 80%, and 100% at 201% FPG and above. The draft stores these as a $10 flat fee and then discounts of 80, 60, 40 and 20 percent off. That is correct, since paying 20% means 80% off.\n- Why the fix: the headline row had no unit. The new unit names the nominal fee, says it can be waived under the hardship policy, and says the other levels are discounts off full charges.\n- Service: the schedule names no specific service. It is one scale for CHP charges in general, filed here as medical. That seems reasonable, so I did not send it to CONTACT under R4. You may want to confirm the scale also covers dental and behavioral health.\n- Dates: no effective date or end date is printed. The footer shows only 'Original Effective Date: 8/01/2002' and a blank revision date. The title 'Sliding Fee Scale 2026' and the 2026 guideline amounts support effective 2026-01-01 and fpg_year 2026. That is current under R2, and the schedule has not expired.\n- Program check: this is CHP's own general HRSA sliding fee program, not a Title X, Ryan White or county program's scale.\n- Other copies: I did not compare against the 2025 English and Spanish PDFs. They are older, and the 2026 schedule replaces them.",
+      "triage": ".cache/pricing/triage_MA/013840.md",
+      "cost_usd": 0.0921,
+      "checked": "2026-12-15",
+      "reason": "All bounds and amounts match the 2026 source. I added a unit so patients know the levels are discounts off full charges and the $10 fee can be waived.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "99b60acc0bff0dd00c61d159e7076fd3bc752ab953efa9903f7dc23d55cda264"
+    },
+    "01E00272": {
+      "oid": "01E00272",
+      "organization": "Island Health Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source is a one-page PDF titled 'Island Health Care CHC 2026 Sliding Fee Scale'. Its income levels read: At or <100%, <125%, <150%, <175%, <200% FPL. The draft's bounds of 100, 125, 150, 175 and 200 are correct. Each level has a per-visit fee: Nominal $5.00, then $8.00, $10.00, $15.00 and $20.00. All five match the draft. No level is $0, and no conditions, exclusions or extra lab charges are printed. The income table uses 2026 HHS guidelines ($15,960 for a household of 1 at 100%; $33,000 for a household of 4), so fpg_year 2026 is right. The only oddity is the 125% 'each person over 8' add-on, printed as $7,554 instead of the $7,100 you would expect; patients don't see that figure. No effective date or end date is printed, so the 2026-01-01 date in the draft is a guess, and R1/R2 don't apply. This is the center's own general schedule, not a Title X or Ryan White program scale. The problem is that the schedule names no service, only 'Per Visit Sliding Fee'. The draft's 'medical' label is a guess, so R4 applies: CONTACT. If the center confirms the fee covers medical visits (or all visits), the draft can be approved as it is.",
+      "triage": ".cache/pricing/triage_MA/01E00272.md",
+      "cost_usd": 0.0913,
+      "checked": "2026-12-15",
+      "reason": "Amounts and bounds match, but the schedule never names a service; filing it under medical is a guess. Under R4 we contact the center.",
+      "ask": "Which services does the 2026 per-visit sliding fee ($5/$8/$10/$15/$20) cover (medical, dental, behavioral health, all visits)? What date does the 2026 scale take effect?",
+      "verdict": "CONTACT",
+      "draft_sha": "89af54ee1f87253ed19a07374073ba5990f1dd4d9e3773d5c0fc43e887d95f1c"
+    }
+  }
+}

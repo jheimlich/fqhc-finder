@@ -1,0 +1,92 @@
+{
+  "scope": "DE",
+  "date": "2026-12-11",
+  "results": [
+    {
+      "oid": "031260",
+      "organization": "Southbridge Medical Advisory Council, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0314560",
+      "organization": "La Red Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0314560",
+          "code": "invalid_record",
+          "message": "transcription 1: fees[3].type must be 'flat', the most common type in types; transcription 1: fees[4].type must be 'flat', the most common type in types; transcription 1: fees[5].type must be 'flat', the most common type in types; transcription 1: fees[6].type must be 'flat', the most common type in types",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 2.1225,
+      "headline": {}
+    },
+    {
+      "oid": "032960",
+      "organization": "Westside Family Healthcare Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "032960",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "032960",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-11-18 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "032960",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: SFS F (above 200% FPG) amounts: medical and BH visit '$80 at visit plus balance', dental visit '$100 in the visit plus balance', dental consultation D9310 $75, lab 'Billed by LabCorp'; Dental 'Specialized dental work (ex: root canals, crowns, dentures, bite guard)': priced via a signed treatment plan, no amounts printed; Medications & Immunizations Dispensed (excluding Nexplanon or IUDs) included in medical visit charge; local anesthesia/drug dispensing included in dental visit cost",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/032960.json",
+      "cost_usd": 0.4107,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "lab": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "behavioral": [
+          30,
+          40,
+          50,
+          60,
+          70
+        ]
+      }
+    }
+  ]
+}

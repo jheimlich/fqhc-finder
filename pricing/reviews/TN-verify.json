@@ -1,0 +1,22 @@
+{
+  "state": "TN",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-08-TN.json",
+  "published": null,
+  "results": {
+    "041330": {
+      "oid": "041330",
+      "organization": "Community Health of East Tennessee, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: fpg_year must be an integer >= 2020; transcription 2: fpg_year must be an integer >= 2020",
+      "triage": ".cache/pricing/triage_TN/041330.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    }
+  }
+}

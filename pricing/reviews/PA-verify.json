@@ -1,0 +1,23 @@
+{
+  "state": "PA",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-PA.json",
+  "published": null,
+  "results": {
+    "03E01047": {
+      "oid": "03E01047",
+      "organization": "Philadelphia Fight",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Source: fight.org Sliding Fee Program page (FIGHT Family Dentistry), \"Effective January 12th, 2026\", with no end date. I checked every amount against the page and all match. GENERAL: $5/10/15/20/25, Slide F \"Full Fee\". SPECIALTY: $40/55/70/85/100, Slide F \"Full Fee\". From the price comparison table: Dentures $240/330/420/510/510 (D and E are both $510 on the page; that is not out of order). Crown, Root Canal and Night Guard: $80/110/140/170/200 each. Full fees and customary fees match the row notes. Service is dental throughout; GENERAL is the only headline, which is correct. The page has no conditions to add to the headline price. The only caveat is \"fees may vary depending on the exact procedure and how many visits\", which is not a minimum or an add-on. This is the center's own general dental schedule, not a Title X, Ryan White or county program, and it is current (2026). The page prints no FPG percentages for any slide and no poverty-guideline year. It says only that eligibility is \"based on household income and family size compared to Federal Poverty Guidelines\". The draft's max_fpg values 100/125/150/175/200 and fpg_year 2025 are placeholders, not printed values. Under R4 (prices but no income ranges), this goes to CONTACT. Once the center gives the slide ranges, the amounts can be published as they are.",
+      "triage": ".cache/pricing/triage_PA/03E01047.md",
+      "cost_usd": 0.4795,
+      "checked": "2026-12-15",
+      "reason": "All dental amounts match the page, but it never says which income range each Slide A–E covers. The draft's 100–200% bounds are made up.",
+      "ask": "The household income range (% of the Federal Poverty Guidelines) for each dental sliding fee level, Slide A through Slide F, and which year's poverty guidelines the schedule uses.",
+      "verdict": "CONTACT",
+      "draft_sha": "99dc3b5ea3bbeeebb6bde668ae85fc4c46a22a0128a31a79323bfca8fb5fe5c4"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "state": "DE",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-11-DE.json",
+  "published": {
+    "date": "2026-12-15",
+    "by": "jheimlich",
+    "approved": [
+      "032960"
+    ]
+  },
+  "results": {
+    "0314560": {
+      "oid": "0314560",
+      "organization": "La Red Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: fees[3].type must be 'flat', the most common type in types; transcription 1: fees[4].type must be 'flat', the most common type in types; transcription 1: fees[5].type must be 'flat', the most common type in types; transcription 1: fees[6].type must be 'flat', the most common type in types",
+      "triage": ".cache/pricing/triage_DE/0314560.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "032960": {
+      "oid": "032960",
+      "organization": "Westside Family Healthcare Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Visit: unit \"per visit; dispensed meds & immunizations included (not Nexplanon/IUDs); lab fee charged separately\"",
+        "fees[2] Dental Visit: unit \"per visit; root canals, crowns, dentures, bite guards priced separately by treatment plan\""
+      ],
+      "notes": "I checked all three cached PDFs from Westside's site (the medical, dental and behavioral health Good Faith Estimates). They print the same SFS table (Table 2).\n\n- **Income levels:** A–E bounds for family size 1 are $15,060, $18,825, $22,590, $26,355 and $30,120. These are 100/125/150/175/200% of the 2024 poverty guideline for one person ($15,060), so the tier max values 100–200 and fpg_year 2024 are correct.\n- **Level F:** F is above 200% and is correctly left out. It is in the notes: $80 at visit plus balance for medical and BH, $100 plus balance for dental, $75 for a D9310 consultation, and labs billed by LabCorp.\n- **Fees, all match:**\n  - Medical visit: $30/40/50/60/70\n  - Lab fee: $15/20/25/30/35 per day\n  - Dental visit: $50/60/70/80/90\n  - Dental consultation (D9310): $15/20/25/30/35\n  - BH visit: $30/40/50/60/70\n- **Rows:** services are filed correctly. Headlines are medical, lab, dental and BH, with the consultation not a headline.\n- **Amounts:** none are $0, none are out of order, and the copies agree.\n- **Unit fixes:** the medical visit unit now says meds and immunizations are included and the lab fee is charged separately. The dental visit unit now says specialized work is priced by treatment plan.\n- **Dates:** no effective or end date is printed, so `expires` is blank. 2025-11-18 matches the upload timestamp in the file URL. The 2024 poverty-guideline year is within 3 years of today, so it is fine under R2 (the site will show \"may be out of date\").\n- **Schedule type:** this is the center's own general sliding fee scale, shown in patient Good Faith Estimate documents. It is not a special program's scale.",
+      "triage": ".cache/pricing/triage_DE/032960.md",
+      "cost_usd": 0.1328,
+      "checked": "2026-12-15",
+      "reason": "All amounts and 2024 FPG bounds match. Added unit text: medical lab fee is charged separately, and specialized dental work is priced by treatment plan.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "363c26216801dcd0ee31ed43cf4002c9d54843e75099cab8d578b5a8ce23bdd8"
+    }
+  }
+}

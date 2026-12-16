@@ -1,0 +1,69 @@
+{
+  "state": "GA",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-GA.json",
+  "published": null,
+  "results": {
+    "042010": {
+      "oid": "042010",
+      "organization": "Saint Joseph's Mercy Care Services, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I rejected this under rule R1. All three PDFs (Medical/Preventative Dental, Dental Restorative, Behavioral Health) print \"FPL guidelines updated 1/12/2022\" and \"Effective for Feb 2022-Jan 2023\", so the schedule expired 2023-01-31. Notes on the numbers, for when a newer schedule turns up:\n\n- **Title mismatch:** The medical/preventative PDF's title says \"Sliding Fee Scale 2021\", but it uses the 2022 poverty guidelines.\n- **Income tiers:** The bounds match the printed column headers (up to 100%, under 134%, under 167%, under 200%, under 250%, under 300%). Levels above 200% are for EIC clients only; non-EIC clients get no discount above 200%.\n- **Wrong representation:** The draft stores \"patient pays 20%\" as \"80% off\". Medical and preventative dental also have per-visit minimums ($40/$45/$50/$55/$60, whichever is more), so a plain discount would mislead patients.\n- **Restorative dental:** The pay shares (45/50/55/60/65%) are stored as 55/50/45/40/35% off. The per-visit minimums are $50/$55/$60/$55/$60; they drop from $60 back to $55 at the 200-249% level, so they are out of order as printed.\n- **Behavioral health:** The pay shares 5/10/15/20/30/40% plus medications match the 95-60% off figures.\n- **Ryan White:** The payment-limit table is part of the general schedule, not a separate program scale.",
+      "triage": ".cache/pricing/triage_GA/042010.md",
+      "cost_usd": 0.1361,
+      "checked": "2026-12-15",
+      "reason": "Expired; re-check next sweep. All three source PDFs print \"Effective for Feb 2022-Jan 2023\", and that end date has passed.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "0bdf59373990750b5e94fefa59d93ff039ed1a8e39dc9cac31a438ab1eb4ba33"
+    },
+    "04E00480": {
+      "oid": "04E00480",
+      "organization": "Athens Model Neighborhood Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[6] Crowns, Flippers, Partials, Dentures (Pl: unit \"per visit, plus full lab costs\""
+      ],
+      "notes": "I read both PDFs as text. I could not save page images because creating the pages folder needed approval.\n\nMedical/behavioral (2026 HHS guidelines, revised January 2026):\n- The levels are <=100%, 101-125%, 126-150%, 151-175% and 175-200%.\n- Fees are $25 (the nominal fee), $40, $55, $70 and $85 per visit. These match fees[0] and fees[1].\n- One printed table covers both medical and behavioral health, so filing it under both services is correct.\n- The $25 at <=100% is the printed nominal fee, so it is not shown as a misleading $0.\n- \"New and established patients\" applies to everyone, so it is not a condition that needs to go in the unit.\n\nDental (the \"Pay $...\" amounts are per visit):\n- Oral evaluation / other services: $50, $65, $80, $95, $125. Matches.\n- Extractions, fillings and sealants (per tooth): $50 to $125. Matches.\n- One shared table covers scaling & root planing (per quad), root canals (per canal) and crowns/flippers/partials/dentures (plus lab fee): $100, $150, $175, $200, $225. All three rows match.\n- X-rays (per x-ray), nitrous and silver diamine fluoride: $5, $7.50, $10, $12.50, $15. Matches.\n- Amounts rise in order everywhere. Each service has only one copy of its schedule, so there are no conflicting prices.\n- The $125 headline is over $100, but it is the printed amount, so it stays.\n\nThings for the reviewer to know:\n- The last dental column is headed \">200%\", but the incomes printed under it are exactly 200% of the poverty guideline (e.g. $31,920 for a household of 1). I read the heading as a typo for 175-200%. The medical schedule says patients above 200% pay full charges.\n- The dental PDF says \"Based on 2025 HHS Poverty Guidelines, Revised: 2025\" and adds $5,500 per extra person. However, its income limits are the 2026 figures, and its URL and title say 2026. The draft's effective date of 2026-01-01 and guideline year 2026 are therefore reasonable. Either way it is well within 3 years.\n- Neither PDF prints an end date.\n- This is the center's own general schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_GA/04E00480.md",
+      "cost_usd": 0.1437,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match both 2026 PDFs. Only fix: the crowns/dentures row gets a unit saying the lab fee is extra.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "9228151e7407acdec5c05d3b17fdb9f77b0ccfe4d0e53337fe3464ec7a86959f"
+    },
+    "04E01150": {
+      "oid": "04E01150",
+      "organization": "Good Samaritan Health & Wellness Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[17] Pharmacy Services: unit \"drug price + this fee\""
+      ],
+      "notes": "Checked pages 1–4 against the draft. Page 4 holds only the header.\n\n- **Tier bounds:** 100, 133, 167 and 200% match the printed FPL percentages. The dollar limits are 2026 FPG (family of 1 tops out at $15,960, $21,279, $26,599 and $31,920).\n- **Amounts:** All 18 rows match the source:\n  - Medical/vision: 25/30/35/40\n  - MAT: 100/115/130/155\n  - Behavioral health: 10/15/20/25\n  - All 13 dental rows match.\n  - Pharmacy: Price + $1/$2/$3/$4\n  The full-charge amounts and footnotes are recorded correctly in the notes.\n- **Headlines:** The Slide A nominal charges are real dollar amounts, not $0, so the headlines aren't misleading. No headline price has a printed condition attached; the \"or more\" asterisk applies only to the full-charge column.\n- **Pharmacy:** The source puts \"**\" after \"Pharmacy Services\" but prints no matching footnote. Since the fee is drug price plus a flat amount, I added a unit so patients don't read $1–$4 as the whole price.\n- **Effective date:** Each page prints \"Board Approved on 03/23/2026\", so 2026-03-23 is supported and not a guess. The poverty-guideline year is 2026 (printed), and there is no printed end date, so the schedule is not expired.\n- **Title X:** The page 3 Title X family-planning scale (with Slide E up to 250%) is a special program's scale and was correctly left out (R3). The rest is the center's own general schedule.",
+      "triage": ".cache/pricing/triage_GA/04E01150.md",
+      "cost_usd": 0.1684,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tier bounds match the source. The only fix is a unit on the pharmacy headline so \"$1–$4\" reads as drug price plus a fee.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "3b3efad38b50eb576156d4e78970419a5dec8f37c4eff9ba98a1e66c0af60e5d"
+    },
+    "04E01171": {
+      "oid": "04E01171",
+      "organization": "Recovery Consultants of Atlanta, Incorporated",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against the one-page PDF (Appendix A, RCA 2026 Sliding Fee Schedule).\n\n**Income levels:** All match the printed columns: ≤100%, 101–125%, 126–150%, 151–175% and 176–200%. Above 200% the patient pays 100%, with no discount.\n\n**Fees:** There is one \"Total Charge\" row and no service breakdown, so filing it as medical is reasonable. The source prints:\n- $10 nominal fee at or below 100%\n- At the higher levels, the patient pays 20%, 40%, 60% and 80% \"of total charges\"\n\nThe draft records these as percent discounts of 80, 60, 40 and 20. That is the same thing stated the other way round, and in the right order. The lowest level shows the $10 nominal fee rather than $0, so nothing a patient sees is misleading. The source prints no conditions (minimums, labs extra and so on), so no unit text is needed.\n\n**Dates:** No effective date or end date is printed, so `expires` is blank. The title says 2026, and the guidelines are the 2026 FPG (100% for a family of 1 = $15,960), which is within 3 years of today. The 2026-01-01 effective date is a guess, as flagged.\n\n**Whose schedule:** This is the center's own general schedule, not a Title X, Ryan White or county program scale.\n\n**Minor oddity:** The \"Above 200%\" column prints dollar amounts at 225% of the guideline (e.g. $35,910+ for 1 person). This doesn't affect any of the levels we publish.",
+      "triage": ".cache/pricing/triage_GA/04E01171.md",
+      "cost_usd": 0.0887,
+      "checked": "2026-12-15",
+      "reason": "Tiers, the $10 nominal fee, and the 80/60/40/20% discounts (patient pays 20–80%) match the source. The schedule uses 2026 FPG and has no end date.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "b181f82153a9b9995f4884be895e393a07faa1dd7a9a219ee545638e14dc846b"
+    }
+  }
+}

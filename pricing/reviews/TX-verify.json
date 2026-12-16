@@ -1,0 +1,50 @@
+{
+  "state": "TX",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-14-TX.json",
+  "published": null,
+  "results": {
+    "060740": {
+      "oid": "060740",
+      "organization": "United Medical Centers",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read the source the draft names (Annual, effective April 1, 2021) as a page image. pdftotext gives no text; it's a scan. The draft matches the source: tiers ≤100, 101-133, 134-150, 151-185 and 186-200% FPL; Medical $15 nominal/$20/$30/$35/$45; Dental $40 nominal/$45/$50/$55 and 80% of Total Charge; above 200% full fee; board-approved March 24, 2021. There is no printed end date. The footnote only says the scale stays in use until DHHS updates the guidelines and the board approves them. Under R2 it is stale: the effective date and FPG year (2021) are more than 3 years before today (2026-12-15). If a newer schedule turns up, two things in this draft would need fixing: (1) the ≤100% cells are nominal fees and should be named in unit ('$15 nominal fee'/'$40 nominal fee'); (2) Dental's 186-200% cell holds 20 typed percent_discount, but the source says the patient pays 80% of total charge. That needs a check on how the site renders it. The PHC nominal fee schedule is a separate state DSHS program scale and should not be combined (R3). Next sweep: look for a current schedule on umchealth.com/Eligibility.",
+      "triage": ".cache/pricing/triage_TX/060740.md",
+      "cost_usd": 0.0971,
+      "checked": "2026-12-15",
+      "reason": "Stale; re-check next sweep. Effective April 1, 2021, on 2021 poverty guidelines: more than 3 years old, with no printed end date.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "7bbed534c086a71330489131e5864b24ef5cf811001ba21a74096ccf786c306e"
+    },
+    "068160": {
+      "oid": "068160",
+      "organization": "Heart of Texas Community Health Center Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_TX/068160.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "069730": {
+      "oid": "069730",
+      "organization": "Dallas County Hospital District",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source is titled \"Parkland Financial Assistance (PFA) Patient Payment Responsibility\", effective Sept 1, 2023 and revised 9.1.23. It prints no end date. It is a county hospital district's indigent-care / financial-assistance program co-pay list, so rule R3 applies: REJECT. For reference, every amount and tier bound in the draft matches the source (138/150/200/250% FPIL; $0/100/200/400, $0/75/150/300, $0/25/50/100, $0/5/10/20 rows; DME is Non Covered for Levels 1-3). The tiers end at 250%, not 200%, and the schedule covers hospital services such as inpatient stays, surgery and the ER. Both of these fit a hospital assistance program rather than an FQHC sliding fee scale. The FPG year isn't printed (2023 is assumed). If the reviewer wants a general schedule for this organization, look for Parkland's community health center (COPC) sliding fee scale.",
+      "triage": ".cache/pricing/triage_TX/069730.md",
+      "cost_usd": 0.0746,
+      "checked": "2026-12-15",
+      "reason": "This is Parkland Financial Assistance (PFA), a county hospital district's financial-assistance program co-pay list, not the health center's general sliding fee schedule (R3).",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "21878746ef81134c7cf04c0f6d200b3fd43e53f3b92e6032992b4713619984eb"
+    }
+  }
+}

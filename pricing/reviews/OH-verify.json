@@ -1,0 +1,72 @@
+{
+  "state": "OH",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-OH.json",
+  "published": {
+    "date": "2026-12-15",
+    "by": "jheimlich",
+    "approved": [
+      "0516380"
+    ]
+  },
+  "results": {
+    "0516380": {
+      "oid": "0516380",
+      "organization": "Health Partners of Western Ohio",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical: unit \"per visit; discounted visits range $5-$25 by level, only Level B ($10) is printed; final bill may change if more services are needed\"",
+        "fees[1] Behavioral Health: unit \"per visit; discounted range $5-$25, amount per level not printed\"",
+        "fees[3] Dental - Maintenance (Cleaning, Fluoride: unit \"cleaning/exams/X-rays; discounted range $15-$35, amount per level not printed\"",
+        "fees[6] Vision: unit \"$5-$10 plus cost of glasses; amount per level not printed\""
+      ],
+      "notes": "I read the cached HTML from hpwohio.org/cost-of-care.\n\n**Tiers:** The A-E income table matches the 2026 poverty guidelines exactly at 100/125/150/175/200%. For a family of 1: $15,960, $19,950, $23,940, $27,930 and $31,920. For a family of 4: $33,000 at 100% and $66,000 at 200%. The draft's bounds are correct and none need rounding.\n\n**Fees:** The fee table prints only \"Eligible for Discount\" vs \"Not Eligible\" ranges, and every range in the row notes matches the source:\n- Medical: $5-$25 (not eligible $95-$350)\n- Behavioral health: $5-$25 (not eligible $150-$200)\n- Dental at a medical visit: $5-$25 (not eligible $33-$250)\n- Dental maintenance: $15-$35 (not eligible $66-$500)\n- Dental procedures: $15-$35 (not eligible $120-$730)\n- Advanced dental: a separate estimate before care\n- Vision: $5-$10 plus cost of glasses, printed across both columns\n\nThe only amount tied to a level is in the page's worked example. A family of 4 earning $38,000 falls in Level B ($33,001-$41,250), which checks out, and the page says that family pays $10 for a medical visit. Medical Level B = $10 is therefore printed by the center. All other cells are correctly left blank, and no number was invented.\n\n**Headlines:** Medical, behavioral, dental maintenance and vision are the headline rows, and each is filed under the right service. None of them had a `unit`, so I added units so patients see the range and why the other levels say \"ask the center\".\n\n**Date:** No effective or end date is printed, so `expires` stays blank. The income amounts confirm 2026 poverty guidelines and the footer reads © 2026, so the schedule is current under R2. This is the center's own general schedule, not a special program's scale.\n\n**Optional:** The reviewer may want to ask the center for each level's amount (A-E) for each service. That would fill in the blank cells, but the draft can be published without it.",
+      "triage": ".cache/pricing/triage_OH/0516380.md",
+      "cost_usd": 0.1862,
+      "checked": "2026-12-15",
+      "reason": "Tiers and the Level B $10 example match the source. The page prints only fee ranges, so I added units explaining the ranges on the headline rows.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "bb7f8de9af7c0e04290735a1f30d7dd86dfe364312d655e7b14ab2f1bf62d9dc"
+    },
+    "05E00032": {
+      "oid": "05E00032",
+      "organization": "Fairfield Community Health Center",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Source PDF header: \"2024, 3/1/2024-2/28/2025\", Medical and Behavioral Health Services. Under R1 the printed end date of 2025-02-28 has passed, so this is rejected: expired, re-check next sweep. Everything else matches the source. The fees $15/$25/$35/$45 for Slides A-D match, and the draft's tier bounds match how the source labels the slides. The Slide D dollar limit is exactly 200% of the 2024 FPG (e.g. $30,120 for 1 person), so tier 3 would be 200 rather than 201 on a current version. This is the center's general schedule, not a special program's scale. Over 201% there is no discount, and the patient pays $45 at the visit. Check the site (https://www.fchc.org/sliding-scale) for a 2025 or 2026 schedule.",
+      "triage": ".cache/pricing/triage_OH/05E00032.md",
+      "cost_usd": 0.0683,
+      "checked": "2026-12-15",
+      "reason": "Expired: schedule printed for 3/1/2024–2/28/2025; end date has passed. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "4a440fd7e144c4ab882a61b6c52e731eb7dfbc4520faabe1e2a2e6478276109c"
+    },
+    "05E00167": {
+      "oid": "05E00167",
+      "organization": "City of Cincinnati",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked page 13 (English) and page 14 (Spanish). Both copies print the same numbers.\n\n**Nominal fees match the source:** $20 medical, $20 vision, $20 preventive/diagnostic dental and $30 restorative/emergency dental. Service filing and headline flags are correct.\n\n**Income ranges conflict.** The dollar table does not agree with the percent labels printed under its columns. For household sizes 2-12 the dollar limits are exactly 100%, 125%, 150% and 175% of the 2025 poverty guidelines. For size 2:\n- A: up to 21,150\n- B: up to 26,438 (125%)\n- C: up to 31,725 (150%)\n- D: up to 37,013 (175%)\n- E (full pay): 37,014 and over\n\nThe percent labels say 0-100, 101-150, 151-175, 176-200 and >201%. By the dollar table, someone at 176-200% pays full price; by the labels, they get 25% off. Fixing the bounds would mean changing them by more than 1, which I'm not allowed to do. Under R5 I blanked levels B-D on every row and kept level A, where both readings agree (0-100%). Draft tier bounds (100/150/175/200) are unchanged.\n\n**Smaller points:**\n- **Size-1 income typo:** 15,660 vs the guideline's 15,650 is a typo; the other sizes match 2025 exactly.\n- **Effective date and FPG year:** effective 2025-03-12, 2025 guidelines. No end date is printed. That is within 3 years, so it's fine under R2.\n- **Board packet source:** it's in a board packet, but it is the center's own board-approved general Sliding Fee Discount Program, not a Title X, Ryan White or county program scale. Even so, the center's public web page would be a better source.\n- **Reproductive health:** free at 0-100% (medication not included); this is only in the notes.\n\nThe monthly contact list could ask the center whether discount levels B-D end at 125/150/175% (the dollar table) or 150/175/200% (the labels).",
+      "triage": ".cache/pricing/triage_OH/05E00167.md",
+      "cost_usd": 0.1492,
+      "checked": "2026-12-15",
+      "reason": "A proposed fix could not be applied safely: fees[0].type must be 'flat', the most common type in types; fees[1].type must be 'flat', the most common type in types; fees[2].type must be 'flat', the most common type in types; fees[3].type must be",
+      "ask": "",
+      "rejected_fixes": [
+        "{\"op\": \"null_cells\", \"row\": 0, \"item_prefix\": \"Medical services\", \"tiers\": [1, 2, 3]}",
+        "{\"op\": \"null_cells\", \"row\": 1, \"item_prefix\": \"Vision services\", \"tiers\": [1, 2, 3]}",
+        "{\"op\": \"null_cells\", \"row\": 2, \"item_prefix\": \"Preventative and diagnostic\", \"tiers\": [1, 2, 3]}",
+        "{\"op\": \"null_cells\", \"row\": 3, \"item_prefix\": \"Restorative and emergency\", \"tiers\": [1, 2, 3]}",
+        "{\"op\": \"set_unit\", \"row\": 0, \"item_prefix\": \"Medical services\", \"unit\": \"$20 nominal fee at 0-100% FPG; the income ranges for the 75%/50%/25% discounts are unclear, so ask the center\"}",
+        "{\"op\": \"set_unit\", \"row\": 1, \"item_prefix\": \"Vision services\", \"unit\": \"$20 nominal fee at 0-100% FPG; the income ranges for the 75%/50%/25% discounts are unclear, so ask the center\"}",
+        "{\"op\": \"set_unit\", \"row\": 2, \"item_prefix\": \"Preventative and diagnostic\", \"unit\": \"$20 nominal fee at 0-100% FPG; the income ranges for the 75%/50%/25% discounts are unclear, so ask the center\"}",
+        "{\"op\": \"set_unit\", \"row\": 3, \"item_prefix\": \"Restorative and emergency\", \"unit\": \"$30 nominal fee at 0-100% FPG; the income ranges for the 75%/50%/25% discounts are unclear, so ask the center\"}"
+      ],
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": "a9fde97f829877a3da1bb4b0ae0597e96e51a8e903caadfdfa7fc55ffafcf6a0"
+    }
+  }
+}

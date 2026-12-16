@@ -1,0 +1,77 @@
+{
+  "effective": "2026-01-16",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Class A 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Class B 101-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "Class C 126-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "Class D 151-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Patient Pays",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "Class A $25 is the nominal fee; Class E (201% or greater) pays full charge, prompt pay $80"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Class E (201% or greater) prompt pay $50"
+    },
+    {
+      "service": "medical",
+      "item": "Dietician",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "note": "Class E (201% or greater) prompt pay $30"
+    }
+  ],
+  "notes": "2026 Medical Discount Fee Schedule (Federal Register Document 91 FR 1797), Rev. 1.16.26. Patients at 201% FPL or greater pay full charge, with prompt pay rates of $80 (medical), $50 (behavioral health), $30 (dietician). A Spanish version of the same 2026 schedule (cbb09b_0919d3324dcb43358dc4156d2582f732.pdf) is identical. The older 2023 document (cbb09b_a5a958cf3c914d27bfdad3856a199f92.pdf) holds the 2023 medical schedule, now replaced, and the only dental schedule. That dental schedule was not combined because it uses the 2023 guidelines.",
+  "oid": "04E00489",
+  "organization": "HIGH Country Community Health",
+  "status": "verified",
+  "source_url": "https://www.highcountrycommunityhealth.com/_files/ugd/cbb09b_d3a596acc2834eccaea61c126427dd4c.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "6ef87f0a9dd822ccdd57f2eae1df59c6c09c329f7af090204c241f549ab53099",
+  "found_on": "https://www.highcountrycommunityhealth.com/forms",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NC-verify.json"
+}

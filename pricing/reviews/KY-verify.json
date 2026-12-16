@@ -1,0 +1,22 @@
+{
+  "state": "KY",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-09-KY.json",
+  "published": null,
+  "results": {
+    "04E01421": {
+      "oid": "04E01421",
+      "organization": "Monticello Medical Associates, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[1].max_fpg must increase (got 200 after 200); transcription 1: tiers[2].max_fpg must increase (got 200 after 200); transcription 1: tiers[3].max_fpg must increase (got 200 after 200); transcription 2: tiers[1].max_fpg must increase (got 200 after 200); transcription 2: tiers[2].max_fpg must increase (got 200 after 200); transcription 2: tiers[3].max_fpg must increase (got 200 after 200)",
+      "triage": ".cache/pricing/triage_KY/04E01421.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    }
+  }
+}

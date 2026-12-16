@@ -1,0 +1,215 @@
+{
+  "state": "LA",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-LA.json",
+  "published": null,
+  "results": {
+    "060180": {
+      "oid": "060180",
+      "organization": "Teche Action Board",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_LA/060180.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "0610680": {
+      "oid": "0610680",
+      "organization": "Innis Community Health Center Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the English and Spanish PDFs. They print the same numbers.\n\nTier bounds are correct. For 1 person the limits are $15,960 / $21,226.80 / $26,493.60 / $31,920, which are exactly 100% / 133% / 166% / 200% of $15,960. The per-person add-ons ($5,680, $7,100, $8,520, $9,940, $11,360) give the same percentages. So the bounds 100/133/166/200 are right.\n\nAmounts are correct. The levels print \"Pay only $20\", \"Pay 25%\", \"Pay 50%\", \"Pay 75%\" and \"Pay 100%\". The draft stores these as flat 20, then 75 / 50 / 25 percent_discount, which is the right conversion.\n\nThe problem is that the schedule never names a service and never says what the $20 or the percentages apply to. It only says \"discounted services\". Filing it as medical is a guess, and the row_missing flags show the two transcriptions disagreed about the rows. Rule R4 says a schedule with no service named goes to CONTACT.\n\nDates: no effective or end date is printed, only the \"2026\" title. The footer says \"Based on 2025 Poverty Guidelines\". Either year is within 3 years, so neither R1 nor R2 applies. It is the center's own general schedule (Arbor Family Health), not a special program's scale.\n\nIf the center confirms that the scale covers medical visits, the draft can be approved as it is.",
+      "triage": ".cache/pricing/triage_LA/0610680.md",
+      "cost_usd": 0.127,
+      "checked": "2026-12-15",
+      "reason": "Tiers and discounts match the source, but the sheet names no service and doesn't say what the $20 or percentages apply to. Rule R4.",
+      "ask": "Which services the 2026 sliding scale covers (for example a medical office visit, dental, behavioral health), and what the $20 flat fee pays for (per visit? labs or supplies extra?)",
+      "verdict": "CONTACT",
+      "draft_sha": "5e53db816769248acaa03e4feaafebc8b0235cb6b9758bbefbfca1c21cf7cb12"
+    },
+    "062350": {
+      "oid": "062350",
+      "organization": "Iberia Comprehensive Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Preventive Services for ALL Patients and: unit \"Preventive dental only (cleanings, fluoride, varnish, sealants). Other dental services: 50% off at or below 150% FPG, then 40%–10% off as above.\""
+      ],
+      "notes": "The source is a 3-page scanned PDF (no text layer), approved by the board 01/24/2023. Page 1 is the medical and behavioral health schedule, page 2 the dental schedule, page 3 a Spanish copy of the medical schedule. All use 2023 poverty guidelines. I couldn't save page images: the triage_LA/pages folder doesn't exist and creating it needed approval, so I read the PDF directly.\n\nTiers: the printed income ranges are 100% or less, 100–110, 111–120, 121–130, 131–140, 141–150, 151–160, 161–170, 171–180 and 181–200; above 200% there is no discount. All draft bounds match.\n\nMedical and behavioral: the $15 nominal fee is in Category A, then 90/80/70/60/50/40/30/20/10% off. These match. Filing the same row under both medical and behavioral is right, because the page 1 title and footnote cover both.\n\nDental preventive (Categories A–J): $15 nominal fee in Category A, then 90%–10% off. This matches, but the footnote limits it to preventive codes (D1110, D1120, D1206, D1351, D1208). Since this row is the dental headline, I added a unit saying so.\n\nOther dental services (row 3, not a headline): the draft leaves 0–140% blank. The footnote's example says 100–150% FPG gets the 50% discount and that this applies to patients \"100% below FPG\" up to 200%. So the 0–140% cells arguably read 50%. They're left blank because I can't fill them in, and the row isn't shown to patients, so nothing misleads.\n\nThe \"row_missing\" flags are just the two transcriptions splitting rows differently; the final rows are correct.\n\nStaleness: there is no printed end date. The effective date is over 3 years old, but fpg_year 2023 is at least 2026−3, so verify.py counts the schedule as recent. It will show as \"may be out of date\". It is the center's general schedule, not a special program's.",
+      "triage": ".cache/pricing/triage_LA/062350.md",
+      "cost_usd": 0.2638,
+      "checked": "2026-12-15",
+      "reason": "Amounts and tiers match the source. The dental headline's $15/90–10% applies only to preventive services, so a unit was added saying that.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "925d41ffbedfe209bec98085bd462905fd3e92fad25557b73e8ae3a6617525a8"
+    },
+    "062480": {
+      "oid": "062480",
+      "organization": "Catahoula Parish Hospital District #2",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Flat Fee: unit \"Flat fee; outside dental lab work (crowns, dentures) costs extra\""
+      ],
+      "notes": "The PDF is a one-page scan with no text layer, so I checked it from the page image. pdftoppm could not save PNGs to the triage_LA/pages folder (write error), so no page image was saved there.\n\nSource: the 2026 dental sliding fee discount scale, page 62 of 80 of the CPHD2 Financial Policy Manual. Board approval is dated March 3, 2026, and it says \"Revised 03/02/26 and effective 03/09/2026\". It uses the 2026 HHS poverty guidelines (FR notice of Jan 15, 2026). No end date is printed. It is the center's own general dental schedule, not a special program's scale.\n\nTiers: the column headers read 100%, 138%, 150% and 200%. The family-of-1 limits are 15,960, 22,025, 23,940 and 31,920, which match 2026 FPG × those percentages, so all four bounds are right.\n\nFees: Flat Fee $40 (A), $60 (B), $80 (C), $100 (D), and 100% of the fee above 200% (E). These match the draft and are in order. The row is filed under dental and is correctly the headline row.\n\nCondition added to the unit: at or below 100% FPL, outside dental lab work (base metal crowns, dentures) is charged at cost on top of the office charge. From 101% to 200% FPL it follows a separate Lab Services Sliding Fee Scale that is not in this document. The draft's notes already cover this.\n\nThe 13,921 shown for a family of 1 in the >200% column is a typo for 31,921. It doesn't affect any tier bound.",
+      "triage": ".cache/pricing/triage_LA/062480.md",
+      "cost_usd": 0.1122,
+      "checked": "2026-12-15",
+      "reason": "Tiers and flat fees $40/$60/$80/$100 match the source. Added a unit note that outside dental lab work (crowns, dentures) costs extra.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "f57c8c0cb5e096d1b7441860039aaecc97cdd12860bd29279eb10d7a4db32a8c"
+    },
+    "063710": {
+      "oid": "063710",
+      "organization": "Southeast Community Health Systems",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Medical Established Pt: unit \"established patient visit; new patient $30 at lowest level; levels B-D: % off charges, minimum $40\"",
+        "fees[3] Medical Established Pt: unit \"established patient visit; new patient $30 at lowest level; levels B-D: % off charges, minimum $40\"",
+        "fees[8] Dental: unit \"levels B-D: % off charges, minimum $55\"",
+        "fees[6] Labs: unit \"lowest level: included in visit nominal fee; levels B-D: % off charges\""
+      ],
+      "notes": "I checked the draft against the single-page 2026 Sliding Fee Scale (a35aab98be.pdf).\n\n- **Income levels:** The bands print as <=100%, 101-138%, 139-164% and 165<=200%, with Slide E above 200%. The single-person amounts ($15,960 / $22,024.80 / $26,174.40 / $31,920) work out to exactly those percentages, so the draft's tier bounds are correct.\n- **Fees:** Patients pay 50%, 65% and 80% of charges at Slides B, C and D, which is 50%, 35% and 20% off. That matches for every row. Fixed Slide A amounts match: new patient $30, established $25, dermatology 20% of charges (80% off), CCM $0, dental $50. Pharmacy is $8, $10, $12 and $14 plus the 340B drug cost, matching the cost_plus row and its unit. Procedures and labs say \"included in nominal fee\" at Slide A, and the draft correctly leaves those cells blank.\n- **Service filing:** A footnote says Medical includes Behavioral Health and Specialty Services, so the behavioral rows are filed correctly.\n- **Footnote conditions:** At Slides B-D the fee is the percentage of charges or a minimum of $40 (medical) / $55 (dental), whichever is greater. The headline rows had no unit text, so I added the minimums and the new vs. established distinction to the medical, behavioral and dental headlines.\n- **Lab headline:** I set the unit to explain why the lowest level is blank.\n- **Not captured:** Slide E (>200%) pharmacy is $15 + drug cost. There is no tier for it in our format, and it is not misleading to leave it out.\n- **Date:** No effective date is printed; 06/02/2026 is the board president's signature date. The poverty-guideline year is 2026, which is current, and there is no printed end date.\n- **Schedule type:** This is the center's own general schedule, not a special program's scale.\n- **Companion files:** The English and Spanish \"What is the Sliding Fee Scale\" files were not opened. The draft says they are policy text only.",
+      "triage": ".cache/pricing/triage_LA/063710.md",
+      "cost_usd": 0.1181,
+      "checked": "2026-12-15",
+      "reason": "All numbers and tiers match the source. Added unit text to the headlines for the printed $40/$55 minimum floors, established-patient pricing and lab inclusion.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "792ae724880d86f73ef132f08042c2437c036ed874aeaa52b798c0a5da8bf707"
+    },
+    "06E00020": {
+      "oid": "06E00020",
+      "organization": "St. Thomas Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read both PDFs with pdftotext. They are the 2026 Primary Care schedule and the 2026 Behavioral Health schedule, each in English and Spanish, and the two languages give the same numbers. Levels A–E are ≤100%, >100–139%, >139–150%, >150–175% and >175–200% FPL, which match the draft's tiers. Level F (>200%) pays full charge, as the notes say. The 1-person limit of $15,960 is the 2026 poverty guideline, so fpg_year 2026 is correct. Medical fees are $50/55/60/70/90 and behavioral fees are $50/55/60/65/70. New and established patients pay the same at every level, so the new-vs-established distinction changes nothing a patient sees and no unit text is needed. Each service has one headline row (Established Patient Pays), and services are filed correctly. Neither document prints an effective date or an end date. The 2026-01-28 date comes from the file names, and the 2026 guidelines fall well within R2's 3-year window. There is a known discrepancy in the income limits: for a 5-person household, primary care prints $38,860 and behavioral prints $38,680. The extra-person add-on is also $5,500 vs $5,380. The behavioral figures fit the 2026 guidelines ($33,000 + $5,680 = $38,680), so the primary care figures look like typos. This affects only the dollar income tables, not the percentage tiers or the fees, so nothing a patient sees is wrong. The draft notes already mention it. This is not a Title X, Ryan White or county program scale, and it has no expiry.",
+      "triage": ".cache/pricing/triage_LA/06E00020.md",
+      "cost_usd": 0.1065,
+      "checked": "2026-12-15",
+      "reason": "All tier bounds and fee amounts in both 2026 schedules match the source. FPG year is 2026, there is no end date, and this is the center's general schedule.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "2ce5ca3db22df692b7ab37f93cb258f0ddb6bdfaf5addd9608d3aa04f9ebbab0"
+    },
+    "06E00021": {
+      "oid": "06E00021",
+      "organization": "WINN Community Health Center Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against the source image, titled '2025 Sliding Fee Schedule – Trinity Community Health Centers of Louisiana' and linked from winnchc.org. WINN appears to operate under the Trinity name, so I treated this as the center's own general schedule, not a special program's scale.\n\nTier bounds: for a 1-person household the limits are $15,650, $20,815, $26,136 and $31,300. Against the 2025 poverty guideline of $15,650, these work out to exactly 100%, 133%, 167% and 200%, so the draft's bounds are correct. Slide E (over 200%) pays 100% of charges.\n\nAmounts: Slide A is a $20 nominal fee, which the draft has as a flat $20. Slides B, C and D pay 25%, 50% and 75% of charges, which the draft correctly records as 75%, 50% and 25% off. Every amount matches.\n\nDates: only the year 2025 is printed. There is no effective or end date, so `expires` is blank. The 2025 poverty guidelines are within 3 years of today, so R2 allows it (the site will say \"may be out of date\").\n\nWhy CONTACT: the schedule never says which services it covers. The draft filed it under medical as a guess, and R4 calls for CONTACT when no service is named. If the center confirms it covers medical (or everything), the draft can be approved as is. I'd then add a `unit` such as \"Slide A: $20 nominal fee; B–D: % off full charges\".\n\nThe image looks like a web redesign of the schedule (footer: \"Source: Official 2025 Trinity Sliding Fee Schedule\"), not a scan of the original document.",
+      "triage": ".cache/pricing/triage_LA/06E00021.md",
+      "cost_usd": 0.0932,
+      "checked": "2026-12-15",
+      "reason": "Numbers and tiers match the source, but the schedule names no service. R4 says to ask the center which services it covers.",
+      "ask": "Which services does the 2025 Trinity sliding fee schedule (Slides A–E) cover: medical, dental, behavioral health? Is the Slide A $20 nominal fee charged per visit, and does it cover labs and supplies?",
+      "verdict": "CONTACT",
+      "draft_sha": "3575b3f7f26c035000df67cfa1d78082b66cbcaa60d742234662c64272093d07"
+    },
+    "06E00261": {
+      "oid": "06E00261",
+      "organization": "Hospital Service District 1 A",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Rule R2 applies. The source is titled \"2022 Dental Sliding Fee Scale Chart\". Its 1-person income limits match the 2022 poverty guidelines ($13,590 at 100%, $27,180 at 200%). It has no printed end date, and 2022-04-11 is the file's creation date, not a printed effective date. As of 2026-12-15, the schedule is more than 3 years old, so it's stale. Re-check in the next sweep in case the center posts a newer schedule.\n\nThe transcription itself is accurate if anyone needs it later:\n- Tiers: up to 100, 125, 150, 175 and 200%.\n- Nominal fees at the lowest level: $15 for consult and x-ray, $25 for cleaning, exam and x-ray (both a child and adult bundle), $20 per ADA procedure code for restorative and other services, and $180 per ADA procedure code for crowns.\n- Higher levels get 70%, 60%, 50% and 40% off, matching the header line \"Pt pays 30/40/50/60%\".\n- Above 200% is full fee.\n\nThe asterisk on Category A \"0%*\" has no footnote anywhere in the source.\n\nIf this were ever published, the headline row's discount cells need a unit saying they're \"% off the full charge\". The full charges are not printed.",
+      "triage": ".cache/pricing/triage_LA/06E00261.md",
+      "cost_usd": 0.1297,
+      "checked": "2026-12-15",
+      "reason": "Stale: 2022 schedule using 2022 poverty guidelines, no printed end date, more than 3 years old. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "011c6f6a2ffc960456ab829c17f7929d447c94f61c6a8dce907daf1a5f054f6c"
+    },
+    "06E00338": {
+      "oid": "06E00338",
+      "organization": "No Aids TASK Force",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Services: unit \"per visit; supplies (e.g. LARCs) charged separately; labs waived only for uninsured patients at 0-200% FPL\"",
+        "fees[1] Behavioral Health Services: unit \"per visit; labs waived only for uninsured patients at 0-200% FPL\"",
+        "fees[2] Dental Diagnostic (x-rays, exam, treatme: unit \"per visit (x-rays, exam, treatment plan); sliding fee only up to 200% FPL; crowns/dentures supplies charged separately\""
+      ],
+      "notes": "What I checked:\n- **Patient Payment Notice (Groups A-D):** $15/$30/$40/$50 for medical and for behavioral health. The four dental rows match: 45/55/65/75, 100/125/150/175, 400/450/500/600 and 500/550/600/650.\n- **201-400% sheet (medical and behavioral health only):** Group E (201-300%) is $125 and Group F is $150. Group G (401%+) is full pay. Leaving the dental rows blank for E-F is correct.\n- **Tier bounds:** 100/150/175/200/300/400 are all correct. Group F is printed \"351-400%\", but its income limit for 1 person ($63,840) is exactly 400% of $15,960, and Group E ends at 300% ($47,880). So the \"351\" is a typo, and treating F as 301-400% is reasonable.\n- **Headline-high flags:** these are just the real $125/$150 fees at levels E-F. They are not a problem.\n- **Down payments:** the \"Over 200%\" minimum down payment column is for uninsured patients who don't qualify for the discount. It is not a sliding-fee level, so leaving it out is right.\n\nDates and type of schedule:\n- **Effective date:** the notice prints \"January 2026\" (and was approved by the board 01-05-26), with no end date. The 2026-01-22 date in the draft comes from the file name. It is within 3 years, so R2 doesn't apply.\n- **Poverty-guideline year:** 2026.\n- **General schedule:** this is CrescentCare's own schedule. The Ryan White program is only mentioned, not the source.\n\nFixes: I added unit text so the headline rows show that supplies (LARCs, crowns, dentures) are charged separately. Labs are waived only for uninsured patients at 0-200% FPL. Dental is discounted only up to 200% FPL.",
+      "triage": ".cache/pricing/triage_LA/06E00338.md",
+      "cost_usd": 0.1135,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tier bounds match both CrescentCare 2026 sheets. I added unit text for the printed conditions: supplies and labs are billed separately.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "69f4008cda13cefafe8a73fc2ed1687a4a88bc0915592c1f1d3930b7024d0bbd"
+    },
+    "06E00523": {
+      "oid": "06E00523",
+      "organization": "Marillac Community Health Centers",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Minimum Fee with Exam: blanked levels 1 (printed [100])",
+        "fees[2] Minimum Fee with Exam: unit \"per visit with exam; at or below 100% FPL a $35 nominal fee applies\"",
+        "fees[3] Minimum Fee with Exam: blanked levels 1 (printed [100])",
+        "fees[3] Minimum Fee with Exam: unit \"per visit with exam; at or below 100% FPL a $35 nominal fee applies\"",
+        "fees[7] Minimum Fee with Exam: blanked levels 1 (printed [100])",
+        "fees[7] Minimum Fee with Exam: unit \"per eye exam; at or below 100% FPL a $20 nominal fee applies\"",
+        "fees[4] Preventative Visit Fee: unit \"per preventive visit; supplies and lab services billed separately\""
+      ],
+      "notes": "I checked all three images. Medical/Behavioral: nominal fee $35 at Level A; minimum fee with exam is 100% discount, $50, $65, $75. Dental: preventive visit $55, $65, $75, $85; additional dental services $150, $190, $225, $265; supplies and lab billed separately. Optometry: nominal fee $20 (eye exams only); minimum fee with exam is 100% discount, $35, $50, $65. Tiers are printed as ≤100, 101-125, 126-175 and 176-200% FPL on all three sheets, and the household income rows are consistent with 2026 FPG. Exception: the dental sheet has a typo, showing $50,041 as the Level A 'To' value for household size 7 (the other sheets show $50,040). It doesn't affect the tiers. The schedules say 'Based on 2026 Annual Federal Poverty Guidelines' and print no effective or end date, so they are current under R2. They are the center's general schedules, not a special program's. The 100% discount at Level A sits alongside a printed nominal fee for medical/behavioral ($35) and optometry ($20). Showing '100% off' would mislead patients, so I blanked those cells and named the nominal fee in unit. The flagged 'omitted content' is only a footnote saying the discount percentages apply to labs and other services when no exam is done. No headline price depends on it. Reviewer: the sheets are branded DePaul Community Health Centers and were found on depaulcommunityhealthcenters.org. That is plausibly the d/b/a of Marillac Community Health Centers, but confirm the center match before publishing.",
+      "triage": ".cache/pricing/triage_LA/06E00523.md",
+      "cost_usd": 0.184,
+      "checked": "2026-12-15",
+      "reason": "Amounts and tiers match. Level A medical, behavioral and vision headlines show \"100% off\", but the source charges a $35/$20 nominal fee. Those cells are blanked and the fee named in unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "cabddd247a5ddc090095aa9bf05cfeb46e64649df957a96b557af45a53707d48"
+    },
+    "06E01198": {
+      "oid": "06E01198",
+      "organization": "Priority Health Care",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Approximate Discount: unit \"approximate discount off full fee; you pay at least $35 at levels B–E ($0 at level A)\"",
+        "fees[2] Brand: unit \"brand-name drugs: prescription acquisition cost + this dispensing fee\"",
+        "fees[3] Generic: unit \"generic drugs: prescription acquisition cost + this dispensing fee\""
+      ],
+      "notes": "I checked the draft against 4f70039017.pdf (\"2026 Sliding Fee Scale Discount Notice\"). The tiers are A ≤100%, B 125%, C 150%, D 175% and E 200%. The dollar limits match the 2026 HHS guidelines ($15,960 for a household of 1 at 100%, $33,000 for 4).\n\nEvery amount matches the source:\n- **Medical:** discounts of 100/80/60/40/20%, and a minimum payment of $0 at level A and $35 at levels B–E.\n- **Pharmacy, brand:** Cost + $1/3/5/7/9.\n- **Pharmacy, generic:** Cost + $0.50/1.50/2.50/3.50/4.50.\n\nThe service labels and headline rows are correct. Level F (201%+) is full fee for medical and Cost + $11 brand / Cost + $5.50 generic for pharmacy. It is above the sliding-fee range, so leaving it out is fine.\n\nThe 100%-off headline at level A is accurate because the source prints a $0 minimum there.\n\nI added a unit to the medical headline because the $35 minimum is a printed condition. I also added units to the pharmacy rows to explain the cost-plus structure. The unit only appears on headline rows, so the one on the Generic row won't be shown.\n\n**Dates:** No effective date or end date is printed. The notice says \"2026\" and uses the 2026 HHS guidelines, so fpg_year 2026 is right. The 2026-06-01 effective date comes from the file name (Jun 26). There is no printed end date and the schedule is current, so it is not expired.\n\nThis is the center's own general schedule. The Ryan White program is only mentioned in a note and is not a separate scale.\n\nThe other two files are older:\n- **20897b2290.pdf:** the 2023 notice, board approved 3/30/2023, replaced by the 2026 one. It printed a $35 minimum at level F; the 2026 notice says \"Full Fee\".\n- **97c10b98b5.pdf:** the application form. I did not read it.",
+      "triage": ".cache/pricing/triage_LA/06E01198.md",
+      "cost_usd": 0.0995,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tiers match the 2026 notice. Added units so patients see the $35 minimum on the medical discount and the cost-plus structure for pharmacy.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "6e0d1e2c0358f158e4b50e0009010c26ba23902c05ebbc21291cb65d0d94263a"
+    },
+    "06E01206": {
+      "oid": "06E01206",
+      "organization": "Start Corporation",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against the pdftotext layout text (two pages). I couldn't save page images: pdftoppm failed because the triage_LA/pages folder doesn't exist, and creating it needed approval.\n\nPage 1 is 'Start Community Health Sliding Scale Discount Table 2026, Primary and Behavioral Health Services'. Levels A–E are 100/125/150/175/200%, and F is above 200% at '100% pay'. Charges: 'Nominal Fee $5', '$20 pay', '$40 pay', '$60 pay', '$80 pay'. That matches the medical and behavioral rows (5/20/40/60/80).\n\nPage 2 is the Dental Services table with the same levels: 'Nominal Fee $50', '$60 pay', '$70 pay', '$80 pay', '$90 pay'. That matches the dental row (50/60/70/80/90).\n\nThe income limits match 2026 FPG ($15,960 for a household of 1). The 200% level is $31,920, which is exactly 200%, so no rounding was needed. The lowest level shows the nominal fee ($5 / $50), not $0, so it does not mislead.\n\nThe draft's note wonders whether the amounts are percentages. The '$' is printed on every amount, unlike the '100% pay' in column F, so they read as dollar flat fees.\n\nNo printed effective date or end date. The title and poverty-guideline year are 2026, so it is current and 2026-01-01 is a reasonable guess. This is the center's own general schedule, not a special program's scale.\n\nThe row_missing flags only reflect the two transcriptions naming rows differently. The source has exactly one charge line per table.",
+      "triage": ".cache/pricing/triage_LA/06E01206.md",
+      "cost_usd": 0.1011,
+      "checked": "2026-12-15",
+      "reason": "All amounts, tier bounds (100–200% FPG) and services match the 2026 source. Dollar signs are printed, so the amounts are flat fees.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "01529ff6815610584c6e52084cd5a2613817388bb1cfc2f1c74575fd072a7438"
+    },
+    "06E01298": {
+      "oid": "06E01298",
+      "organization": "Mercy Medical Health Center",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Under R2, the schedule's age alone means rejection. Its income levels use the 2022 poverty guidelines (the document says '2022 Federal Poverty Guidelines', and its 100% figures, such as $13,590 for one person and $27,750 for four, are the 2022 numbers). No effective date or end date is printed. The file metadata gives a creation date of 2022-10-03, which matches the 2022/10 upload path. Both the poverty-guideline year and that date are more than 4 years before today (2026-12-15).\n\nThe transcription itself is accurate:\n- **Income levels:** up to 100/125/150/175/200%, matching the draft.\n- **Medical:** $10/$22/$34/$46/$58.\n- **Dental:** $60/$70/$80/$90/$100.\n- **Carved-out dental services (e.g. endo):** patient pays 50/60/70/80/90%, which the draft correctly stores as 50/40/30/20/10% off.\n- **Over 200%:** full price ('100% of cost').\n- **Conditions:** none printed on the headline prices.\n\nThis appears to be the center's own general schedule, not a special program's scale. If the center posts a schedule using current poverty guidelines, the same structure could be re-extracted.",
+      "triage": ".cache/pricing/triage_LA/06E01298.md",
+      "cost_usd": 0.1172,
+      "checked": "2026-12-15",
+      "reason": "Stale: the schedule uses the 2022 poverty guidelines, more than 3 years before today, and prints no end date. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "bbf865569e083c17e502d0d6c06fd4e0173eb402d0846d47e31e5a3c609ab647"
+    }
+  }
+}

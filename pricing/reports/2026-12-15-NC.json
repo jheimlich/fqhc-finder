@@ -1,0 +1,647 @@
+{
+  "scope": "NC",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "040890",
+      "organization": "Piedmont Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040900",
+      "organization": "Tri County Community Health Council, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040910",
+      "organization": "Lincoln Community Health Center Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040940",
+      "organization": "Blue Ridge Community Health Services, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040940",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-20 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040940",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental sheet refers to a 'basic services fee schedule listed below' that is not printed in the document",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040940.json",
+      "cost_usd": 0.2732,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          40,
+          50,
+          60
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "behavioral": [
+          5,
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "041000",
+      "organization": "Advance Community Health Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "041020",
+      "organization": "Greene County Health Care, Incorporated",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3119,
+      "headline": {}
+    },
+    {
+      "oid": "0413510",
+      "organization": "Western North Carolina Community Health Services, Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "0413510",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0428200",
+      "organization": "Metropolitan Community Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044030",
+      "organization": "North Carolina Department of Health & Human Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044230",
+      "organization": "Anson Regional Medical Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0445230",
+      "organization": "Cabarrus Community Health Centers, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0445230",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Mammogram CAD Screening",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "0445230",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Mammogram Tomo Screening",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "0445230",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Radiology Services",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "0445230",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0445230.json",
+      "cost_usd": 0.2254,
+      "headline": {
+        "medical": [
+          45,
+          50,
+          65,
+          75,
+          85
+        ],
+        "behavioral": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ],
+        "other": [
+          35,
+          40,
+          45,
+          50,
+          55
+        ],
+        "dental": [
+          75,
+          80,
+          85,
+          90,
+          95
+        ]
+      }
+    },
+    {
+      "oid": "044855E",
+      "organization": "Hot Springs Health Program Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0448640",
+      "organization": "Roanoke Chowan Community Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044920",
+      "organization": "Compassion Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045240",
+      "organization": "New Hanover Community Health Center, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045630",
+      "organization": "Gaston Family Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045800",
+      "organization": "Goshen Medical Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046450",
+      "organization": "Carolina Family Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046680",
+      "organization": "Rural Health Group, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "046680",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-22 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "046680",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Additional Services minimum charges per tier (B: min. nominal fee+$1; C: min. scale B+$1; D: min. scale C+$1) kept only in the note",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/046680.json",
+      "cost_usd": 0.1495,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "046800",
+      "organization": "Person Family Medical Center, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046910",
+      "organization": "Stedman Wade Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "047770",
+      "organization": "The C.W. Williams Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048120",
+      "organization": "Kinston Community Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "049000",
+      "organization": "Robeson Health Care Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "049190",
+      "organization": "Bertie County Rural Health Association",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "049190",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00134",
+      "organization": "Mountain Community Health Partnership, Incorporated",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.4577,
+      "headline": {}
+    },
+    {
+      "oid": "04E00350",
+      "organization": "Ocracoke Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00489",
+      "organization": "HIGH Country Community Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00489",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Dietician",
+          "values": [
+            "medical",
+            "other"
+          ]
+        },
+        {
+          "oid": "04E00489",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-16 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E00489",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Prompt pay amounts for Class E (>200% FPL): medical $80, behavioral health $50, dietician $30; Dental sliding fee schedule in the older 2023 document (Slide A-D with 60%/50%/40% discounts on Slides B-D, Slide A discount not printed; 2023 FPG), not combined because it uses a different FPG year; Slide A dental specialty fee list (bridges, crowns, dentures, partials, root canals, misc.) in the 2023 document",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00489.json",
+      "cost_usd": 0.3966,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "04E00490",
+      "organization": "United Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00508",
+      "organization": "Opportunities Industrialization Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00754",
+      "organization": "Triad Adult & Pediatric Medicine, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "04E00754",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01116",
+      "organization": "Gateway Community Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01135",
+      "organization": "Appalachian Mountain Community Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01135",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Tier II Dental Visit",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              65,
+              65,
+              65,
+              65
+            ]
+          ]
+        },
+        {
+          "oid": "04E01135",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E01135",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Tier II Dental Visit amounts: $65 flat plus a share of remaining fees (A: plus all lab fees; B: plus 50%; C: plus 60%; D: plus 70% of all remaining fees) — mixed flat+percentage that does not fit one type per tier; left null",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01135.json",
+      "cost_usd": 0.2035,
+      "headline": {
+        "medical": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "behavioral": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "dental": [
+          45,
+          60,
+          75,
+          90
+        ]
+      }
+    },
+    {
+      "oid": "04E01140",
+      "organization": "Charlotte Community Health Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01146",
+      "organization": "Craven County Government",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01177",
+      "organization": "Appalachian District Health Department",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01243",
+      "organization": "Wilkes County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01290",
+      "organization": "Black River Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01364",
+      "organization": "Neighborhealth Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3087,
+      "headline": {}
+    },
+    {
+      "oid": "04E01452",
+      "organization": "Mountain Area Health Education Center, INC.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01468",
+      "organization": "Amity Medical Group Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01528",
+      "organization": "B & D Integrated Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01541",
+      "organization": "Granville-vance District Health Department",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

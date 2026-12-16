@@ -1,0 +1,63 @@
+{
+  "state": "FL",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-FL.json",
+  "published": null,
+  "results": {
+    "0413190": {
+      "oid": "0413190",
+      "organization": "Treasure Coast Community Health, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read both source images (annual and monthly). Both say Effective March 1, 2026 and print no end date. The guideline year is 2026: 1 person = $15,960 and 4 people = $33,000, which matches the 2026 HHS guideline. The schedule is not expired or stale, and it is the center's own general sliding scale, not a special program's.\n\nTier bounds match the printed percent-of-poverty row: A ≤100%, B 101–125%, C 126–150%, D 151–175%, E 176–200%, and Full Pay above 200%. The dollar limits match those percentages (for example, 1 person: 19,950 / 23,940 / 27,930 / 31,920).\n\nThe only price printed anywhere is \"The Current Nominal Payment is $25.00\", below the table. Both copies show the same amount. Category A is labeled \"Minimum\", so filing $25 at ≤100% is a reasonable reading. For A–E the chart only says \"Discount Varies with Service Line\"; it gives no per-service amounts or percentages.\n\nThe draft's only headline row is service \"other\", so patients would see an unnamed service at $25 with \"ask the center\" at every other level. Under R4 (no service named) and R5 (nothing clear and useful would remain), the verdict is CONTACT.\n\nThe \"Presumptive Medicaid Eligibility\" and \"Priority Medicaid Target Group\" columns are only income limits, not fees. The two row_missing flags reflect the two transcriptions disagreeing on how to file this one nominal-payment row; there are no other fee rows in the source.",
+      "triage": ".cache/pricing/triage_FL/0413190.md",
+      "cost_usd": 0.1224,
+      "checked": "2026-12-15",
+      "reason": "Tier bounds and $25 nominal payment match, but no service is named and B–E discounts aren't printed (\"Discount Varies with Service Line\").",
+      "ask": "For each service line (medical, dental, behavioral health, etc.): what does a patient pay, or what percentage discount do they get, in pay categories A–E (101–125%, 126–150%, 151–175%, 176–200% FPG)? Also: which services or visits does the $25 nominal payment for Category A (≤100%) apply to?",
+      "verdict": "CONTACT",
+      "draft_sha": "61c3ae80aa47d8b8393747a837f1081436fc863c94e92dd73f32ac0e47542ba1"
+    },
+    "041750": {
+      "oid": "041750",
+      "organization": "Suncoast Community Health Centers Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_FL/041750.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "042710": {
+      "oid": "042710",
+      "organization": "Trenton Medical Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_FL/042710.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "044310": {
+      "oid": "044310",
+      "organization": "MCR Health Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source is titled \"Ryan White Part C 2025 Discount Services Fee Scale – Percentage of Maximum Charge\". Under R3 (special program scale), that means REJECT. The draft's own notes already say this. The transcription itself matches the source: tiers 100/133/166/200/400 and \"Nominal Fee\" No Charge/20%/30%/40%/50% of the maximum charge, recorded as discounts of 0/80/70/60/50. Income amounts use the 2025 poverty guidelines ($15,650 for a family of 1). No effective date or end date is printed. Other issues the reviewer should know about: no service is named on the document; the draft shows level A as a flat 0, but the source prints \"No Charge\"; and the D column's \"each person over 8\" amount is printed as $11,00.00, which looks like a typo. The center's general schedule may be linked from https://mcrhs.org/reduced-fee-information/ and should be looked for in the next sweep.",
+      "triage": ".cache/pricing/triage_FL/044310.md",
+      "cost_usd": 0.0642,
+      "checked": "2026-12-15",
+      "reason": "Source is the Ryan White Part C program fee scale, not MCR Health's general sliding fee schedule (R3).",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "1398968ac88a0134009af9dc21981a438ab388144fb439dd278e620e7d17eaae"
+    }
+  }
+}

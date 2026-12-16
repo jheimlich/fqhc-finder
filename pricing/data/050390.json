@@ -1,0 +1,67 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Plan A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Plan B",
+      "max_fpg": 150
+    },
+    {
+      "label": "Plan C",
+      "max_fpg": 185
+    },
+    {
+      "label": "Plan D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        55
+      ],
+      "unit": "per visit (nominal fee); outside lab services may cost extra",
+      "note": "Nominal fee",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        55,
+        75
+      ],
+      "unit": "per visit (nominal fee); outside lab services may cost extra; not for cosmetic dental or procedures needing outside lab work",
+      "note": "Nominal fee; excludes cosmetic dental procedures and dental procedures requiring outside lab work",
+      "primary": true
+    }
+  ],
+  "notes": "Nominal fee applies to most medical, dental or behavioral health services. Exceptions: cosmetic dental procedures or dental procedures requiring outside lab work. There may be additional fees for outside lab services. Plan E (above 200% FPG) pays full fee (100%). Available to uninsured and insured patients. Proof of income required (tax return, W-2, or 3 recent pay stubs). Same schedule also appears in the Spanish summary sign and the English intake insert (application form).",
+  "oid": "050390",
+  "organization": "Northwest Michigan Health Services, Inc",
+  "status": "verified",
+  "source_url": "https://nmhsi.org/wp-content/uploads/2026/03/2026-Sliding-Fee-Scale-Summary-English-SIGN-FOR-ALL-SITES.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "e1c9ca0a4ef04d46f5814c16bb76a0e7be89f15cdfe6b66791a316f40cb9a2e4",
+  "found_on": "https://nmhsi.org/affordable-health-care/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MI-verify.json"
+}

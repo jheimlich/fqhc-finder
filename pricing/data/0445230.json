@@ -1,0 +1,180 @@
+{
+  "effective": "2024-01-12",
+  "fpg_year": 2024,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Level A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level B",
+      "max_fpg": 125
+    },
+    {
+      "label": "Level C",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level D",
+      "max_fpg": 175
+    },
+    {
+      "label": "Level E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Nominal Fee",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        65,
+        75,
+        85
+      ],
+      "primary": true,
+      "note": "Row label is blank on the schedule; the header example calls this the nominal medical fee ($45.00 for Level A)."
+    },
+    {
+      "service": "medical",
+      "item": "Nursing Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Psychiatry SFS",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        45
+      ]
+    },
+    {
+      "service": "other",
+      "item": "Mammogram Tomo Screening",
+      "type": "flat",
+      "amounts": [
+        55,
+        66,
+        80,
+        92,
+        120
+      ]
+    },
+    {
+      "service": "other",
+      "item": "Mammogram CAD Screening",
+      "type": "flat",
+      "amounts": [
+        60,
+        103,
+        110,
+        120,
+        155
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Urgent Care",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        70,
+        80,
+        90
+      ]
+    },
+    {
+      "service": "other",
+      "item": "Radiology Services",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        55
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Peer Support",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental Visit SFS",
+      "type": "flat",
+      "amounts": [
+        75,
+        80,
+        85,
+        90,
+        95
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Hygiene- Prophylaxis",
+      "type": "flat",
+      "amounts": [
+        125,
+        130,
+        135,
+        140,
+        145
+      ]
+    }
+  ],
+  "notes": "Cabarrus Rowan Community Health Centers Inc. Combined the medical/behavioral fee scale (main) with the separate dental fee scale (https://static.wixstatic.com/media/bba1b2_01fba58b207b4e3ab4f99468a33eef02~mv2.png), both effective January 12, 2024. Level F (above 200% FPL) shows 'No Discount': all patients with income above 200% FPL are charged the full fee, and the full fee must exceed the Level E charge. The sliding fee scale program applies to services rendered at CRHC. Medical scale board approved 2/26/2024; dental scale board approved 3/24/24.",
+  "oid": "0445230",
+  "organization": "Cabarrus Community Health Centers, Inc.",
+  "status": "verified",
+  "source_url": "https://static.wixstatic.com/media/bba1b2_e38542cf3d81442fb4005eea7e1fbce5~mv2.png",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "436d146494ff8d4065116270a550e1ac3c9b287e61c855301a67ddb5fc023436",
+  "found_on": "https://www.aphs.org/insurance-payments",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NC-verify.json"
+}

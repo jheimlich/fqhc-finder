@@ -1,0 +1,100 @@
+{
+  "effective": "2026-01-15",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "notes": "Above 200% FPG: No Discount. *Services that include materials, devices and/or lab costs will be in addition to the nominal fee. **Pharmacy nominal charge is paid at the participating pharmacy; additional fees may apply per individual pharmacy. Sheet says EFFECTIVE 01/15/2026, REVS'D 02/03/26. Source is a binary .xls shown as garbled text: fee strings, the FPG base and tier multipliers (1.25, 1.75, 2) were decoded from the raw cell records. The row-to-service match for Medical ($25-$100*) versus Behavioral ($10-$70) is inferred from sheet row order and the asterisk footnote, so it should be checked against the rendered spreadsheet.",
+  "tiers": [
+    {
+      "label": "Class A (up to 100% FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Class B (up to 125% FPG)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Class C (up to 175% FPG)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Class D (up to 200% FPG)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        50,
+        75,
+        100
+      ],
+      "primary": true,
+      "note": "$25 Nominal Charge*, $50/$75/$100 Discounted Fee*; *services that include materials, devices and/or lab costs are in addition to the nominal fee",
+      "unit": "per visit; materials, devices and lab costs are extra"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        30,
+        50,
+        70
+      ],
+      "primary": true,
+      "note": "$10 Nominal Charge, then $30/$50/$70 Discounted Fee"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        30,
+        60,
+        50,
+        40
+      ],
+      "primary": true,
+      "note": "$30 Nominal Charge*; then patient pays 40% / 50% / 60% of Total Charge*; *materials, devices and/or lab costs are in addition",
+      "unit": "Level A: $30 nominal fee; B/C/D pay 40%/50%/60% of the full charge; materials, devices and lab costs are extra"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "flat",
+      "amounts": [
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "primary": true,
+      "note": "Nominal Charge**; paid at the participating pharmacy; additional fees may apply per individual pharmacy",
+      "unit": "nominal charge paid at the participating pharmacy; the pharmacy may add fees"
+    }
+  ],
+  "oid": "05E00445",
+  "organization": "Upper Great Lakes Family Health Center",
+  "status": "verified",
+  "source_url": "https://uglhealth.org/wp-content/uploads/2026/04/2026-Sliding-Fee-Income-Chart-04.01.26.xls",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "6448bbe86c5a053e9cf1ed926ca09baaab5422f595513ccc7ea7e7fd4083b5ad",
+  "found_on": "https://uglhealth.org/info-center/discounted-rates/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MI-verify.json"
+}

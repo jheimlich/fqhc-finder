@@ -1,0 +1,101 @@
+{
+  "state": "CA",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-14-CA.json",
+  "published": {
+    "date": "2026-12-15",
+    "by": "jheimlich",
+    "approved": [
+      "0922930"
+    ]
+  },
+  "results": {
+    "091070": {
+      "oid": "091070",
+      "organization": "San Francisco Community Clinic Consortium",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I compared the source PDF text with the draft. The three fee columns (A inpatient, B dental, C ER/outpatient) match the draft for all 17 levels, and so do the tier labels (<100% through 500%) and the effective date. Two separate problems mean it can't be published. First, the printed end date of March 31, 2026 has passed, so R1 applies. Second, the document is the San Francisco Health Network / Department of Public Health county sliding scale (it includes Medi-Cal share-of-cost backup rules). It is not the San Francisco Community Clinic Consortium's own general schedule, so R3 would also apply. For the next sweep, look for the consortium's own sliding fee schedule, not a newer DPH scale. Other things to know: the ladder goes up to 500% FPL, which is outside the usual tier shape. The 'copay added to share of cost' amount is never printed. The first and second transcriptions also disagree on which rows exist.",
+      "triage": ".cache/pricing/triage_CA/091070.md",
+      "cost_usd": 0.0811,
+      "checked": "2026-12-15",
+      "reason": "Expired: printed effective April 1, 2025 – March 31, 2026. It is also SF DPH's county scale, not the consortium's own schedule. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "3172bfbc4c6dfa89ccfd8f75257e0389c9ee3d606d6838ce20e87f1566d33cc3"
+    },
+    "091700": {
+      "oid": "091700",
+      "organization": "Redwoods Rural Health Center, Incorporated",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source (28c2ecc700.pdf) is RRHC's own general sliding fee schedule, not a special program's scale. Its title line reads 'Sliding Fee Income Guidelines February 1, 2024-January 31, 2025'. That end date has passed, so R1 applies: reject. It uses the 2024 poverty guidelines (1 person $15,060). Level bounds: A 0-100%, B >100-138%, C 139-150%, D 151-200%, and full pay above 200%. The draft's bounds 100/138/150/200 match. Every copay matches the source. Medical: $20/$40/$75/$100. Dental: $30, then 35%/45%/55%, which the draft converts to 65/55/45% off. That conversion is right if those printed numbers are what the patient pays, as the draft's note assumes. Behavioral: $10/$30/$60/$75. Acupuncture & Chiropractic: $20/$30/$60/$75. 'Lab Only for Active SFS Pts': $10/$15/$20/$25. So nothing would need fixing if the schedule were current. The flagged lab row difference is only a labeling question: the source prints a single lab row. The second file (b957937800.pdf) is only a temporary sliding scale application form with no prices. Re-check the site next sweep for a 2025 or 2026 schedule.",
+      "triage": ".cache/pricing/triage_CA/091700.md",
+      "cost_usd": 0.0859,
+      "checked": "2026-12-15",
+      "reason": "Expired: the schedule says it covers February 1, 2024 to January 31, 2025, and that end date has passed. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "b0fafd70a5c99fc122331d2e3580fdf566068cec016c46aeea5e41a9f5271409"
+    },
+    "0922930": {
+      "oid": "0922930",
+      "organization": "Winters Healthcare Foundation Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Nominal Charge: blanked levels 2, 3, 4 (printed [65, 75, 85])",
+        "fees[1] Nominal Charge: unit \"per visit; 101-200% FPL: nominal charge ($65/$75/$85) plus a 75%/50%/25% discount, combination unclear - ask the center\""
+      ],
+      "notes": "I checked both images. Medical (2026 scale, effective 01/15/2026): A <100% is $35 ('Nominal Charge'), B 101-150% is $45, C 151-175% is $55, D 176-200% is $65, and E >200% pays full charge. The tier bounds 100/150/175/200 are correct. The dental scale has the same income bands and effective date. Its headers print 'Nominal Charge: $55' for A and, for B-D, both a discount and a nominal charge: '75% Discount / Nominal Charge: $65', '50% / $75' and '25% / $85'. The sheet doesn't say whether patients pay the flat nominal charge, a percent of full charge with the nominal charge as a minimum, or something else. Showing a flat $65/$75/$85 as the headline could mislead patients, so B-D are blanked and the unit says both figures are printed. The dental 'Discount' row is not a headline and isn't shown, so I left it unchanged. There is no printed end date. FPG year is 2026, effective 2026-01-15. This is the center's general schedule, not a program scale. The draft's source_url is the medical image only; the dental image's URL is cited in the draft notes.",
+      "triage": ".cache/pricing/triage_CA/0922930.md",
+      "cost_usd": 0.0825,
+      "checked": "2026-12-15",
+      "reason": "Medical matches. Dental B–D prints a discount and a nominal charge with no rule for combining them, so those cells are blanked. A ($55) stays.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "6546103ac3ba122646c09d0285c472cf5d8fb300baa8587fca4ec428cd348e15"
+    },
+    "099480": {
+      "oid": "099480",
+      "organization": "Watts Healthcare CORP",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: fpg_year must be an integer >= 2020; transcription 1: tiers[1].max_fpg must increase (got 200 after 200); transcription 1: tiers[2].max_fpg must increase (got 200 after 200); transcription 1: tiers[3].max_fpg must increase (got 200 after 200); transcription 1: tiers[4].max_fpg must increase (got 200 after 200); transcription 2: fpg_year must be an integer >= 2020",
+      "triage": ".cache/pricing/triage_CA/099480.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "09E00066": {
+      "oid": "09E00066",
+      "organization": "Central City Community Health Center, Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the source image (Screenshot-2025-02-19). It is titled \"Medical and Dental - Sliding Fee Scale, Based on 2025 Federal Poverty Guidelines, Effective February 1, 2025 through January 31, 2026\". Today is 2026-12-15, so rule R1 applies and the schedule is rejected. Apart from that, the draft matches the source. Tier bounds 100/138/150/175/200 are correct; E is printed as >175% <200%, which counts as 200. Medical amounts match: 25/35/45/55/65. Dental amounts match: 40/65/90/115/140. Above 200% is full cost. Tier A is printed as \"Nominal Fee $25\" for medical and \"Nominal Fee $40\" for dental, so these are real dollar amounts, not $0. This is the center's general schedule, not a special program's. The flagged ultrasound fee ($50 flat on-site in Orange/LA) is in the draft notes. The headline_high flag on dental ($140 at tier E) matches the source. Look for a 2026 schedule on centralcityhealth.org next sweep.",
+      "triage": ".cache/pricing/triage_CA/09E00066.md",
+      "cost_usd": 0.0678,
+      "checked": "2026-12-15",
+      "reason": "Expired: the schedule says it runs through January 31, 2026, and that date has passed. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "10df61109f7ba05910db9be3eaf9945cabbbacf85f5919089153b22b208a3b23"
+    },
+    "09E01091": {
+      "oid": "09E01091",
+      "organization": "The Asian Americans for Community Involvement of Santa Clara County, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Read the one-page source. The transcription matches it. Levels A-E are 100% and below, 101-125%, 126-150%, 151-175% and 176-200% FPL, so the bounds of 100/125/150/175/200 are correct. Level F (>200%) pays Full Charge. Fees are $20/$40/$60/$70/$80, and both the annual and the monthly tables print the same amounts. It is effective 07/01/2023, updated 5/8/2023, and the dollar amounts match the 2023 HHS poverty guidelines. I found no Title X, Ryan White or county-program wording; the file name '_HC' suggests it is the general health center schedule.\n\nWhy it is rejected: the title says 'FY 2023-2024 Sliding Fee Discount Schedule', so the period it covers ended 2024-06-30. I reported that date in `expires`, but it comes from the fiscal-year label, not a printed expiry date. If you read the schedule as having no end date, R2 still rejects it. The effective date (2023-07-01) is more than 3 years before today (2026-12-15). The 2023 guideline year is right at the 3-year limit.\n\nTwo more problems, if a newer schedule is found: (1) the schedule never names the service the fees apply to. Under R4 we would need to ask the center which services (medical visit, dental, etc.) the $20-$80 fees cover. (2) A transcription error in the source that does not affect any fee: the family-of-6 Level C range is printed as $50,531-$60,420, when it should start at $50,351. Look for an FY 2025-26 or 2026-27 AACI schedule on aaci.org.",
+      "triage": ".cache/pricing/triage_CA/09E01091.md",
+      "cost_usd": 0.1002,
+      "checked": "2026-12-15",
+      "reason": "Schedule is labeled FY 2023-2024 (period ended 2024-06-30) and uses 2023 guidelines; expired/stale; re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "e3f9032f75e7dde22660e57e08b036c70b284cf947848ecf82c766fe73f80ba3"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "state": "NC",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-NC.json",
+  "published": {
+    "date": "2026-12-15",
+    "by": "jheimlich",
+    "approved": [
+      "040940",
+      "0445230",
+      "046680",
+      "04E00489",
+      "04E01135"
+    ]
+  },
+  "results": {
+    "040940": {
+      "oid": "040940",
+      "organization": "Blue Ridge Community Health Services, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Charges: unit \"per visit; some procedures and labs are charged extra on the same scale\"",
+        "fees[1] Charges: unit \"basic dental only: exam, X-rays and cleaning (new or recall patients)\"",
+        "fees[2] Charges: unit \"per visit; group visits use the same fees\""
+      ],
+      "notes": "I checked the draft against the text of all three PDFs: Medical, Basic-Dental and Behavioral-Health. Each one is a single page.\n\n- **Income levels:** All three sheets print the same five levels: A 100%, B 101-125%, C 126-150%, D 151-175% and E 176-200% FPGL. The draft's bounds of 100, 125, 150, 175 and 200 are correct.\n- **Fees:**\n  - Medical: $25 nominal / $30 / $40 / $50 / $60. Matches.\n  - Dental: $50 nominal / $60 / $70 / $80 / $90. Matches.\n  - Behavioral: $5 nominal / $30 / $40 / $50 / $60. Matches.\n- **Level A:** It is printed as \"0% / $X nominal fee\", and the draft shows the nominal dollar amount rather than $0, so it doesn't mislead.\n- **Headline rows and services:** All three rows are filed under the right service and are correctly marked as the headline.\n- **Units added:**\n  - Medical: the sheet says some medical and lab procedures are not part of the core visit and are charged on the same scale. That is a \"labs extra\" condition, so it now goes in the unit.\n  - Dental: the sheet says the fee covers only basic services (exam, X-rays and cleaning, for new patients with a comprehensive exam or recall patients). That is now in the unit.\n- **Missing dental list:** The dental sheet mentions a basic-services fee list \"listed below\" that isn't printed. The flat fee itself is clear, so I didn't blank anything.\n- **Date:** Every sheet prints \"Updated 1/20/26\", so 2026-01-20 is a printed date, not a guess. The no_effective_date concern doesn't really apply.\n- **Poverty-guideline year:** The income table starts at $15,960 for a household of 1, which fits the 2026 guidelines. One oddity: each extra person adds $5,680 in the table, but the sheets say to add $5,500 per person above 8. This only affects the eligibility text, not the prices.\n- **Expiry and program:** No end date is printed, so the schedule hasn't expired. These are the center's own general schedules, not a special program's scale.",
+      "triage": ".cache/pricing/triage_NC/040940.md",
+      "cost_usd": 0.1387,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match the three 1/20/26 sheets. Added units for medical (procedures and labs extra) and dental (basic services only).",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "bb3a66ba8efab84b060832b023d9ec1c4ae660d6faa978c2079a4988d2bab33c"
+    },
+    "0445230": {
+      "oid": "0445230",
+      "organization": "Cabarrus Community Health Centers, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked both cached images: the medical/behavioral scale (befbdf0ede.png) and the dental scale (9f106ae7fe.png). Both are Cabarrus Rowan Community Health Centers Inc.'s own general sliding fee scale. Both are effective January 12, 2024, use the 2024 poverty guidelines and print no end date. The medical scale was board-approved 2/26/2024 and the dental scale 3/24/24.\n\nTiers: A is 0-100%, B 101-125%, C 126-150%, D 151-175%, E 176-200%. These match the draft's 100/125/150/175/200. The dollar ranges agree with the 2024 guidelines ($15,060 for 1 person, plus $5,380 per added person). Level F (above 200%) is 'No Discount' and is correctly left out.\n\nAmounts all match:\n- Nominal (unlabeled first row, which the header calls the nominal medical fee): 45/50/65/75/85\n- Nursing: 5/10/15/20/25\n- Behavioral Health: 15/20/25/30/35\n- Psychiatry: 25/30/35/40/45\n- Mammogram Tomo: 55/66/80/92/120\n- Mammogram CAD: 60/103/110/120/155\n- Urgent Care: 55/60/70/80/90\n- Radiology: 35/40/45/50/55\n- Peer Support: 5/10/20/30/40\n- Dental Visit: 75/80/85/90/95\n- Hygiene: 125/130/135/140/145\n\nEvery row rises across the levels. No headline shows $0, and no printed conditions apply to the headline prices.\n\nService filing is reasonable: the mammograms and Radiology are under 'other', Urgent Care is under medical and is not a headline, Peer Support is under behavioral. The service_mismatch flags look like the checker comparing the two images, which list different services (medical vs dental). I don't see a real misfiling.\n\nUnder R2, the 2024 guideline year and effective date are within 3 years, so this publishes with the 'may be out of date' label.\n\nWorth checking: found_on is aphs.org/insurance-payments, which seems an odd page to have found the CRHC images on. You may want to confirm the source page belongs to this center.",
+      "triage": ".cache/pricing/triage_NC/0445230.md",
+      "cost_usd": 0.1279,
+      "checked": "2026-12-15",
+      "reason": "All 55 amounts, five tier bounds and the effective date match both CRHC images. The 2024 guidelines fall within the 3-year window and no end date is printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "3d2a1b3f557f338fbf8ae98ee8be03453e74c66298c1f162ceb3a3660e552133"
+    },
+    "046680": {
+      "oid": "046680",
+      "organization": "Rural Health Group, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental Preventive Services: unit \"preventive services; other dental work is 30-40% of charges\"",
+        "fees[3] Dental Additional Services: unit \"you pay 30%/35%/40% of charges (B/C/D), minimum $1 above the level below\""
+      ],
+      "notes": "What I checked, against pdftotext of the one-page handout:\n\n- **Levels:** A 0-100% (nominal fee), B 101-133%, C 134-166%, D 167-200%. All four bounds are correct. The household-size dollar table agrees (for example, 1 person: $15,960 / $21,227 / $26,494 / $31,920).\n- **Medical/Behavioral flat fee per visit:** $10 / $15 / $20 / $25. Matches. Filing it as two headline rows (medical and behavioral) is right, because the source prints one shared row.\n- **Dental Preventive Services:** $35 / $40 / $45 / $50. Matches. It had no unit, so a patient could read it as the price for all dental care. I added a unit saying it covers preventive services only.\n- **Dental Additional Services:** the source prints $50 for A, then \"patient pays\" 30% for B (minimum nominal fee + $1), 35% for C (minimum B + $1) and 40% for D (minimum C + $1). The draft stores these as 70/65/60% off. That conversion is correct, and the row is not a headline. I added a unit with the minimums, which before were only in the note.\n- **Dates:** the footer reads \"Rev. 01/22/2026\", so the effective date 2026-01-22 comes from the revision date and is not a guess. The poverty-guideline year is 2026. No end date is printed.\n- **Kind of schedule:** this is RHG's own general sliding fee program, not a special program's scale.",
+      "triage": ".cache/pricing/triage_NC/046680.md",
+      "cost_usd": 0.0911,
+      "checked": "2026-12-15",
+      "reason": "All numbers match the 2026 handout (Rev. 01/22/2026). Added units so the dental headline is clearly preventive-only and the additional-services minimums are recorded.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "730a5cc1c9400b52f7a3743f4f333369404afb556349e8758c47ee99ead08819"
+    },
+    "04E00489": {
+      "oid": "04E00489",
+      "organization": "HIGH Country Community Health",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against b692553824.pdf, the English 2026 Medical Discount Fee Schedule, and against 826524ab8c.pdf, the Spanish copy. Both print the same numbers.\n\n- **Tiers:** Classes A to D are 0-100%, 101-125%, 126-150% and 151-200%. The draft's bounds of 100, 125, 150 and 200 are correct. Class E (201% or more) pays full charge and is rightly left out.\n- **Medical:** $25, $30, $35, $40. The $25 is labeled \"Nominal Fee\" and the headline shows $25, not $0, so it does not mislead.\n- **Behavioral health:** $10, $15, $20, $25.\n- **Dietician:** $0, $5, $10, $15. The source prints $0 for Class A and gives no nominal fee for dietician, so $0 is correct. This row is not a headline.\n- **Service mismatch flag:** Dietician is filed under medical as a secondary row. This is harmless and the medical headline is right.\n- **Conditions:** None are printed on the headline prices.\n- **Dates:** The footer says \"Federal Register Document 91 FR 1797 / Rev. 1.16.26\". That supports 2026-01-16 as the revision/effective date and a 2026 poverty-guideline year. No end date is printed.\n- **Schedule type:** This is the center's own general schedule, not a special program's scale.\n- **Omitted content:** The prompt pay amounts ($80, $50, $30) are in the notes. The 2023 dental schedule in the third file was left out on purpose because it uses the 2023 guidelines.",
+      "triage": ".cache/pricing/triage_NC/04E00489.md",
+      "cost_usd": 0.0802,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match the 2026 schedule (Rev. 1.16.26, 2026 FPG); English and Spanish copies agree; no expiry printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "143693877bfba469afaead13a51a81af2de8f3a3d6c50e0f52b1c80ef04dbe65"
+    },
+    "04E01135": {
+      "oid": "04E01135",
+      "organization": "Appalachian Mountain Community Health Centers",
+      "autofixes": [],
+      "fixes": [
+        "fees[3] Tier II Dental Visit: unit \"$65 per visit plus part of remaining fees: A all lab fees, B 50%, C 60%, D 70%; ask the center for totals\""
+      ],
+      "notes": "I checked the draft against the source image, 'AMH 2026 Sliding Fee Schedule'.\n\n**Income levels:** The image prints A as 'at or below 100%', B as 101-133%, C as 134-167% and D as 168-200%. Level E, over 200%, is full charge. The draft's bounds of 100, 133, 167 and 200 are correct.\n\n**Prices:**\n- Medical or Behavioral Health Visit: $15 (nominal charge), $30, $45, $60. These match, and filing the row under both medical and behavioral is correct.\n- Tier I Dental: $45 (nominal charge), $60, $75, $90. These match. The flagged 'amount_mismatch' for dental does not hold up: the draft's dental numbers agree with the image.\n- Tier II Dental: every level is $65 plus a share of the remaining fees, so leaving its cells blank is right. It is not a headline row, so patients never see it. Even so, I added a unit explaining the structure (check 4).\n\n**What patients see:** No headline shows $0 or 100% off; the nominal fees appear as real amounts. No conditions are printed on the headline prices.\n\n**Dates:** No effective date or end date is printed. The title says 2026 and footnote 1 says the scale uses the 2026 poverty guidelines, so fpg_year 2026 is correct. The guessed effective date of 2026-01-01 is reasonable, and the schedule is within the 3-year window under R2.\n\n**Whose schedule:** It is the health center's own general schedule, not a program scale.",
+      "triage": ".cache/pricing/triage_NC/04E01135.md",
+      "cost_usd": 0.1109,
+      "checked": "2026-12-15",
+      "reason": "Bounds and amounts match the 2026 image. I added a unit on the non-headline Tier II dental row, which is $65 plus a percentage.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "c70d9fae25e7315e688f6b1eccd28c2e91ef8834397d010645e8db30a91dfe35"
+    }
+  }
+}

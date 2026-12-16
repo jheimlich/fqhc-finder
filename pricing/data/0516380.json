@@ -1,0 +1,141 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        null,
+        10,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed only as a range for discount-eligible patients: $5 - $25 (not eligible: $95 - $350). Level B $10 comes from the page's worked example ('Maria ... qualifies for Level B. For a medical visit, she would pay $10').",
+      "unit": "per visit; discounted visits range $5-$25 by level, only Level B ($10) is printed; final bill may change if more services are needed"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed only as a range for discount-eligible patients: $5 - $25 (not eligible: $150 - $200).",
+      "unit": "per visit; discounted range $5-$25, amount per level not printed"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Care at Medical Visit",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Printed only as a range for discount-eligible patients: $5 - $25 (not eligible: $33 - $250)."
+    },
+    {
+      "service": "dental",
+      "item": "Dental - Maintenance (Cleaning, Fluoride, Exams, X-rays)",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed only as a range for discount-eligible patients: $15 - $35 (not eligible: $66 - $500).",
+      "unit": "cleaning/exams/X-rays; discounted range $15-$35, amount per level not printed"
+    },
+    {
+      "service": "dental",
+      "item": "Dental - Procedures (Extractions, Fillings)",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Printed only as a range for discount-eligible patients: $15 - $35 (not eligible: $120 - $730)."
+    },
+    {
+      "service": "dental",
+      "item": "Dental - Advanced Services (Dentures, Crowns, etc.)",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "A separate estimate of costs will be provided prior to care delivery."
+    },
+    {
+      "service": "vision",
+      "item": "Vision",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed as $5 - $10 (+ Cost of Glasses), spanning both eligible and not-eligible columns.",
+      "unit": "$5-$10 plus cost of glasses; amount per level not printed"
+    }
+  ],
+  "notes": "Cost of Care web page. Fees are shown only as ranges for 'Eligible for Discount' vs 'Not Eligible for Discount'. They are not broken out by income level A-E, except for the worked example (Level B medical visit = $10). Income levels A-E: up to 100/125/150/175/200% FPG. Above level E there is no discount. The estimate may change if more services are needed. Proof of income is required to keep the discount beyond 30 days. No effective date is printed; the date comes from the © 2026 footer, and the income limits match the 2026 poverty guidelines.",
+  "oid": "0516380",
+  "organization": "Health Partners of Western Ohio",
+  "status": "verified",
+  "source_url": "https://hpwohio.org/cost-of-care",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "32d9f210e6e730ac99108b146701ddedb3ed0d7b903b8415843a4f9cbe7a0691",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-15",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/OH-verify.json"
+}

@@ -1,0 +1,752 @@
+{
+  "scope": "MI",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "050210",
+      "organization": "Baldwin Family Health Care",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050220",
+      "organization": "Intercare Community Health Network",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050290",
+      "organization": "Midmichigan Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050360",
+      "organization": "Great Lakes Bay Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "050360",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "PHYSICAL THERAPY VISIT",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "050360",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "050360",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Undiscounted $15 fee per CPT for X-ray/mammogram/ultrasound services (all tiers) recorded only in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/050360.json",
+      "cost_usd": 0.1896,
+      "headline": {
+        "medical": [
+          10,
+          35,
+          65,
+          95
+        ],
+        "behavioral": [
+          10,
+          35,
+          65,
+          95
+        ],
+        "vision": [
+          10,
+          35,
+          65,
+          95
+        ],
+        "other": [
+          5,
+          10,
+          30,
+          50
+        ],
+        "dental": [
+          40,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "050390",
+      "organization": "Northwest Michigan Health Services, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "050390",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Text says the nominal fee applies to behavioral health services too, but the table gives no separate behavioral health amount, so no behavioral row was recorded",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/050390.json",
+      "cost_usd": 0.2577,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          55
+        ],
+        "dental": [
+          30,
+          40,
+          55,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "051020",
+      "organization": "Hackley Community Care Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051680",
+      "organization": "East Jordan Family Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "051680",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Services (Northern Dental Plan Bronze / Silver / Gold)",
+          "values": null
+        },
+        {
+          "oid": "051680",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Northern Dental Plan (Bronze / Silver / Gold)",
+          "values": null
+        },
+        {
+          "oid": "051680",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: X-Ray / Mammography and Laboratory rows: 'Included With Office Visit Discounted Fee' (no separate price; recorded in note); Dental NDP table uses 3 income bands (≤100%, 101-150%, 151-200%) mapped onto the 5 main tiers",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/051680.json",
+      "cost_usd": 0.3056,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "vision": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "pharmacy": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "dental": [
+          20,
+          50,
+          50,
+          27,
+          27
+        ]
+      }
+    },
+    {
+      "oid": "0516820",
+      "organization": "MGH Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051830",
+      "organization": "County of Ingham",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051880",
+      "organization": "Detroit Health Care for the Homeless, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051980",
+      "organization": "Alcona Citizens for Health Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3415,
+      "headline": {}
+    },
+    {
+      "oid": "052030",
+      "organization": "Cherry Street Services Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "052030",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052070",
+      "organization": "Detroit Community Health Connection",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052200",
+      "organization": "Downriver Community Services Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052250",
+      "organization": "Sterling Area Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052910",
+      "organization": "Family Medical Center of Michigan, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0530870",
+      "organization": "Bay Mills Indian Community",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0530900",
+      "organization": "Western Wayne Family Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "053160",
+      "organization": "Thunder Bay Community Health Service Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "053160",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 1: fees[1].type must be 'flat', the most common type in types; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.3049,
+      "headline": {}
+    },
+    {
+      "oid": "053300",
+      "organization": "Hamilton Community Health Network, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0537520",
+      "organization": "Covenant Community Care Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0537520",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "GROUP COUNSELING PER VISIT",
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Group Counseling",
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "INDIVIDUAL COUNSELING PER VISIT",
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Individual Counseling",
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "MEDICAL PER VISIT",
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical",
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-03-14 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0537520",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Additional lab/material fees for some dental procedures (amounts not printed); Prompt pay discount above 200% FPL (amount not printed)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0537520.json",
+      "cost_usd": 0.8872,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          40,
+          60,
+          70,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "056230",
+      "organization": "Family Health Center Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "056430",
+      "organization": "Grace Health, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.199,
+      "headline": {}
+    },
+    {
+      "oid": "056770",
+      "organization": "Community Health and Social Services Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "056900",
+      "organization": "Lakeland Immediate Care Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "057030",
+      "organization": "Center for Family Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "057030",
+          "code": "invalid_record",
+          "message": "transcription 1: fpg_year must be an integer >= 2020; transcription 2: fpg_year must be an integer >= 2020",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2573,
+      "headline": {}
+    },
+    {
+      "oid": "05E00210",
+      "organization": "Detroit CNTRL Cty Community MNTL",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00271",
+      "organization": "Isabella Citizens for Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00433",
+      "organization": "Traverse Health Clinic & Coalition",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E00433",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E00433.json",
+      "cost_usd": 0.2953,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E00445",
+      "organization": "Upper Great Lakes Family Health Center",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/05E00445.json",
+      "cost_usd": 1.0015,
+      "headline": {
+        "medical": [
+          25,
+          50,
+          75,
+          100
+        ],
+        "behavioral": [
+          10,
+          30,
+          50,
+          70
+        ],
+        "dental": [
+          30,
+          60,
+          50,
+          40
+        ],
+        "pharmacy": [
+          1.5,
+          2,
+          2.5,
+          3
+        ]
+      }
+    },
+    {
+      "oid": "05E00483",
+      "organization": "The Wellness PLAN",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1339,
+      "headline": {}
+    },
+    {
+      "oid": "05E00484",
+      "organization": "County of Wayne",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00936",
+      "organization": "Health Centers Detroit Foundation, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01033",
+      "organization": "Genesee Health System",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01101",
+      "organization": "Mycare Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01147",
+      "organization": "Oakland Integrated Healthcare Network",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01147",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01147",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Title X Family Planning schedule (6 columns to >250%: $0 nominal, 75%/50%/50%/25% discount, no discount; contraceptive devices extra) — different program/income limits; Ryan White Medical and Behavioral Health schedule (8 columns to >500%, with annual caps) — different program",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01147.json",
+      "cost_usd": 0.2968,
+      "headline": {
+        "dental": [
+          35,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "05E01203",
+      "organization": "Packard Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01226",
+      "organization": "Covered Bridge Healthcare of St. Joseph County, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "05E01226",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Visita (Se le pedirá que pague ... por visita)",
+          "values": null
+        },
+        {
+          "oid": "05E01226",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Visita (tarifa nominal)",
+          "values": null
+        },
+        {
+          "oid": "05E01226",
+          "code": "fpg_year_behind",
+          "message": "Uses 2022 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01226",
+          "code": "fpg_income_mismatch",
+          "message": "No 2022 poverty guidelines in pricing/fpg.json to check against.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01226",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2022-03-21 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "05E01226",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 'No Descuento ***' footnote marker on Escala E has no matching footnote text in the document",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/05E01226.json",
+      "cost_usd": 0.144,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          30,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "05E01257",
+      "organization": "Institute for Population Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01262",
+      "organization": "Catherines Health Center",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "05E01262",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01499",
+      "organization": "Care Free Medical, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01522",
+      "organization": "Detroit Wayne County Health Authority",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1052,
+      "headline": {}
+    }
+  ]
+}
