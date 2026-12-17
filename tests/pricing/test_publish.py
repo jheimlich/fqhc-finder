@@ -215,3 +215,29 @@ class Digest(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FetchTest(unittest.TestCase):
+    def test_live_check_uses_the_verified_ssl_context_that_works_on_macos(self):
+        # python.org builds on macOS ship without CA certs: a bare urlopen fails CERTIFICATE_VERIFY_FAILED and the
+        # live check reports "serves None records" even when the deploy is fine.
+        import discover
+        from unittest import mock
+        seen = {}
+
+        class Resp(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        def fake(req, timeout=None, context=None):
+            seen["context"] = context
+            seen["ua"] = req.get_header("User-agent") if hasattr(req, "get_header") else None
+            return Resp(b"{}")
+        with mock.patch("urllib.request.urlopen", fake):
+            self.assertEqual(publish.fetch_url("https://example.invalid/data/pricing.json"), "{}")
+        self.assertIs(seen["context"], discover.SSL_CTX)
+        # Cloudflare answers 403 to the default Python-urllib agent.
+        self.assertTrue(seen["ua"] and "Python-urllib" not in seen["ua"])

@@ -67,7 +67,9 @@ def run_cmd(argv, root=ROOT):
 
 
 def fetch_url(url: str) -> str:
-    with urllib.request.urlopen(url, timeout=30) as r:
+    from discover import SSL_CTX  # macOS python.org builds lack CA certs; this context still verifies
+    req = urllib.request.Request(url, headers={"User-Agent": "fqhc-finder-deploy-check/1.0"})  # CF 403s Python-urllib
+    with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as r:
         return r.read().decode("utf-8")
 
 
