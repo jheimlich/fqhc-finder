@@ -1,0 +1,248 @@
+{
+  "scope": "IA",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "070530",
+      "organization": "Proteus Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "070550",
+      "organization": "Primary Health Care, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1198,
+      "headline": {}
+    },
+    {
+      "oid": "070890",
+      "organization": "Siouxland Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "071170",
+      "organization": "Community Health Care, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2195,
+      "headline": {}
+    },
+    {
+      "oid": "0712430",
+      "organization": "Infinity Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0712430",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy level E (>200%) column prints '($5) No Discount', a $5 dispensing fee at full charge",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0712430.json",
+      "cost_usd": 0.1311,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          70,
+          95
+        ],
+        "behavioral": [
+          20,
+          30,
+          60,
+          90
+        ],
+        "pharmacy": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "dental": [
+          20,
+          30,
+          60,
+          85
+        ]
+      }
+    },
+    {
+      "oid": "071410",
+      "organization": "Peoples Community Health Clinic, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "071410",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0714880",
+      "organization": "United Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0715040",
+      "organization": "Community Health Center of Fort Dodge, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0718570",
+      "organization": "Eastern Iowa Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0718570",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0718570",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-08-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0718570.json",
+      "cost_usd": 0.1837,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          30,
+          60,
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "0719270",
+      "organization": "Crescent Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0719270",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental/medical/behavioral tiers B-D are printed as 'No less than $X' minimums alongside column discounts of 75%/50%/25%; captured as flat amounts, the percent-discount side is in notes only; Column E (>200% FPL) full-charge amounts: dental $55.00, medical $45.00, behavioral $30.00",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0719270.json",
+      "cost_usd": 0.22,
+      "headline": {
+        "dental": [
+          35,
+          40,
+          45,
+          50
+        ],
+        "medical": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "pharmacy": [
+          1,
+          5,
+          8,
+          10
+        ],
+        "vision": [
+          70,
+          75,
+          80,
+          85
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "074650",
+      "organization": "All Care Health Center",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "074650",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "075660",
+      "organization": "River Hills Community Health Center, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1912,
+      "headline": {}
+    },
+    {
+      "oid": "077310",
+      "organization": "Community Health Centers of Southeastern Iowa Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E00515",
+      "organization": "Greater Sioux Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

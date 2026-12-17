@@ -1,0 +1,52 @@
+{
+  "effective": "2025-12-01",
+  "fpg_year": 2025,
+  "source_page": 4,
+  "tiers": [
+    {
+      "label": "<100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-170%",
+      "max_fpg": 170
+    },
+    {
+      "label": "171-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Payment",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "primary": true,
+      "note": "Table 1 applies to all services in BHCHP's scope; no service breakdown printed. Above 200% FPG: full cost."
+    }
+  ],
+  "notes": "Table 1 'Payment' row applies uniformly to all in-scope services (no separate medical/dental/behavioral rows printed). Above 200% FPG patients pay full cost. Patients who refuse to provide income information are treated as self-pay at 200% FPG. Insured patients eligible for the sliding fee pay the lesser of out-of-pocket costs or the sliding fee. BHCHP does not request payment at the time of the visit; patients are billed. Fees may be waived or reduced case by case (e.g., homelessness, lack of income, catastrophic illness, domestic violence, trauma). The Ryan White (RWCA) schedule up to 500% FPG (Table 2) is a separate program and was left out. 2025 FPG base $15,650 for a household of one. The effective date is printed as month/year only (12/2025). The older 2022 version (https://www.bhchp.org/wp-content/uploads/2022/12/Sliding-Fee-Discount-Program-and-Fee-Waiver-Policy_0.pdf) was superseded.",
+  "oid": "011210",
+  "organization": "Boston Health Care for the Homeless Program",
+  "status": "verified",
+  "source_url": "https://www.bhchp.org/wp-content/uploads/2026/01/Sliding-Fee-Discount-Program-and-Fee-Waiver-Policy-No-Watermark.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "63edf187b37b81ba20292f5e5578499426ead5792fe58260da936ebedc1d4a8a",
+  "found_on": "https://www.bhchp.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MA-verify.json"
+}

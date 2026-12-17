@@ -1,0 +1,197 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A - Nominal",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 133
+    },
+    {
+      "label": "C",
+      "max_fpg": 166
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Lab or Nurse Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Office Visit",
+      "type": "flat",
+      "amounts": [
+        35,
+        50,
+        70,
+        90
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Procedure",
+      "type": "flat",
+      "amounts": [
+        65,
+        95,
+        135,
+        175
+      ],
+      "note": "Based upon service provided, may require additional office visit fee."
+    },
+    {
+      "service": "medical",
+      "item": "Vaccines and Injections",
+      "type": "cost_plus",
+      "amounts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Printed as 'Drug Cost' in every tier"
+    },
+    {
+      "service": "medical",
+      "item": "Birth Control Devices: IUD or Implant",
+      "type": "cost_plus",
+      "amounts": [
+        65,
+        95,
+        135,
+        175
+      ],
+      "note": "Procedure cost ($65/$95/$135/$175) + Drug Cost"
+    },
+    {
+      "service": "behavioral",
+      "item": "Lab or Nurse Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Office Visit",
+      "type": "flat",
+      "amounts": [
+        35,
+        50,
+        70,
+        90
+      ],
+      "note": "Psychiatric NP or MAT Visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "Individual Session",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        55,
+        70
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "SUD Group Session",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        45,
+        55
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "DUI Assessment",
+      "type": "flat",
+      "amounts": [
+        150,
+        150,
+        150,
+        150
+      ],
+      "note": "$150 - Fee Set by State of Kansas (single cell spanning all tiers)"
+    },
+    {
+      "service": "dental",
+      "item": "Preventative Services",
+      "type": "flat",
+      "amounts": [
+        60,
+        75,
+        90,
+        110
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Restorative & Major Services",
+      "type": "percent_discount",
+      "types": [
+        "cost_plus",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        120,
+        70,
+        55,
+        45
+      ],
+      "note": "Tier A: $120 + Lab Costs (lab costs including but not limited to crowns and bridges). Tiers B-D printed as patient pays 30%/45%/55% of charges."
+    },
+    {
+      "service": "dental",
+      "item": "Dentures",
+      "type": "flat",
+      "amounts": [
+        675,
+        750,
+        825,
+        900
+      ],
+      "note": "Upper or lower, full set x 2"
+    }
+  ],
+  "oid": "07E00472",
+  "organization": "Health Partnership Clinic, Inc.",
+  "status": "verified",
+  "source_url": "https://hpcks.org/wp-content/uploads/2026/01/2026-SFDS-EN-Website-Lobby-eff-2-1-26.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "11fc9a99d4fc0aa5f35066d2e4175770eb3d82acd15382ce12a2c10174460767",
+  "found_on": "https://hpcks.org/patient-resources/sliding-fee-discount/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/KS-verify.json"
+}

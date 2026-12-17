@@ -1,0 +1,73 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (100% and below)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (200%)",
+      "max_fpg": 200
+    },
+    {
+      "label": "F (250%)",
+      "max_fpg": 250
+    },
+    {
+      "label": "G (300%)",
+      "max_fpg": 300
+    },
+    {
+      "label": "H (350%)",
+      "max_fpg": 400
+    }
+  ],
+  "fees": [
+    {
+      "service": "behavioral",
+      "item": "Clinical Services",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        80,
+        100,
+        150
+      ],
+      "unit": "per visit; Healthcare for the Homeless patients' discounts stop at 200% FPG; full price above 400% FPG",
+      "primary": true,
+      "note": "Column A printed as 'No Fee'; column I (400+%) is full price."
+    }
+  ],
+  "notes": "2026-2027 Clinical Services Sliding Fee Discount Scale (Hennepin County Mental Health Center), effective April 1, 2026 - March 31, 2027. Healthcare for the Homeless eligibility discounts stop at 200% of FPG. Payments should be made at time of visit. Column H is headed '350%' but its income ranges run to 400% FPG (e.g. $47,881-$63,840 for 1 person), and column I '400+%' (full price) starts at $63,841; max_fpg for H set to 400 from the printed income limits.",
+  "oid": "051810",
+  "organization": "Hennepin County",
+  "status": "verified",
+  "source_url": "https://www.hennepincounty.gov/-/media/Hennepin-Headless/Hennepin-Gov/services/assistance/mental-health/mental-health-center/mhc-sliding-fee-scale.pdf?rev=4e046904905b48029eee8b74fcdcea0e&hash=E39AEF68B46F7D10E2176B22BE35914F",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b64b03e2932bc982a1e39abd22e61056f23c9274ed52bc85e9486d05de678c4c",
+  "found_on": "https://www.hennepincounty.gov/services/assistance/mental-health/mental-health-center",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MN-verify.json"
+}

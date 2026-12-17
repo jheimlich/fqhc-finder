@@ -1,0 +1,65 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding scale fee (A 0%, B 20%, C 40%, D 60%, E 80%, F 100% of charges)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "unit": "per visit, % off charges; $25 minimum payment per visit; level A: $25, or 50% of charges for major procedures and non-medically-necessary visits",
+      "note": "Column percentages are the share of charges the patient pays. Level A: nominal fee/minimum payment per visit is $25, or 50% of major procedures and visits which are not medically necessary. Level F (above 200%) pays 100%.",
+      "primary": true
+    }
+  ],
+  "notes": "Updated January 2026. Single general sliding scale; services not specified per row. Nominal fee/minimum payment per visit is $25, or 50% of major procedures and visits which are not medically necessary. For family units of more than 8 members, add $5,680 for each additional member.",
+  "oid": "0811480",
+  "organization": "Glacier Community Health Center Inc",
+  "status": "verified",
+  "source_url": "https://www.glacierchc.org/_files/ugd/1b8084_f5d476453dbd469a925b96d20e2e0b58.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "64756147fada5a1bb4fb6a0bf64472ad057e74b74068df6b14dedcd6650adf6c",
+  "found_on": "https://www.glacierchc.org/sliding-fee",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MT-verify.json"
+}

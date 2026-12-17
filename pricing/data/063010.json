@@ -1,0 +1,134 @@
+{
+  "effective": "2025-01-01",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B",
+      "max_fpg": 125
+    },
+    {
+      "label": "Slide C",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide D",
+      "max_fpg": 175
+    },
+    {
+      "label": "Slide E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Copay",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        40,
+        50,
+        60
+      ],
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Lab Copay",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavior Health Copay",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Preventative Copay",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        60,
+        50,
+        40,
+        30
+      ],
+      "primary": true,
+      "note": "Printed percentages (40%, 50%, 60%, 70%) are the patient's copay share; converted to discounts."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Restorative Copay",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Plus cost of Dental Prosthetics. Printed percentages (40%, 50%, 60%, 70%) are the patient's copay share; converted to discounts."
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Contract",
+      "type": "flat",
+      "amounts": [
+        400,
+        600,
+        800,
+        1000,
+        1200
+      ]
+    }
+  ],
+  "oid": "063010",
+  "organization": "La Clinica de Familia Inc",
+  "status": "verified",
+  "source_url": "https://laclinicadefamilia.org/wp-content/uploads/2026/03/La-Clinica-de-Familia-Discount-Plan-Poster-2025.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "af3ab7ec27128d0ac8e7ef65200544d4c5872d95aee3446ec940a6396f00113f",
+  "found_on": "https://laclinicadefamilia.org/ccbhc/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NM-verify.json"
+}

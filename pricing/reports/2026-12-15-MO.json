@@ -1,0 +1,847 @@
+{
+  "scope": "MO",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "070290",
+      "organization": "Samuel U. Rodgers Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "070300",
+      "organization": "Northeast Missouri Health Council, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "070300",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "070430",
+      "organization": "Big Springs Medical Association Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3245,
+      "headline": {}
+    },
+    {
+      "oid": "071190",
+      "organization": "Affinia Healthcare",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "071190",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "071190",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2023-01-05 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "071190",
+          "code": "tier_bounds",
+          "message": "Tiers [100]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100
+          ]
+        },
+        {
+          "oid": "071190",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Discount amounts for the 101-200% FPL range are mentioned but not printed; Dental discounts mentioned (including dental urgent care at St. Louis Dental Center) with no amounts; page says call 314-814-8700",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/071190.json",
+      "cost_usd": 1.0171,
+      "headline": {
+        "medical": [
+          25
+        ],
+        "vision": [
+          25
+        ],
+        "behavioral": [
+          25
+        ],
+        "other": [
+          10
+        ],
+        "pharmacy": [
+          13
+        ]
+      }
+    },
+    {
+      "oid": "071370",
+      "organization": "Southeast Missouri Health Network",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "071370",
+          "code": "invalid_record",
+          "message": "transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: tiers[4].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 1.3188,
+      "headline": {}
+    },
+    {
+      "oid": "0714960",
+      "organization": "Regional Health Care Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "071670",
+      "organization": "Richland Medical Center Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "071670",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Optometry Levels B-D price only Tier 1 (exam only) services; non-exam optometry services not priced; Surgery tiers 1-3 at Level A are not defined on the schedule",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/071670.json",
+      "cost_usd": 0.4451,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          60,
+          80
+        ],
+        "behavioral": [
+          30,
+          40,
+          60,
+          80
+        ],
+        "dental": [
+          30,
+          40,
+          60,
+          80
+        ],
+        "vision": [
+          30,
+          40,
+          60,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "071700",
+      "organization": "Family Care Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Sliding Fee Scale (current patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Sliding Fee Scale (new patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Family Planning Only Sliding Fee Scale (current patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Family Planning Only Sliding Fee Scale (new patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Family Planning Only Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical & Optometry Sliding Fee Scale (current patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical & Optometry Sliding Fee Scale (new patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical & Optometry Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Medical & Optometry Sliding Fee Scale (current patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Medical & Optometry Sliding Fee Scale (new patients)",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "Medical & Optometry Sliding Fee Scale",
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-12-06 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "071700",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical & Optometry Sliding Fee Scale",
+          "values": [
+            30,
+            40,
+            60,
+            85,
+            115
+          ]
+        },
+        {
+          "oid": "071700",
+          "code": "headline_high",
+          "message": "Headline vision price is over $100.",
+          "row": "Medical & Optometry Sliding Fee Scale",
+          "values": [
+            30,
+            40,
+            60,
+            85,
+            115
+          ]
+        },
+        {
+          "oid": "071700",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "Behavioral Health Fee Scale",
+          "values": [
+            5,
+            33,
+            61,
+            91,
+            120
+          ]
+        },
+        {
+          "oid": "071700",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Column headers print 100%/80%/60%/40%/20%/0% DISCOUNT alongside the flat fees; the page does not say what charges the percent applies to (likely the additional charges for supplies, dentures/partials, eyeglasses), so not captured as a row; Above 200% FPG (0% discount): patient pays 100% of fees, with an estimate sent before the appointment",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/071700.json",
+      "cost_usd": 1.8702,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          60,
+          85,
+          115
+        ],
+        "vision": [
+          30,
+          40,
+          60,
+          85,
+          115
+        ],
+        "pharmacy": [
+          5,
+          7,
+          9,
+          11,
+          13
+        ],
+        "dental": [
+          35,
+          38,
+          42,
+          46,
+          50
+        ],
+        "behavioral": [
+          5,
+          33,
+          61,
+          91,
+          120
+        ],
+        "other": [
+          5,
+          14,
+          24,
+          34,
+          44
+        ]
+      }
+    },
+    {
+      "oid": "0718730",
+      "organization": "Community Health Center of Central Missouri",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "072100",
+      "organization": "Betty Jean KERR People's Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "072100",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "072100",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Behavioral health 201% column amounts (General Therapy/Psych $132-263 varies, Group Therapy $52, Psychiatric Evaluation $303, Psychological Testing $204, Adult EIT $240, Early Intervention Screening $60, SUD Residential $730, SUD partial Hospitalization $206, SUD Outpatient $145, Medication Management $204) - appear to be full charges above 200%; 'Fees to Pay' table lists Level E: 201% at $40 medical / $70 dental & podiatry and Level F >201% at 100% of bill, which conflicts with the main table (201% = 100% Pay); left out; $75.00 fee when proof of income not provided (in notes only)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/072100.json",
+      "cost_usd": 1.1191,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35
+        ],
+        "dental": [
+          50,
+          55,
+          60,
+          65
+        ],
+        "behavioral": [
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "072130",
+      "organization": "Northwest Health Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2198,
+      "headline": {}
+    },
+    {
+      "oid": "074020",
+      "organization": "Cross Trails Medical Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "074020",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Adjustments (all services received at this clinic)",
+          "values": [
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "074020",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental nominal fee for tier A: no dollar amount printed; Dental: select services sent to an independent lab only get a 10-30% discount (no per-tier breakdown); Medical text layer has a stray, invisible household-size-8 row ($0-3,340 ... $6,682+) that does not match the visible table; ignored",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/074020.json",
+      "cost_usd": 0.2144,
+      "headline": {
+        "medical": [
+          20,
+          65,
+          50,
+          25
+        ],
+        "dental": [
+          null,
+          50,
+          40,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "074400",
+      "organization": "Douglas County Public Health Services Group Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "074490",
+      "organization": "Ozark Tri-county Health Care Consortium",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "074490",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "074490",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy Non-Specialty Medication 'Slide 6' amounts ($25 for 89-day supply or less; $48 for 90-day supply or more) — no matching income tier defined; Insulin and injectable epinephrine at $5.00 for uninsured/underinsured under 200% FPL (separate program); Free HIV testing and PrEP-related office visits",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/074490.json",
+      "cost_usd": 0.1865,
+      "headline": {
+        "medical": [
+          30,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          30,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          30,
+          80,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          5,
+          10,
+          12,
+          14,
+          19
+        ]
+      }
+    },
+    {
+      "oid": "077200",
+      "organization": "Advocates for A Healthy Community Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "077470",
+      "organization": "The Rural Alliance for Better Family Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.145,
+      "headline": {}
+    },
+    {
+      "oid": "078000",
+      "organization": "Great Mines Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1309,
+      "headline": {}
+    },
+    {
+      "oid": "07E00214",
+      "organization": "East Central Missouri Behavioral Health Services, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E00214",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Xray per view",
+          "values": null
+        },
+        {
+          "oid": "07E00214",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Xray",
+          "values": null
+        },
+        {
+          "oid": "07E00214",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Optical 'Other Options' lens add-on prices by lens type, the same in every income tier (Hi-Index, Transitions, Anti-Reflective, Blue Blocker, Polarized, Safety) plus their full charges; Phase I Restorative percent wording ('25% per procedure') does not say whether it is the share paid or the discount; transcribed as share paid",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E00214.json",
+      "cost_usd": 0.3086,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          20,
+          30,
+          35,
+          40
+        ],
+        "vision": [
+          30,
+          45,
+          50,
+          55
+        ],
+        "dental": [
+          40,
+          50,
+          55,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "07E00251",
+      "organization": "HCC Network",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "07E00251",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E00486",
+      "organization": "Ozarks Resource Group",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E00486",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.5278,
+      "headline": {}
+    },
+    {
+      "oid": "07E01041",
+      "organization": "Preferred Family Healthcare, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E01084",
+      "organization": "Compass Health, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01084",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E01084",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medical full fee/same day fees: New Patient fee varies (Same Day Fee $180); Established fee varies (Same Day Fee $110); Vision: Basic Glasses starting at $32; New Patient Same Day Fee $140; Established Same Day Fee $85; Dental Same Day Fee: 80% of full fee charge; Dental items ineligible for discount (full fee charge): Periodic exam $81; Limited oral evaluation, problem focused $117; Comprehensive oral evaluation $137; X-rays add $50; Behavioral full fees: Therapy Evaluation/Individual Therapy $175-$334 (Same Day Fee $120); Group Therapy $67 (Same Day $60); Psychiatric Evaluation $229-$615 (Same Day $250); Follow Up Psychiatry Visit $148-$523 (Same Day $130)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01084.json",
+      "cost_usd": 0.3152,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "vision": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80
+        ],
+        "behavioral": [
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "07E01094",
+      "organization": "South Central Missouri Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E01164",
+      "organization": "Fordland Clinic, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1551,
+      "headline": {}
+    },
+    {
+      "oid": "07E01179",
+      "organization": "Kansas City Care Clinic",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01179",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-08-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E01179",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "DENTAL Payment",
+          "values": [
+            50,
+            75,
+            100,
+            125
+          ]
+        },
+        {
+          "oid": "07E01179",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ryan White Patient Sliding Fee Discount schedule (separate program): Medical/Behavioral None, $20, $25, $30; Dental None, $75, $100, $125; full charge above 200% with same-day $125/$150; Ryan White annual cap on charges for HIV-related services (0%, 5%, 7%, 10% of gross annual income by income band); Additional dental services: sliding fee pricing available on request, amounts not printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01179.json",
+      "cost_usd": 1.0321,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "dental": [
+          50,
+          75,
+          100,
+          125
+        ]
+      }
+    },
+    {
+      "oid": "07E01222",
+      "organization": "Hope Family Care Center LLC",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E01462",
+      "organization": "Aids Project of the Ozarks",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01462",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Payment Amount (Non Ryan White Sliding Fee Scale)",
+          "values": null
+        },
+        {
+          "oid": "07E01462",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Payment Amount",
+          "values": null
+        },
+        {
+          "oid": "07E01462",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E01462",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-03-04 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E01462",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ryan White Sliding Fee Scale (people with HIV, up to 300% FPG: $10/$20 per service) excluded as separate program",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01462.json",
+      "cost_usd": 2.2324,
+      "headline": {
+        "medical": [
+          0,
+          10,
+          80,
+          65,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "07E01515",
+      "organization": "St. Louis County, Missouri",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

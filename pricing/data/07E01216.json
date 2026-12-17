@@ -1,0 +1,101 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Slide A (Below 100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B (101% - 124%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Slide C (125% - 149%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide D (150% - 200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "MEDICAL and BEHAVIORAL HEALTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "copay",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "MEDICAL and BEHAVIORAL HEALTH",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "copay",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "unit": "copay",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL HIGH PRODUCTION",
+      "type": "percent_discount",
+      "amounts": [
+        75,
+        65,
+        50,
+        40
+      ]
+    },
+    {
+      "service": "lab",
+      "item": "MEDICAL LABS",
+      "type": "percent_discount",
+      "amounts": [
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true
+    }
+  ],
+  "notes": "Schedule titled 'Allways Community Health Center - 2026 Sliding Fee Scale'. Above 200% FPG (Slide E) pays full fee. No effective date printed; date taken from the '2026' in the title and file name.",
+  "source_page": 1,
+  "oid": "07E01216",
+  "organization": "Atchison Community Health Clinic, Inc.",
+  "status": "verified",
+  "source_url": "https://irp.cdn-website.com/924a97cc/files/uploaded/Sliding+Fee+Schedule+2026_Current.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "8c60ecfc592438da2ded3af050e903f3a27f8d963ce2fdb07c19b06c45d0591b",
+  "found_on": "https://www.achc-ks.org/fees",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/KS-verify.json"
+}

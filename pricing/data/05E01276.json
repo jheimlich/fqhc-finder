@@ -1,0 +1,124 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Class 1 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Class 2 101-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "Class 3 126-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "Class 4 151-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "Class 5 176-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical & Behavioral Health Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        70,
+        60,
+        50,
+        40
+      ],
+      "primary": true,
+      "note": "Class 1 pays nominal fee $15; Classes 2-5 pay 30%, 40%, 50%, 60% of charges. Families at or under 100% FPL are charged a nominal fee for medical visits.",
+      "unit": "Lowest level: $15 nominal fee; other levels: % off charges. Doesn't cover immunizations (except flu and Tdap), hospital physician charges or implant birth-control supplies"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical & Behavioral Health Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        15,
+        70,
+        60,
+        50,
+        40
+      ],
+      "primary": true,
+      "note": "Class 1 pays nominal fee $15; Classes 2-5 pay 30%, 40%, 50%, 60% of charges.",
+      "unit": "Lowest level: $15 nominal fee; other levels: % off charges"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        20,
+        15,
+        10,
+        5
+      ],
+      "primary": true,
+      "note": "Class 1 pays nominal fee $40, which covers oral exam, adult and child prophylaxis, and fluoride application. Classes 2-5 pay 80%, 85%, 90%, 95% of charges. Any radiology or additional services will be optional, and patient will receive 20% discount.",
+      "unit": "Lowest level: $40 nominal fee covers exam, cleaning and fluoride; X-rays and other services cost extra (20% off); other levels: % off charges"
+    },
+    {
+      "service": "other",
+      "item": "Hospital Services",
+      "type": "percent_discount",
+      "amounts": [
+        50,
+        45,
+        40,
+        30,
+        20
+      ],
+      "primary": true,
+      "note": "Printed as 50%, 55%, 60%, 70%, 80% Payment for Classes 1-5.",
+      "unit": "% off hospital service charges"
+    }
+  ],
+  "notes": "Source: 2026 Sliding Fee Discount Schedule image (Effective 1/1/26), with medical & behavioral, dental and hospital services tables; the sliding-fee-scale web page (https://sichc.org/sliding-fee-scale/) repeats the same schedule. For family units more than eight members, add $5,680 for each additional member. No discount for income exceeding 200% FPL. Medical & behavioral sliding fee does not apply to hospital physician charges and immunizations (except flu vaccine and diphtheria/tetanus/pertussis); injection and vaccine administration fees are included under the fee schedule. Sliding fee does not apply to supply costs of implantable birth control methods. Hospital Services table Class 2 income range for family size 1 is printed as $12,881-$16,100, inconsistent with the other tables.",
+  "source_page": 1,
+  "oid": "05E01276",
+  "organization": "Southern Indiana Community Health Care, Inc",
+  "status": "verified",
+  "source_url": "https://sichc.org/wp-content/uploads/2026/03/2026-Sliding-Fee-Schedule-with-Dental.png",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "bd0a8f80320a95cacdf76cf4d728301ca42be854b2c0fc205dc2604209d463db",
+  "found_on": "https://sichc.org/payment-options/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/IN-verify.json"
+}

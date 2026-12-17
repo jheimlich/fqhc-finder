@@ -1,0 +1,160 @@
+{
+  "effective": "2026-12-16",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Slide A (100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B (133% FPL)",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide C (150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide D (up to 200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit",
+      "type": "flat",
+      "amounts": [
+        30,
+        45,
+        55,
+        60
+      ],
+      "note": "Primary Care Labs are included in the Slide Fee; Pap Smears are an additional charge. Slide E (over 200% FPL): 100%",
+      "primary": true,
+      "unit": "per visit; primary care labs included, Pap smears extra"
+    },
+    {
+      "service": "medical",
+      "item": "Nurse Visit",
+      "type": "flat",
+      "amounts": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "note": "Slide E: 100%"
+    },
+    {
+      "service": "lab",
+      "item": "Labs, Level I",
+      "type": "flat",
+      "amounts": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "unit": "per lab; specialty labs extra",
+      "note": "Specialty labs are an additional charge. Slide E: 100%",
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Labs, Level II",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "unit": "per lab",
+      "note": "Specialty labs are an additional charge. Slide E: 100%"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        50,
+        55
+      ],
+      "note": "Slide E: 100%",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "cost_plus",
+      "amounts": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "unit": "fill fee + cost of Rx",
+      "note": "Slide E (over 200% FPL): $12 fill fee + cost of Rx",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "percent_discount",
+      "types": [
+        "cost_plus",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        40,
+        30,
+        20
+      ],
+      "note": "Slide A printed as \"$40 + supply cost\"; Slide E: 100%",
+      "primary": true,
+      "unit": "lowest income level: $40 + supply cost; other levels: % discount off full fee"
+    },
+    {
+      "service": "medical",
+      "item": "Procedures",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        40,
+        30,
+        20
+      ],
+      "note": "Slide E: 100%"
+    },
+    {
+      "service": "other",
+      "item": "Administration of Ketamine",
+      "type": "flat",
+      "amounts": [
+        105,
+        155,
+        188,
+        215
+      ],
+      "note": "Slide E (over 200% FPL): $275"
+    }
+  ],
+  "oid": "0818490",
+  "organization": "Southwest Utah Community Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://www.familyhc.org/access-to-care",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "69b627946544c40479f701075ad2e4cca6248a66e0ec577051770a5612d3bd36",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/UT-verify.json"
+}

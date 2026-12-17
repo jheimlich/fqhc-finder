@@ -1,0 +1,58 @@
+{
+  "state": "CT",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-CT.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "013370",
+      "01E01129"
+    ]
+  },
+  "results": {
+    "011260": {
+      "oid": "011260",
+      "organization": "Community Health Services, Incorporated",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the 'Slide Discount Eligibility' table on page 2 of the CHS Hartford financial application. All tier bounds match the source: A <=100%, B 101-125%, C 126-150%, D 151-200%, and E (over 200%) pays full charge. All 10 rows match the source too: medical 20/40/60/80, dental most procedures 30/40/50/60, dentures 500-800, crowns etc. 200-500, extractions, occlusal guard, scaling and fillings each 60/70/80/90, cleaning of dentures 20/20/30/35, and sealants 10/15/20/25. The units (per quadrant, per tooth) and service filing are also correct. There is no printed effective date (that field is a blank to fill in) and no printed poverty-guideline year. The only date is 'Revised 01/31/2022'; page 1 says 'Rev 5-7-18', and the upload path is 2023/03. Each of these is more than 3 years before today (2026-12-16), so under R2 it is stale and REJECTED. The 'Expiration Date' is also a blank to fill in per patient, not an end date for the schedule, so expires is empty. If a newer version is found: the dental headline 'Most procedures' should get unit 'additional lab fees may apply', because that condition is currently only in the note, which patients never see.",
+      "triage": ".cache/pricing/triage_CT/011260.md",
+      "cost_usd": 0.0964,
+      "checked": "2026-12-16",
+      "reason": "Stale: form revised 01/31/2022 and no poverty-guideline year printed, so it is over 3 years old. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "ec3c7e4478023c9d1e79a9963070101d6981242a8a0b5aab8a9c02335b976488"
+    },
+    "013370": {
+      "oid": "013370",
+      "organization": "First Choice Health Centers, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Source: a one-page PDF with the same schedule printed twice. The two copies are identical.\n\nTiers: A 0–100%, B 101–134%, C 135–167%, D 168–200%, E 201%+ (Full Fee). I checked the dollar cutoffs against 2024 poverty guidelines: for a household of 1, 15,060 is 100%, 20,180 is 134%, 25,150 is 167% and 30,120 is 200%. All bounds are correct.\n\nAmounts for A–D all match:\n- Medical: 25/35/45/55\n- BH: 15/25/35/45\n- Dental: 30/40/50/60\n- Telehealth: 15/25/35/45\n- Telephonic: 15/25/35/45\n\nLevel A is labeled \"Nominal Charge\", and the draft shows the printed $25/$15/$30, not $0. No printed conditions (minimums, labs extra, new vs. established patient) apply to the headline prices, and there's no \"nominal fee plus %\" structure.\n\nService filing is correct: BH is filed as behavioral, and Telehealth/Telephonic are filed as other and are not headlines.\n\nThis is the center's own general schedule, not a Title X, Ryan White or county program's scale. No end date is printed. The effective date 2024-08-01 comes only from the file name (\"effective-8.1.2024\"). Since the poverty-guideline year is 2024, R2 allows it with the \"may be out of date\" label.",
+      "triage": ".cache/pricing/triage_CT/013370.md",
+      "cost_usd": 0.0824,
+      "checked": "2026-12-16",
+      "reason": "All 20 amounts and tier bounds match the source. The 2024 schedule falls within R2's 3-year window and has no printed end date.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "f94f78a636c495d67b8f957b0d747217ba5f8096e89aba9d1620ee5b8dd087ff"
+    },
+    "01E01129": {
+      "oid": "01E01129",
+      "organization": "Intercommunity Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked the text of page 2 (English) and page 4 (Spanish). Both print the same numbers.\n\n- **Tiers:** A ≤100%, B >100–125%, C >125–150%, D >150–175% and E >175–200% match the FPG Range row. F (>200%, 0% discount) is correctly left out. The dollar limits (for example, family of 4: $33,000, $41,250, $49,500, $57,750 and $66,000) are exactly 100%, 125%, 150%, 175% and 200% of $16,500, with lower bounds $1 above each limit.\n- **Amounts:** Column A is a nominal fee of $18.00 per service, so the flat 18 is right. B–E are 80%, 60%, 40% and 20% discounts, matching the draft. The unit \"per service\" matches the printed text.\n- **Conditions:** None printed on the headline price.\n- **Date:** No effective date or end date is printed. The schedule is 'Based on 2026 Federal Poverty Guidelines', so fpg_year 2026 is correct and the 2026-01-01 effective date is a reasonable guess. It is current under R2.\n- **Program:** This is the center's general Health Center sliding fee schedule, not a Title X, Ryan White or county program scale.\n\nFlagged concerns:\n- The '$18 Nominal Fee*' asterisk has no matching footnote on the schedule page. The application pages have a starred note: the financial form must be completed every year. This is harmless.\n- The service line is not named ('Health Center patients'). Filing it as a single medical row is reasonable.",
+      "triage": ".cache/pricing/triage_CT/01E01129.md",
+      "cost_usd": 0.1004,
+      "checked": "2026-12-16",
+      "reason": "Tiers, the $18 nominal fee and the 80/60/40/20% discounts match the English and Spanish schedules (2026 FPG). No end date is printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "66453b4586941cedfbd8551d8fef1c75e57e4163296922b0586b1e5b8bf7c569"
+    }
+  }
+}

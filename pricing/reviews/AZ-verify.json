@@ -1,0 +1,152 @@
+{
+  "state": "AZ",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-AZ.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "090130",
+      "090160",
+      "091300",
+      "099420",
+      "09E00001",
+      "09E00421",
+      "09E01456"
+    ]
+  },
+  "results": {
+    "090130": {
+      "oid": "090130",
+      "organization": "Sunset Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental Payment - Level 1 Preventative Se: unit \"$20 nominal fee for Level 1 preventive services at lowest level; higher levels pay 50-80% of total charges; outside lab fees extra\""
+      ],
+      "notes": "I read the image-only PDF visually (pdftotext returned no text). The English and Spanish pages print the same numbers.\n\nTier bounds, using the 2026 guideline of $15,960 for one person:\n- 20,109 is 126%, which the flyer uses as its level.\n- 23,939, 27,929 and 31,919 are each one dollar under 150%, 175% and 200%, so 150/175/200 is right.\n\nFees:\n- Medical and Behavioral Health are $15/$20/$33/$38/$43. Both match, and the flyer says \"per visit\".\n- Obstetrics is $400 to $800 and matches. It is filed under medical and is not a headline, which is correct.\n- Dental: the lowest level shows $20 for Level 1 preventive services and $60 for Level 2 services. The other levels print 50/60/70/80%. Patients pay that share of the charges, since the flyer says \"Dental discounts range between 20-50% of the total charges\". The draft converts these to 50/40/30/20% off, which is correct; read the other way, higher incomes would get bigger discounts.\n\nThe fix adds the missing dental unit with the condition the flyer prints: patients pay the full cost of outside lab work on top of the nominal fee.\n\nDates: the flyer says \"Revised date 02/23/2026\" and uses 2026 poverty guidelines, so the effective date 2026-02-23 is a reasonable reading. No end date is printed. This is the center's own general Medical and Dental schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_AZ/090130.md",
+      "cost_usd": 0.1403,
+      "checked": "2026-12-16",
+      "reason": "All numbers and bounds match the 2026 flyer. The dental headline needs a unit naming Level 1 preventive services and saying outside lab fees are extra.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "8404e284e19defc7ed2735b50ab5e03af2449a0b0ec45adaeecae77ff42270d3"
+    },
+    "090160": {
+      "oid": "090160",
+      "organization": "El Rio Santa Cruz Neighborhood Health Center Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Dental: unit \"0-100% FPL: $25 nominal fee plus lab/supply costs; higher levels are % off full fee\""
+      ],
+      "notes": "Read from a single-page poster image. Tiers: 0-100, 101-133, 134-150, 151-175 and 176-200% FPL. The 1-person row starts at $15,960 for 100%, so the bounds are 100/133/150/175/200. 'Over 200% FPL: No Discount' cannot be shown in our format and is correctly left out. Every amount matches the source: dental $25+lab/supply / 50/40/30/20%; lab/BHC/wellness $1/5/10/15/20; pharmacy 90-day $10/15/16/20/21 and 30-day $5/10/11/15/16; medical/specialty/vision row $15 nominal/26/30/40/50; OB package 450/700/800/1000/1500; office procedures 25/100/150/200/275; minor surgery 100/550/850/1100/1200; major surgery 250/1500/1600/1800/2000; birth control $25 ($15 Depo) / 50/40/30/20%. Headline choices: medical = fees[6] (general medical visit, $15 nominal fee, not $0); lab = fees[3]; pharmacy = 30-day row; vision and other = fees[6] row copies. For behavioral, the checks disagreed. I kept fees[7] (Specialty Behavioral Health, $15-$50) as the headline. The alternative, fees[2] (Primary Care BHC, $1-$20), is cheaper, so keeping the higher price avoids understating cost. The reviewer may prefer BHC. Dental's lab/supply condition is now in unit. The Depo $15 detail is only on a non-headline row, so no fix is needed. Effective 2026-03-01 with 2026 FPG and no printed end date. This is the center's general schedule. The Ryan White SIA box and caps at the bottom are a separate section and were not transcribed.",
+      "triage": ".cache/pricing/triage_AZ/090160.md",
+      "cost_usd": 0.1452,
+      "checked": "2026-12-16",
+      "reason": "All amounts and FPL tiers match the poster. The dental headline needed a unit saying lab/supply costs are extra at 0-100%.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "59fd7024c019d54f8b82cac03a4d611e2d4edcce84483937e43b2cc6739efae1"
+    },
+    "091300": {
+      "oid": "091300",
+      "organization": "Canyonlands Community Health Care",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked with pdftotext against all three cached PDFs.\n\n**Income levels:** All three schedules use the same income levels: 100%, 101–133%, 134–166% and 167–200% FPG. Level E (above 200%) gets no discount. The draft's maxes of 100/133/166/200 are correct.\n\n**Medical/behavioral:** One combined schedule, effective 02-01-2025 and based on the 2025 Federal Register poverty guidelines. It prints Payment A $10 (nominal), B $30, C $40, D $50. Both rows match.\n\n**Dental (effective 08-01-2025):**\n- Preventive: $55/$65/$75/$85 per appointment. Matches, and the row's unit says \"per appointment\".\n- Non-laboratory: $55/$65/$75/$85. Matches.\n- Outside laboratory: A $55 nominal, then B 40%, C 35% and D 30% discounts. The draft's mixed types match. The note that lab costs must be paid in full first is in that row's note, which isn't a headline.\n- Dental supply fees not listed may be extra; the source prints this only on the additional-services sections, not on the preventive headline.\n\n**No changes needed:**\n- No printed conditions apply to the medical or preventive dental headline prices.\n- No printed end or expiry date. The 2025 guidelines are within 3 years, so under R2 the site shows \"may be out of date\"; no fix needed.\n- These are the center's own general schedules, not a special program's scale.\n\n**Not captured (fine to leave out):**\n- The pharmacy schedule prints no dollar amounts: price depends on the drug, with a $4 minimum.\n- Dental patients at 200% FPL and over get a 20% discount if they pay in full on the day of the visit.\n\n**For the reviewer:** The draft's effective date is 2025-02-01 (medical). The dental schedule is effective 2025-08-01.",
+      "triage": ".cache/pricing/triage_AZ/091300.md",
+      "cost_usd": 0.1095,
+      "checked": "2026-12-16",
+      "reason": "All tier bounds and amounts match the 2025 medical/behavioral and dental schedules. There is no printed end date, and the 2025 guidelines are within 3 years.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "31449afd7ae995ed5cdee744610ed76e36086cb16815869a41bd1d8db1a04740"
+    },
+    "099420": {
+      "oid": "099420",
+      "organization": "Yavapai County Government Prescott",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Primary Medical Care Fees: unit \"per visit; lab tests (at a contracted lab, discounted) and in-house procedures extra\"",
+        "fees[6] Pharmaceutical Services Fees: unit \"per medication; drugs on the CHCY formulary only\"",
+        "fees[11] Preventive/Emergency/Diagnostic Dental F: unit \"$50 at 100% FPL or below; above that you pay 60%/70%/80% of the full fee\""
+      ],
+      "notes": "I checked the draft line by line against the text of sliding-fee-scale-4-1-2026.pdf. The page images didn't save: the pages folder doesn't exist, and creating it needed approval.\n\n**Schedule facts**\n- Effective April 1, 2026, based on the 2026 federal poverty guidelines. No end date is printed.\n- This is the center's own general schedule. Title X is only one section of it, so R3 doesn't apply.\n\n**Tier bounds**\n- Levels are A ≤100%, B 101–133%, C 134–166%, D 167–200%, E 201–250%, F over 250%.\n- The tier_bounds flag is not a problem. Level E really exists, and the Title X rows have prices there ($65/$80/$250). For the other rows, E and F share one \"full price\" cell, so leaving E blank is correct.\n\n**Amounts**\n- Every amount matches the source:\n  - medical 35/45/55/65\n  - in-house procedures 50/60/70/80\n  - Title X 0/35/45/55/65, 0/50/60/70/80 and 0/80/150/200/250\n  - behavioral health 10/15/20/25\n  - pharmacy 10/12/14/16\n  - forms 16/18/20/22\n  - obstetrics packages 1024/1154/1284/1414, 2024/2154/2284/2414 and 2124/2254/2384/2514\n  - dental $50/$50/$75/$100/$75/$100/$75/$100 at level A, then 60%/70%/80% for B–D\n- The dental fee schedule (8/1/2025) confirms that \"60% fee\" means the patient pays 60% (for example, $77 becomes $46.20). So recording it as 40/30/20% off is right.\n\n**Headlines and fixes**\n- The headline rows are right: medical, behavioral, pharmacy, other and dental. The $0 Title X rows are not headlines.\n- I set units on three headlines to carry their printed conditions:\n  - Medical: lab tests at a contracted lab (discounted) and in-house procedures are charged extra.\n  - Pharmacy: formulary drugs only.\n  - Dental: explains the $50 level-A fee and the share paid at the other levels.\n\n**For the reviewer**\n- Level E shows \"ask the center\" for the medical, behavioral, pharmacy and forms rows. The source says full price there, so that's slightly vague but not wrong.\n- The extra dental and self-pay documents are not transcribed beyond the notes. That's acceptable.",
+      "triage": ".cache/pricing/triage_AZ/099420.md",
+      "cost_usd": 0.1914,
+      "checked": "2026-12-16",
+      "reason": "Every amount and tier bound matches the 4/1/2026 schedule. Headline units now name the printed conditions: labs extra, formulary drugs only, dental share paid.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "b6591c91f255f94ef0978f1fc8c30324fd66d869c745b5e3b4771cf982c9aec4"
+    },
+    "09E00001": {
+      "oid": "09E00001",
+      "organization": "Wesley Community Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Administration fee - Follow up vist (inc: blanked levels 4 (printed [15])",
+        "fees[0] Administration fee - Office Visit (inclu: unit \"per office visit (incl. telemed); full price at 201-250% FPG\"",
+        "fees[9] Administration fee - Labs, Procedures an: unit \"lab-only visit, specialty labs not included; full price at 201-250% FPG\"",
+        "fees[18] Administration fee - Rentina Vue: unit \"retinal imaging (RetinaVue); full price at 201-250% FPG\"",
+        "fees[22] Counseling - Individual Intervention: unit \"per individual counseling session; full price at 201-250% FPG\"",
+        "fees[27] OCP: unit \"birth control pill refill only (family planning lab-only visit)\""
+      ],
+      "notes": "I checked all 34 rows, cell by cell, against the English PDF from 02.01.2026 (5fde3bc791), and every amount matches. The Spanish copy from the same date (0d3502787e) matches too, with one exception: \"Follow up visit\" Code 3 is $15 in English but $16 in Spanish. Under the rule that two copies must agree, I blanked that cell. It isn't a headline row.\n\nTiers: The column headers read Under 100%, 101-125, 126-150, 151-200 and 201-250, with Code 5 over 250%. The dollar limits match the 2026 HHS guidelines ($15,960 for a household of 1, so fpg_year 2026 is correct).\n\nThe tier_bounds flag doesn't apply here. This schedule really does have a 201-250% level, Code 4. Most services are \"Full price\" at that level. Family planning and the private-stock flu shot still slide there. Code 4 \"Full price\" cells are null, so patients would see \"ask the center\". The units on the headline rows now say \"full price at 201-250% FPG\".\n\nEffective 2026-02-01, and no end date is printed. This is the center's general schedule. Only the Title X family-planning sections are program-specific, so R3 doesn't apply to the whole schedule.\n\nHeadlines: medical office visit $40-55, lab-only fee, RetinaVue, and individual counseling all look reasonable. The two behavioral primary_mismatch flags are a judgment call: Individual Intervention ($20-35) is a sensible headline. Initial Assessment ($35-50) would be the other option.\n\nThe pharmacy headline is OCP, a family-planning pill refill ($0/2/4/6/8). It's printed as $0 at Code 0, so there's no hidden nominal fee. I added a unit so patients don't read it as a general pharmacy price. The reviewer could instead demote it, which leaves no pharmacy headline.\n\nOther details:\n- The Spanish copy cites the 2024 Federal Register link and \"$5,380 per additional person\", but its income table matches the 2026 English figures. It's a stale footnote, not a price conflict.\n- The 05.01.2024 file is superseded.\n- No expiry date, so `expires` is blank.",
+      "triage": ".cache/pricing/triage_AZ/09E00001.md",
+      "cost_usd": 0.2149,
+      "checked": "2026-12-16",
+      "reason": "Every amount matches the English source. The Spanish copy prints the follow-up visit at $16 for Code 3 vs $15, so that cell is blanked. Units explain Code 4 \"Full price\".",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "50edc832561375171e5957866e4ffa6b7af10a25bffec28f2beedf2dca976e01"
+    },
+    "09E00421": {
+      "oid": "09E00421",
+      "organization": "Terros Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against the source PNG.\n\nTiers: the headers print 0-100%, 101-125%, 126-150%, 151-175%, 176-200% and Above 200% (No Discount). The draft's bounds of 100, 125, 150, 175 and 200 match.\n\nFees: Office Visit (listed for Medical, Behavioral Health/Psychiatry and Assessment) is $0/$5/$6/$8/$10, filed as a headline under both medical and behavioral. That is correct because the source lists both. Group Visit is $0/$1/$2/$4/$5, filed as other and not a headline. All amounts match and are in order.\n\nConditions: none are printed (no minimums, lab extras or new/established split), so no unit text is needed.\n\nDate: there is no effective date, only \"BOD Approved 01/26/2026\", which the draft uses. The poverty-guideline year is 2026, and there is no printed end date. This is the center's general Sliding Fee Discount Program, not a Title X, Ryan White or county scale.\n\nThe row_missing flags only reflect the two transcriptions filing the same rows differently. The final rows match the source.\n\nReviewer caution: the household-size dollar table is badly inconsistent. Values are out of order across columns and family sizes (e.g. 0-100% for size 2 is $27,860 but size 3 is $21,320). There are typos ('At or Blow', 'At or Discount'), and the per-person add-on of $21,360 at 176-200% is implausible. The image looks machine-generated or garbled. We don't publish those dollar limits, and the percentage headers and fee amounts are clean, so I approved. You may still want to confirm the fees with Terros, or find a text/PDF version of the schedule.",
+      "triage": ".cache/pricing/triage_AZ/09E00421.md",
+      "cost_usd": 0.0926,
+      "checked": "2026-12-16",
+      "reason": "Tiers, fees and service filing match the 2026 image; the income dollar table is garbled, but the percentage tiers and fee amounts are clear.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "ccdc1074b253c7a2cc954c8c08413e32c4a9fa6b4dbcd977bb68645a507acca1"
+    },
+    "09E00448": {
+      "oid": "09E00448",
+      "organization": "Valle del Sol, Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against the source image. Title: '2026 Sliding Fee Discount Schedule'. The fee row reads only 'Fee': $15.00 (0-100% FPL), $25.00 (101-150%), $35.00 (151-175%), $45.00 (176-200%), and 'No Discount' over 200%. The draft's amounts and tier bounds (100/150/175/200) match. The 1-person annual limits (15,960 / 23,940 / 27,930 / 31,920) match 100/150/175/200% of the 2026 poverty guideline, so fpg_year 2026 is correct. There is no printed end date, so nothing has expired. There is no printed effective date either; 2026-04-01 comes only from the file name 'April26_SFS', which is plausible. This is the center's own general scale, not a Title X, Ryan White or county program. The one problem is that no service is named anywhere on the schedule. The draft files the fee under 'medical' as a guess. Valle del Sol is largely a behavioral health provider, so that guess could mislead patients. Under R4 this is CONTACT. Only the image was cached, so I could not check the found_on page text for a service name. If the reviewer can confirm on that page that the fee is for medical visits, the draft can otherwise be approved as it is.",
+      "triage": ".cache/pricing/triage_AZ/09E00448.md",
+      "cost_usd": 0.0803,
+      "checked": "2026-12-16",
+      "reason": "Fees and FPL bands match the source, but the schedule never says which service the $15/$25/$35/$45 fee covers. Rule R4 applies.",
+      "ask": "Which services the $15/$25/$35/$45 sliding fees cover (medical, behavioral health, dental, or all visits), what each fee includes, and the date this schedule took effect.",
+      "verdict": "CONTACT",
+      "draft_sha": "859cbcd8a91de2f14069a662b59a831c8a40d8ff606ab1c5586a97516e2f3499"
+    },
+    "09E01456": {
+      "oid": "09E01456",
+      "organization": "Black Canyon Community Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Lab and radiology: unit \"$10 at level A; levels B–E are $10 plus 20%/40%/60%/80% (percentage basis not stated): ask the center\"",
+        "fees[2] Dental (by referral): unit \"per visit, by referral to an outside dentist; pay at our front desk\"",
+        "fees[3] OB/GYN (by referral): unit \"by referral; $20 at level A, levels B–E $20 plus 20%/40%/60%/80% (basis not stated): ask the center\""
+      ],
+      "notes": "I read the cached HTML (blackcanyonhealth.com/sliding-fee-discount-program).\n\nTiers: the source prints A 0–100%, B 101–125%, C 126–150%, D 151–175% and E 176–200%, so the draft's max_fpg values 100/125/150/175/200 are right. The dollar income limits (for example, household of 1: $15,960 / $19,950 / $23,940 / $27,930 / $31,920) match those percentages.\n\nFee amounts all match the source:\n- Primary care: $20/25/30/35/40.\n- Dental (by referral): $30/45/60/75/90.\n- Lab and radiology: $10 at level A; levels B–E printed as \"$10 + 20%/40%/60%/80%\".\n- OB/GYN (by referral): $20 at level A; levels B–E printed as \"$20 + 20%/40%/60%/80%\".\n\nThe draft correctly leaves lab and OB/GYN levels B–E blank. Per check 4, I added `unit` text explaining the flat-plus-percentage structure. Service filing and headline flags are right: primary care is the medical headline, and OB/GYN is a non-headline medical row. No row shows a misleading $0. The page's general condition (\"nominal fee or full charge, whichever is less\") applies to every row, so I put it in the notes rather than in each `unit`.\n\nDate: no effective date and no end date are printed. The heading is \"2026 sliding fee scale\", based on the 2026 Federal Poverty Guidelines, so fpg_year 2026 is right and it is current under R2. The effective date of 2026-01-01 is the draft's guess; the reviewer may want to keep or clear it.\n\nScope: this is the center's own general schedule, not a special program's scale.\n\nOptional follow-up for the monthly contact list: ask the center what the 20–80% in the lab and OB/GYN rows is a percentage of.",
+      "triage": ".cache/pricing/triage_AZ/09E01456.md",
+      "cost_usd": 0.1384,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tiers match the source. Lab levels B–E are already blank; added unit text explaining the $10-plus-percentage structure and the dental referral condition.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "71ecbe230a1d684d9314c40e6738ca1ff9ca29fafa47907b5dc08cd3d3ae7119"
+    }
+  }
+}

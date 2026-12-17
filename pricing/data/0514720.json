@@ -1,0 +1,124 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Tier 1",
+      "max_fpg": 100
+    },
+    {
+      "label": "Tier 2",
+      "max_fpg": 125
+    },
+    {
+      "label": "Tier 3",
+      "max_fpg": 175
+    },
+    {
+      "label": "Tier 4",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        15,
+        20,
+        35
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        30,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental (no tooth replacement)",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        80
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Lab (tooth replacement)",
+      "type": "cost_plus",
+      "amounts": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "note": "fee plus lab charge"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Optical (Frames and Lenses)",
+      "type": "flat",
+      "amounts": [
+        45,
+        60,
+        75,
+        90
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "cost_plus",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Printed as '340B Drug Cost' at every tier, including self pay (201%+)",
+      "primary": true,
+      "unit": "you pay the drug's 340B cost (no set dollar amount printed)"
+    }
+  ],
+  "notes": "2026 Sliding Fee Discount Scale based on monthly gross income. Patients above 200% FPG (Tier 5, Self Pay) pay full price (100%), except pharmacy, which is 340B drug cost. No effective date printed; the year 2026 comes from the title.",
+  "source_page": 1,
+  "oid": "0514720",
+  "organization": "Raphael Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://raphaelhc.org/wp-content/uploads/SLIDING-FEE-SCALE-2026-1.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "02b1aff3c83c9d509a46407bfc44ffd11f21a93cce7258adf86b645dfd40db27",
+  "found_on": "https://raphaelhc.org/federal-sliding-scale-discount-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/IN-verify.json"
+}

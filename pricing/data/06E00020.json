@@ -1,0 +1,97 @@
+{
+  "effective": "2026-01-28",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Level A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level B",
+      "max_fpg": 139
+    },
+    {
+      "label": "Level C",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level D",
+      "max_fpg": 175
+    },
+    {
+      "label": "Level E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "New Patient Pays",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        70,
+        90
+      ],
+      "note": "2026 Primary Care Sliding Fee Scale"
+    },
+    {
+      "service": "medical",
+      "item": "Established Patient Pays",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        70,
+        90
+      ],
+      "primary": true,
+      "note": "2026 Primary Care Sliding Fee Scale"
+    },
+    {
+      "service": "behavioral",
+      "item": "New Patient Pays",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "note": "2026 Sliding Fee Scale for Behavior Health"
+    },
+    {
+      "service": "behavioral",
+      "item": "Established Patient Pays",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "primary": true,
+      "note": "2026 Sliding Fee Scale for Behavior Health"
+    }
+  ],
+  "notes": "Sliding fee discount offered based on income to patients who are insured, uninsured and underinsured. Level F (>200% FPL) pays full charge. Combined with the separate 2026 Behavioral Health Sliding Fee Scale (https://stthomaschc.org/wp-content/uploads/2026/02/2026-Behavioral-Health-Sliding-Fee-Scale-01-28-26.pdf). The two documents print slightly different income limits for 5-person households (primary care $38,860 vs behavioral $38,680 at 100%) and different add-on amounts per extra person over 8 ($5,500 vs $5,380). No effective date printed; date taken from file names (01-28-26).",
+  "oid": "06E00020",
+  "organization": "St. Thomas Community Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://stthomaschc.org/wp-content/uploads/2026/02/2026-Sliding-Fee-Scale-01-28-26-v2.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "a3315b431cbfb8a230cabe671746c7ce6734dc3cb42e7825ea810c9a094775c9",
+  "found_on": "https://www.stthomaschc.org/payment/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/LA-verify.json"
+}

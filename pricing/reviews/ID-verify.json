@@ -1,0 +1,69 @@
+{
+  "state": "ID",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-ID.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "101530",
+      "10E00721",
+      "10E01181"
+    ]
+  },
+  "results": {
+    "101530": {
+      "oid": "101530",
+      "organization": "Coeur d'Alene Tribal Health Authority",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical: unit \"per visit; referral labs billed separately by the outside lab\"",
+        "fees[2] Dental: unit \"per visit; covered services only (excludes crowns, dentures, implants, molar root canals)\"",
+        "fees[6] Pharmacy 30 - day supply: unit \"30-day supply; listed drugs only\""
+      ],
+      "notes": "What I checked:\n- **Fees:** I compared all 8 rows × 4 levels with page 1 of the Sliding Fee Application. They also match the repeated table in the payment contract on page 4. All 32 amounts agree, are in rising order, and are filed under the right services. The headline rows are fine.\n- **Tier bounds (from the separate Income Guidelines 2026 PDF):** The Nominal maximum is $15,960 for 1 person plus $5,680 per extra person. That is consistent with the 2026 HHS poverty guideline (100%). Level I/II/III are exactly 1.5×, 2× and 2.5× of it, for 1 person and for each extra person, so 100/150/200/250 is correct. The 250% top tier is what the center actually prints, so the tier_bounds flag is not an error. I can't change it under the fix rules anyway.\n- **Dates and program type:** The schedule is effective 2026-10-01 (form version 2.0), and the poverty-guideline year is 2026. There is no printed end date. The 12-month contract term is per patient, not an expiry date for the schedule. It is the center's own general HRSA sliding-fee schedule, not a special program's scale.\n- **Omitted content:** The referral-lab note has no amounts to capture, so I turned it into a condition in the medical row's unit.\n\nFixes: I added the printed conditions to the headline units for medical (outside labs extra), dental (exclusions such as crowns and dentures) and pharmacy (limited drug list).",
+      "triage": ".cache/pricing/triage_ID/101530.md",
+      "cost_usd": 0.1222,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tiers match the source. I added printed conditions to the medical, dental and pharmacy headline units: outside labs extra, dental exclusions, drug-list limit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "f556734db3be458133a5dc04e3ca0a0b3f1f0c19e99047d09405b9111f01568c"
+    },
+    "10E00721": {
+      "oid": "10E00721",
+      "organization": "FULL Circle Health, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[3] Dental Referrals: unit \"referral to Terry Reilly; % off their charges\"",
+        "fees[4] Diagnostic Laboratory: unit \"via Interpath Lab; % off lab's charges\"",
+        "fees[6] Diagnostic Radiology: unit \"via Gem State; % off their charges\""
+      ],
+      "notes": "I checked the English card against the Spanish card. Every amount matches in both: Medical $10/$20/$30/$45. Pharmacy is medication cost plus $2.50/$5/$5/$5 (up to 90-day supply). Behavioral $5/$10/$15/$20. Dental $25, then 60%/40%/20% off. Interpath lab $10, then 50%/30%/25% off. Treasure Valley lab is 100% off at all four levels. Radiology $0.00, then 25% off. Pathology $0/$50/$50/$50. Gyn pathology is the same as Interpath lab. Screenings & Gyn Care is 100% off at all four levels.\n\n- **Tiers:** the 1-person limits are $15,960, $23,940, $27,930 and $31,920, which are 100%, 150%, 175% and 200% of the guideline. The draft's 100/150/175/200 bounds are right.\n- **Headlines:** Radiology shows $0.00 at the lowest level, and the source prints exactly that, so no nominal fee is hidden. The headline rows and service categories are acceptable.\n- **Date and type:** effective February 1, 2026, using the 2026 guidelines. No end date is printed. This is the center's own general schedule.\n- **Above 200%:** the Treasure Valley lab row's 30%-70% discount for incomes above 200% stays only in that row's note. It is above our last level, so leaving it out of the levels is fine.\n- **Why the fixes:** the dental, lab and radiology rows refer to outside partner agreements (Terry Reilly, Interpath, Gem State). I added unit text so patients know the percent discounts apply to that partner's charges.\n- **Spanish card typo:** the English card prints $87,721+ for a 6-person family above 200%; the Spanish card prints $88,721+. It doesn't affect any level we publish.",
+      "triage": ".cache/pricing/triage_ID/10E00721.md",
+      "cost_usd": 0.1219,
+      "checked": "2026-12-16",
+      "reason": "All amounts, tiers and the date match both copies. I added unit text saying dental, lab and radiology discounts apply to the partner organization's charges.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "2b9fa3f627ce022927414567821ca054f3d8b4eda1328127cbc0d0194c32070f"
+    },
+    "10E01181": {
+      "oid": "10E01181",
+      "organization": "North Custer Hospital District",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] You Pay: unit \"per visit, due at time of service; outside labs, radiology reads, referrals, some supplies, DME and ambulance not included\""
+      ],
+      "notes": "Checked against the CAHC Sliding Discount Program Information sheet for 2026 (1 page, v: 04.16.2026). Tier bounds match the source: 100, 125, 150, 175 and 200% FPG. Above 200% patients pay full charges. The 'You Pay' amounts match: $25, $40, $50, $60 and $70. The dollar limits in the income table fit the 2026 FPG ($15,960 for 1 person, plus $5,680 per extra person). The sheet says FPG effective 01/05/2026. It prints no end date, so expires is ''. The effective date 2026-04-16 comes from the version stamp, which is reasonable. This is the center's general sliding discount program, not a special program's scale. The sheet says labs processed outside CAHC, radiology reads, outside referrals, some supplies, DME and ambulance are not covered. Those are conditions on the headline price, so I put them in the unit. Medical is the right service category.",
+      "triage": ".cache/pricing/triage_ID/10E01181.md",
+      "cost_usd": 0.0742,
+      "checked": "2026-12-16",
+      "reason": "Tiers and $25/$40/$50/$60/$70 match the source. Added the printed exclusions (outside labs, radiology reads and others) to the unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "990f194de55e81182ab43dcc0bb32528437e17c59ee8423751591fe6f88ab2b8"
+    }
+  }
+}

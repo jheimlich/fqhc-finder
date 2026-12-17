@@ -1,0 +1,97 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (Nominal Fee) <=100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "B 101%-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "C 126%-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "D 151%-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "E 176%-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical/BH/Specialty",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "unit": "Additional material/supply costs charged at cost"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical/BH/Specialty",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "unit": "Additional material/supply costs charged at cost"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Preventive",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "primary": true,
+      "unit": "Additional material/supply costs (e.g. dental lab) charged at cost"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Restorative",
+      "type": "flat",
+      "amounts": [
+        100,
+        105,
+        110,
+        120,
+        130
+      ]
+    }
+  ],
+  "notes": "Patients above 201% FPG (column F): No Discount. Additional costs for material/supply will be passed to the patient at cost (i.e. dental laboratory services - dentures and crowns). No effective date printed; the schedule is titled 2026, so the effective date is set to 2026-01-01.",
+  "oid": "0511020",
+  "organization": "Progressive Community Health Centers, Inc",
+  "status": "verified",
+  "source_url": "https://progressivechc.org/wp-content/uploads/2026/08/2026-Sliding-Fee-Scale.png",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b7e0dada737a8ca0b29086718c0ee999e04a80e2cc4d3799a4ea44acb6bbabb0",
+  "found_on": "https://progressivechc.org/patient-resources/sliding-fee-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WI-verify.json"
+}

@@ -1,0 +1,106 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (0%-100% Poverty)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101%-133% Poverty)",
+      "max_fpg": 133
+    },
+    {
+      "label": "C (134%-150% Poverty)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151%-200% Poverty)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical & Dental Slide",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        55,
+        70
+      ],
+      "primary": true,
+      "unit": "per visit; labs over $100 charged separately on lab slide; durable medical supplies not discounted; payment due at time of service"
+    },
+    {
+      "service": "dental",
+      "item": "Medical & Dental Slide",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        55,
+        70
+      ],
+      "primary": true,
+      "note": "Dental Vouchers will be according to EVMC Medical Slide.",
+      "unit": "dental vouchers follow the medical slide; payment due at time of service"
+    },
+    {
+      "service": "behavioral",
+      "item": "Mental Health Slide",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "E (over 200% poverty): Max is $45",
+      "unit": "per behavioral health visit; payment due at time of service"
+    },
+    {
+      "service": "lab",
+      "item": "Each Lab over $100",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "Payment required at time of service.",
+      "unit": "per lab costing over $100; payment required at time of service"
+    },
+    {
+      "service": "medical",
+      "item": "Sports Physical Only!!",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Maximum fee of $45; E (over 200% poverty): Max is $45"
+    }
+  ],
+  "notes": "Schedule titled 'Eligibility and Sliding Fee 2026'; no effective date printed (date taken from upload path 2026/03). Each lab over $100 is paid according to the Lab Slide, payment at time of service. Durable medical supplies (e.g. knee brace, foot boot/brace) do not qualify for the slide; payment at time of service. Behavioral Health visits follow the Mental Health Slide. Dental vouchers follow the Medical Slide. Sports physical max fee $45. Over 200% poverty (tier E): medical/dental and lab marked 'E-200%'; mental health and sports physical 'E-Max is $45'. Payment due at time of service. Add $5,500 per additional family member.",
+  "oid": "082480",
+  "organization": "Enterprise Valley Medical Clinic, Inc",
+  "status": "verified",
+  "source_url": "https://evmc.org/wp-content/uploads/2026/03/Sliding-Scale-2026.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "15f77ce50c15ae5c90d847c7bb5cb61ae7e4eeb87f07683e521ef1a34846a33c",
+  "found_on": "https://evmc.org/patient-forms/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/UT-verify.json"
+}

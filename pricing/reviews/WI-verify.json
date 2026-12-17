@@ -1,0 +1,68 @@
+{
+  "state": "WI",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-WI.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "050900",
+      "0511020",
+      "0526690"
+    ]
+  },
+  "results": {
+    "050900": {
+      "oid": "050900",
+      "organization": "La Clinica de Los Campesinos, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Flat Fee*: unit \"per visit; some special services cost extra (estimate on request)\"",
+        "fees[2] Dental Flat Fee*: unit \"per visit; some special services cost extra (estimate on request)\""
+      ],
+      "notes": "I compared every number in the draft against the English chart (d793441051, which is an image-only PDF, read visually) and the Spanish chart (6b71c29178). The two charts print the same amounts.\n\n- **Tiers:** The chart prints the levels as A ≤100%, B 101–133%, C 134–166%, D 167–200% and E >200% at 100% pay. These match the draft.\n- **Amounts:**\n  - Medical: 15/20/25/30\n  - Behavioral Health: 5/10/15/20\n  - Dental: 15/20/40/70\n  - MSAW: 0/5/10/15\n  - Chiropractic: 15/18/20/30\n  - BHI: 0/1/2/3\n  - Clinical Pharmacist: 0/1/2/3\n\n  All match. The $0 at level A for Clinical Pharmacist is printed as \"$0 per visit\", not a nominal fee, so it stays.\n- **Headline rows:** There is one per service, and MSAW and BHI are correctly not headlines.\n- **Conditions:** The asterisk note on Medical and Dental (\"Some services require special Dental or Medical care, which may result in extra costs\") is a printed condition on those prices. I moved it into the unit text for both rows.\n- **Dates:** Effective 4/1/2026 through 1/31/2027. The end date has not passed as of 2026-12-16, so this needs another sweep after Jan 31. The level A limit of $15,960 for one person is 100% of the 2026 poverty guideline, which fits fpg_year 2026.\n- **Schedule type:** This is Noble's own general sliding fee schedule, not a special program's scale.\n- **For the reviewer:** The organization name in the draft is La Clinica de Los Campesinos, but the document is branded Noble Community Clinics. This is probably the center's current name, but worth confirming.\n- **Not done:** I couldn't save page images to triage_WI/pages because the folder doesn't exist and creating it needed approval. I read the PDFs directly instead.",
+      "triage": ".cache/pricing/triage_WI/050900.md",
+      "cost_usd": 0.1724,
+      "checked": "2026-12-16",
+      "reason": "All amounts, tiers and dates match. Added the printed \"special services may cost extra\" condition to the medical and dental headline units.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "ee6ddaf1be11276d7b97123cd1be3f8843a42ad71331c798c33b78308aad05ea"
+    },
+    "0511020": {
+      "oid": "0511020",
+      "organization": "Progressive Community Health Centers, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical/BH/Specialty: unit \"Additional material/supply costs charged at cost\"",
+        "fees[1] Medical/BH/Specialty: unit \"Additional material/supply costs charged at cost\"",
+        "fees[2] Dental Preventive: unit \"Additional material/supply costs (e.g. dental lab) charged at cost\""
+      ],
+      "notes": "I checked every number in the draft against the source image (a single page).\n\nTiers: A ≤100, B 101-125, C 126-150, D 151-175 and E 176-200 all match. Column F (>201%) is \"No Discount\" and is correctly left out. The 1-person poverty guideline is printed as $15,960, which fits fpg_year 2026.\n\nFees, all matching:\n- Medical/BH/Specialty: $20/$25/$30/$35/$40, filed correctly under both medical and behavioral.\n- Dental Preventive: $30/$35/$40/$45/$50.\n- Dental Restorative: $100/$105/$110/$120/$130.\n\nThe A column is headed \"Nominal Fee\" and shows real dollar amounts, so there's no $0 problem. The amounts are in order.\n\nSupplies condition: the source prints \"Additional costs for material/supply will be passed to the patient at cost (i.e. dental laboratory services - dentures and crowns)\". That condition was only in the notes, so I added it to each headline row's unit. The example given is dental, but the wording is general, so I applied it to the medical and behavioral headlines too.\n\nDates: no effective or end date is printed, so expires is \"\". The schedule is titled 2026, which makes 2026-01-01 a reasonable effective date, and it's current under R2.\n\nThis is the center's own general schedule, not a Title X, Ryan White or county program scale.",
+      "triage": ".cache/pricing/triage_WI/0511020.md",
+      "cost_usd": 0.1045,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the 2026 source. Added the printed \"materials/supplies passed on at cost\" condition to each headline row's unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "69b48d9f55ee4f6c2628f5cba10bc0194ce708546efb5eebfa8b1e3b121a5212"
+    },
+    "0526690": {
+      "oid": "0526690",
+      "organization": "Partnership Community Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[5] LEVEL 1: Dental Exams and X-Ray Imaging : unit \"exams & X-rays, per date of service; sealants/SDF extra per tooth\""
+      ],
+      "notes": "I checked the English HTML table against the Spanish copy on the same page. Both print the same numbers.\n\n**Tiers:** 100% FPL and below, 101-133, 134-166, 167-200, 201-250 and 251-300 (the last two are labeled 'Charitable Extension Program'). The draft's tier bounds are correct. The tier_bounds flag is raised only because the scale runs past 200%.\n\n**Poverty-guideline year:** the monthly limits ($1,330 for 1 person, +$473 for each extra person) work out to about $15,960 a year plus about $5,680 per person, which matches the 2026 guidelines. No effective or end date is printed. The page's modified date (2026-08-27) is inside the 3-year window, so this is not stale under R2. It is the center's own general schedule.\n\n**Headline rows:**\n- Medical and behavioral exam fees are $20/30/50/80/100/120 in both copies; the draft matches. The nominal $20* is a real printed fee, not $0.\n- Care management is $0/3/6/9/12/15, and the source does print $0 at the nominal level.\n- Dental Level 1 is $35/50/75/100/120/140, with '*Per date of service' printed under the nominal column.\n- The headline_high flags are just the real top-tier prices ($120 and $140 at 251-300% FPL).\n\n**Other rows:**\n- Sealants/SDF: $50 at tier 1, then $69.35 per tooth at tiers 2-5; nominal stays blank. The draft matches.\n- Non-exam services and dental Levels 2 and 3: the source prints the percent the patient pays (30-70%). The draft stores these as discounts (70 down to 30), which is the right way round. Level 2 nominal is $50 and Level 3 nominal is $80, both per date of service. None of these rows are headlines.\n\n**Fix:** Level 1 lists sealants and SDF among its services, but at tiers 1-5 they are charged separately per tooth. I changed the dental headline's unit text to say so, so patients don't read the flat fee as covering sealants. Lab fees are excluded only for Level 3, which is not a headline row. The nominal non-exam cap ('No more than $20') stays blank and is explained in the row's note; that's fine.",
+      "triage": ".cache/pricing/triage_WI/0526690.md",
+      "cost_usd": 0.3555,
+      "checked": "2026-12-16",
+      "reason": "All amounts, tiers and FPL year match the source. The dental headline unit should say sealants/SDF are charged extra per tooth.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "3153749565b649c426bf7922efcf4a195763906efccc73817639ea763d071758"
+    }
+  }
+}

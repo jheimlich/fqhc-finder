@@ -1,0 +1,400 @@
+{
+  "scope": "NM",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "060240",
+      "organization": "First Choice Community Healthcare, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "060240",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-05-29 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "060240",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Printed dollar price ranges by CPT code (99202-99215) for medical office visits per tier, and time-of-service payments ($37.50/$50/$75/$100/$125) — captured only in notes; Dental printed dollar ranges for exam, x-rays, CBCT, sealants/fluoride, scaling and root planing — captured as header percent discounts with ranges in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/060240.json",
+      "cost_usd": 0.3031,
+      "headline": {
+        "medical": [
+          35,
+          70,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          30,
+          50,
+          50,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "060300",
+      "organization": "Mora Valley Community Health Services, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.161,
+      "headline": {}
+    },
+    {
+      "oid": "060310",
+      "organization": "Las Clinicas del Norte, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "060330",
+      "organization": "El Centro Family Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "060370",
+      "organization": "Ben Archer Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "060460",
+      "organization": "La Clinica del Pueblo",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "061290",
+      "organization": "La Casa de Buena Salud, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "061440",
+      "organization": "Albuquerque Health Care for Homeless",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0627300",
+      "organization": "First Nations Community Health Source Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "063010",
+      "organization": "La Clinica de Familia Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "063010",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "063010",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/063010.json",
+      "cost_usd": 0.1717,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          40,
+          50,
+          60
+        ],
+        "lab": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          25,
+          60,
+          50,
+          40,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "063450",
+      "organization": "Presbyterian Medical Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "063450",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Pharmacy: Common Generic Presciptions",
+          "values": null
+        },
+        {
+          "oid": "063450",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy: Common Generic Prescriptions",
+          "values": null
+        },
+        {
+          "oid": "063450",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "063450",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/063450.json",
+      "cost_usd": 0.2802,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "pharmacy": [
+          10,
+          15,
+          15,
+          20
+        ],
+        "dental": [
+          25,
+          35,
+          45,
+          55
+        ]
+      }
+    },
+    {
+      "oid": "063920",
+      "organization": "La Familia Medical Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "067230",
+      "organization": "Hidalgo Medical Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "067560",
+      "organization": "Debaca Family Practice Clinic",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "067560",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dentures, Partials, Crowns, Bridges and Implants",
+          "values": null
+        },
+        {
+          "oid": "067560",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Equipment Based Dental Services: Dentures, Partials, Crowns, Bridges and Implants",
+          "values": null
+        },
+        {
+          "oid": "067560",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Other Specialty Services: Lab fee",
+          "values": null
+        },
+        {
+          "oid": "067560",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Preventive servcies only (including preventive x-rays and recare)",
+          "values": null
+        },
+        {
+          "oid": "067560",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Preventive services only (including preventive x-rays and recare)",
+          "values": null
+        },
+        {
+          "oid": "067560",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (dental).",
+          "row": "Diagnostic Exams and Diagnostic X-Rays, Extractions, Fillings, Debridement",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "067560",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/067560.json",
+      "cost_usd": 0.1424,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          20,
+          30,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "06E00402",
+      "organization": "Amador Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "06E00612",
+      "organization": "El Pueblo Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "06E01291",
+      "organization": "Southwest Care Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "06E01422",
+      "organization": "Sunrise Clinics",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "06E01422",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding fee (A: No Fee; B: $1; C: $5; D: $8; E: $10)",
+          "values": null
+        },
+        {
+          "oid": "06E01422",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding fee (fee per discount level; no service label printed)",
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/06E01422.json",
+      "cost_usd": 0.2759,
+      "headline": {
+        "medical": [
+          0,
+          1,
+          5,
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "06E01488",
+      "organization": "Gallup Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

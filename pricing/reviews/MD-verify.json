@@ -1,0 +1,90 @@
+{
+  "state": "MD",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-MD.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0322280",
+      "03E00324",
+      "03E01218"
+    ]
+  },
+  "results": {
+    "0318380": {
+      "oid": "0318380",
+      "organization": "Western Maryland Health Care Corporation",
+      "verdict": "ERROR",
+      "reason": "claude exited -9 without JSON: ",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "",
+      "checked": "2026-12-16"
+    },
+    "0322280": {
+      "oid": "0322280",
+      "organization": "West Cecil Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Primary Care / Medical / GYN Services: unit \"per visit; $20 nominal fee at ≤100%; above that you pay the discounted fee or $20, whichever is greater; supplies/equipment from a vendor are extra\"",
+        "fees[1] Behavioral Health Services: unit \"per visit; $20 nominal fee at ≤100%; above that you pay the discounted fee or $20, whichever is greater\"",
+        "fees[2] Optometry Services: unit \"per visit; $20 nominal fee at ≤100%; above that you pay the discounted fee or $20, whichever is greater; supplies/equipment from a vendor are extra\"",
+        "fees[3] Dental Basic Services: unit \"per basic visit (cleanings, exams, x-rays); $50 nominal fee at ≤100%; above that you pay the discounted fee or $50, whichever is greater\"",
+        "fees[4] Dental Advanced Services: unit \"per advanced visit (fillings, root canals, dentures); $100 nominal fee at ≤100%; above that you pay the discounted fee or $100, whichever is greater\""
+      ],
+      "notes": "I checked the draft against the Medical scale (bae0e6ed09) and the Dental scale (c1a4905a91). Both are the center's own general schedules, not a special program's scale.\n\n- **Income levels:** The 5 levels are printed as up to 100%, 125%, 150%, 175% and 200%. The draft bounds match.\n- **Medical, behavioral and optometry:** The schedule says patients pay 20%, 30%, 40% or 50% of the fee. That matches the draft's discounts of 80, 70, 60 and 50%. The nominal fee is $20 at the lowest level, and the draft has that right.\n- **Dental:** Patients pay 45%, 55%, 65% or 75% of the fee, which matches discounts of 55, 45, 35 and 25%. Nominal fees are $50 for basic and $100 for advanced. These match too.\n- **Fix:** Levels 2–5 say \"Greater of Nominal Fee or X% of fee\", which is a minimum charge. Before, that was only in the notes, so I added it to each row's unit. The basic/advanced dental definitions come from the application form (e604dce473).\n- **Date:** The schedules say they are based on the Federal Register 01/17/2026 poverty guidelines; the $15,960 shown for 1 person fits that year. No effective date or end date is printed, so the draft's 2026-01-17 date is fine under R2.\n- **Discount length:** The application says a discount is good for one year from approval. That is about each patient's discount, not an end date for the schedule.",
+      "triage": ".cache/pricing/triage_MD/0322280.md",
+      "cost_usd": 0.1276,
+      "checked": "2026-12-16",
+      "reason": "Tiers and amounts match. The headline units were missing the printed \"greater of nominal fee\" minimum for levels 2–5, so I added it.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "4078cd9574ea0882f76d83d7604439992220810f663ce27cc8a9d17fd1582b3e"
+    },
+    "033180": {
+      "oid": "033180",
+      "organization": "Baltimore Medical System, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: fpg_year must be an integer >= 2020; transcription 1: tiers[1].max_fpg must increase (got 200 after 200); transcription 1: tiers[2].max_fpg must increase (got 200 after 200); transcription 1: tiers[3].max_fpg must increase (got 200 after 200); transcription 1: tiers[4].max_fpg must increase (got 200 after 200); transcription 2: fpg_year must be an integer >= 2020; transcription 2: tiers[1].max_fpg must increase (got 200 after 200); transcription 2: tiers[2].max_fpg must increase (got 200 after 200); transcription 2: tiers[3].max_fpg must increase (got 200 after 200); transcription 2: tiers[4].max_fpg must increase (got 200 after 200)",
+      "triage": ".cache/pricing/triage_MD/033180.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "03E00324": {
+      "oid": "03E00324",
+      "organization": "Mobile Medical Care, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[11] Dental: Via Referral: unit \"dental care via referral\""
+      ],
+      "notes": "I read the source image (751x1024) and every cell was legible.\n\n**Tier bounds.** Slide A is $0–$15,960 for one person (100%). Slide D tops out at $31,919, one dollar under 200% of $15,960, so 200 is correct. The B and C bounds of 150 and 175 match the printed headings.\n\n**Fees.** All 13 rows match the source exactly:\n- Medical encounter: $25/60/90/120.\n- Mont Cares medical: $25/40/40/40.\n- BH visit: $10/20/30/40.\n- Mont Cares BH: $10/20/20/20.\n- Same-day BH and SBIRT: $0 at every level. That really is the printed fee, not a nominal fee hidden as $0.\n- Liletta: $0/20/40/50. Paraguard: $10/50/80/120. Nexplanon: $10/100/150/200.\n- Prenatal via referral: $850/1,400/1,950/2,500. Maternity Partnership: $500 at every level.\n- Dental via referral: $45/95/145/160. Montgomery County Dental: $20 at every level.\n\n**Service filing and headlines.** Each row is filed under the right service, and the amounts at each level are in order.\n- The dental headline price is printed only under \"Dental: Via Referral\", so I added a unit saying the care is by referral. Otherwise the price reads as dental care at the center itself.\n- The medical headline's \"per encounter\" fits the printed note: the flat fee covers all services and labs except the family-planning devices.\n\n**Date and scope.** The title says \"Based on 2026 Federal Poverty Guidelines\". No effective or end date is printed, so the 2026-07-01 effective date is a guess but falls inside the 3-year window. This is the center's general schedule; the Mont Cares and county dental rows are only extra, non-headline rows.\n\n**For the reviewer.** Slide E (over 200%) is not in our tiers; it is 100% of charges ($200 medical, $70 BH) and full fee for devices, prenatal and dental. Homeless patients pay $0 for medical and behavioral care, which is only in the notes.",
+      "triage": ".cache/pricing/triage_MD/03E00324.md",
+      "cost_usd": 0.0938,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tier bounds match the 2026 schedule. The dental headline is a referral fee, so its unit now says that.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "7ae292b8e71e4f0203326205f737d14476bffd158fbfdcc1b620cd9ceed8ba17"
+    },
+    "03E01218": {
+      "oid": "03E01218",
+      "organization": "City of Frederick",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source is the HTML Health Center page. It has one table, titled \"2026 Sliding Fee Scale (effective April 1, 2026)\", with the caption \"Visit cost by household income\". It has two columns: \"Household income (% of federal poverty level)\" and \"Cost per visit\". The rows are 100% $5, 125% $10, 150% $15, 175% $20 and 200% \"$25 (maximum)\". The draft's tiers (100/125/150/175/200) and amounts match exactly, and the amounts rise in order. The row labels are single percentages, which I read as upper bounds. That matches the draft and the page's statement that households above 200% FPL are not eligible. No headline shows $0, and no minimum, extra charges for labs or supplies, program-only limit or new-vs-established split is printed, so unit \"per visit\" is enough. The table is not split by service. The page describes the center as the city's own FQHC offering primary care, behavioral health and telehealth, so filing the row under medical with 'Cost per visit' is reasonable. This is the center's general sliding fee scale, not a Title X, Ryan White or county program scale. No expiry date is printed, and the 2026 effective date and poverty-guideline year are current. The linked Feb 2025 flyers (PDFs) were not provided or checked. They may show an older scale, but the page's 2026 table is the newer one. The draft's notes field is accurate.",
+      "triage": ".cache/pricing/triage_MD/03E01218.md",
+      "cost_usd": 0.4629,
+      "checked": "2026-12-16",
+      "reason": "All five levels ($5/$10/$15/$20/$25) and the 100–200% bounds match the 2026 table on the page, which is effective April 1, 2026. No end date is printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "b396f76c628f10471eceaaf9bf46ac1c4465e5cd1bc888f39dbcaf0806e2ed96"
+    }
+  }
+}

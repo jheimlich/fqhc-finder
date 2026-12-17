@@ -1,0 +1,29 @@
+{
+  "state": "HI",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-HI.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "096040"
+    ]
+  },
+  "results": {
+    "096040": {
+      "oid": "096040",
+      "organization": "Community Clinic of Maui, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against the 4-page PDF (pdftotext). It is the center's general sliding fee scale, with separate pages for Medical, Family Planning, Integrated Health and Dental. Effective date 02/01/26. No end date is printed. The 1-person limit at 100% is $18,360, which fits the 2026 Hawaii poverty guideline.\n\nTiers: A ≤100, B 101-150, C 151-175, D 176-200. All four bounds match.\n\nFees:\n- Medical: $25 / $35 / $75 / $100. Matches.\n- Family Planning: $0 / $35 / $75 / $100. Matches. This row is not a headline, and the source really prints $0.00 at level A.\n- Integrated Health: $10 / $11 / $12 / $15. Matches.\n- Dental at level A: Basic $40 flat, Intermediate $100 flat, Complex $200 plus lab fee.\n- Dental at B-D: the patient pays 40% / 60% / 80% of charges. The draft stores these as 60 / 40 / 20 percent discounts, which is correct.\n\nHeadlines: the Basic dental headline ($40 flat at level A) is correct. Lab fees apply only to the Complex row, which is not a headline.\n\nOmitted content flagged by the checks: the >200% FPG rows (code E) and the extra Family Planning levels E/F are outside the SFDP. Our tiers don't cover them, so leaving them out is correct. The 50% prompt-pay discount is described in the notes. The headlines show the full fixed fee without that discount, which is the conservative choice and doesn't mislead.\n\nType mismatch flag: the mixed types on the dental rows (flat at level A, percent_discount at B-D) are intended and match the source.\n\nThe \"per visit\" unit is not printed in the source, but it fits a fixed fee per visit. Integrated Health is filed under behavioral, which is reasonable.",
+      "triage": ".cache/pricing/triage_HI/096040.md",
+      "cost_usd": 0.1345,
+      "checked": "2026-12-16",
+      "reason": "All tier bounds and fee amounts match the 2/1/26 schedule. Headlines are correct and dental percentages are stored correctly as discounts off charges.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "8dd48c9313940582785c41adaca25afdc6ce92d8753a580f4c3dc8c5ce7bd0d5"
+    }
+  }
+}

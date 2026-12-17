@@ -1,0 +1,217 @@
+{
+  "effective": "2026-11-01",
+  "fpg_year": 2026,
+  "source_page": 3,
+  "tiers": [
+    {
+      "label": "Slide A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B1",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide B2",
+      "max_fpg": 175
+    },
+    {
+      "label": "Slide B3",
+      "max_fpg": 200
+    },
+    {
+      "label": "Slide C",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit (including Title X services)",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        30,
+        35,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Nutrition and Lactation Services",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        30,
+        35,
+        50
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Emotional Wellness Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        30,
+        35,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Doula Services (not intrapartum) in office or home",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        30,
+        35,
+        50
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Doula Services (Intrapartum)",
+      "type": "flat",
+      "amounts": [
+        50,
+        100,
+        125,
+        150,
+        200
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Vaginal Delivery Only (59409)",
+      "type": "flat",
+      "amounts": [
+        500,
+        1000,
+        1250,
+        1500,
+        2000
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy, per prescription for generics under $40",
+      "type": "flat",
+      "amounts": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unit": "per prescription, generics under $40 (higher-cost generics: percent discount)",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy, per prescription for generics over $40",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        1,
+        80,
+        60,
+        50,
+        0
+      ],
+      "unit": "per prescription",
+      "note": "Slide A printed as '100% discount/Nominal fee of $1'; other slides printed as discount / cost to patient (e.g. 80% discount/20% cost to patient)"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Visit",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Complete Denture",
+      "type": "flat",
+      "amounts": [
+        250,
+        260,
+        270,
+        280,
+        300
+      ],
+      "note": "Additional costs for appliances"
+    },
+    {
+      "service": "dental",
+      "item": "Partial Denture",
+      "type": "flat",
+      "amounts": [
+        200,
+        210,
+        220,
+        230,
+        250
+      ],
+      "note": "Additional costs for appliances"
+    },
+    {
+      "service": "dental",
+      "item": "Repair Broken Complete Denture Base",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80,
+        100
+      ],
+      "note": "Additional costs for appliances"
+    },
+    {
+      "service": "dental",
+      "item": "Night Guard and Athletic Mouthguard",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80,
+        100
+      ],
+      "note": "Additional costs for appliances"
+    }
+  ],
+  "notes": "Above 250% FPG: Full Charges. Lab work fees are covered for everyone in the program (bring any LabCorp bill to Community of Hope). Household size 11+: costs determined through the electronic medical record; see Enrollment Assister. Proof of income must be turned in within 14 days or patient is billed regular prices; reapply yearly or when income goes down. No effective date printed; date taken from upload path (2026/11). Spanish version (COH-Sliding-Fee-Scale-Webpage-11-2026-SPA.pdf) has identical figures; the 2025 version is superseded.",
+  "oid": "0318420",
+  "organization": "Community of Hope Inc.",
+  "status": "verified",
+  "source_url": "https://www.communityofhopedc.org/wp-content/uploads/2026/11/COH-Sliding-Fee-Scale-Webpage-2026-ENG.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "563c6f96df51bb5c1a474aedf67f65b862a542d09323fc05b3243aaf9e9f8560",
+  "found_on": "https://www.communityofhopedc.org/insurance-and-fees/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/DC-verify.json"
+}

@@ -1,0 +1,368 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (100% or less)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101%-133%)",
+      "max_fpg": 133
+    },
+    {
+      "label": "C (134%-166%)",
+      "max_fpg": 166
+    },
+    {
+      "label": "D (167%-200%)",
+      "max_fpg": 200
+    },
+    {
+      "label": "E (201%-250%)",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Primary Medical Care Fees",
+      "unit": "per visit; lab tests (at a contracted lab, discounted) and in-house procedures extra",
+      "note": "Label continues '(radiology' but is cut off in the printed cell. Diagnostic lab testing offered at contracted lab at discounted rate. Tier E is full price.",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        55,
+        65,
+        null
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Primary Care In-House Procedure Fees",
+      "unit": "per (text cut off)",
+      "note": "Tier E is full price",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80,
+        null
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Reproductive Health Fees",
+      "unit": "per visit",
+      "note": "Reproductive Health Services (Title X - Family Planning Program)",
+      "type": "flat",
+      "amounts": [
+        0,
+        35,
+        45,
+        55,
+        65
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Reproductive Health In-House Procedure Fees",
+      "note": "Title X - Family Planning Program",
+      "type": "flat",
+      "amounts": [
+        0,
+        50,
+        60,
+        70,
+        80
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Nexplanon and IUDs",
+      "unit": "device only",
+      "note": "Title X - Family Planning Program",
+      "type": "flat",
+      "amounts": [
+        0,
+        80,
+        150,
+        200,
+        250
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Fees",
+      "unit": "per visit",
+      "note": "Tier E is full price",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        null
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmaceutical Services Fees",
+      "unit": "per medication; drugs on the CHCY formulary only",
+      "note": "Medications on CHCY drug formulary only. Tier E is full price.",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        14,
+        16,
+        null
+      ],
+      "primary": true
+    },
+    {
+      "service": "other",
+      "item": "Special Reports or Forms Fees",
+      "note": "Label continues '(sports physicals,' but is cut off in the printed cell. Tier E is full price.",
+      "type": "flat",
+      "amounts": [
+        16,
+        18,
+        20,
+        22,
+        null
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Obstetrics Package \"A\" (without delivery)",
+      "unit": "service package fee",
+      "note": "Tier E is full price",
+      "type": "flat",
+      "amounts": [
+        1024,
+        1154,
+        1284,
+        1414,
+        null
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Obstetrics Package \"B\" (routine vaginal)",
+      "unit": "service package fee",
+      "note": "Tier E is full price",
+      "type": "flat",
+      "amounts": [
+        2024,
+        2154,
+        2284,
+        2414,
+        null
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Obstetrics Package \"C\" (routine C-section)",
+      "unit": "service package fee",
+      "note": "Tier E is full price",
+      "type": "flat",
+      "amounts": [
+        2124,
+        2254,
+        2384,
+        2514,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Preventive/Emergency/Diagnostic Dental Fees",
+      "note": "Printed 60%/70%/80% = patient pays that share of the fee (per dental fee schedule '60% fee'). Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        40,
+        30,
+        20,
+        null
+      ],
+      "primary": true,
+      "unit": "$50 at 100% FPL or below; above that you pay 60%/70%/80% of the full fee"
+    },
+    {
+      "service": "dental",
+      "item": "Restorative Dental Fees",
+      "unit": "per visit",
+      "note": "Label continues 'for services'. Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        40,
+        30,
+        20,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Filling - one or two surfaces",
+      "unit": "per tooth",
+      "note": "Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        75,
+        40,
+        30,
+        20,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Filling - more than two surfaces",
+      "unit": "per tooth",
+      "note": "Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        40,
+        30,
+        20,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Extraction - simple",
+      "unit": "per tooth",
+      "note": "Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        75,
+        40,
+        30,
+        20,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Extraction - complex",
+      "unit": "per tooth",
+      "note": "Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        40,
+        30,
+        20,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Root Canal - anterior only",
+      "unit": "per tooth",
+      "note": "Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        75,
+        40,
+        30,
+        20,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Gum Disease Treatment",
+      "unit": "per quadrant",
+      "note": "Patient pays 60%/70%/80% of fee. Tier E is full price.",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        40,
+        30,
+        20,
+        null
+      ]
+    }
+  ],
+  "notes": "Community Health Center of Yavapai sliding fee scale, effective April 1, 2026, based on 2026 FPG. Plan F (over 250% FPL) pays full price; for most rows, Plan E (201-250%) also pays full price. Only reproductive health (Title X) rows are discounted at Plan E. Diagnostic lab testing is offered at a contracted lab at a discounted rate. Pharmacy fees apply only to medications on the CHCY drug formulary. Primary care and reproductive health in-house procedures are charged on top of the visit fee. Other documents reviewed: the dental fee schedule (fee-schedule-dental-1.pdf, 8/1/2025), which gives per-CDT-code dollar amounts at 60%/70%/80% of the full fee and a $50/$75/$100 nominal fee at 100% FPL or below; and the 2026 self-pay fee schedules (2026-fee-schedules-self-pay.pdf), which give full self-pay charges for 7/1/2025-6/30/2027 and a reproductive health sliding fee bundle table dated 8/1/25. The dental document notes that all AHCCCS patients are billed and no money is collected (3/23/26).",
+  "oid": "099420",
+  "organization": "Yavapai County Government Prescott",
+  "status": "verified",
+  "source_url": "https://www.yavapaiaz.gov/files/sharedassets/public/v/1/social-media/new-folder/sliding-fee-scale-4-1-2026.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "0707f5b717368a2281ac3f505f37f14393939b769e09970d18e66ffb9cc2c849",
+  "found_on": "https://www.yavapaiaz.gov/Resident-Services/Health-Services/Community-Health-Center-of-Yavapai/Eligibility-Requirements",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/AZ-verify.json"
+}

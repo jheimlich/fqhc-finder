@@ -1,0 +1,67 @@
+{
+  "effective": "2025-03-24",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide A (Nominal Charge) 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B >100-133%",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide C >133-166%",
+      "max_fpg": 166
+    },
+    {
+      "label": "Slide D >166-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding Fee",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "primary": true,
+      "note": "Nominal Charge & Medical + Lab Sliding Fee Scale",
+      "unit": "one fee covers medical visit + lab"
+    },
+    {
+      "service": "lab",
+      "item": "Sliding Fee",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "primary": true,
+      "note": "Nominal Charge & Medical + Lab Sliding Fee Scale",
+      "unit": "same single fee as medical visit; covers medical + lab together"
+    }
+  ],
+  "notes": "Single fee row covers Medical + Lab. Slide E (>200%, No Discount) lists a $200 fee. Slide A and Slide E are referenced for eClinical Works purposes only. For households with more than 8 persons, add $5,500 per additional person. Reviewed by HCHC Board 3/24/2025; Revised/Updated 3/24/2025.",
+  "oid": "09E01169",
+  "organization": "Hope Christian Health Center",
+  "status": "verified",
+  "source_url": "https://hopehealthvegas.org/wp-content/uploads/2026/01/Nominal-Fee-Scale-2025.png",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "b36a01f30c2a51f83ef46bed5493d685c187ebdd4f3b6f858e3ab40be8d08bd5",
+  "found_on": "https://hopehealthvegas.org/sliding-fee-scale/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NV-verify.json"
+}

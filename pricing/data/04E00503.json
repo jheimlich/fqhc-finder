@@ -1,0 +1,88 @@
+{
+  "effective": "2025-01-25",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Patient's Fee (Medical, Behavioral)",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "$20 at level A is the nominal fee; over 200% FPL pays full charge",
+      "primary": true,
+      "unit": "per visit; lab charges extra; onsite services only"
+    },
+    {
+      "service": "behavioral",
+      "item": "Patient's Fee (Medical, Behavioral)",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "$20 at level A is the nominal fee; over 200% FPL pays full charge",
+      "primary": true,
+      "unit": "per visit; lab charges extra; onsite services only"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Patient's Fee (Pharmacy)",
+      "type": "cost_plus",
+      "amounts": [
+        5,
+        10,
+        10,
+        15,
+        15
+      ],
+      "note": "Applies to formulary prescriptions, up to 90-day supply. $10 + Cost is printed once across levels B-C and $15 + Cost once across levels D-E. Over 200% FPL pays full charge.",
+      "primary": true,
+      "unit": "fee plus cost of drug; formulary prescriptions, up to 90-day supply"
+    }
+  ],
+  "notes": "Sliding Scale Fee Plan based on the poverty guidelines published in the Federal Register on January 15, 2025. Level F (over 200% FPL) pays full charge. For households of more than 8 persons, add $5,500 for each additional person. The Patient Financial Assessment Form (https://www.myfchc.org/wp-content/uploads/2025/10/Patient-Financial-Assessment-1.pdf) says the co-pay is due at check-in at every visit and does not include lab charges. It also says only services provided onsite qualify for the sliding fee discount.",
+  "oid": "04E00503",
+  "organization": "Foothills Community Health Care, Inc.",
+  "status": "verified",
+  "source_url": "https://www.myfchc.org/wp-content/uploads/2025/10/FCHC-2025-SFDS_v3.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "0724fbab4fe16ae25d3b57f9fe50a83e43ac4da7e1bce4ea37138fd83cc9c9d7",
+  "found_on": "https://www.myfchc.org/sliding-fee/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/SC-verify.json"
+}

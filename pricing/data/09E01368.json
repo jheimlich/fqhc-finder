@@ -1,0 +1,251 @@
+{
+  "effective": "2026-04-21",
+  "fpg_year": 2026,
+  "source_page": 11,
+  "tiers": [
+    {
+      "label": "P0 100% or below",
+      "max_fpg": 100
+    },
+    {
+      "label": "P1 >100% to 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "P2 >150% to 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "P3 >175% to 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Slide Discount %",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        82.5,
+        77.5,
+        72.5
+      ],
+      "note": "Primary Care Sliding Fee Schedule; P0 printed as 'Nominal Fee'; >200% (P4) 0% discount"
+    },
+    {
+      "service": "medical",
+      "item": "Provider Visit Fees",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        45,
+        55
+      ],
+      "primary": true,
+      "unit": "per visit",
+      "note": "Primary Care Sliding Fee Schedule; >200% (P4) $200"
+    },
+    {
+      "service": "medical",
+      "item": "Nurse Visit ONLY Fees",
+      "type": "flat",
+      "amounts": [
+        4,
+        7,
+        9,
+        11
+      ],
+      "unit": "per visit",
+      "note": "Primary Care Sliding Fee Schedule; >200% (P4) $40"
+    },
+    {
+      "service": "medical",
+      "item": "* Sports Physical",
+      "type": "flat",
+      "amounts": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "note": "Primary Care Sliding Fee Schedule; $20 also at >200%; asterisk printed without a visible footnote"
+    },
+    {
+      "service": "medical",
+      "item": "Slide Discount %",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        82.5,
+        77.5,
+        72.5
+      ],
+      "note": "Sexual Health Sliding Fee Schedule; P0 printed as 'Nominal Fee'; >200% 0%"
+    },
+    {
+      "service": "medical",
+      "item": "Provider Visit Fees",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        45,
+        55
+      ],
+      "unit": "per visit",
+      "note": "Sexual Health Sliding Fee Schedule; >200% $200"
+    },
+    {
+      "service": "medical",
+      "item": "Nurse Visit ONLY Fees",
+      "type": "flat",
+      "amounts": [
+        4,
+        7,
+        9,
+        11
+      ],
+      "unit": "per visit",
+      "note": "Sexual Health Sliding Fee Schedule; >200% $40"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Proposed Medications (up to 30-day supply)",
+      "type": "flat",
+      "amounts": [
+        null,
+        12,
+        17,
+        22
+      ],
+      "primary": true,
+      "unit": "per medication, up to 30-day supply; lowest level was $7, proposed $9 (Apr 2026) - ask the center",
+      "note": "Proposed fees; >200% 'Full cost/$22'. Current P0 fee was $7."
+    },
+    {
+      "service": "pharmacy",
+      "item": "PREP Generic",
+      "type": "flat",
+      "amounts": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "note": "Flat Fee Item (proposed); not tiered by income"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Epi-Pens",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Flat Fee Item (proposed); current was $7/12/17/22/24"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Insulin vials",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Flat Fee Item (proposed); current $10"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Insulin pens",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "note": "Flat Fee Item (proposed)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Glucose meter",
+      "type": "flat",
+      "amounts": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "note": "Flat Fee Item (proposed)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Test strips (50)",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "unit": "50 strips",
+      "note": "Flat Fee Item (proposed)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Syringes (100)",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "unit": "100 syringes",
+      "note": "Flat Fee Item (proposed)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Lancets (100)",
+      "type": "flat",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "100 lancets",
+      "note": "Flat Fee Item (proposed); current $5"
+    },
+    {
+      "service": "pharmacy",
+      "item": "DOXY PEP",
+      "type": "flat",
+      "amounts": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "note": "Flat Fee Item (proposed); new item"
+    }
+  ],
+  "oid": "09E01368",
+  "organization": "Southern Nevada Health DIST",
+  "status": "verified",
+  "source_url": "https://media.southernnevadahealthdistrict.org/download/boh/2026/0421/item-vi-3.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "9d513e48dd44c0db62d216bc315a1ccce141cc86dee5fb9bb4d077cdfd1f05ef",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NV-verify.json"
+}

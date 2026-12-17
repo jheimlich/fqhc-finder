@@ -1,0 +1,115 @@
+{
+  "state": "CO",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-CO.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "084100",
+      "08E01132"
+    ]
+  },
+  "results": {
+    "080060": {
+      "oid": "080060",
+      "organization": "Denver Health and Hospital Authority",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: tiers[4].max_fpg must be a positive number; transcription 1: tiers[5].max_fpg must be a positive number; transcription 1: tiers[6].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_CO/080060.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "080730": {
+      "oid": "080730",
+      "organization": "Metro Community Provider Network Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Under R1 this schedule is expired. Its header says \"Effective July 1, 2023 - March 31, 2024\", and that end date has passed. Before applying R1 I checked everything else, and the transcription itself is accurate. The tier bounds (100, 133, 185 and 200%) match the source. All 15 rows match the source amounts. The footnotes (dispensing fee, \"or cost if lower\", what the Medical Fee includes) were captured. Immunizations are printed as \"Variable\" in every level, so blank cells are correct there. The poverty-guideline table is dated February 1, 2023 and uses the 2023 guidelines. The board signed the schedule June 26, 2023. This is STRIDE's own general schedule, not a special program's scale. Next sweep should look for a newer schedule on stridechc.org.",
+      "triage": ".cache/pricing/triage_CO/080730.md",
+      "cost_usd": 0.0859,
+      "checked": "2026-12-16",
+      "reason": "Expired: the schedule says \"Effective July 1, 2023 - March 31, 2024\". Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "300a86c1fb2a572e3d90a6d033716521743a17021d5a5fc9067b1c38a0d5c1b2"
+    },
+    "081260": {
+      "oid": "081260",
+      "organization": "Mountain Family Health Centers",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against the one-page PDF, line by line.\n\n- **Dates:** the PDF says \"Effective 04/01/2026 - 03/31/2027\" and \"2026 Federal Poverty Guidelines\". The schedule is current, not expired; expires = 2027-03-31.\n- **Tier bounds:** the 0-100% limit for a family of one is $15,960, which is 100% of the 2026 guideline. The printed brackets are 101-133, 134-159, 160-200, 201-250 and 251-400%, and every draft bound matches. The tier_bounds flag fired only because the last level ends at 400% rather than 200%. That is what the PDF prints (the 201-400% levels are a \"State and Privately Funded Discount\"), so no change was made.\n- **Fee amounts:** every dollar amount matches the source: nurse, medical visit, lab, vaccine and PAD fees, dental Level 1, BH counseling, Title X copays, prenatal bundle, Rx dispensing and radiology.\n- **Headlines:** the headline rows are correct.\n  - The dental Level 1 headline ($30-$115) is a flat fee as printed. The \"dental lab costs extra\" footnote (***) applies only to Levels 4-5, so Level 1 needs no unit.\n  - Radiology ($150-$200) is printed as shown. I added a unit noting it is a plain-view X-ray done by the third-party vendor.\n- **Title X:** the Title X copay rows sit inside the center's general schedule and are not headlines, so R3 does not apply.\n- **Dental Levels 2-5b:** each prints a dollar amount at the lowest level, then 60/70/80/90/95% with no label saying whether that is a discount or the share the patient pays. The draft converted these to discounts of 40-5%, which is an interpretation, not a printed number. Per the ambiguous-price rule and R5, I blanked levels 1-5 of rows 6-10 and kept the printed lowest-level amounts.\n- **Optional:** you may want to ask the center what the dental percentages mean. Also, the \"smaller of the actual charge or the nominal fee\" rule is in the draft's notes only, and notes are not shown to patients.",
+      "triage": ".cache/pricing/triage_CO/081260.md",
+      "cost_usd": 0.1365,
+      "checked": "2026-12-16",
+      "reason": "A proposed fix could not be applied safely: fees[6].type must be 'flat', the most common type in types; fees[7].type must be 'flat', the most common type in types; fees[8].type must be 'flat', the most common type in types; fees[9].type must be",
+      "ask": "",
+      "rejected_fixes": [
+        "{\"op\": \"null_cells\", \"row\": 6, \"item_prefix\": \"Level 2 Restorative\", \"tiers\": [1, 2, 3, 4, 5]}",
+        "{\"op\": \"set_unit\", \"row\": 6, \"item_prefix\": \"Level 2 Restorative\", \"unit\": \"$60 at lowest income; higher levels print 60-95% with no label (discount or share paid) - ask the center\"}",
+        "{\"op\": \"null_cells\", \"row\": 7, \"item_prefix\": \"Level 3 Endodontics\", \"tiers\": [1, 2, 3, 4, 5]}",
+        "{\"op\": \"set_unit\", \"row\": 7, \"item_prefix\": \"Level 3 Endodontics\", \"unit\": \"$120 at lowest income; higher levels print 60-95% with no label - ask the center\"}",
+        "{\"op\": \"null_cells\", \"row\": 8, \"item_prefix\": \"Level 4 Fixed\", \"tiers\": [1, 2, 3, 4, 5]}",
+        "{\"op\": \"set_unit\", \"row\": 8, \"item_prefix\": \"Level 4 Fixed\", \"unit\": \"plus dental lab costs; higher levels print 60-95% with no label - ask the center\"}",
+        "{\"op\": \"null_cells\", \"row\": 9, \"item_prefix\": \"Level 5a Removeable\", \"tiers\": [1, 2, 3, 4, 5]}",
+        "{\"op\": \"set_unit\", \"row\": 9, \"item_prefix\": \"Level 5a Removeable\", \"unit\": \"plus dental lab costs; higher levels print 60-95% with no label - ask the center\"}",
+        "{\"op\": \"null_cells\", \"row\": 10, \"item_prefix\": \"Level 5b Removeable\", \"tiers\": [1, 2, 3, 4, 5]}",
+        "{\"op\": \"set_unit\", \"row\": 10, \"item_prefix\": \"Level 5b Removeable\", \"unit\": \"plus dental lab costs; higher levels print 60-95% with no label - ask the center\"}",
+        "{\"op\": \"set_unit\", \"row\": 16, \"item_prefix\": \"Radiology (Plain View)\", \"unit\": \"plain-view X-ray, through Compass Peak Imaging\"}"
+      ],
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": "52d4cf98b7088338ff43c7d373db2a98f592da9913f45f0c1627a4ef836068e1"
+    },
+    "084100": {
+      "oid": "084100",
+      "organization": "HIGH Plains Community Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental: unit \"$30 nominal fee at 0–100% FPL; higher levels are printed as 40%/50%/60% without saying whether that is the discount or the patient's share – ask the center\""
+      ],
+      "notes": "I read the source JPG and checked it number by number.\n\n**Dates and status**\n- The schedule runs from April 1, 2026 through March 31, 2027, so `expires` is 2027-03-31 and it has not expired.\n- The income amounts match the 2026 poverty guidelines ($15,960 for 1 person at 100%; $33,000 and $66,000 for 4 at 100% and 200%).\n- One footnote says \"$5,380 per year\" for each added person, but the table itself goes up by $5,680. The footnote looks like a typo and has no effect on the draft.\n- This is the center's own general schedule (H80 grant), not a program scale.\n\n**Income levels**\n- The four levels are C 0–100, D 101–133, E 134–167 and F 168–200, and they match the draft.\n- Spot checks of the dollar limits agree, e.g. 133% × $44,360 = $58,999.\n\n**Fee rows**\n- Medical: $10 nominal / $15 / $20 / $25 matches. The headline shows $10, not $0, so it is not misleading.\n- Family Planning: $0 / $20 / $24 / $25 matches. It is not a headline, and it is filed under medical.\n- BH: $10 at every level matches.\n- Dental: $30 nominal at C, then 40% / 50% / 60% with no label. Leaving D–F blank follows R5. I added a unit so patients see why those cells are blank.\n\n**Other**\n- The WWC row prints no price, only eligibility, so leaving it out is correct.\n- The general note \"homeless patients have a $0 co-pay\" is kept in the notes.",
+      "triage": ".cache/pricing/triage_CO/084100.md",
+      "cost_usd": 0.1174,
+      "checked": "2026-12-16",
+      "reason": "All numbers match the source. The Dental headline needs a unit explaining the $30 nominal fee and the unlabeled 40/50/60% levels left blank.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "751803af16ca75ad5757a5102c934fffc02635ec4f94af86ad9666451f1bcca6"
+    },
+    "08E00068": {
+      "oid": "08E00068",
+      "organization": "Northwest Colorado Visiting Nurse Association",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_CO/08E00068.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "08E01132": {
+      "oid": "08E01132",
+      "organization": "Marillac Clinic, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[6] Diagnostic/Preventative: unit \"per procedure; 0-100% FPL pays $5-$95 depending on procedure; higher levels pay 40%/45%/50% (unclear if discount or share)\""
+      ],
+      "notes": "I checked the draft against the source PDF (one page, \"Effective 4/1/2026\", \"Revised March 2026\").\n\nTiers: the levels 0-100, 101-133, 134-166 and 167-200 match the 2026 bounds in the draft. The family-of-1 limit of $15,960 is the 2026 poverty guideline, so fpg_year 2026 is right. No end date is printed.\n\nAmounts match the source:\n- Medical Visit: 25/35/45/55.\n- Flu Shot, Hep B & Pneumococcal Vaccine: 5/10/10/10.\n- Rx Dispensing Fee: 5/6/7/8.\n- Nurse-Only Visit: $0 at every level, including Full Fee.\n- LARC/IUD: \"Cost + Fee\" in every column, so null is correct.\n- Behavioral Health: 5/8/9/10.\n\nNo conditions are printed on the medical, pharmacy or behavioral headline rows.\n\nDental: Nominal is printed as a dollar range for each category. Slides A/B/C are printed as bare 40%/45%/50%, without saying whether that is the discount or what the patient pays. Blanking all dental cells is correct under R5. The \"amount_mismatch\" and \"type_mismatch\" flags come from that, not from a wrong number. I only set the unit on the dental headline row (fees[6]), because without it patients would see \"ask the center\" and nothing else.\n\nSmall issue that doesn't change the result: tier 2 for a family of 1 is printed as starting at $21,288 while tier 1 ends at $21,277. That looks like a typo in the source, and it doesn't affect the FPL percentages.\n\nBranding: the document is branded PrimeHealth+, not Marillac Clinic. As far as I know, Marillac renamed itself PrimeHealth+, and the PDF was found on the center's own site, so I treated it as the center's general schedule. The reviewer may want to confirm the rename.",
+      "triage": ".cache/pricing/triage_CO/08E01132.md",
+      "cost_usd": 0.1056,
+      "checked": "2026-12-16",
+      "reason": "All medical, pharmacy and behavioral numbers and tiers match. Dental cells are correctly blank; the headline dental unit now explains the price structure.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "c79273270742a3f9ff0f3bbd6f9084ac429a2c140d7b26395fba00c090d5ba60"
+    }
+  }
+}

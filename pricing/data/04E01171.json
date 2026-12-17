@@ -1,0 +1,64 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "At or Below 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101%-125% FPG",
+      "max_fpg": 125
+    },
+    {
+      "label": "126%-150% FPG",
+      "max_fpg": 150
+    },
+    {
+      "label": "151%-175% FPG",
+      "max_fpg": 175
+    },
+    {
+      "label": "176%-200% FPG",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Total Charge",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "$10 Nominal Fee at or below 100% FPG; other tiers printed as patient pays 20%/40%/60%/80% of total charges"
+    }
+  ],
+  "notes": "Appendix A. RCA 2026 Sliding Fee Schedule. Single schedule with no service breakdown; recorded as medical. Above 200% FPG: 100%, no discount, full charges. Based on 2026 Federal Poverty Guidelines for the 48 contiguous states and DC. No effective date printed; 2026 taken from title.",
+  "oid": "04E01171",
+  "organization": "Recovery Consultants of Atlanta, Incorporated",
+  "status": "verified",
+  "source_url": "https://www.recoveryconsultants.org/_files/ugd/3299c0_3ccbaa8b1609404285b484c0970f78bb.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5062b3dc21343ebe36103a7ef93a83a83675e383a5bfdefc08dc2eb111037be0",
+  "found_on": "https://www.recoveryconsultants.org/new-patients",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/GA-verify.json"
+}

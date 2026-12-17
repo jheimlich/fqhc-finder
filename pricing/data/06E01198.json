@@ -1,0 +1,100 @@
+{
+  "effective": "2026-06-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A - At or below 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "B - 125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "C - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "D - 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "E - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Approximate Discount",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Medical Services",
+      "unit": "approximate discount off full fee; you pay at least $35 at levels B–E ($0 at level A)"
+    },
+    {
+      "service": "medical",
+      "item": "Minimum Amount You Will Pay",
+      "type": "flat",
+      "amounts": [
+        0,
+        35,
+        35,
+        35,
+        35
+      ],
+      "note": "Minimum payment"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Brand",
+      "type": "cost_plus",
+      "amounts": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "primary": true,
+      "note": "Dispensing Fee + Prescription Acquisition Cost",
+      "unit": "brand-name drugs: prescription acquisition cost + this dispensing fee"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Generic",
+      "type": "cost_plus",
+      "amounts": [
+        0.5,
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "note": "Dispensing Fee + Prescription Acquisition Cost",
+      "unit": "generic drugs: prescription acquisition cost + this dispensing fee"
+    }
+  ],
+  "notes": "Discounts based on household size and annual income regardless of insurance status; discount honored up to one year, then patient must reapply. Clinic collects co-pays, deductibles and sliding fee payments where applicable; no one denied care for inability to pay. Column F (201%+) is 0% discount / Full Fee for medical. Separate Ryan White HIV/AIDS program (up to 500% FPL) with out-of-pocket cap not included. Uses the 2026 notice (PHC_Patient_Discount_Notice_Jun_26_v2), which replaces the 2023 notice; the 2023 SFS application is a form only. No effective date printed; date taken from the file name (Jun 26).",
+  "oid": "06E01198",
+  "organization": "Priority Health Care",
+  "status": "verified",
+  "source_url": "https://fluxconsole.com/files/item/619/206280/PHC_Patient_Discount_Notice_Jun_26_v2.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f900f474cd3f57f7c98102e9d60c55f1441bfd1187b93875bc3fdd71f40b50cb",
+  "found_on": "https://www.priorityhealthcare.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/LA-verify.json"
+}

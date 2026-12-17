@@ -1,0 +1,200 @@
+{
+  "effective": "2026-07-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide A (0-100% of Poverty)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B (101-150% of Poverty)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide C (151-175% of Poverty)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Slide D (176-200% of Poverty)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Patient Fee per Medical Encounter",
+      "type": "flat",
+      "amounts": [
+        25,
+        60,
+        90,
+        120
+      ],
+      "unit": "per encounter",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Patient Fee per Medical Encounter (Mont Cares)",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        40,
+        40
+      ],
+      "unit": "per encounter",
+      "note": "Mont Cares"
+    },
+    {
+      "service": "behavioral",
+      "item": "Patient Fee per BH Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Patient Fee per BH Visit (Mont Cares)",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        20,
+        20
+      ],
+      "unit": "per visit",
+      "note": "Mont Cares"
+    },
+    {
+      "service": "behavioral",
+      "item": "Patient Fee per BH Visit if same day as Med Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit": "per visit",
+      "note": "if same day as Med Visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "Patient Fee per SBIRT (screening, brief intervention, referral to treatment) Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Liletta (IUD)",
+      "type": "flat",
+      "amounts": [
+        0,
+        20,
+        40,
+        50
+      ],
+      "note": "Supplemental Device Fees for Family Planning (added to medical visit fee)"
+    },
+    {
+      "service": "medical",
+      "item": "Paraguard (IUD)",
+      "type": "flat",
+      "amounts": [
+        10,
+        50,
+        80,
+        120
+      ],
+      "note": "Supplemental Device Fees for Family Planning (added to medical visit fee)"
+    },
+    {
+      "service": "medical",
+      "item": "Nexplanon",
+      "type": "flat",
+      "amounts": [
+        10,
+        100,
+        150,
+        200
+      ],
+      "note": "Supplemental Device Fees for Family Planning (added to medical visit fee)"
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Care: Via Referral",
+      "type": "flat",
+      "amounts": [
+        850,
+        1400,
+        1950,
+        2500
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Care: Maternity Partnership",
+      "type": "flat",
+      "amounts": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "note": "if eligible"
+    },
+    {
+      "service": "dental",
+      "item": "Dental: Via Referral",
+      "type": "flat",
+      "amounts": [
+        45,
+        95,
+        145,
+        160
+      ],
+      "primary": true,
+      "unit": "dental care via referral"
+    },
+    {
+      "service": "dental",
+      "item": "Montgomery County Dental",
+      "type": "flat",
+      "amounts": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "note": "if eligible"
+    }
+  ],
+  "notes": "Fee schedule based on flat fee per visit that includes all services and labs (other than supplemental devices). For homeless patients, fee is $0 (for medical and behavioral). Supplemental family planning device fees are added to the medical visit fee. Slide E (over 200% of poverty) pays 100% of charges / full fee. No effective date printed; date taken from upload path (2026/07) and 2026 FPG title.",
+  "oid": "03E00324",
+  "organization": "Mobile Medical Care, Inc.",
+  "status": "verified",
+  "source_url": "https://mobilemedicalcare.org/wp-content/uploads/2026/07/Sliding-Fee-Discount-Procedure-2026-II-751x1024.jpg",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "246163364e151fdad40c7b6fc9ff12872069b5f631833436898fe65cff927ad1",
+  "found_on": "https://mobilemedicalcare.org/home/for-patients/sliding-fee-scale/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MD-verify.json"
+}

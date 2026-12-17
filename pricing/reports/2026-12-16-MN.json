@@ -1,0 +1,425 @@
+{
+  "scope": "MN",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "050080",
+      "organization": "Hennepin County",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "050080",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: tiers[4].max_fpg must be a positive number; transcription 1: tiers[5].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.3698,
+      "headline": {}
+    },
+    {
+      "oid": "050320",
+      "organization": "Community Health Service Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "050320",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "050320",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2023-09-25 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "050320",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Major Dental Procedures priced as dollar ranges per tier ($175-$200 to $375-$750); amounts left null; Interim Partial Denture priced as flat fee plus percent of lab cost ($75+10% of lab to $175+80% of lab); amounts left null",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/050320.json",
+      "cost_usd": 0.1628,
+      "headline": {
+        "medical": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "lab": [
+          80,
+          60,
+          40,
+          20,
+          10
+        ],
+        "pharmacy": [
+          60,
+          50,
+          40,
+          30,
+          20
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "dental": [
+          30,
+          41,
+          53,
+          64,
+          83
+        ]
+      }
+    },
+    {
+      "oid": "0510280",
+      "organization": "Lake Superior Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0510280",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Behavioral",
+          "values": null
+        },
+        {
+          "oid": "0510280",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental",
+          "values": null
+        },
+        {
+          "oid": "0510280",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Nominal/Minimum Fee (Dental $25)",
+          "values": null
+        },
+        {
+          "oid": "0510280",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical",
+          "values": null
+        },
+        {
+          "oid": "0510280",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal/Minimum Fee (Medical $10)",
+          "values": null
+        },
+        {
+          "oid": "0510280",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0510280",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Minimum fee ($10 medical / $25 dental) also requested at time of service for the 80%-20% discount tiers; captured only in notes, because each tier can hold only one amount; Percent discounts presumably also apply to behavioral health/chiropractic eligible services, but no nominal fee is printed for them, so no row was created",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0510280.json",
+      "cost_usd": 0.2157,
+      "headline": {
+        "medical": [
+          10,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "0513810",
+      "organization": "Regents of the University of Minnesota",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0513810",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: tiers[4].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: tiers[4].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.5875,
+      "headline": {}
+    },
+    {
+      "oid": "0516700",
+      "organization": "Cedar-riverside Peoples Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051770",
+      "organization": "Indian Health Board of Minneapolis, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051810",
+      "organization": "Hennepin County",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "051810",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 125, 150, 175, 200, 250, 300, 400]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            125,
+            150,
+            175,
+            200,
+            250,
+            300,
+            400
+          ]
+        },
+        {
+          "oid": "051810",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "Clinical Services",
+          "values": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            80,
+            100,
+            150
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/051810.json",
+      "cost_usd": 0.1908,
+      "headline": {
+        "behavioral": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          80,
+          100,
+          150
+        ]
+      }
+    },
+    {
+      "oid": "052700",
+      "organization": "Sawtooth Mountain Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "052700",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-06-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "052700",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Minimum per-appointment fee for Levels B, C, D described only as 'more than the nominal fee' (no amount printed); Level A $5 nominal minimum kept in notes rather than as a fee row; Insured pharmacy row applies only to the portion of charges in excess of $30; captured as percent discount with note",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/052700.json",
+      "cost_usd": 0.498,
+      "headline": {
+        "medical": [
+          100,
+          90,
+          85,
+          80
+        ],
+        "behavioral": [
+          100,
+          90,
+          85,
+          80
+        ],
+        "other": [
+          100,
+          90,
+          85,
+          80
+        ],
+        "pharmacy": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          100,
+          90,
+          85,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "052710",
+      "organization": "Cook Area Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052730",
+      "organization": "Open Cities Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "052730",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/052730.json",
+      "cost_usd": 0.2712,
+      "headline": {
+        "medical": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ],
+        "vision": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ],
+        "behavioral": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80,
+          90
+        ]
+      }
+    },
+    {
+      "oid": "053020",
+      "organization": "West Side Community Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0530890",
+      "organization": "Native American Community Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "056750",
+      "organization": "Neighborhood Healthsource",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "056960",
+      "organization": "Southside Community Health Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2139,
+      "headline": {}
+    },
+    {
+      "oid": "05E00022",
+      "organization": "Open Door Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00485",
+      "organization": "United Family Practice Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E00781",
+      "organization": "Universal Medical Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

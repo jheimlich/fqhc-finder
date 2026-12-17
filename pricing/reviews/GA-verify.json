@@ -3,7 +3,15 @@
   "date": "2026-12-15",
   "model": "opus",
   "report": "pricing/reports/2026-12-15-GA.json",
-  "published": null,
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "04E00480",
+      "04E01150",
+      "04E01171"
+    ]
+  },
   "results": {
     "042010": {
       "oid": "042010",

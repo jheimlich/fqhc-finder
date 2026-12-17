@@ -1,0 +1,1272 @@
+{
+  "scope": "WA",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "100360",
+      "organization": "New Health Programs Association",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1933,
+      "headline": {}
+    },
+    {
+      "oid": "100450",
+      "organization": "Community Health Care",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "100450",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "100450",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2023-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "100450",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical, Behavioral Health, Maternity Support, and Substance Abuse",
+          "values": [
+            25,
+            45,
+            70,
+            95,
+            120
+          ]
+        },
+        {
+          "oid": "100450",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "Medical, Behavioral Health, Maternity Support, and Substance Abuse",
+          "values": [
+            25,
+            45,
+            70,
+            95,
+            120
+          ]
+        },
+        {
+          "oid": "100450",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental exam, procedure, or emergency",
+          "values": [
+            45,
+            95,
+            105,
+            115,
+            125
+          ]
+        },
+        {
+          "oid": "100450",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Worst-case full-fee estimates (not sliding): Office visit 99215 $456; Dental comprehensive exam with X-ray D0150/D0210 $252; Dental filling (4) D2394 $396; Telehealth visit 99214-95 $285; Behavioral health counseling 60 min 99214 $304; Comprehensive eye exam 92004 $260",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/100450.json",
+      "cost_usd": 0.2374,
+      "headline": {
+        "medical": [
+          25,
+          45,
+          70,
+          95,
+          120
+        ],
+        "behavioral": [
+          25,
+          45,
+          70,
+          95,
+          120
+        ],
+        "dental": [
+          45,
+          95,
+          105,
+          115,
+          125
+        ],
+        "lab": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "100460",
+      "organization": "Columbia Basin Health Association",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Behavioral Health Sliding Fee Discount Schedule - Discount/Fee",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Behavioral Health Sliding Fee Discount Schedule",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Sliding Fee Discount Schedule - Discount/Fee",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Sliding Fee Discount Schedule",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical Sliding Fee Discount Schedule - Discount/Fee",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical Sliding Fee Discount Schedule",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Pharmacy Sliding Fee Discount Schedule - Medication Fee (AAC + Nominal Fee)",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy Sliding Fee Discount Schedule - Medication Fee",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Optometry Sliding Fee Discount Schedule - Discount/Fee",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "Optometry Sliding Fee Discount Schedule",
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-06-23 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "100460",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 20% prompt pay discount if paid at time of visit (recorded in notes only); Supplies and equipment (dentures, crowns, bleach kits) charged on a separate unprinted schedule",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/100460.json",
+      "cost_usd": 0.2832,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "vision": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "dental": [
+          40,
+          75,
+          50,
+          25
+        ],
+        "pharmacy": [
+          2,
+          2.5,
+          3,
+          3.5
+        ]
+      }
+    },
+    {
+      "oid": "100570",
+      "organization": "Columbia Valley Community Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1284,
+      "headline": {}
+    },
+    {
+      "oid": "100640",
+      "organization": "Neighborcare Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.192,
+      "headline": {}
+    },
+    {
+      "oid": "101000",
+      "organization": "Moses Lake Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "101000",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "101000",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical",
+          "values": [
+            20,
+            40,
+            80,
+            120
+          ]
+        },
+        {
+          "oid": "101000",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Relationship between percent discount table and nominal/minimum charge table (e.g., whether patient pays the greater of the two) is not stated on the page",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/101000.json",
+      "cost_usd": 0.1924,
+      "headline": {
+        "medical": [
+          20,
+          40,
+          80,
+          120
+        ],
+        "behavioral": [
+          10,
+          15,
+          30,
+          45
+        ],
+        "dental": [
+          35,
+          60,
+          75,
+          100
+        ],
+        "pharmacy": [
+          0,
+          4,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "oid": "101020",
+      "organization": "Sea Mar Community Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "101020",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Total Fees (Dental Services)",
+          "values": null
+        },
+        {
+          "oid": "101020",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Total Fees",
+          "values": null
+        },
+        {
+          "oid": "101020",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Total Fees (Medical Services)",
+          "values": null
+        },
+        {
+          "oid": "101020",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Total Fees",
+          "values": null
+        },
+        {
+          "oid": "101020",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "101020",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Down payments at time of visit for Status B-E ($50 medical, $60 dental) are recorded only in row notes, not as amounts",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/101020.json",
+      "cost_usd": 0.2785,
+      "headline": {
+        "medical": [
+          40,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          50,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "101030",
+      "organization": "Yakima Valley FARM Workers Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1011760",
+      "organization": "Lewis County Community Health Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "1011760",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (pharmacy).",
+          "row": "Medical & Clinical Pharmacy",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "1011760",
+          "code": "amount_mismatch",
+          "message": "Prices differ (pharmacy).",
+          "row": "Pharmacy Medications",
+          "values": [
+            [
+              [
+                6,
+                6,
+                6,
+                6
+              ],
+              [
+                6,
+                6,
+                6,
+                6
+              ]
+            ],
+            [
+              [
+                null,
+                6,
+                6,
+                6
+              ],
+              [
+                null,
+                6,
+                6,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "oid": "1011760",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (pharmacy).",
+          "row": "Pharmacy Medications",
+          "values": [
+            [
+              false,
+              false
+            ],
+            [
+              false,
+              true
+            ]
+          ]
+        },
+        {
+          "oid": "1011760",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Tier A \"Cost of Supplies - $50.00\" unclear, left null; Lab discounts mentioned but no amounts printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/1011760.json",
+      "cost_usd": 0.2772,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          50,
+          70
+        ],
+        "pharmacy": [
+          30,
+          40,
+          50,
+          70
+        ],
+        "dental": [
+          null,
+          65,
+          80,
+          95
+        ]
+      }
+    },
+    {
+      "oid": "101300",
+      "organization": "Healthpoint",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1689,
+      "headline": {}
+    },
+    {
+      "oid": "101340",
+      "organization": "Yakima Neighborhood Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1014910",
+      "organization": "Community Health of Central Washington",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "1014910",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental Services Discount",
+          "values": [
+            45,
+            85,
+            105,
+            125
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/1014910.json",
+      "cost_usd": 0.2923,
+      "headline": {
+        "medical": [
+          20,
+          40,
+          65,
+          85
+        ],
+        "dental": [
+          45,
+          85,
+          105,
+          125
+        ],
+        "behavioral": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "pharmacy": [
+          5,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "oid": "101520",
+      "organization": "Tri-cities Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "101540",
+      "organization": "Peninsula Community Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1016960",
+      "organization": "Unity Care Northwest",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "101770",
+      "organization": "Family Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "102280",
+      "organization": "Community Health Center of Snohomish County",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3598,
+      "headline": {}
+    },
+    {
+      "oid": "102340",
+      "organization": "KING County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "102480",
+      "organization": "Cowlitz Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "102520",
+      "organization": "Seattle Roots Community Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "102520",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "102520",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "102520",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental $60 down payment row for Status B-E (NA for A, $60 for F); Dental Class I minimum of $60 ('$60 or X% of total charges, whichever is greater') captured only in note; Dental Class II Status A labs & equipment billed at 40% of actual cost; Dental Class II 50% down payment at time of visit for Status B-E and F; Medical $5 discount if paid on date of service; Prompt-pay 20% discounts (medical 90 days, dental 60 days)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/102520.json",
+      "cost_usd": 0.2453,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "other": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "dental": [
+          50,
+          80,
+          65,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "102530",
+      "organization": "International Community Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "102550",
+      "organization": "Seattle Indian Health Board",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "102550",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "102550",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-09-09 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/102550.json",
+      "cost_usd": 1.3845,
+      "headline": {
+        "medical": [
+          100,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "102570",
+      "organization": "Community Health Association of Spokane",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "102570",
+          "code": "tier_mismatch",
+          "message": "The income tiers (% of poverty level) differ.",
+          "row": null,
+          "values": [
+            [
+              100,
+              138,
+              175,
+              200
+            ],
+            [
+              100,
+              138,
+              175,
+              200,
+              400
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Level 1 Basic Dental Services (Dental exams, imaging, basic cleanings, fluoride, and periodontal maintenance)",
+          "values": null
+        },
+        {
+          "oid": "102570",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Level 1 Basic Dental Services",
+          "values": null
+        },
+        {
+          "oid": "102570",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Level 2 Restorative & Periodontal Services (Scaling and root planing, restorative fillings, endodontics, extractions, occlusal guards, etc.)",
+          "values": null
+        },
+        {
+          "oid": "102570",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Level 2 Restorative & Periodontal Services",
+          "values": null
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "Medical Services – Behavioral Health & Expanded Care Team",
+          "values": [
+            [
+              0,
+              3,
+              6,
+              9
+            ],
+            [
+              0,
+              3,
+              6,
+              9,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "Medical Services – Behavioral Health & Expanded Care Team",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Level 3 Crowns, Inlays, & Onlays",
+          "values": [
+            [
+              100,
+              395,
+              540,
+              755
+            ],
+            [
+              100,
+              395,
+              540,
+              755,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Level 3 Crowns, Inlays, & Onlays",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Flu & COVID Immunizations",
+          "values": [
+            [
+              100,
+              100,
+              100,
+              100
+            ],
+            [
+              100,
+              100,
+              100,
+              100,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Flu & COVID Immunizations",
+          "values": [
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Medical Services – Behavioral Health & Expanded Care Team",
+          "values": [
+            [
+              0,
+              3,
+              6,
+              9
+            ],
+            [
+              0,
+              3,
+              6,
+              9,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Medical Services – Behavioral Health & Expanded Care Team",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Medical Services",
+          "values": [
+            [
+              20,
+              30,
+              50,
+              60
+            ],
+            [
+              20,
+              30,
+              50,
+              60,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Medical Services",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (pharmacy).",
+          "row": "Pharmacy Bicillin, Prolia, and IUD Medication Only",
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (pharmacy).",
+          "row": "Pharmacy Bicillin, Prolia, and IUD Medication Only",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "cost_plus"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (pharmacy).",
+          "row": "Pharmacy Medications",
+          "values": [
+            [
+              0,
+              3,
+              6,
+              9
+            ],
+            [
+              0,
+              3,
+              6,
+              9,
+              23
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (pharmacy).",
+          "row": "Pharmacy Medications",
+          "values": [
+            [
+              "cost_plus",
+              "cost_plus",
+              "cost_plus",
+              "cost_plus"
+            ],
+            [
+              "cost_plus",
+              "cost_plus",
+              "cost_plus",
+              "cost_plus",
+              "cost_plus"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "amount_mismatch",
+          "message": "Prices differ (pharmacy).",
+          "row": "Select Pharmacy Supplies",
+          "values": [
+            [
+              0,
+              3,
+              6,
+              9
+            ],
+            [
+              0,
+              3,
+              6,
+              9,
+              23
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "type_mismatch",
+          "message": "Fee type differs (pharmacy).",
+          "row": "Select Pharmacy Supplies",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat",
+              "cost_plus"
+            ]
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "102570",
+          "code": "fpg_income_mismatch",
+          "message": "Document's 100% income for 1 person is $15,960; 2025 guidelines say $15,650.",
+          "row": null,
+          "values": [
+            15960,
+            15650
+          ]
+        },
+        {
+          "oid": "102570",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-06-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "102570",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy category E (>200% to 400% FPL): Pharmacy Medications cost of the medication +$23; Select Pharmacy Supplies cost of equipment +$23; Bicillin/Prolia/IUD at cost. Over 400% FPL: Usual and Customary fee (+$23 for medications/supplies); Sliding Fee E (full fee) price maximums for common medical services (e.g., office visit new patient $457, established $326, preventive exam $306, well child $223, behavioral health visit $327, OB global package $4,687); Full-fee price maximums for common dental services (e.g., adult dental exam $276, periodic oral exam $246, basic cleaning with fluoride $175)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/102570.json",
+      "cost_usd": 1.3365,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          50,
+          60
+        ],
+        "behavioral": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "dental": [
+          35,
+          45,
+          60,
+          75
+        ],
+        "pharmacy": [
+          0,
+          3,
+          6,
+          9
+        ]
+      }
+    },
+    {
+      "oid": "107940",
+      "organization": "Confederated Tribes of Colville Reservation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E01053",
+      "organization": "The NATIVE Project",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "10E01053",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "10E01053",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 166, 200, 220]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            166,
+            200,
+            220
+          ]
+        },
+        {
+          "oid": "10E01053",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Category F (above 220% FPG) behavioral health under 18 printed as $0, outside the tier structure (recorded in note); Dental per-tier maximums ($75/$100/$150) and $51 minimum collected kept in note only",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/10E01053.json",
+      "cost_usd": 0.1833,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          55,
+          65,
+          0
+        ],
+        "dental": [
+          50,
+          40,
+          30,
+          20,
+          0
+        ],
+        "behavioral": [
+          0,
+          10,
+          15,
+          20,
+          0
+        ],
+        "pharmacy": [
+          0,
+          1,
+          1.75,
+          2.5,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "10E01153",
+      "organization": "North Olympic Healthcare Network",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "10E01153",
+          "code": "error",
+          "message": "claude error (exit 1): API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E01221",
+      "organization": "Grant County Hospital District 5",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.5049,
+      "headline": {}
+    }
+  ]
+}

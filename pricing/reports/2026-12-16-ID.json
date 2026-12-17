@@ -1,0 +1,258 @@
+{
+  "scope": "ID",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "100160",
+      "organization": "Community Health Clinics Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "100180",
+      "organization": "Health West, Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "100180",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1011880",
+      "organization": "Community Council of Idaho, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "101530",
+      "organization": "Coeur d'Alene Tribal Health Authority",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "101530",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 150, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            150,
+            200,
+            250
+          ]
+        },
+        {
+          "oid": "101530",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Referral labs billed by outside lab 'at your sliding percentage' — no percentages printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/101530.json",
+      "cost_usd": 0.3718,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          50,
+          70
+        ],
+        "behavioral": [
+          20,
+          30,
+          50,
+          70
+        ],
+        "dental": [
+          25,
+          50,
+          75,
+          100
+        ],
+        "other": [
+          20,
+          30,
+          50,
+          70
+        ],
+        "vision": [
+          20,
+          30,
+          50,
+          70
+        ],
+        "pharmacy": [
+          5,
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "101610",
+      "organization": "Glenn's Ferry Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "101630",
+      "organization": "Valley Family Health Care Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2647,
+      "headline": {}
+    },
+    {
+      "oid": "101650",
+      "organization": "Family Health Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1017440",
+      "organization": "Upper Valley Community Health, Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2037,
+      "headline": {}
+    },
+    {
+      "oid": "101840",
+      "organization": "Adams County Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "106300",
+      "organization": "Boundary Regional Community Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "108170",
+      "organization": "Dirne Health Centers, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1256,
+      "headline": {}
+    },
+    {
+      "oid": "10E00387",
+      "organization": "Shoshone Bannock Tribes",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E00721",
+      "organization": "FULL Circle Health, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "10E00721",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Diagnostic Laboratory (Treasure Valley Lab agreement): Greater than 200% FPG tier gets a 30%-70% Discount (above the last sliding tier; kept only in the row note)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/10E00721.json",
+      "cost_usd": 0.3841,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          30,
+          45
+        ],
+        "pharmacy": [
+          2.5,
+          5,
+          5,
+          5
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          25,
+          60,
+          40,
+          20
+        ],
+        "lab": [
+          10,
+          50,
+          30,
+          25
+        ],
+        "other": [
+          0,
+          25,
+          25,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "10E01181",
+      "organization": "North Custer Hospital District",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "10E01181",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-16 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/10E01181.json",
+      "cost_usd": 0.1473,
+      "headline": {
+        "medical": [
+          25,
+          40,
+          50,
+          60,
+          70
+        ]
+      }
+    }
+  ]
+}

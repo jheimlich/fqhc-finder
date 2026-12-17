@@ -1,0 +1,558 @@
+{
+  "scope": "SC",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "041110",
+      "organization": "Fetter Health Care Network, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041110",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041110",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2023-01-21 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041110",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy schedule: 30-day and 90-day supply price ranges by tier labeled 100%/75%/50%/25% Poverty/0% (e.g. $0.00-$3.00 / $0.00-$9.00; $3.01-$8.00 / $9.01-$18.00; $8.01-$16.00 / $18.01-$27.00; $16.01-$24.00 / $27.01-$36.00). These are ranges, and the tiers don't match the FPG tiers.; Dental >200% flat fee of $100 (both age groups) and OB initial visit >200% fee of $200 are printed above the top sliding tier (kept in the row notes)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/041110.json",
+      "cost_usd": 0.6262,
+      "headline": {
+        "medical": [
+          30,
+          35,
+          40,
+          50
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "041180",
+      "organization": "Family Health Centers, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041180",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "X-Ray",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "041180",
+          "code": "fpg_year_behind",
+          "message": "Uses 2021 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041180",
+          "code": "fpg_income_mismatch",
+          "message": "No 2021 poverty guidelines in pricing/fpg.json to check against.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041180",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2021-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "041180",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy pricing formula: the sliding discount % (100/80/60/40/20) is applied to the AWP minus acquisition cost markup on legend drugs; Pharmacy Category A (over 200%) cap price $90 and dispensing fee $35; Dental prosthodontic cash-pay price list (dentures, crowns, bridges, relines, repairs, gold teeth $200, special-order teeth $75/arch) from the 2026 policy, which is not on the sliding scale; 50% deposit payment terms",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/041180.json",
+      "cost_usd": 0.5396,
+      "headline": {
+        "medical": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ],
+        "lab": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ],
+        "other": [
+          20,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          20,
+          80,
+          60,
+          40,
+          20
+        ],
+        "vision": [
+          20,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "041190",
+      "organization": "Beaufort-jasper-hampton Comprehensive Health Services, Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "041190",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (medical).",
+          "row": "% DISCOUNT",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "041190",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (medical).",
+          "row": "MINIMAL FEE/AMOUNT",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/041190.json",
+      "cost_usd": 0.1215,
+      "headline": {
+        "medical": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "0416080",
+      "organization": "Low Country Health Care System, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0421000",
+      "organization": "Regenesis Health Care Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "0421000",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0423590",
+      "organization": "Tandem Health SC",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1831,
+      "headline": {}
+    },
+    {
+      "oid": "042600",
+      "organization": "Community Medicine Foundation in",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042610",
+      "organization": "New Horizon Family Health Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3105,
+      "headline": {}
+    },
+    {
+      "oid": "042780",
+      "organization": "Carolina Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "043270",
+      "organization": "Eau Claire Cooperative Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "043270",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "043270",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-02-21 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "043270",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Percent cells (50%/60%/70%) do not say whether they are a discount or the share the patient pays; read as the share paid because they rise with income",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/043270.json",
+      "cost_usd": 0.2624,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65
+        ]
+      }
+    },
+    {
+      "oid": "045050",
+      "organization": "Sandhills Medical Foundaton Jefferson",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0452150",
+      "organization": "Hopehealth Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045220",
+      "organization": "Rural Health Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1301,
+      "headline": {}
+    },
+    {
+      "oid": "045230",
+      "organization": "Caresouth Carolina Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "045230",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-26 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "045230",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental restorative minimum charges per tier ($21.00 at B, $30.00 at C, $40.00 at D), recorded in the note only; Chiropractic full-pay (>200%) prices: established patient $107.00, new patient $173.00, recorded in the notes only",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/045230.json",
+      "cost_usd": 0.2012,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          0,
+          10,
+          15,
+          20
+        ],
+        "other": [
+          35,
+          35,
+          54,
+          80
+        ],
+        "dental": [
+          10,
+          20,
+          25,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "047000",
+      "organization": "Health Care Partners of South Carolina, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "047060",
+      "organization": "Little River Medical Center Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.221,
+      "headline": {}
+    },
+    {
+      "oid": "048430",
+      "organization": "St James Health & Wellness Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "048430",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/048430.json",
+      "cost_usd": 0.1286,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "04E00154",
+      "organization": "Affinity Health Center",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "04E00154",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00503",
+      "organization": "Foothills Community Health Care, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00503",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E00503",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-25 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00503.json",
+      "cost_usd": 0.1903,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "pharmacy": [
+          5,
+          10,
+          10,
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "04E01063",
+      "organization": "Care Net of Lancaster",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "04E01063",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01160",
+      "organization": "Genehis Health Care Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01242",
+      "organization": "Rosa Clark Medical Clinic Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01242",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-06-11 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01242.json",
+      "cost_usd": 0.6235,
+      "headline": {
+        "medical": [
+          0,
+          2,
+          5,
+          10
+        ],
+        "behavioral": [
+          0,
+          2,
+          5,
+          10
+        ],
+        "pharmacy": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "oid": "04E01301",
+      "organization": "Careteam PLUS Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "04E01301",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

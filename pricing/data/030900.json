@@ -1,0 +1,97 @@
+{
+  "effective": "2025-06-16",
+  "fpg_year": 2025,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "up to 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 - 125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126 - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151 - 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "176 - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Nominal Payment Medical",
+      "type": "flat",
+      "amounts": [
+        20,
+        35,
+        65,
+        95,
+        115
+      ],
+      "primary": true,
+      "unit": "nominal payment due at visit; approved sliding-fee application required"
+    },
+    {
+      "service": "dental",
+      "item": "Nominal Payment Dental",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        70,
+        100,
+        120
+      ],
+      "primary": true,
+      "unit": "nominal payment due at visit; approved sliding-fee application required"
+    },
+    {
+      "service": "medical",
+      "item": "Nominal Payment OB Delivery",
+      "type": "flat",
+      "amounts": [
+        250,
+        400,
+        600,
+        800,
+        1000
+      ]
+    },
+    {
+      "service": "lab",
+      "item": "Nominal Payment Laboratory",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        25,
+        30,
+        35
+      ],
+      "primary": true,
+      "unit": "nominal payment for lab services; approved sliding-fee application required"
+    }
+  ],
+  "notes": "Schedule is printed on the 'Sliding Fee Discount Program Survey' page (p.2) of the Sliding Fee Application Packet (revised 06/16/2025); the '201% above' column reads n/a (full charge). The brochures (English; Spanish 2024) say the minimum payment is $20 for medical care and $25 for dental care, and only for patients below 100% of poverty. The program covers medical (primary care and women's health), dental, behavioral health, x-ray and laboratory services at Shenandoah facilities. An approved application is required before a discount is given; the co-pay is due at the time of the visit. Discounted services may be backdated up to 90 days from the application approval date. No behavioral health or x-ray amounts are printed. No effective date or FPG year is printed: the date is the packet's revision date, and the FPG year is assumed from it.",
+  "oid": "030900",
+  "organization": "Shenandoah Valley Medical System Inc",
+  "status": "verified",
+  "source_url": "https://www.shencommhealth.com/files/Sliding-Fee-Application-Packet-English-07-2025.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "35dc30b9f34a19ebc337efa1cdbd417901c3c6387cc49fac043b3bac06c480ab",
+  "found_on": "https://www.shencommhealth.com/slidingfeediscount",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WV-verify.json"
+}

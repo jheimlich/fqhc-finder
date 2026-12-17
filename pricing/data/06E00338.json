@@ -1,0 +1,134 @@
+{
+  "effective": "2026-01-22",
+  "fpg_year": 2026,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "Group A: 0-100% FPL",
+      "max_fpg": 100
+    },
+    {
+      "label": "Group B: 101-150% FPL",
+      "max_fpg": 150
+    },
+    {
+      "label": "Group C: 151-175% FPL",
+      "max_fpg": 175
+    },
+    {
+      "label": "Group D: 176-200% FPL",
+      "max_fpg": 200
+    },
+    {
+      "label": "Group E: 201-300% FPL",
+      "max_fpg": 300
+    },
+    {
+      "label": "Group F: 351-400% FPL (as printed)",
+      "max_fpg": 400
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Services",
+      "type": "flat",
+      "amounts": [
+        15,
+        30,
+        40,
+        50,
+        125,
+        150
+      ],
+      "primary": true,
+      "note": "Groups E-F amount is the 'Patient share/co-pay' from the 201%-400% Medical and Behavioral Health schedule",
+      "unit": "per visit; supplies (e.g. LARCs) charged separately; labs waived only for uninsured patients at 0-200% FPL"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        15,
+        30,
+        40,
+        50,
+        125,
+        150
+      ],
+      "primary": true,
+      "note": "Groups E-F amount is the 'Patient share/co-pay' from the 201%-400% Medical and Behavioral Health schedule",
+      "unit": "per visit; labs waived only for uninsured patients at 0-200% FPL"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Diagnostic (x-rays, exam, treatment plan)",
+      "type": "flat",
+      "amounts": [
+        45,
+        55,
+        65,
+        75,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "201%-400% schedule covers only medical and behavioral health",
+      "unit": "per visit (x-rays, exam, treatment plan); sliding fee only up to 200% FPL; crowns/dentures supplies charged separately"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Preventative (cleanings and fillings)",
+      "type": "flat",
+      "amounts": [
+        100,
+        125,
+        150,
+        175,
+        null,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental Removable (dentures, night guards)",
+      "type": "flat",
+      "amounts": [
+        400,
+        450,
+        500,
+        600,
+        null,
+        null
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental Fixed (crowns)",
+      "type": "flat",
+      "amounts": [
+        500,
+        550,
+        600,
+        650,
+        null,
+        null
+      ]
+    }
+  ],
+  "notes": "Combined the January 2026 Patient Payment Notice (Groups A-D, 0-200% FPL) with the 2026 Sliding Fee 201%-400% Discounted Charges sheet for Medical and Behavioral Health Services (https://www.crescentcare.org/wp-content/uploads/2026/07/2026-Sliding-Fee-Discounted-Charges-201-to-400-Percent-1.pdf; Group E 201-300%, Group F printed as '351-400%', Group G 401%+ full pay). The sliding fee nominal charge applies to uninsured patients, to insured patients when insurance does not cover a service, and to cost-sharing for eligible insured patients. Proof of income is required within 30 calendar days or the patient owes full charges. For uninsured patients who qualify for the sliding fee (0-200%), the lab company waives lab charges. Supplies and equipment (e.g., LARCs, crowns, dentures) are not included in the sliding fee discount and are charged separately. Uninsured patients who do not qualify must make a minimum down payment and are billed for the remaining charges; payment plans are available. Payment is expected at the time of service.",
+  "oid": "06E00338",
+  "organization": "No Aids TASK Force",
+  "status": "verified",
+  "source_url": "https://www.crescentcare.org/wp-content/uploads/2026/02/2026.01.22-2026-Patient-Payment-Notice-Approved-BOT-01-05-26_FINAL.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "3d7560715ec42e80a48bebf1869091de026c41d0f36051ebf3535de7c0f5de4d",
+  "found_on": "https://www.crescentcare.org/sliding-scale/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/LA-verify.json"
+}

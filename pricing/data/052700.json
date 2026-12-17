@@ -1,0 +1,311 @@
+{
+  "effective": "2026-06-01",
+  "fpg_year": 2026,
+  "source_page": 5,
+  "tiers": [
+    {
+      "label": "Level A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level B",
+      "max_fpg": 133.3
+    },
+    {
+      "label": "Level C",
+      "max_fpg": 166.7
+    },
+    {
+      "label": "Level D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "All Clinic Charges",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        90,
+        85,
+        80
+      ],
+      "primary": true,
+      "note": "Printed as patient pays 0% / 10% / 15% / 20% of charge. Minimum fee per appointment: nominal $5 for Level A, more than the nominal fee for Levels B, C, D.",
+      "unit": "% off clinic charges; $5 minimum per visit at lowest level, higher minimum (amount not printed) at other levels"
+    },
+    {
+      "service": "behavioral",
+      "item": "All Clinic Charges",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        90,
+        85,
+        80
+      ],
+      "primary": true,
+      "note": "Printed as patient pays 0% / 10% / 15% / 20% of charge. Minimum fee per appointment: nominal $5 for Level A, more than the nominal fee for Levels B, C, D. Requires referral from SMC provider.",
+      "unit": "% off charges; needs SMC provider referral; $5 minimum per visit at lowest level, higher minimum (not printed) at others"
+    },
+    {
+      "service": "other",
+      "item": "All Clinic Charges",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        85,
+        80
+      ],
+      "note": "Other approved services (non-pharmacy, non-dental). Printed as patient pays 0% / 10% / 15% / 20% of charge. Minimum fee per appointment: nominal $5 for Level A, more than the nominal fee for Levels B, C, D."
+    },
+    {
+      "service": "pharmacy",
+      "item": "30 day supply",
+      "type": "cost_plus",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true,
+      "note": "Pharmacy - Uninsured Patients; Acquisition Cost + $X",
+      "unit": "drug acquisition cost + this $ amount per 30-day supply (uninsured)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "90 day supply",
+      "type": "cost_plus",
+      "amounts": [
+        8,
+        15,
+        20,
+        25
+      ],
+      "note": "Pharmacy - Uninsured Patients; Acquisition Cost + $X"
+    },
+    {
+      "service": "pharmacy",
+      "item": "All prescriptions",
+      "type": "percent_discount",
+      "amounts": [
+        95,
+        90,
+        85,
+        80
+      ],
+      "note": "Pharmacy - Patients with Insurance Charges over $30. Printed as patient pays 5% / 10% / 15% / 20% of charge in excess of $30."
+    },
+    {
+      "service": "dental",
+      "item": "Exams, basic dental screenings and recommendations for preventative intervention",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        90,
+        85,
+        80
+      ],
+      "primary": true,
+      "note": "Category 1. Printed as 0% / 10% / 15% / 20% (patient share).",
+      "unit": "% off charges; $5 minimum per visit at lowest level, higher minimum (not printed) at others; at Grand Marais Family Dentistry"
+    },
+    {
+      "service": "dental",
+      "item": "Prophylaxis (cleanings)",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        85,
+        80
+      ],
+      "note": "Category 1"
+    },
+    {
+      "service": "dental",
+      "item": "Periodontal maintenance (cleanings when gum disease is present)",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        85,
+        80
+      ],
+      "note": "Category 1"
+    },
+    {
+      "service": "dental",
+      "item": "Topical application of fluorides and the prescription of fluoride for the systemic use when not available in the water supply",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        85,
+        80
+      ],
+      "note": "Category 1"
+    },
+    {
+      "service": "dental",
+      "item": "X-rays",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        85,
+        80
+      ],
+      "note": "Category 1"
+    },
+    {
+      "service": "dental",
+      "item": "Sealants",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        85,
+        80
+      ],
+      "note": "Category 1"
+    },
+    {
+      "service": "dental",
+      "item": "Restorative (fillings)",
+      "type": "percent_discount",
+      "amounts": [
+        90,
+        80,
+        70,
+        60
+      ],
+      "note": "Category 2. Printed as 10% / 20% / 30% / 40% (patient share)."
+    },
+    {
+      "service": "dental",
+      "item": "Root canals of anterior (front) and pre-molar teeth",
+      "type": "percent_discount",
+      "amounts": [
+        90,
+        80,
+        70,
+        60
+      ],
+      "note": "Category 2"
+    },
+    {
+      "service": "dental",
+      "item": "Scaling and root planing (cleaning of calculus below the gumline - requires local anesthesia)",
+      "type": "percent_discount",
+      "amounts": [
+        90,
+        80,
+        70,
+        60
+      ],
+      "note": "Category 2"
+    },
+    {
+      "service": "dental",
+      "item": "Extractions",
+      "type": "percent_discount",
+      "amounts": [
+        90,
+        80,
+        70,
+        60
+      ],
+      "note": "Category 2"
+    },
+    {
+      "service": "dental",
+      "item": "Root canals of posterior (molar) teeth",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Category 3; requires 50% pre-payment to Grand Marais Family Dentistry. Printed as 40% / 50% / 60% / 70% (patient share)."
+    },
+    {
+      "service": "dental",
+      "item": "Crowns",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Category 3; requires 50% pre-payment"
+    },
+    {
+      "service": "dental",
+      "item": "Partials",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Category 3; requires 50% pre-payment"
+    },
+    {
+      "service": "dental",
+      "item": "Dentures",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Category 3; requires 50% pre-payment"
+    },
+    {
+      "service": "dental",
+      "item": "Reline Dentures, Occlusal guard, Athlete Multiguard, Aire Ease (sleep apnea)",
+      "type": "percent_discount",
+      "amounts": [
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Category 3; requires 50% pre-payment"
+    },
+    {
+      "service": "dental",
+      "item": "Bridges",
+      "type": "percent_discount",
+      "amounts": [
+        50,
+        40,
+        30,
+        20
+      ],
+      "note": "Category 4; requires 50% pre-payment. Printed as 50% / 60% / 70% / 80% (patient share)."
+    }
+  ],
+  "notes": "Sliding Fee Scale Service Chart 2026/2027 (page 5); no effective date printed, enrollment runs June 1 to May 31. Each level has a minimum fee per appointment: a nominal $5 for Level A and more than the nominal fee for Levels B, C and D (amount not printed). Dental Category 3 and 4 services need a 50% pre-payment to Grand Marais Family Dentistry. Dental covers medically necessary services only, not braces. Vision covers basic exams up to twice a year at St. Luke's Ophthalmology, not glasses or contacts. Not covered: massages, homeopathic services, ER, cardiac rehab, supplies, IV therapy, infusions, inpatient or observation stays, nursing home, labor and delivery, and inpatient prescriptions. OTC prescriptions are not covered except diabetic supplies. Insurance is billed first and the slide is applied to the remaining amount.",
+  "oid": "052700",
+  "organization": "Sawtooth Mountain Clinic, Inc.",
+  "status": "verified",
+  "source_url": "https://sawtoothmountainclinic.org/wp-content/uploads/2026/03/SFS-2026-application-packet.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "321897a4ab7c1e3b2ac99c7bae0481ffbfaaab946c703fc98f4cff8b71017c7d",
+  "found_on": "https://sawtoothmountainclinic.org/our-services/financial-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MN-verify.json"
+}

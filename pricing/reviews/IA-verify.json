@@ -1,0 +1,67 @@
+{
+  "state": "IA",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-IA.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0712430",
+      "0718570",
+      "0719270"
+    ]
+  },
+  "results": {
+    "0712430": {
+      "oid": "0712430",
+      "organization": "Infinity Health",
+      "autofixes": [],
+      "fixes": [
+        "fees[4] Pharmacy (dispensing fee per prescriptio: unit \"dispensing fee per prescription; medication cost added\""
+      ],
+      "notes": "I checked the source image (a single page) number by number.\n\n- **Tiers:** A ≤100%, B 101–125%, C 126–160%, D 161–200% all match. E (>200%) has no discount.\n- **Amounts:** all 9 rows match exactly.\n  - Medical 20/35/70/95, Mammography 45/75/100/125\n  - Therapy/SUD 20/30/60/90, Psychiatry 30/50/95/145\n  - Pharmacy 1/2/3/4\n  - Dental Preventive 20/30/60/85, Restorative 40/60/90/120, Major 60/110/160/210, Advanced 150/300/600/900\n- **Order and services:** every row rises from level to level. Each row is filed under the right service, and the headline flags are right.\n- **Pharmacy:** a footnote says the cost of each medication is added to the in-house dispensing fee. The unit said only \"per prescription\", so I added that the medication cost is extra (rule 3).\n- **Omitted level E $5 pharmacy fee:** this is the >200% level, which our tiers don't cover, so nothing patients see is affected.\n- **Dates:** effective 2/1/2026 to 1/31/2027, based on the 2026 poverty guidelines. The end date has not passed. This is the center's own general schedule.",
+      "triage": ".cache/pricing/triage_IA/0712430.md",
+      "cost_usd": 0.0782,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the source. The pharmacy headline's unit now says the medication cost is added to the dispensing fee.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "84f5ef9d75c9f1f00b4e508ec1c0b294dd900872f0d61d0366a0f244b24b18c0"
+    },
+    "0718570": {
+      "oid": "0718570",
+      "organization": "Eastern Iowa Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental Tier 1 Services: unit \"Tier 1 dental services; Tier 2 services cost more (e.g. $150 at lowest level)\""
+      ],
+      "notes": "Checked against both images. Subheading-3.webp: four levels (≤100, >100–133, >133–175, >175–200% FPL). Medical Slide is A $25, B $30, C $40, D $50. Surgical Hospital Slide is A $25, then 60%, 50% and 40% off. Dental Tier 1 is A $30, then 60%, 50% and 40% off. Dental Tier 2 is A $150, then 60%, 50% and 40% off. Every amount and per-level type in the draft matches. The Sliding-Flat-Fee-Level image prints the same A–D amounts ($25/$30/$40/$50), with E = Full Pay; it calls A the \"Nominal Fee\". Headlines are correct: medical (flat) and Dental Tier 1. No headline shows $0 or 100% off, and no conditions are printed. Neither image prints a date or a poverty-guideline year. The 2024 values come from the upload path, which puts them within 3 years of today, so R2 is satisfied and the site will show \"may be out of date\". This is the center's own general schedule, not a special program's. The only fix is a unit on the dental headline. Without it, patients would see only the $30 Tier 1 price and might assume it applies to all dental work.",
+      "triage": ".cache/pricing/triage_IA/0718570.md",
+      "cost_usd": 0.0975,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the source. Added a unit to the dental headline saying it covers Tier 1 services only, since Tier 2 costs more.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "0d8f6ccdf63046906c69df6a4ee7c408a571e2dd02a3933e6b966e1d12d92ff6"
+    },
+    "0719270": {
+      "oid": "0719270",
+      "organization": "Crescent Community Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] DENTAL Nominal Charge: unit \"Nominal charge; levels B-D: no less than this amount (minimum, 75%/50%/25% discount)\"",
+        "fees[1] MEDICAL Nominal Charge: unit \"Nominal charge; levels B-D: no less than this amount (minimum, 75%/50%/25% discount)\"",
+        "fees[4] BEHAVIORAL HEALTH Nominal Charge: unit \"Nominal charge; levels B-D: no less than this amount (minimum, 75%/50%/25% discount)\""
+      ],
+      "notes": "I read the one-page source PDF with pdftotext. It prints \"2026 Sliding Fee Scale, Efft: 2/1/26\" and no end date, so it hasn't expired. It is the center's own general schedule.\n\n- **Income levels:** 0-100, >100-150, >150-175 and >175-200% FPL. Bounds 100/150/175/200 match. The 1-person annual limits (15,960 / 23,939 / 27,929 / 31,919) fit the 2026 guideline ($15,960 plus $5,680 per extra person), so fpg_year 2026 is right.\n- **Amounts:** All match the source.\n  - Dental: 35/40/45/50\n  - Medical: 25/30/35/40\n  - Pharmacy: 1/5/8/10, \"Flat Fee\"\n  - Optometry: 70/75/80/85, \"Flat Fee\"\n  - Behavioral: 10/15/20/25\n- **Rows and order:** Each row is under the right service, there is one headline per service, and the amounts go up in order.\n- **The fix:** For dental, medical and behavioral, levels B-D are printed as \"No less than $X\" next to column discounts of 75/50/25%. So the real charge may be higher than the amount shown. This was only in the notes, which patients don't see, so I added it to each row's unit.\n- **Level E:** Above 200% FPL is full charge (dental $55, medical $45, behavioral $30). It is correctly not stored as a level.\n- **Pharmacy and optometry:** Both are plain flat fees with no conditions printed.",
+      "triage": ".cache/pricing/triage_IA/0719270.md",
+      "cost_usd": 0.0877,
+      "checked": "2026-12-16",
+      "reason": "All numbers, tiers and dates match. Dental, medical and behavioral levels B–D are printed as minimums (\"No less than\"), so I added that to each row's unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "f2a52c7b6eeb05d3982bdf9a0f4e2de7400a394c7ebc59ce3c954eeba2310b37"
+    }
+  }
+}

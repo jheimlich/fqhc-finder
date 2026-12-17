@@ -1,0 +1,236 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 4,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical and Psychiatric Provider Office Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        40,
+        55,
+        70
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical and Psychiatric Provider Office Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        40,
+        55,
+        70
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "medical",
+      "item": "Vaccination per Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "lab",
+      "item": "Lab",
+      "type": "flat",
+      "amounts": [
+        5,
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "medical",
+      "item": "Injection Administration",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "medical",
+      "item": "Medical Procedures per Visit (Including IUD/Other)",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "behavioral",
+      "item": "Mental Health Counseling Services per Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Clinical Pharmacist Service per Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18,
+        21
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "behavioral",
+      "item": "Peer Support Services per Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18,
+        21
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "medical",
+      "item": "Diabetes and Nutrition Services per Visit",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        15,
+        18,
+        21
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "behavioral",
+      "item": "Collaborate Care Management (CoCM)",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        40,
+        65,
+        80
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "medical",
+      "item": "Chronic Care Management (CCM)",
+      "type": "flat",
+      "amounts": [
+        10,
+        25,
+        40,
+        65,
+        80
+      ],
+      "unit": "per visit",
+      "note": "Tier A is a nominal charge"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Services per Visit",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        35,
+        65,
+        55,
+        45,
+        35
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Tier A nominal charge $35; tiers B-E printed as 35%, 45%, 55%, 65% Pay"
+    }
+  ],
+  "oid": "083930",
+  "organization": "Pureview Health Center",
+  "status": "verified",
+  "source_url": "https://irp.cdn-website.com/655bf6f5/files/uploaded/2026+Slide+Application+Single+page.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "ee903254bf237fb073f006de0328fb178cbe011918b669fb0d716a3d755bcd0c",
+  "found_on": "https://www.pureviewhealthcenter.org/patients/insurance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MT-verify.json"
+}

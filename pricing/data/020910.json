@@ -1,0 +1,135 @@
+{
+  "effective": "2026-02-23",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "100% and below (nominal charge, see Note 2)",
+      "max_fpg": 100
+    },
+    {
+      "label": "101% - 150% (30% responsibility)",
+      "max_fpg": 150
+    },
+    {
+      "label": "151% - 175% (50% responsibility)",
+      "max_fpg": 175
+    },
+    {
+      "label": "176% - 200% (75% responsibility)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Nominal Charge for medical services / Cargo nominal por servicios médicos",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        70,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "Above 100% FPG, patient pays 30%/50%/75% of charges (Percentage of Responsibility); 201% and over pays 100%."
+    },
+    {
+      "service": "medical",
+      "item": "Nominal Charge for medical services E/R / Cargo nominal por servicios médicos en sala de emergencias",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        70,
+        50,
+        25
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Nominal Charge for every Dental services / Cargo nominal por cada servicio dental",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        70,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "Printed as \"$10.00 Nominal Charge and 3.00 for every Dental services\"; the additional $3.00 per dental service at the 100%-and-below level is not captured in amounts.",
+      "unit": "at 100% and below: $10 nominal charge plus $3 for every dental service"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Nominal Charge for every drug prescribed / Cargo nominal por cada medicamento recetado",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        1,
+        70,
+        50,
+        25
+      ],
+      "unit": "per drug prescribed; above 100% FPG, minimum $1 if the discounted charge is under $1",
+      "primary": true,
+      "note": "Note 3: patients above 100% FPG are charged a $1.00 nominal charge for pharmacy if the charge is less than $1.00."
+    },
+    {
+      "service": "lab",
+      "item": "Nominal Charge for every laboratory, X rays and immunization services / Cargo nominal por cada servicio de laboratorio, rayos X y vacunación",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        1,
+        70,
+        50,
+        25
+      ],
+      "unit": "per lab, X-ray or immunization service; above 100% FPG, minimum $1 if the discounted charge is under $1",
+      "primary": true,
+      "note": "Note 3: patients above 100% FPG are charged a $1.00 nominal charge for laboratory if the charge is less than $1.00."
+    }
+  ],
+  "notes": "Schedule shows Percentage of Responsibility by poverty level: 100% and below pays nominal charge (Note 2); 101-150% pays 30%; 151-175% pays 50%; 176-200% pays 75%; 201% and over pays 100% (full charge). Note 1 says to add $5,500 per additional family member beyond eight, while the table prints $5,680 per additional person. Date printed is the date of approval (2/23/2026). Approved by Executive Director and Governing Board President.",
+  "oid": "020910",
+  "organization": "Camuy Health Services",
+  "status": "verified",
+  "source_url": "https://camuyhealthservicesinc.com/wp-content/uploads/2026/05/sliding_fee_2232026.png",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "4971bcbd8d694962ca7569f88bd8f0edc304a000cdb43fcff723f58c959f2037",
+  "found_on": "https://camuyhealthservicesinc.com/tarjeta-de-descuento-escalonado-sliding-fee-discount-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/PR-verify.json"
+}

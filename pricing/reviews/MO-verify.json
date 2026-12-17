@@ -1,0 +1,215 @@
+{
+  "state": "MO",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-MO.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "071670",
+      "071700",
+      "072100",
+      "074020",
+      "074490",
+      "07E00214",
+      "07E01084",
+      "07E01179",
+      "07E01462"
+    ]
+  },
+  "results": {
+    "071190": {
+      "oid": "071190",
+      "organization": "Affinia Healthcare",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read the cached page (affiniahealthcare.org/fees-pricing/).\n\n**Amounts:** every amount matches the page. It lists nominal fees for income that \"does not exceed 100% of the federal poverty level\", with \"additional fees may apply for other services\":\n- Medical/Optometry/Podiatry/Behavioral Health Visit: \"start at $25\"\n- Physical Function (Chiropractic): \"start at $10\"\n- Eye glasses fee: $60\n- Prescription fee: \"start at $13\"\n- Medical Urgent Care: \"starts at $75 *Additional fees may apply\"\n\nThe single level ending at 100% is correct. The 100–200% discounts are mentioned but no amounts are printed. There is no discount above 200%. Dental discounts are mentioned with no amounts. This is Affinia's own general policy, not a special program's scale.\n\n**Why REJECT:** the page prints no effective date, expiry date or poverty-guideline year. The only date evidence is the page's modified date (dateModified 2023-01-05), and fpg_year 2023 is a guess based on it. That is more than 3 years before today (2026-12-15), so R2 applies: stale; re-check next sweep.\n\n**If a newer version is found and republished:** the headline rows need conditions in `unit`. The \"start at\" wording means these are minimums. Rows 0–2 currently show just \"per visit\", and rows 3 and 5 have no unit. Suggested units:\n- Rows 0–2: \"starts at $25 per visit; other services extra\"\n- Row 3: \"starts at $10 per visit\"\n- Row 5: \"starts at $13 per prescription\"\n- Row 6: \"starts at $75; additional fees may apply\"",
+      "triage": ".cache/pricing/triage_MO/071190.md",
+      "cost_usd": 0.4259,
+      "checked": "2026-12-15",
+      "reason": "Stale; re-check next sweep. The page prints no date and was last modified 2023-01-05, almost four years ago. The amounts match the page.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "e786464afad06b33effa2bd5a7117df2c4a3e22b1aac7a2523d83c44b48f4fb9"
+    },
+    "071370": {
+      "oid": "071370",
+      "organization": "Southeast Missouri Health Network",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: tiers[4].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_MO/071370.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "071670": {
+      "oid": "071670",
+      "organization": "Richland Medical Center Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical: unit \"per visit; certain labs and supplies (e.g. contraceptive devices) billed extra\"",
+        "fees[2] Dental - Tier 1: unit \"per procedure (preventive care: exams, x-rays, cleaning, fluoride); certain lab fees billed extra\"",
+        "fees[8] Optometry: unit \"per visit, eye exam only; other optometry services: ask the center\""
+      ],
+      "notes": "Source page 7: 'Central Ozarks Medical Centers Sliding Fee Discount Schedule, Effective February 2, 2026', FPG 2026. No end date is printed, so expires is blank. This is the center's general schedule. Tier bounds 0-100/101-133/134-166/167-200% match the draft (100/133/166/200). Level E (above 200%) pays full fee.\n\nEvery amount matches the source:\n- Medical, Behavioral and Hospital (per day): $30/$40/$60/$80.\n- Dental: Level A $30. Tier 1 is $40/$60/$80. Tier 2 is 30/40/50% of charges, which correctly gives 70/60/50% off.\n- Surgery: Level A Tier 1/2/3 are $100/$300/$500. Levels B-D are 40/60/80% of charges, which correctly gives 60/40/20% off.\n- Optometry: $30, then Tier 1 $40/$60/$80 (Tier 1 is exam only).\n\nHeadlines (Medical, Behavioral, Dental Tier 1, Optometry) are the right rows and are filed under the right services.\n\nUnit fixes:\n- Medical and Dental: page 2 says certain labs and supplies are billed cost-plus (lab fees for dentures, partials, crowns and bridges; supply cost for contraceptive devices), so I added that to the headline units.\n- Optometry: the B-D prices cover exams only, so the unit now says so.\n\nThe surgery tiers are never defined, but surgery rows are not headlines, so patients don't see them.\n\nTwo other source issues don't affect the draft:\n- Family size 6 prints Level C as $59,000-$76,638 but Level D starts at $73,639. This looks like a typo in the dollar table; the percent bounds are unaffected.\n- Optometry is not listed in the page 1 service list.",
+      "triage": ".cache/pricing/triage_MO/071670.md",
+      "cost_usd": 0.1304,
+      "checked": "2026-12-15",
+      "reason": "All amounts and bounds match the 2026 schedule. Added the cost-plus lab/supply note to the headline units and limited optometry to exams only.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "970bfdf4f5eed38ef24a5eae4e815289e67ee06477f0e16c2436acaac194cc9b"
+    },
+    "071700": {
+      "oid": "071700",
+      "organization": "Family Care Health Centers",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical & Optometry Sliding Fee Scale: unit \"per visit, current patients (new patients pay more above lowest level); supplies extra\"",
+        "fees[1] Medical & Optometry Sliding Fee Scale: unit \"per visit, current patients (new patients pay more above lowest level); eyeglasses/supplies extra\"",
+        "fees[6] Pharmacy Sliding Fee Scale: unit \"fee per prescription plus cost of drug (lowest level: max $15 total)\"",
+        "fees[7] Dental Sliding Fee Scale: unit \"per visit, current patients (new patients pay more above lowest level); dentures/partials, supplies extra\""
+      ],
+      "notes": "I compared the draft with the cached HTML page (familycarehealthcenters.org/sliding-fee-scale/).\n\n**Tier bounds:** the 1-person limits are 15,960 / 19,950 / 23,940 / 27,930 / 31,920. These are exactly 100 / 125 / 150 / 175 / 200% of the 2026 poverty guideline, with $5,680 per extra person. The page says it uses the 2026 guidelines, so all bounds are correct.\n\n**Fee amounts:** every amount matches the source.\n- Medical & Optometry: $30 for everyone at the lowest level. Current patients pay $40 / 60 / 85 / 115; new patients pay $50 / 100 / 150 / 200.\n- Family Planning Only: $0 for everyone at the lowest level. Current patients pay $30 / 50 / 70 / 90; new patients pay $50 / 70 / 90 / 110.\n- Pharmacy: $5 / 7 / 9 / 11 / 13 plus the cost of the drug. At the lowest level the page prints \"max $15\".\n- Dental: $35 for everyone at the lowest level. Current patients pay $38 / 42 / 46 / 50; new patients pay $40 / 44 / 66 / 88.\n- Behavioral health: $5 / 33 / 61 / 91 / 120.\n- Chiropractic, acupuncture & physical therapy: $5 / 14 / 24 / 34 / 44.\n\n**Headline rows:** the right rows are headlines (current patients for medical, vision and dental). Two units needed fixing:\n- Rule 3: the new- vs current-patient condition was missing from the headline units, so I added it.\n- Rule 4: the pharmacy headline had no unit explaining \"fee + cost of drug\", so I added one.\n\nThe page also says fees are due at the visit and that supplies, dentures or partials and eyeglasses are charged extra. I put those extras into the relevant units.\n\n**Above 200% of the guideline:** patients pay 100% of the fees and get an estimate first. The draft correctly leaves this out.\n\n**Family Planning Only scale:** it is a section of the center's general page and its rows are not headlines, so I didn't reject the draft over it. One small source typo: its 60% band for a 2-person household prints 32,640 instead of 32,460. It doesn't affect any percentage bound.\n\n**Dates:** no effective or end date is printed. The page was last modified 2026-12-06 and uses the 2026 guidelines, so it's current under R2. expires is left empty.\n\n**Possible extra fixes:** the behavioral health and chiropractic units were left as \"per visit\". You could add \"supplies extra\" to them if you want them consistent with the others.",
+      "triage": ".cache/pricing/triage_MO/071700.md",
+      "cost_usd": 0.564,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tiers match the 2026 web schedule. Headline units now give the current/new-patient split, the extra charges and the pharmacy drug-cost structure.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "998918c11ec6f5f3af34677ee0ab680c643b8c022e703a635942ac531700889b"
+    },
+    "072100": {
+      "oid": "072100",
+      "organization": "Betty Jean KERR People's Health Centers",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Co-Pay*: unit \"per visit, incl. in-house labs & x-rays; $75 without proof of income; some gynecological procedures cost extra\"",
+        "fees[1] Dental and Podiatry*: unit \"per visit; $75 without proof of income; some dental procedures cost extra\""
+      ],
+      "notes": "I checked the draft against the cached phcenters.org/sliding-fee-scale HTML.\n\nTiers: the 100, 133, 166 and 200% bounds match the column headers. The dollar limits match the 2025 poverty guidelines (1 person: $15,650 at 100%, $31,300 at 200%).\n\nAmounts: all 13 rows match the 100% to 167-200% columns of the main table. Medical and dental also match the bulleted Level A-D list and the 'Fees to Pay' table ($20/25/30/35 medical, $50/55/60/65 dental and podiatry). Podiatry is filed as a non-headline medical row, which is fine.\n\nHeadlines: there is one per service, and none reads $0. Medical, dental and behavioral are the headline rows.\n\nUnits: the '*The fee increases to $75.00 if you do not bring proof of income' note and the 'Additional fees may apply for certain Dental and Gynecological procedures' footnote are printed conditions. I added both to the medical and dental units.\n\nBehavioral rows: these have no printed unit, apart from SUD Residential, which is printed as a per-day rate. The draft already has that.\n\nDates: the schedule says it is effective 2025-04-01 and uses the 2025 guidelines. That is within 3 years of today, so R2 allows it, and the site will label it as possibly out of date. There is no printed end date. This is the center's own general schedule, not a program scale.\n\nThings the draft leaves out, which are fine to leave out:\n- The 201%+ column shows full charges for behavioral health ($52-$730), which is above our 200% top level.\n- The 'Fees to Pay' table lists a Level E at 201% ($40 medical / $70 dental). That conflicts with the main table's '100% Pay' at 201%, but it is above the 200% top level, so it doesn't change any level we publish.\n\nTypos in the source's income table that don't touch the fees:\n- Family of 8: Level B starts at $64,151; it should be $54,151.\n- Families of 6 and 7: the Level A limits are printed with a space after the comma (\"$43, 150\").",
+      "triage": ".cache/pricing/triage_MO/072100.md",
+      "cost_usd": 0.1728,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tiers match the source. Medical and dental headline units now include the printed $75-without-proof-of-income fee and the extra-procedure fees.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "5d0fe5781ad492ef49ce2ba68d00663eea9b0c36af443795620b46fac936429e"
+    },
+    "074020": {
+      "oid": "074020",
+      "organization": "Cross Trails Medical Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Adjustments (all services received at th: unit \"Level A: all services reduced to $20 (flat fee); Levels B-D: % off charges for all services. Minimum payment due at time of service.\"",
+        "fees[1] Adjustments (all services received at th: unit \"% off dental charges. Level A pays a nominal fee (amount not printed; ask the center). Services sent to an outside lab get only 10-30% off. Payment due at time of service.\""
+      ],
+      "notes": "I read the medical PDF (text and rendered page) and the dental PDF (text). The bash render into triage_MO/pages was blocked by a permission prompt, so no page images were saved there.\n\nTier bounds: monthly limits for 1 person are $1,330, $1,995, $2,327 and $2,660. Times 12, that is $15,960, the 2026 poverty guideline for 1 person, so the levels are 100%, 150%, 175% and 200%. The 2-person row ($1,803 to $3,606) fits the same percentages. The dental table prints the same limits.\n\nMedical: A=$20, B=65%, C=50%, D=25% off, all match. Level A really is a flat $20 and the draft's types array marks it as flat. The unit now says so, in case the site shows only the row-level percent_discount type. The handout says \"A minimum payment is expected at time of service\", so that condition is now in the unit too.\n\nDental: A is printed as \"Nominal Fee\" with no dollar amount, and the draft leaves it null, which is right. B=50%, C=40%, D=25% off match. All three carry a ** note: services sent to an independent lab get only 10-30% off. That condition is now in the unit. The type_mismatch flag isn't a real problem: dental is a percent discount, not mixed like medical.\n\nThe stray household-size-8 row exists only in the invisible text layer. The rendered page shows sizes 1-7 only, so ignoring it is right.\n\nBoth handouts say \"Eff 2/1/2026\" and print no end date. It is the center's own general medical and dental schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_MO/074020.md",
+      "cost_usd": 0.1438,
+      "checked": "2026-12-15",
+      "reason": "Tiers and amounts match both 2026 handouts. Added units: a medical minimum payment is due, the dental nominal fee isn't printed, and lab-sent dental services get only 10-30% off.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "46b104962481cb97af589e41a719635ffcb78193a6420bc45734daf50e2688dd"
+    },
+    "074490": {
+      "oid": "074490",
+      "organization": "Ozark Tri-county Health Care Consortium",
+      "autofixes": [],
+      "fixes": [
+        "fees[5] Pharmacy Non-Specialty Medication: 89-da: unit \"per prescription, 89-day supply or less; only prescriptions written by Access Family Care providers qualify\""
+      ],
+      "notes": "I checked every number against 8524835112.jpg.\n\n**Income levels:** 0-100, 101-125, 125.1-150, 150.1-175 and 175.1-200% FPL map to 100/125/150/175/200. Full fee applies at 201% and above.\n\n**Fees, all match:**\n- Medical/BH/SUD/Peds: Slide 1 nominal fee $30, then 80/60/40/20% off. The $30 covers the office visit, labs and X-rays.\n- Dental: Preventive $30, then 80/60/40/20%. Basic $70, then 60/50/40/20%. Major $100, then 60/50/40/20%.\n- Non-specialty pharmacy: 89-day $5/10/12/14/19. 90-day $7/19/22/27/31.\n- Specialty pharmacy: 30-day $12/18/24/30/36. 60-day $24/36/38/42/45. 90-day $27/38/42/45/50. 120-day $36/40/45/50/55.\n\n**Omitted, correctly:** The non-specialty pharmacy amounts for \"Slide 6\" ($25 and $48) are left out because the brochure gives no income range for Slide 6. The $5 insulin/epinephrine program and free HIV testing/PrEP visits are also left out; the brochure says they are not part of the sliding fee program.\n\n**Fix applied:** The brochure says only prescriptions written by Access providers are eligible for the pharmacy sliding fee. I put that in the unit of the pharmacy headline row.\n\n**Not changed:** A Slide 1 dental lab fee may apply to dentures, crowns and space maintainers. That doesn't affect the preventive headline, so I left it alone.\n\n**Date and status:** No effective or end date is printed. The file was uploaded in January 2026, so the 2026-01-01 date is within 3 years and passes R2. This is the center's own general schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_MO/074490.md",
+      "cost_usd": 0.1101,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match the source. Added the printed condition to the pharmacy headline: only prescriptions from Access Family Care providers qualify.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "2409db3f453e2b27428cde2cdc9dd426939a4f4479ba5df4c718e3b9749aee59"
+    },
+    "07E00214": {
+      "oid": "07E00214",
+      "organization": "East Central Missouri Behavioral Health Services, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[7] Phase I Restorative: blanked levels 1, 2, 3, 4 (printed [75, 70, 65, 60])",
+        "fees[7] Phase I Restorative: unit \"printed as 25%/30%/35%/40% per procedure; ask the center whether that is the share you pay\""
+      ],
+      "notes": "Checked the English Part 1 source (effective 05/21/2026) line by line against the Spanish Part 2, which prints the same numbers. Income levels are Up to 100%, 101–133%, 134–166% and 167–200%, and all tier bounds are correct.\n\nEvery flat amount matches the source: Primary/Behavioral 20/30/35/40, SUD/MH Groups 2/3/4/5, Batterer Groups 20/30/35/40, Eye Health 30/45/50/55, Refraction 20/30/35/40, Dental-Preventive 40/50/55/60, X-ray 25/50/60/70. Eyewear: Single Vision 60/70/80/90, Bi-focal 75/85/95/105, Tri-focal 85/95/105/115, Progressive 90/100/110/120. The full charges in the notes also match.\n\nPhase II prints '30% of Charge', so 70% off is right. Phase I prints only '25% per procedure' and never says whether that is the share paid or the discount. The draft's 75/70/65/60 is a guess, so I blanked those cells under the ambiguous-price rule. The row is not a headline either way.\n\nHeadlines are Primary/Behavioral (one source row filed under both medical and behavioral), Eye Health and Dental-Preventive. None shows $0. The labs note says labs are included in the visit, not charged extra, so no unit is needed. No end date is printed. This is the center's own general schedule (Arthur Center Community Health), not a special program's scale. The 2023 Spanish file is an older version and was rightly not used. The optical add-on prices, the same at every income level, were left out. That is acceptable because the format has no column for them.",
+      "triage": ".cache/pricing/triage_MO/07E00214.md",
+      "cost_usd": 0.1205,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tiers match the 2026 source. Phase I Restorative percent is unclear (amount paid or discount), so those cells are blanked.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "8a3b05f16189eecb684f5bac0480cb25cc7094f51642506cb509c9941a2495c1"
+    },
+    "07E00486": {
+      "oid": "07E00486",
+      "organization": "Ozarks Resource Group",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_MO/07E00486.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "07E01084": {
+      "oid": "07E01084",
+      "organization": "Compass Health, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental: unit \"per visit; exams at full fee ($81-$137), X-rays add $50; may vary by location\"",
+        "fees[1] Eye Exam: unit \"per exam; glasses extra (from $32); select locations only\"",
+        "fees[0] Primary Care & Pediatrics: unit \"per visit, labs included\""
+      ],
+      "notes": "I checked the draft against f7df9737ef.pdf (page 2), using its text layer.\n- Tiers: A 0-100%, B 101-135%, C 136-165%, D 166-200%, and full fee from 201%. The bounds 100, 135, 165 and 200 are correct.\n- Amounts: all match the source. Medical 20/30/40/50, Eye Exam 20/30/40/50, Dental 50/60/70/80, Therapy Eval/Individual 30/40/50/60, Group 10/20/30/40, Psych Eval 60/80/100/120, Follow-up Psychiatry 30/40/50/60. The services are filed correctly. There is one headline per service, and the three later behavioral rows are not headlines.\n- Dental: the source lists the periodic exam ($81), limited evaluation ($117) and comprehensive evaluation ($137) as 'Ineligible for discount' at full fee, and X-rays add $50. That is a printed condition on the $50-$80 dental headline, so I put it in the unit along with 'fees may vary at some locations'.\n- Vision: glasses start at $32, and vision is only at select locations.\n- Medical: the fee includes labs and ancillary services.\n- Same-day fees and full fees are left out; that is acceptable because they are not sliding amounts.\n- Dates: the brochure says 'Updated 07/01/2026' and has no end date. Using that date as the effective date and assuming 2026 for the poverty-guideline year is reasonable. Either way it is within 3 years, so it is not stale.\n- This is Compass Health's own general sliding fee program, not a special-program scale. The other two PDFs are English and Spanish application forms with no fees.",
+      "triage": ".cache/pricing/triage_MO/07E01084.md",
+      "cost_usd": 0.095,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match the July 2026 brochure. Added dental conditions (exams/X-rays at full fee, varies by location) and a vision glasses note.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "1b929f9d8bd28d4ea6c008bdb20d3c3a6d97638271c020f430fb1069a3b50d97"
+    },
+    "07E01179": {
+      "oid": "07E01179",
+      "organization": "Kansas City Care Clinic",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against the text of PayingCare_2026_8_5x11_EN.pdf. The general \"Patient Sliding Fee Discount (SFD) Payment Program\" table has levels A 0–≤100%, B 100.01–≤138%, C 138.01–≤166% and D 166.01–≤200%, so the tier bounds 100/138/166/200 are correct. Medical $15/$20/$25/$30, Behavioral Health $15/$20/$25/$30 and Dental $50/$75/$100/$125 all match, are in increasing order and are filed under the right services. The $125 dental headline is the printed level-D amount, so the headline_high flag is not a problem. The amounts are printed as flat payments with no minimum, labs-extra or new/established conditions attached. The line \"Please request sliding fee pricing for Additional Dental Services\" means the dental flat fee covers basic visits only. A reviewer could add a unit like \"basic dental visit; other dental services priced on request\", but the PDF prints nothing more specific, so I left it as is. The PDF prints a \"2026 Federal Poverty Level\" heading (1-person 100% = $15,960) but no effective date and no end date. The 2026-08-01 date is inferred from the upload path, and the 2026 guideline year is well within R2. The Ryan White table (None/$20/$25/$30; dental None/$75/$100/$125) is a separate program and was correctly kept out of the rows, as R3 requires. Level E (full charge, $125/$150 if paid the same day) is above 200% and is covered in notes. I could not cross-check the Paying For Your Care web page copy (c51f6d1d27.html) because tool permissions blocked searching it. Its metadata shows it was last modified 2026-02-12, before the PDF upload in 2026/08, so it may show an older version.",
+      "triage": ".cache/pricing/triage_MO/07E01179.md",
+      "cost_usd": 0.1965,
+      "checked": "2026-12-15",
+      "reason": "Tiers, amounts and services match the PDF's general SFD table (2026 FPL); the Ryan White table was correctly left out. Effective date is current enough.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "6bdfa329141a85462f914418e75eb5037c773d0a19bd3081b2e4c32bc4baa833"
+    },
+    "07E01462": {
+      "oid": "07E01462",
+      "organization": "Aids Project of the Ozarks",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Payment Amount (Non Ryan White Sliding F: unit \"Below 100%: no charge; 101-135%: $10 co-pay per visit, additional charges 100% discounted; 136-200%: % discount off Self Pay Rates (rates not posted); over 200%: full Self Pay Rates. Charges billed quarterly by mail.\""
+      ],
+      "notes": "Checked against the cached page text (apo-ozarks.org 'Payment for Services'). Non Ryan White Sliding Fee Scale: Below 100% 'No charge' → 0; 101%-135% '$10 co-pays, 100% discount on additional charges' → flat 10; 136%-150% 80% discount; 151%-185 65%; 186%-200% 50%; 201%+ Self Pay Rates. Tier bounds 100/135/150/185/200 are correct. The page does not post the Self Pay Rates, so the unit says the percentages are off undisclosed rates. This is the clinic's general (non-HIV) scale, so R3 does not apply. The separate Ryan White scale (<100% no charge, 100-200% $10, 201-300% $20, 300%+ full cost) was rightly left out. Neither row_missing flag matches anything on the page; the source has only one non-RW table. No effective date or FPG year is printed. 2025-03-04 comes from the page's dateModified metadata, which is under 3 years old, so the schedule is OK under R2 and shows as 'may be out of date'. No printed end date.",
+      "triage": ".cache/pricing/triage_MO/07E01462.md",
+      "cost_usd": 0.1295,
+      "checked": "2026-12-15",
+      "reason": "Bounds and amounts match the Non Ryan White scale. Added a unit explaining the $10 co-pay and that the discounts are off Self Pay Rates.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "86a1e23b9bba159d5be14968ae3d549db0def1ebbb0900028e2c801463bfe8d5"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "effective": "2026-05-21",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Up to 100% (Nominal Fee)",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 to 133%",
+      "max_fpg": 133
+    },
+    {
+      "label": "134 to 166%",
+      "max_fpg": 166
+    },
+    {
+      "label": "167 to 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "*Primary/Behavioral",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "*Labs needed for primary care office visits are included in the visit if done one (1) week prior or one (1) week post the appointment."
+    },
+    {
+      "service": "behavioral",
+      "item": "*Primary/Behavioral",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "*Labs needed for primary care office visits are included in the visit if done one (1) week prior or one (1) week post the appointment."
+    },
+    {
+      "service": "behavioral",
+      "item": "SUD/MH Groups",
+      "type": "flat",
+      "amounts": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "service": "behavioral",
+      "item": "Batterer Groups",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        40
+      ]
+    },
+    {
+      "service": "vision",
+      "item": "Optical - Eye Health",
+      "type": "flat",
+      "amounts": [
+        30,
+        45,
+        50,
+        55
+      ],
+      "primary": true,
+      "note": "Full charge $263"
+    },
+    {
+      "service": "vision",
+      "item": "Optical - Refraction",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        35,
+        40
+      ],
+      "note": "Full charge $59"
+    },
+    {
+      "service": "dental",
+      "item": "Dental-Preventive",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        55,
+        60
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Phase I Restorative",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "printed as 25%/30%/35%/40% per procedure; ask the center whether that is the share you pay",
+      "note": "Printed as '25% per procedure', '30% per procedure', '35% Per Procedure', '40% Per Procedure'; read as share of charge the patient pays (rises with income, like Phase II '% of Charge')"
+    },
+    {
+      "service": "dental",
+      "item": "Phase II Restorative",
+      "type": "percent_discount",
+      "amounts": [
+        70,
+        65,
+        60,
+        55
+      ],
+      "note": "Printed as patient pays 30%/35%/40%/45% of Charge"
+    },
+    {
+      "service": "dental",
+      "item": "Xray per view",
+      "type": "flat",
+      "amounts": [
+        25,
+        50,
+        60,
+        70
+      ],
+      "unit": "per view"
+    },
+    {
+      "service": "vision",
+      "item": "EYEWARE - Polycarbonate Lens: Single Vision",
+      "type": "flat",
+      "amounts": [
+        60,
+        70,
+        80,
+        90
+      ],
+      "note": "Full charge $130"
+    },
+    {
+      "service": "vision",
+      "item": "EYEWARE - Polycarbonate Lens: Bi-focal",
+      "type": "flat",
+      "amounts": [
+        75,
+        85,
+        95,
+        105
+      ],
+      "note": "Full charge $150"
+    },
+    {
+      "service": "vision",
+      "item": "EYEWARE - Polycarbonate Lens: Tri-focal",
+      "type": "flat",
+      "amounts": [
+        85,
+        95,
+        105,
+        115
+      ],
+      "note": "Full charge $175"
+    },
+    {
+      "service": "vision",
+      "item": "EYEWARE - Polycarbonate Lens: Progressive",
+      "type": "flat",
+      "amounts": [
+        90,
+        100,
+        110,
+        120
+      ],
+      "note": "Full charge $190"
+    }
+  ],
+  "notes": "Labs needed for primary care office visits are included in the visit if done one week before or after the appointment. Eye Health and Refraction prices are repeated in the Optical eyewear table with the same amounts, and that table also prints full charges ($263 eye health, $59 refraction). FPG year is taken from the 2026 title; the document doesn't print a guideline year or income limits. Spanish part (Slide_Fee_English_Spanish_05212026_Part2.pdf) is a translation of the same schedule. The 2023 Spanish schedule is an older version and was not used.",
+  "oid": "07E00214",
+  "organization": "East Central Missouri Behavioral Health Services, Inc.",
+  "status": "verified",
+  "source_url": "https://arthurcenter.com/wp-content/uploads/2026/07/Slide_Fee_English_English_05212026_Part1.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "41f40e7718dee1050d77fbbc478b7661bc4c9a44f9793a5eeb2a98488fe5dd64",
+  "found_on": "https://arthurcenter.com/fees-explained/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MO-verify.json"
+}

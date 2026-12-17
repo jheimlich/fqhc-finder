@@ -1,0 +1,100 @@
+{
+  "effective": "2026-05-14",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "At or below 100% FPL",
+      "max_fpg": 100
+    },
+    {
+      "label": "101%-200% FPL",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Primary care visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        null
+      ],
+      "primary": true,
+      "unit": "per visit; free below 100% FPL; 101-200% FPL pay $0-$5 (up to $5), set case by case; must apply for Reduced Fee program",
+      "note": "Below 100% FPL: free medical visits. 101-200% FPL: reduced fee printed only as a range, $0-$5 (also 'up to $5')."
+    },
+    {
+      "service": "medical",
+      "item": "Specialty visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Below 100% FPL: free medical visits. 101-200% FPL: printed only as a range, $0-$10 (also 'up to $10')."
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral health",
+      "type": "flat",
+      "amounts": [
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed only as a range, $0-$10, with no amount for each income level.",
+      "unit": "$0-$10 for 101-200% FPL, set case by case; amount per income level not printed"
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Printed only as a range, $0-$10, with no amount for each income level.",
+      "unit": "$0-$10 for 101-200% FPL, set case by case; amount per income level not printed"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Prescription",
+      "type": "flat",
+      "amounts": [
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "The FAQ says '$4 or up to 75% of the prescription cost'; the Copay for Care list says 'Pharmacy: $0 - $10'. These conflict and are not tied to income levels.",
+      "unit": "site lists both '$4 or up to 75% of cost' and '$0-$10'; ask the center"
+    },
+    {
+      "service": "lab",
+      "item": "Lab work",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "'$0 or up to 40% of full fee for lab work'. Not tied to specific income levels.",
+      "unit": "$0 or up to 40% of full fee; not tied to income level"
+    }
+  ],
+  "notes": "This is a web page, not a tabled schedule. Patients with household income below 100% FPL can apply for free medical visits. Patients between 101% and 200% FPL can apply for a reduced fee. The reduced fee is offered regardless of insurance status. Reduced fees are decided patient by patient. Apply by calling 434-818-7880. No effective date or poverty guideline year is printed. The effective date is the page's dateModified (2026-05-14). fpg_year 2026 is assumed from that date.",
+  "oid": "03E01267",
+  "organization": "Community Access Network Inc",
+  "status": "verified",
+  "source_url": "https://www.communityaccessnetwork.org/reduced-fee-program/",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2216cf5b01474928cf5fc6f7a95e0c07a3f41877fdaea4cba8db12cfc50cf459",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/VA-verify.json"
+}

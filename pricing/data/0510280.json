@@ -1,0 +1,87 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "100% or Below",
+      "max_fpg": 100
+    },
+    {
+      "label": "101% - 125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126% - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151% - 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "176% - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Nominal/Minimum Fee (Medical $10)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Lowest tier receives 100% discount and pays the $10 nominal fee. Printed minimum fee of $10 is requested at time of service for the 0%-80% discount levels; remaining balance billed to patient.",
+      "unit": "$10 nominal fee at 0-100% FPL; at other levels, % off charges with $10 minimum due at visit, balance billed"
+    },
+    {
+      "service": "dental",
+      "item": "Nominal/Minimum Fee (Dental $25)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Lowest tier receives 100% discount and pays the $25 nominal fee. Printed minimum fee of $25 is requested at time of service for the 0%-80% discount levels; remaining balance billed to patient.",
+      "unit": "$25 nominal fee at 0-100% FPL; at other levels, % off charges with $25 minimum due at visit, balance billed"
+    }
+  ],
+  "notes": "Over 200% FPL receives 0% discount. Discounts apply to eligible services provided at LSCHC only; referrals to other providers are not covered. Nominal fee (100% SF) requested at time of service; minimum fee (0% to 80% SF) requested at time of service with remaining balance billed to patient. Must re-apply annually. Center also offers behavioral health (and chiropractic, per office-use form) but no separate nominal fee is printed for those; the general percent discounts apply to eligible services. No effective date printed; date taken from the upload path (2026/02).",
+  "oid": "0510280",
+  "organization": "Lake Superior Community Health Center",
+  "status": "verified",
+  "source_url": "https://lschc.org/wp-content/uploads/2026/02/LSCHC-2026-Sliding-Fee-Discount-Program-App-2.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "fd1385fe3c74e8af409a58e1295919b32b401c3b437e437c64eaa0f03e4e5d87",
+  "found_on": "https://www.lschc.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MN-verify.json"
+}

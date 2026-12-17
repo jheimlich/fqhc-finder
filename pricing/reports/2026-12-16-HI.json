@@ -1,0 +1,179 @@
+{
+  "scope": "HI",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "090990",
+      "organization": "Waianae District Comprehensive Health and Hospital Board, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0912120",
+      "organization": "Molokai Ohana Health Care Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1994,
+      "headline": {}
+    },
+    {
+      "oid": "091290",
+      "organization": "Ho-ola Lahui Hawaii Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092060",
+      "organization": "Waikiki Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092160",
+      "organization": "Hamakua Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092290",
+      "organization": "Waimanalo Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0924640",
+      "organization": "West Hawaii Community Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0925370",
+      "organization": "Ko'olauloa Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0931570",
+      "organization": "Lanai Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093410",
+      "organization": "Kokua Kalihi Valley (comprehensive Family Services)",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "096010",
+      "organization": "Kalihi Palama Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "096040",
+      "organization": "Community Clinic of Maui, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "096040",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Complex",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "cost_plus",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "096040",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medical >200% FPG (code E) fee $170.00 ($85.00 with prompt pay), not part of the SFDP; Family Planning 201-250% FPG (code E) fee $125.00 ($62.50 prompt pay) and >250% FPG fee $150.00 ($75.00 prompt pay); Integrated Health >200% FPG (code E) fee $20.00 ($10.00 prompt pay); Dental >200% FPG (code E) 100% of charges (50% with prompt pay); 50% prompt pay discounted fees only captured in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/096040.json",
+      "cost_usd": 0.3496,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          75,
+          100
+        ],
+        "behavioral": [
+          10,
+          11,
+          12,
+          15
+        ],
+        "dental": [
+          40,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "098550",
+      "organization": "Hana Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01287",
+      "organization": "The Wahiawa Center for Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

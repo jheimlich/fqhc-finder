@@ -1,0 +1,222 @@
+{
+  "effective": "2025-04-16",
+  "fpg_year": 2025,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "A Scale (Up to 100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B Scale (101% - 125% FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C Scale (126% - 150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D Scale (151% - 200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Repro Health Visit (Not enrolled in Fund)",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        20
+      ],
+      "note": "E Scale (more than 200% FPL) pays $30; RH Scale (250% FPL) patient pays full fee"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        20,
+        30
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Telemedicine",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "Medical Clinical Pharmacy",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        65,
+        100
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Medical Clinical Pharmacy",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        65,
+        100
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Preventative",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        85,
+        110
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Restorative",
+      "type": "flat",
+      "amounts": [
+        50,
+        80,
+        100,
+        140
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Endodontics",
+      "type": "flat",
+      "amounts": [
+        150,
+        250,
+        350,
+        450
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Occlusal Guards",
+      "type": "flat",
+      "types": [
+        "cost_plus",
+        "flat",
+        "flat",
+        "flat"
+      ],
+      "amounts": [
+        50,
+        120,
+        230,
+        340
+      ],
+      "note": "A Scale: $50 + lab fee"
+    },
+    {
+      "service": "dental",
+      "item": "Space Maintenance",
+      "type": "flat",
+      "types": [
+        "cost_plus",
+        "flat",
+        "flat",
+        "flat"
+      ],
+      "amounts": [
+        50,
+        120,
+        240,
+        360
+      ],
+      "note": "A Scale: $50 + lab fee"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Fixed Prosthodontics",
+      "type": "flat",
+      "types": [
+        "cost_plus",
+        "flat",
+        "flat",
+        "flat"
+      ],
+      "amounts": [
+        50,
+        250,
+        500,
+        750
+      ],
+      "note": "A Scale: $50 + lab fee"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Removable Prosthodontics",
+      "type": "flat",
+      "types": [
+        "cost_plus",
+        "flat",
+        "flat",
+        "flat"
+      ],
+      "amounts": [
+        50,
+        290,
+        580,
+        870
+      ],
+      "note": "A Scale: $50 + lab fee"
+    },
+    {
+      "service": "dental",
+      "item": "Laboratory Repairs",
+      "type": "flat",
+      "types": [
+        "cost_plus",
+        "flat",
+        "flat",
+        "flat"
+      ],
+      "amounts": [
+        50,
+        50,
+        80,
+        120
+      ],
+      "note": "A Scale: $50 + lab fee"
+    }
+  ],
+  "notes": "E Scale (more than 200% FPL): patient pays full fee for behavioral, telemedicine and medical/clinical pharmacy; full fee + lab fee for dental. RH Scale: no charge until over 250% FPL if enrolled in the Reproductive Health Program / Reproductive Access Fund (not applicable for dental visits). Document printed 'Effective: 04/03/2021, Revised: 04/16/2025, Version 7'.",
+  "oid": "101230",
+  "organization": "Virginia Garcia Memorial Health Center",
+  "status": "verified",
+  "source_url": "https://virginiagarcia.org/wp-content/uploads/Discount-Eligibility-Sliding-Scale-English-Spanish-2025.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "e3759ca564ad2c98b685743c9afae0f7fe9a020cc6c9fe839993733207423595",
+  "found_on": "https://virginiagarcia.org/es/get-care/insurance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/OR-verify.json"
+}

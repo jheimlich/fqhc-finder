@@ -1,0 +1,198 @@
+{
+  "state": "NJ",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-NJ.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "021230",
+      "0213350",
+      "0216220",
+      "027670",
+      "02E00696",
+      "02E01165",
+      "03E01379"
+    ]
+  },
+  "results": {
+    "021230": {
+      "oid": "021230",
+      "organization": "Neighborhood Health Services",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Medical Patient: blanked levels 1 (printed [15])",
+        "fees[1] Medical Patient: unit \"per visit; some procedures (EKGs, vaccines) billed separately; at or below 100% FPL ask the center\"",
+        "fees[3] Dental Patient: blanked levels 1 (printed [25])",
+        "fees[3] Dental Patient: unit \"per visit; dental appliances billed separately at lab cost; at or below 100% FPL ask the center\"",
+        "fees[5] BHS Patient: blanked levels 1 (printed [10])",
+        "fees[5] BHS Patient: unit \"per visit; at or below 100% FPL ask the center\""
+      ],
+      "notes": "I checked the JPG source against the draft, number by number. Every amount matches: the discount and per-visit rows for medical, dental and behavioral.\n\n**Tiers:** the bounds are right. Level A is printed as \"<100%\", but its income limit for a 1-person family is $15,650, which is 100% of the 2025 guideline. The other bounds are 125, 150, 175 and 200, as printed.\n\n**Dates:** the schedule uses the 2025 poverty guidelines and was board approved 2/25/2025. No end date is printed. That is within 3 years, so R2 allows it, and the site will label it \"may be out of date\".\n\n**Program check:** this is the center's general schedule. Only the behavioral discount row is labeled Ryan White, and it is not a headline row. The BHS Patient per-visit row sits under the general federal sliding scale. The reviewer may want to confirm that the BHS fees are not limited to Ryan White patients.\n\n**Conflict at level A:** each service's text says patients at or below 100% FPL pay $0 for services. But the level A cell prints $15 (medical), $25 (dental) and $10 (BHS) per visit. Under the ask-the-center rule, I blanked level A in all three headline rows and named the conflict in `unit`.\n\nI also added printed conditions to `unit`:\n- **Medical:** some procedures (EKGs, vaccine administration, Albuterol) are excluded per Schedule B.\n- **Dental:** dental appliances are billed separately at lab cost.\n\nThe behavioral text also gives a $20 minimum and a cap as a percentage of income. These apply only to the Ryan White row and are not added to the BHS headline.\n\nColumn F (201–250%, NJ uncompensated care at 100% of charges) is outside the sliding scale and was rightly left out.",
+      "triage": ".cache/pricing/triage_NJ/021230.md",
+      "cost_usd": 0.1258,
+      "checked": "2026-12-16",
+      "reason": "Amounts and tiers match. Level A conflicts: the text says $0 at or below 100% FPL, but the column prints $15/$25/$10 per visit. Blanked those cells.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "06be03f9879a0689a547973f086155eea0cefd341e4cc353502ece389c41a644"
+    },
+    "021280": {
+      "oid": "021280",
+      "organization": "Camcare Health Corporation",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read the source image (CAMcare 2022 Federal Poverty Guidelines sliding fee scale) and checked it against the draft. The transcription is correct:\n- Income levels: <=100%, 101-150%, 151-175% and 176-200% FPL (ratings B to E).\n- Medical (Family Medicine, Internal Medicine, OB/GYN, Pediatrics and Podiatry): $15, $20, $30, $35.\n- Behavioral Health Only: $50, $60, $70, $80.\n- Both rows are filed under the right service and correctly marked as headline rows. Amounts are in order, and there are no extra conditions or nominal-fee structures.\n- Income dollar ranges match the 2022 poverty guidelines (e.g., family of 1 at 100% = $13,590). Add $4,540 for each member beyond 8.\n- The notes match the printed text.\n- This is the center's general schedule, not a special program's scale.\n\nWhy it's rejected: the effective date is printed as 3/1/2022, and there is no printed end date. Both the effective date and the poverty-guideline year are more than 3 years before today (2026-12-16), so standing rule R2 applies: stale. On the next sweep, check camcare.net/sliding-scale for a newer schedule.",
+      "triage": ".cache/pricing/triage_NJ/021280.md",
+      "cost_usd": 0.1003,
+      "checked": "2026-12-16",
+      "reason": "Stale: schedule effective 3/1/2022 with 2022 poverty guidelines, more than 3 years old and no end date; re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "94d35596cf7be4a020538193ac46e7680f206a8fea43cabf1c68f2f0e9745bd4"
+    },
+    "0213350": {
+      "oid": "0213350",
+      "organization": "Zufall Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Visit (Physical, Specialty onsit: unit \"per visit; lab fees, medications or contraceptives may be extra\"",
+        "fees[14] Diagnostic and Preventive Services: unit \"per visit; lab or medication fees extra\"",
+        "fees[12] 340B Dispensing Fee: unit \"dispensing fee, collected by pharmacy\""
+      ],
+      "notes": "Checked all 31 rows against the medical/BH PDF (07e33c0462, Federal Slide table, page 1) and the dental detailed PDF (4830ceedf9, category rows, pages 1-4).\n\nTier bounds:\n- The A-D bounds (100/150/175/200) are printed exactly as in the draft.\n\nAmounts:\n- Every A-D amount matches the source.\n- The dental sliding amounts are the same across A-D in the \"Federal Slide & NJDHSS\" columns.\n- Dental Consultation and Sealants really are $20 at both C and D. That is in the source, not an ordering error.\n- The Gyn $0 at level A is on non-headline rows only.\n\nConditions now in the headline units:\n- Medical page note: \"charges are per visit and may not include lab fees, medications, or contraceptives\".\n- Dental header: \"Lab or medication fees charged in addition to visit fee\".\n\nCorrectly left out:\n- The NJDHSS/L table (state program, E tier 201-250%).\n- The Title X family planning table.\n- The 201%+ full-charge, prompt-pay and UCR columns.\n- The flat lab/vaccine prices.\n\nDates:\n- Both documents are titled \"2026\"; neither has a printed effective date or end date. Effective 2026-01-01 and FPG year 2026 are reasonable and recent, so the schedule is not stale.\n\nThis is the center's own general Federal Slide schedule. The row_missing concerns came from differences between the two transcriptions; the final rows line up with the printed category rows.",
+      "triage": ".cache/pricing/triage_NJ/0213350.md",
+      "cost_usd": 0.208,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the source. The medical and dental headlines were missing the printed \"labs/medications extra\" condition, and the 340B unit was blank.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "e8b950ce8d8e8069934d1e658407eacaa5cc12fc5dcebea6c1b665444fdd9369"
+    },
+    "0216220": {
+      "oid": "0216220",
+      "organization": "Ocean Health Initiatives, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[3] Slide Amount: blanked levels 1 (printed [45])",
+        "fees[3] Slide Amount: unit \"per visit; lowest-income minimum printed as $45 (English) and $50 (Spanish), ask the center\""
+      ],
+      "notes": "I checked the English PDF (d2a47e9681) against the draft one number at a time, and also read the Spanish copy (e0b3ece9c3).\n\nWhat matches:\n- **Tiers:** A ≤100, B 101–133, C 134–150, D 151–185 and E 186–200 all match. Column F (201% and above, full fee) is left out as expected.\n- **Medical:** slide amounts 25/30/35/40/40 and discounts 100/70/65/60/60 match.\n- **Dental:** slide amounts 45/50/55/60/60 and discounts 100/45/40/40/40 match.\n- **Chiropractic/Optometry (filed as \"other\" and vision):** slide amounts 40/45/50/55/55, discounts 100/70/65/60/55 and the 3-visit amounts 100/105/110/115/115 match.\n- **Headlines:** the headline rows are the dollar \"Slide Amount\" rows, and each shows its nominal fee at level A. None reads $0 or 100% off.\n\nThe one conflict:\n- Both language versions print $45 in the dental table at level A.\n- The English footnote also says the minimum is $45, but the Spanish footnote says $50.\n- Following the conflicting-copies rule, I blanked the dental headline at level A and explained it in the unit text.\n\nOther checks:\n- **Dates:** the schedule is based on the 2026 poverty guidelines. No effective date or end date is printed, so it is not expired. The 2026-03-01 date is a guess taken from the upload path.\n- **Program:** this is the center's own general schedule, not a special program's scale. The separate GYN/Family Planning sheet (1e3847cfb9) was correctly not combined into it.\n- **Header wording:** the English medical header says \"All Services besides Dental, and Chiropractic\", but the Spanish one says only \"besides Dental\". Optometry also has its own table, so filing vision under it is fine.\n- **Flagged missing rows:** the flagged \"row_missing\" items were differences between the two automated transcriptions. The final draft has every row the source prints.",
+      "triage": ".cache/pricing/triage_NJ/0216220.md",
+      "cost_usd": 0.1369,
+      "checked": "2026-12-16",
+      "reason": "All numbers and bounds match. The dental level-A minimum is $45 in English but $50 in the Spanish footnote, so that cell is now blank.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "58261a3c2476a02d1a7cbf32a084f0c0de6b21e484e91a4218325dda2197428a"
+    },
+    "027000": {
+      "oid": "027000",
+      "organization": "Central Jersey Medical Center Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against Sliding Fee Schedule 2026.pdf (effective March 1st 2026). The 1-person bands are 15,960 / 19,950 / 23,940 … 47,880, so it uses the 2026 poverty guideline. Tier bounds match the printed 100/125/150/175/200/225/250/275/300% columns. Column J (>300%) has no upper bound, so leaving it out is correct. Amounts match the source: A $20 (printed as 'Nominal Charge'), B $30, C $40, D $55, E $60, F $65, G $70, H $150, I $150 (J is also $150). They never go down as income rises. The 'tier_bounds' and 'headline_high' flags are real features of the schedule, not transcription errors. No end date is printed, and the schedule is current. It is CJMC's own general schedule, not a Title X, Ryan White or county program scale. The 2025 copy has the same structure with a $100 flat fee for H–J. It is superseded, not conflicting. Why CONTACT: the schedule never names a service or a unit (such as per visit). The header also reads 'PERCENTAGE OF CHARGES PAID' even though every column prints a dollar amount. The draft's 'medical' filing is a guess, and R4 sends unnamed services to CONTACT. If the center confirms these are medical visit fees, the draft can be approved as it stands, adding a 'per visit' unit.",
+      "triage": ".cache/pricing/triage_NJ/027000.md",
+      "cost_usd": 0.1032,
+      "checked": "2026-12-16",
+      "reason": "Every amount and income band matches the 2026 source, but the schedule never names a service, so filing it as medical is a guess (R4).",
+      "ask": "Which services the $20–$150 charges per income level (A–J) cover (medical visit, dental, behavioral health?), whether each is charged per visit, and whether labs or other services cost extra.",
+      "verdict": "CONTACT",
+      "draft_sha": "8be7181aaf24839ba5db7b5bc020384864f600f83c67f31aa88aaa36980fa5b7"
+    },
+    "027670": {
+      "oid": "027670",
+      "organization": "Visiting Nurse Association of Central Jersey Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[21] Generics >= $5: unit \"dispense fee per 1-30 day fill, plus 340B drug cost\"",
+        "fees[0] Medical: unit \"per visit; labs, medications, contraceptives may be extra\"",
+        "fees[3] Behavioral Health: unit \"per visit; labs, medications may be extra\""
+      ],
+      "notes": "I checked the draft against pdftotext of the cached PDF.\n\n**What matches**\n- **Medical (p.3):** All 5 rows match number for number.\n- **Dental (p.4):** All 14 rows match, including Sealants 5/12/15/17/20/22/25 and Crowns 100–145.\n- **Pharmacy (p.6):** All 6 rows match. The printed Plan B–C, D–F and G columns map correctly onto the 7 levels: 1-30 day Brand and Generics >= $5 are $3/5/5/8/8/8/10; Generics < $5 is $1/2/2/3/3/3/4; 31-90 day Brand is $6/10/10/16/16/16/20.\n- **Tiers:** 100/120/135/150/175/185/200 match the printed ranges. 1-person 100% = $15,960 (2026 poverty guideline); >200% pays full fee.\n- **Headlines:** One per service, all filed under the right service.\n- **Schedule choice:** The draft rightly uses the HRSA pages, the general schedule. It leaves out the LOA medical/dental pages (a separate program with tiers to 250%) and the Ryan White page (R3).\n\n**Fixes**\n- **Pharmacy headline (row 21):** It would show \"$3\" etc., but the source charges the 340B acquisition cost plus that dispense fee. The unit now says so (rule 4).\n- **Medical and Behavioral headlines (rows 0 and 3):** The printed footnote says per-visit charges may not include lab fees, medications or contraceptives. I added that to their units.\n\n**Dates**\n- No effective or end date is printed, so `expires` is blank.\n- 2026-03-01 comes from the upload path (wp-content/uploads/2026/03). The poverty-guideline year is 2026, which is within R2.\n\n**Other**\n- Rows 19 and 22–24 aren't headlines and are correctly typed cost_plus with their notes.\n- The row_missing flags only reflect a disagreement between the two transcriptions; the final six pharmacy rows match the source.",
+      "triage": ".cache/pricing/triage_NJ/027670.md",
+      "cost_usd": 0.1656,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tiers match the HRSA pages. The pharmacy headline shows only the dispense fee, so its unit must say the 340B drug cost is added. Medical and behavioral units need the labs/meds caveat.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "28cde0defa7cc1ee9e21d93e24b7b7a23d59f2be3f33d3182df32bb31656eddf"
+    },
+    "02E00026": {
+      "oid": "02E00026",
+      "organization": "Lakewood Resource & Referral Center",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source is CHEMED's (dba of Lakewood Resource & Referral Center) 2022 Slide Fee leaflet. It is the center's own general schedule, not a special program's scale. It is labeled \"Poverty level 2022\", has no effective date and no end or expiry date. Under R2, 2022 is more than 3 years before 2026-12-16, so it is stale. The tier bounds (100/125/150/175/200/250, then G above 250%) and the A–F amounts I checked match the source. Problems to fix on the next version: (1) The Dental row's percentages (40/50/55/60/75%) are stored as percent_discount, but the leaflet's scale suggests they are the share of the charge the patient pays, not a discount. They would need to be blanked, or the meaning confirmed. (2) Level F is footnoted as the NJ Aid discount program, for NJ residents only. That belongs in each row's unit. (3) The leaflet requires $20 at a medical or behavioral health visit and $49 at a dental visit. (4) Level G is not captured. Before publishing a newer schedule, look for a current one on chemedhealth.org.",
+      "triage": ".cache/pricing/triage_NJ/02E00026.md",
+      "cost_usd": 0.0876,
+      "checked": "2026-12-16",
+      "reason": "Stale; re-check next sweep. 2022 schedule with 2022 poverty guidelines and no end date is more than 3 years old.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "3bbaa3a68ce20c03add59ddb6b1b0a64dc5f2fc45192dbaa2ad9a7dc30d109ec"
+    },
+    "02E00696": {
+      "oid": "02E00696",
+      "organization": "The Jewish Renaissance Foundation",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental (Level 1 & II Services,Prophylaxi: unit \"per visit; Level I & II services, prophylaxis & cleaning only. Expanded dental services use a separate schedule (ask the center)\"",
+        "fees[0] Primary/Medical Care Services OB/GYN: unit \"per visit; in-house lab and radiology included\""
+      ],
+      "notes": "Checked against the source image (JRF Community Health Center, 2026 FPG sliding fee scale, Board Approved 2/18/2026).\n\n- Tiers: A ≤100%, B 101-125%, C 126-150%, D 151-175%, E 176-200%, F 201-250%. All match the draft. The 250% tier is printed in the source, so the tier_bounds flag is not an error. G (251%+) is full cost for medical and blank for behavioral and dental, so it is correctly left out.\n- Fees:\n  - Medical: $25/30/35/40/45/50\n  - Behavioral Health Counselor & MAT: $10/15/20/25/30/35\n  - Dental: $35/40/45/50/55/60\n  All match. The rows are filed under the right services, and there is one headline per service.\n- The dental fee covers only Level I & II services, prophylaxis and cleaning. Expanded services are on a separate schedule that is available only on request (the omitted_content flag), so I named this in the dental unit. I also added \"lab/radiology included\" to the medical unit as printed.\n- Effective date: the only date printed is \"Board Approved 2/18/2026\", so 2026-02-18 is reasonable. FPG year 2026; the income ranges (e.g. $15,960 for 1 person) are consistent.\n- No printed end date. This is the center's own general FQHC schedule, not a program scale.\n- The \"Medicaid <138%\" and \"NJ Family Care <350%\" header bands are informational only.",
+      "triage": ".cache/pricing/triage_NJ/02E00696.md",
+      "cost_usd": 0.0961,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tiers match. Added a unit to the dental row: the fee covers only Level I/II care and cleanings, with expanded services on a separate schedule.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "c6506c8f98621e8d78ae29c44851ff986d8d9c0a125bb64f382500d9bfe3f6a3"
+    },
+    "02E01165": {
+      "oid": "02E01165",
+      "organization": "Saint James Health Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical/Behavioral Health: unit \"per visit, plus lab costs (LabCorp bills labs separately at a 90% discount)\"",
+        "fees[1] Medical/Behavioral Health: unit \"per visit, plus lab costs (LabCorp bills labs separately at a 90% discount)\""
+      ],
+      "notes": "Source: Saint James Health's own 2026 sliding fee schedule for medical and behavioral health (one PNG page). It is dated \"As of January 26, 2026\", uses the 2026 poverty guidelines and has no end date, so it is not expired and is not a special program's scale.\n\nTiers match: 100%, 101-133%, 134-166% and 167-200% FPL, so the bounds 100/133/166/200 are right.\n\nFees match:\n- Medical/Behavioral: $30/$40/$60/$90 plus lab costs\n- GYN procedures: $150/$175/$200/$225\n- Nutrition counseling: $15/$20/$25/$30\n\nThe Category 5 full charges ($120/$350/$75) are correctly left out of the tiers and mentioned in the notes. Filing the same price under both medical and behavioral as headlines is right, since the schedule prints one combined Medical/Behavioral Health row.\n\n\"Plus Lab Costs\" is printed under every Medical/Behavioral amount but was only in the hidden note, so I added it to unit on both headline rows. Labs have no fixed price.\n\nThe family-size income tables are not transcribed, which is fine. The flagged \"row missing (lab)\" from the second transcription is just the lab footnote, not a priced row.",
+      "triage": ".cache/pricing/triage_NJ/02E01165.md",
+      "cost_usd": 0.1048,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tiers match the source. The headline rows needed \"plus lab costs\" in unit, because the draft only had it in the hidden note.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "6059256a2100f9be0e00a68566face7f5a7f2234466a486782ffb97bc48a8186"
+    },
+    "02E01399": {
+      "oid": "02E01399",
+      "organization": "Ironbound Community Health Center Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_NJ/02E01399.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "03E01379": {
+      "oid": "03E01379",
+      "organization": "STAR Community Health Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I compared the draft to the HTML tables on the payment-options page. Tiers: 0-100, 101-125, 126-150, 151-200, and 201%+ pays 100% of charge. The dollar limits match exactly: 1 person is $15,960 / $19,950 / $23,940 / $31,920, and each extra person adds $5,680, which is the 2026 poverty guideline. No bound needed rounding. Medical Clinic and Dental - Routine Care are both $10/$15/$20/$25 and are correctly the headline rows. Dental Non-Routine and LARC are both printed as the patient paying 10%/15%/20%/30%, so 90/85/80/70% off is right, and neither is a headline. The lab-fee footnote (**, charged at 100%) is attached only to the Dental Non-Routine row, so the headline rows need no condition in unit. There is no nominal-fee-plus-percent pricing and no program-only wording. This is the center's general schedule, not a Title X, Ryan White or county scale. No effective or end date is printed, so expires is empty. The 2026-01-01 effective date is inferred from the 2026 poverty-guideline amounts, which is within R2's 3-year window.",
+      "triage": ".cache/pricing/triage_NJ/03E01379.md",
+      "cost_usd": 0.2921,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the live page. The income limits use the 2026 poverty guidelines, and this is the center's own general medical/dental schedule.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "658ed414774501a4f6fb4c4a542f539092be8f7f57f59645930716e1944cbb5f"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "100% (Nominal Fee)",
+      "max_fpg": 100
+    },
+    {
+      "label": "125% (20% pay)",
+      "max_fpg": 125
+    },
+    {
+      "label": "150% (40% pay)",
+      "max_fpg": 150
+    },
+    {
+      "label": "175% (60% pay)",
+      "max_fpg": 175
+    },
+    {
+      "label": "200% (80% pay)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "MEDICAL",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Printed as percent patient pays (20%, 40%, 60%, 80%); >200% FPG pays 100%"
+    },
+    {
+      "service": "behavioral",
+      "item": "MENTAL",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Printed as percent patient pays (20%, 40%, 60%, 80%); >200% FPG pays 100%"
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        50,
+        65,
+        75
+      ],
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "BEHAVIORAL",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "medical",
+      "item": "DERMATOLOGY",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "other",
+      "item": "NUTRITION",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ]
+    }
+  ],
+  "notes": "Above 200% FPG patients pay 100%. To receive discounts for medical, mental, dental, behavioral, dermatology and nutrition services, patients must complete the Coordinated Intake Form and bring income documents; approval is effective for twelve months (Spanish text says six months). Intake form not required for family planning discounts, which are based on the client's stated income. Based on HHS Poverty Guidelines for 2026 in effect as of 1-2026.",
+  "oid": "102360",
+  "organization": "County of Tillamook",
+  "status": "verified",
+  "source_url": "https://www.tillamookchc.org/DocumentCenter/View/13698/Sliding-Fee-Scale-for-Services",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "ab5bf1fa4229ba6b538bb9bfa3f99c6e97180b4b892cc5a3e2cc873df9331db0",
+  "found_on": "https://www.tillamookchc.org/1858/Patient-Forms",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/OR-verify.json"
+}

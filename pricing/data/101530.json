@@ -1,0 +1,141 @@
+{
+  "effective": "2026-10-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "Nominal",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level I",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level II",
+      "max_fpg": 200
+    },
+    {
+      "label": "Level III",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        50,
+        70
+      ],
+      "primary": true,
+      "unit": "per visit; referral labs billed separately by the outside lab"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        50,
+        70
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        25,
+        50,
+        75,
+        100
+      ],
+      "primary": true,
+      "note": "Exam and hygiene on the same day are charged one sliding fee; if other services are received the same day, two payments are required.",
+      "unit": "per visit; covered services only (excludes crowns, dentures, implants, molar root canals)"
+    },
+    {
+      "service": "other",
+      "item": "Chiropractic",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        50,
+        70
+      ],
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Vision Exams",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        50,
+        70
+      ],
+      "primary": true,
+      "note": "One exam per year. Follow-up or routine vision care visits are charged the regular (medical) sliding fee. $100 per calendar year allowed toward hardware/contacts."
+    },
+    {
+      "service": "other",
+      "item": "Group Appt.",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy 30 - day supply",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true,
+      "unit": "30-day supply; listed drugs only",
+      "note": "Restricted to a specific drug list."
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy 90 - day supply",
+      "type": "flat",
+      "amounts": [
+        15,
+        25,
+        35,
+        45
+      ],
+      "unit": "90-day supply",
+      "note": "Restricted to a specific drug list."
+    }
+  ],
+  "notes": "Fees come from the Sliding Fee Application (effective 10.01.2026). Tier income limits come from the separate 'Sliding Fee Program Annual Income Guidelines 2026' (https://www.marimnhealth.org/wp-content/uploads/2026/01/Income-Guidelines-2026.pdf), which prints dollar maximums only, not FPG percents. The max_fpg values (100/150/200/250) are derived: the Level I/II/III maximums are exactly 1.5x, 2x and 2.5x the Nominal maximum ($15,960 for 1 person), and the same is true of the per-person increments. Sliding fees must be paid at check-in. Insured patients pay the lesser of their co-pay/co-insurance/deductible or their sliding fee. Only services from Marimn Health providers at the Marimn facility qualify. Dental includes exams with x-rays, hygiene (including scaling and root planing), fillings, anesthesia, extractions (including surgical), wound repairs, anterior and premolar root canals, and alveoloplasty. Dental excludes casts, dentures, molar root canals (D3330), crowns, bridges, space maintainers, flippers, night guards, prosthetic repairs, implants & pins, biopsies, bleaching, athletic mouth guards, abutments, bone grafts, sinus augmentation, and nitrous oxide. Pharmacy is limited to a specific drug list (patients may pay full price), and outside prescriptions are honored only with a Marimn referral. Not covered: certain pharmacy immunizations (Zoster, Pneumovax, Prevnar), and certain contraceptives (Nexplanon, IUDs) and circumcisions. Referral labs are not covered and bill at the patient's sliding percentage. Discounts may be available regardless of insurance status. The contract is valid for 12 months, and accounts must be current to stay in the program.",
+  "source_page": 1,
+  "oid": "101530",
+  "organization": "Coeur d'Alene Tribal Health Authority",
+  "status": "verified",
+  "source_url": "https://www.marimnhealth.org/wp-content/uploads/2026/11/Sliding-Fee-Application-Downloadable.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "1f338bb0e75f9b5fe39d15c0f2fe656382851b1f15fbd5436b935167bd4e3f16",
+  "found_on": "https://www.marimnhealth.org/patient-services/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/ID-verify.json"
+}

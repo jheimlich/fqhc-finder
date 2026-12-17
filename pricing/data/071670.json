@@ -1,0 +1,178 @@
+{
+  "effective": "2026-02-02",
+  "fpg_year": 2026,
+  "source_page": 7,
+  "notes": "Central Ozarks Medical Center sliding fee packet; schedule on page 7. Above 200% FPG (Level E) pays full fee. Patients may be billed on a cost-plus basis for certain lab services and supplies (e.g. lab fees for dentures, partials, crowns and bridges; supply cost for contraceptive devices). Patients with no income may self-declare and be seen at Level A for 30 days. Surgery Level A is split into Tier 1/2/3 ($100/$300/$500) without printed definitions of the surgery tiers; percents at other levels apply to all surgery.",
+  "tiers": [
+    {
+      "label": "Level A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level B",
+      "max_fpg": 133
+    },
+    {
+      "label": "Level C",
+      "max_fpg": 166
+    },
+    {
+      "label": "Level D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "unit": "per visit; certain labs and supplies (e.g. contraceptive devices) billed extra",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental - Tier 1",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "unit": "per procedure (preventive care: exams, x-rays, cleaning, fluoride); certain lab fees billed extra",
+      "note": "Tier 1 services include preventative care such as new patient/recall exams, x-rays, polishing and fluoride",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental - Tier 2",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        30,
+        70,
+        60,
+        50
+      ],
+      "unit": "per procedure",
+      "note": "Printed as patient pays 30%/40%/50% of charges at Levels B/C/D. Tier 2 services include (but not limited to) restorative care such as fillings, extractions, deep cleanings, or prosthetic devices (crowns, partials, dentures)"
+    },
+    {
+      "service": "medical",
+      "item": "Hospital",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "unit": "per day"
+    },
+    {
+      "service": "medical",
+      "item": "Surgery - Tier 1",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        60,
+        40,
+        20
+      ],
+      "note": "Level A prints Tier 1 $100.00; Levels B-D printed as patient pays 40%/60%/80% of charges"
+    },
+    {
+      "service": "medical",
+      "item": "Surgery - Tier 2",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        300,
+        60,
+        40,
+        20
+      ],
+      "note": "Level A prints Tier 2 $300.00; Levels B-D printed as patient pays 40%/60%/80% of charges"
+    },
+    {
+      "service": "medical",
+      "item": "Surgery - Tier 3",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        500,
+        60,
+        40,
+        20
+      ],
+      "note": "Level A prints Tier 3 $500.00; Levels B-D printed as patient pays 40%/60%/80% of charges"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        60,
+        80
+      ],
+      "unit": "per visit, eye exam only; other optometry services: ask the center",
+      "note": "Levels B-D amounts are for Tier 1 services (exam only)",
+      "primary": true
+    }
+  ],
+  "oid": "071670",
+  "organization": "Richland Medical Center Inc.",
+  "status": "verified",
+  "source_url": "https://centralozarks.org/wp-content/uploads/2026/11/Updated-2026-Fillable-Sliding-Fee-Discount-Packet-3.20.26SL.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "29e144667eaba04d435b6dcefdef82dcc72fbf2506c6b0096e64668988bd1f09",
+  "found_on": "https://centralozarks.org/financial-information/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MO-verify.json"
+}

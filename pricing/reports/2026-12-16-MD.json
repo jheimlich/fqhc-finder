@@ -1,0 +1,317 @@
+{
+  "scope": "MD",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "030130",
+      "organization": "Park West Health Systems, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030150",
+      "organization": "Total Health Care, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1827,
+      "headline": {}
+    },
+    {
+      "oid": "031600",
+      "organization": "Tri-state Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031690",
+      "organization": "Health Care for Homeless Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0318380",
+      "organization": "Western Maryland Health Care Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0318380",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "CO-INSURANCE CODE",
+          "values": [
+            "medical",
+            "other"
+          ]
+        },
+        {
+          "oid": "0318380",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy code tiers B-E are MLMC Lowest Cost + Admin Fee (+$5/$10/$15); admin fee amount not printed, so those amounts are null",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0318380.json",
+      "cost_usd": 0.1945,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "pharmacy": [
+          0,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "0322280",
+      "organization": "West Cecil Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0322280",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-17 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0322280",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 'Greater of nominal fee or X% of fee' minimum-nominal condition in Categories 2-5 captured only in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0322280.json",
+      "cost_usd": 0.5041,
+      "headline": {
+        "medical": [
+          20,
+          80,
+          70,
+          60,
+          50
+        ],
+        "behavioral": [
+          20,
+          80,
+          70,
+          60,
+          50
+        ],
+        "vision": [
+          20,
+          80,
+          70,
+          60,
+          50
+        ],
+        "dental": [
+          50,
+          55,
+          45,
+          35,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "032750",
+      "organization": "Choptank Community Health System, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "032750",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "033010",
+      "organization": "Three Lower Counties Community Services, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.5908,
+      "headline": {}
+    },
+    {
+      "oid": "033180",
+      "organization": "Baltimore Medical System, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "033180",
+          "code": "invalid_record",
+          "message": "transcription 1: fpg_year must be an integer >= 2020; transcription 1: tiers[1].max_fpg must increase (got 200 after 200); transcription 1: tiers[2].max_fpg must increase (got 200 after 200); transcription 1: tiers[3].max_fpg must increase (got 200 after 200); transcription 1: tiers[4].max_fpg must increase (got 200 after 200); transcription 2: fpg_year must be an integer >= 2020; transcription 2: tiers[1].max_fpg must increase (got 200 after 200); transcription 2: tiers[2].max_fpg must increase (got 200 after 200); transcription 2: tiers[3].max_fpg must increase (got 200 after 200); transcription 2: tiers[4].max_fpg must increase (got 200 after 200)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2512,
+      "headline": {}
+    },
+    {
+      "oid": "033770",
+      "organization": "Greater Baden Medical Services, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2141,
+      "headline": {}
+    },
+    {
+      "oid": "036640",
+      "organization": "Chase Brexton Health Services Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "039840",
+      "organization": "Walnut Street Community Health Center, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2762,
+      "headline": {}
+    },
+    {
+      "oid": "03E00060",
+      "organization": "The Community Clinic, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "03E00060",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00324",
+      "organization": "Mobile Medical Care, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E00324",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00324",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Patient Fee per Medical Encounter",
+          "values": [
+            25,
+            60,
+            90,
+            120
+          ]
+        },
+        {
+          "oid": "03E00324",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental: Via Referral",
+          "values": [
+            45,
+            95,
+            145,
+            160
+          ]
+        },
+        {
+          "oid": "03E00324",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide E (over 200% FPG) full-charge amounts: medical encounter $200, BH visit $70, Liletta $90, Paraguard $390, Nexplanon $650 (no discount); prenatal and dental via referral 'Full Fee'",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E00324.json",
+      "cost_usd": 0.1555,
+      "headline": {
+        "medical": [
+          25,
+          60,
+          90,
+          120
+        ],
+        "behavioral": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "dental": [
+          45,
+          95,
+          145,
+          160
+        ]
+      }
+    },
+    {
+      "oid": "03E01049",
+      "organization": "Owensville Primary Care Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01218",
+      "organization": "City of Frederick",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/03E01218.json",
+      "cost_usd": 0.8493,
+      "headline": {
+        "medical": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    }
+  ]
+}

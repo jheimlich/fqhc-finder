@@ -1,0 +1,126 @@
+{
+  "effective": "2026-11-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Services, Including Psychiatry - General",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "unit": "per office visit with clinician (includes all services and labs)",
+      "note": "Applied to office visits with clinician (includes all services and labs)",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Mental Health Services - Individual",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "note": "Applied to individual visits with mental health providers only",
+      "primary": true,
+      "unit": "per individual visit with mental health provider"
+    },
+    {
+      "service": "behavioral",
+      "item": "Mental Health Services - Group",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Applied to group visits with mental health providers only"
+    },
+    {
+      "service": "behavioral",
+      "item": "Substance Use Services - Individual",
+      "type": "flat",
+      "amounts": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "Applied to individual visits with substance use providers only"
+    },
+    {
+      "service": "behavioral",
+      "item": "Substance Use Services - Group",
+      "type": "flat",
+      "amounts": [
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "note": "Applied to group visits with substance use providers only"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy - General",
+      "type": "cost_plus",
+      "amounts": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Medications are dispensed at acquisition price (ACQ) + dispensing fee",
+      "primary": true,
+      "unit": "medication acquisition cost + this dispensing fee"
+    }
+  ],
+  "oid": "036820",
+  "organization": "La Clinica del Pueblo, Inc",
+  "status": "verified",
+  "source_url": "https://lcdp.org/wp-content/uploads/2026/07/2026-Sliding-Fee-Scale-ENG-Effective-11.01.26-FINAL_1.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f1a4e61af624501e62c0b604554ae7c237e252a3f3a0b03aeeef77daf7176165",
+  "found_on": "https://www.lcdp.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/DC-verify.json"
+}

@@ -1,0 +1,124 @@
+{
+  "effective": "2025-02-25",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (<100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101% to 125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126% to 150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151% to 175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176% to 200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Program Discount",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        85,
+        75,
+        65,
+        55
+      ],
+      "note": "Certain procedural services, such as EKGs, vaccine administration, Albuterol etc. are excluded; see Schedule B"
+    },
+    {
+      "service": "medical",
+      "item": "Medical Patient",
+      "type": "flat",
+      "amounts": [
+        null,
+        25,
+        35,
+        45,
+        60
+      ],
+      "unit": "per visit; some procedures (EKGs, vaccines) billed separately; at or below 100% FPL ask the center",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Program Discount",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        75,
+        65,
+        50,
+        35
+      ],
+      "note": "For uncompensated patients, dental appliances are payable separately, according to lab cost fees; fee exceptions in Schedule C"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Patient",
+      "type": "flat",
+      "amounts": [
+        null,
+        35,
+        45,
+        50,
+        70
+      ],
+      "unit": "per visit; dental appliances billed separately at lab cost; at or below 100% FPL ask the center",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Ryan White Program Discount",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        90,
+        70,
+        50,
+        30
+      ],
+      "note": "Maximum charges: B 5% of income, C 5% of income, D 7% of income, E 7% of income; above 200% maximum charges 10% of income. Pay a percentage of income, or a minimum of $20, or $0 if the CAP is reached"
+    },
+    {
+      "service": "behavioral",
+      "item": "BHS Patient",
+      "type": "flat",
+      "amounts": [
+        null,
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "per visit; at or below 100% FPL ask the center",
+      "primary": true
+    }
+  ],
+  "notes": "Board approved February 25th, 2025 (no separate effective date printed). Patients at 100% or below of FPL pay $0 for services. A pregnant woman is counted as two family members. Column F (201%-250%) is the NJ State Uncompensated Care Program (LOA): no discount, 0% discount, 100% of charges for medical, dental and BHS. Greater than 250% is ineligible for uncompensated care. Behavioral discount row is labeled Ryan White Program Discount.",
+  "oid": "021230",
+  "organization": "Neighborhood Health Services",
+  "status": "verified",
+  "source_url": "https://images.squarespace-cdn.com/content/v1/5633e445e4b04f1a59a698d1/87e7cf35-adef-45c9-8a96-e31ebebedd53/NH+2025+SLIDING+SCALE.jpg",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "39136f3a5910b7cdc1a745c9cd8f2ef50acb39665558d236072ef78a68895f92",
+  "found_on": "https://www.nhscnj.org/become-a-patient",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NJ-verify.json"
+}

@@ -1,0 +1,111 @@
+{
+  "state": "MT",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-MT.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0811480",
+      "083270",
+      "083930",
+      "08E01423",
+      "08E01524"
+    ]
+  },
+  "results": {
+    "0811480": {
+      "oid": "0811480",
+      "organization": "Glacier Community Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Sliding scale fee (A 0%, B 20%, C 40%, D: unit \"per visit, % off charges; $25 minimum payment per visit; level A: $25, or 50% of charges for major procedures and non-medically-necessary visits\""
+      ],
+      "notes": "I checked the text of the one-page PDF (\"Updated January 2026\"). I couldn't save a page image because writing to triage_MT/pages needed approval. Tier bounds for a 1-person household ($15,960 / 19,950 / 23,940 / 27,930 / 31,920) are exactly 100/125/150/175/200% of the 2026 poverty guideline, and the 4-person bounds ($33,000 to $66,000) match too. Each level's From value is the previous To plus $1, so the bounds are right. The column headers (A 0%, B 20%, C 40%, D 60%, E 80%, F 100%) are the share of charges the patient pays. So the draft's flat $25 at A and 80/60/40/20% off at B-E are correct, and F is above 200%. The footnote reads \"Nominal fee/minimum payment per visit is $25, or 50% of major procedures and visits which are not medically necessary.\" It is printed as a minimum payment, so it goes in unit (rule 3). No end date is printed. The poverty-guideline year and the 2026 effective date are current. This is the center's own general schedule, not a program scale. The schedule names no service (medical/dental/behavioral). The draft files it as medical, which is reasonable for a general schedule, but the reviewer may want to check whether it also covers dental. The two transcriptions' row_missing flags just reflect differently worded single rows; there is only one fee row in the source.",
+      "triage": ".cache/pricing/triage_MT/0811480.md",
+      "cost_usd": 0.1313,
+      "checked": "2026-12-16",
+      "reason": "Tiers, percentages and dates match the source. Added the printed $25-per-visit minimum and level A's 50% alternative to unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "6b70aca78d2af472bb441088171329e32979eed6963c11d99bffbdbeda9c337d"
+    },
+    "083270": {
+      "oid": "083270",
+      "organization": "Butte-silver Bow Primary Health Care Clinic, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical flat nominal fee / Flat Fee: unit \"flat fee per visit; medications, labs and equipment not included (offered at reduced rates)\"",
+        "fees[1] Behavioral Health flat nominal fee / Fla: unit \"flat fee per visit; medications, labs and equipment not included (offered at reduced rates)\"",
+        "fees[2] Dental flat nominal fee / Discount: unit \"$40 nominal fee at 0-100%; % off full charge above, never less than $40; major procedures may add a lab charge; medications, labs and equipment not included\""
+      ],
+      "notes": "I read the images of both source PDFs, since they have no text layer. Medical and behavioral share one schedule effective 2026-02-01 and based on the 2026 poverty guidelines (FPG). The levels are A ≤100%, B 101-125%, C 126-150%, D 151-175% and E 176-200%, and the tier bounds match. Medical and behavioral fees are $10 nominal fee, then $50, $85, $120 and $150, all correct. The dental PDF has a 40 nominal fee and then 80/65/50/35% off, also correct. The schedule prints no end date, and it is the center's own general schedule. The draft's source_url is the medical PDF, but the dental row comes from the separate dental PDF (565eb5bd69). The 'Additional Pharmacy Discounts' columns list only income thresholds and print no amounts, so leaving them out is correct. I couldn't save page images because creating the triage_MT/pages directory needed approval. I read the PDFs directly instead. The $150 headline at 176-200% is what the source prints.",
+      "triage": ".cache/pricing/triage_MT/083270.md",
+      "cost_usd": 0.149,
+      "checked": "2026-12-16",
+      "reason": "Every amount, tier and date matches the source. Added units: labs, medications and equipment are extra; dental has a $40 minimum and possible lab charges.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "c661bcbc3e997dbb45d26e57bd5c4ccf88df16d944cc6c0d24199193466bcc5a"
+    },
+    "083930": {
+      "oid": "083930",
+      "organization": "Pureview Health Center",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against page 4 of the PDF, which is a scanned image with no text layer, so I read it from a picture of the page. I couldn't save that image to .cache/pricing/triage_MT/pages because creating the folder needed approval. It went to /tmp/pv083930p-4.png instead.\n\nWhat matches:\n- **Schedule:** It is PureView's own general sliding fee schedule, effective 04/01/2026, based on the 2026 Federal Poverty Guidelines. The board chair, CEO and COO signed it on 3/31/2026. It has no printed end date, so it is current.\n- **Income levels:** A ≤100%, B 101-125%, C 126-150%, D 151-175% and E 176-200% match the draft. F (above 200%) pays the full fee and is correctly left out.\n- **Amounts:** Every row matches the source, cell for cell.\n  - Office visit: $10 nominal charge, then $25/$40/$55/$70.\n  - Vaccination: 5/7/9/11/13.\n  - Lab: 5/15/20/25/30.\n  - Injection and Procedures: 5/10/15/20/25 each.\n  - Mental health counseling: 10/15/20/25/30.\n  - Pharmacist, Peer support and Diabetes: 10/12/15/18/21 each.\n  - CoCM and CCM: 10/25/40/65/80 each.\n  - Dental: $35 nominal charge, then \"35% Pay\" / \"45% Pay\" / \"55% Pay\" / \"65% Pay\". The draft stores these correctly as 65/55/45/35% discounts.\n- **Headlines:** No headline shows $0 or 100% off. Every level-A cell is a printed nominal dollar amount.\n\nThe flagged concern (same prices under different services):\n- Row 1 repeats the \"Medical and Psychiatric Provider Office Visit\" line under behavioral. That is reasonable because the source line covers psychiatric visits.\n- It isn't a headline. The behavioral headline is counseling (row 6, $10-$30), which is a separate printed line.\n- The other shared-price rows (pharmacist / peer support / diabetes, and CoCM / CCM) are each printed as their own line in the source.\n\nNo printed conditions (minimums, labs or supplies extra, program-only) apply to the headline prices.",
+      "triage": ".cache/pricing/triage_MT/083930.md",
+      "cost_usd": 0.1856,
+      "checked": "2026-12-16",
+      "reason": "All 13 rows, five tier bounds, effective date and 2026 guideline year match page 4. The flagged duplicate row is sound and isn't a headline.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "9d90b37dd71b1e95ab9bcb98c0920258dfd94f28586d5270ee353485c457c850"
+    },
+    "08E00468": {
+      "oid": "08E00468",
+      "organization": "Bighorn Valley Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 2: fees[2].type must be 'flat', the most common type in types",
+      "triage": ".cache/pricing/triage_MT/08E00468.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "08E01423": {
+      "oid": "08E01423",
+      "organization": "Flathead Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the draft against b49bc2b718.pdf (\"Greater Valley Health Center Sliding Fee Scale, based on poverty guidelines issued 2024\").\n\nTier bounds: the 1-person limits are $15,060, $18,825, $22,590, $26,355 and $30,120. These equal 100%, 125%, 150%, 175% and 200% of the 2024 poverty guideline ($15,060), so the draft's bounds of 100/125/150/175/200 are correct. Above $30,121 is \"Full\" charge.\n\nAmounts, each matching the source:\n- Medical Services: 20/35/50/65/80\n- Dental Routine: 30/35/50/65/80. The level-0 amount really is $30, more than medical's $20; that is how the source prints it.\n- Dental Special: 130/185/240/295/350\n- BH Assessment: 30/35/50/65/80\n- BH Follow-up: 5/6/7/8/9\n\nAll amounts go up in order. The rows are filed under the right services, and the headline rows (Medical Services, Dental Routine, BH Assessment) are correct. No conditions on the headline prices are printed (no minimum, \"as low as\", or labs/supplies extra), and the schedule doesn't use the \"nominal fee plus X% of the cost\" structure. The only footnote is \"*see policy for service description\".\n\nDates: no effective date and no end date are printed, so expires is blank. The 2024-01-01 effective date is a guess based on the file name. The 2024 poverty guidelines are within three years of today, so under R2 this schedule stays published with the \"may be out of date\" label.\n\nThis is the center's own general schedule, not a special program's scale. The second file (f99e8f45f5.pdf) is the sliding-fee application form, revised May 2024; it has no prices and doesn't conflict with the schedule. The schedule names the center Greater Valley Health Center (the d/b/a of Flathead Community Health Center).",
+      "triage": ".cache/pricing/triage_MT/08E01423.md",
+      "cost_usd": 0.1251,
+      "checked": "2026-12-16",
+      "reason": "All five tiers and 25 amounts match the 2024 schedule. FPG 2024 is within three years and no end date is printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "0667f3dd36ba1c8cdfe8bf85ce731e4dca9c1646da31bf814b1b3b68b7a56a77"
+    },
+    "08E01524": {
+      "oid": "08E01524",
+      "organization": "Partnership Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[6] Clinical Pharmacy: unit \"Clinical pharmacy visit; prescription drug prices are not on this schedule\"",
+        "fees[3] Laboratory: unit \"nominal fee; certain labs need a down payment and get no sliding discount\""
+      ],
+      "notes": "What I checked: I read the source PDF (PHC Sliding Fee Scale, \"EFFECTIVE 03/01/2026\", based on federal poverty guidelines). This is the health center's own general schedule, not a special program's scale.\n\nTier bounds: the 1-person limits are $15,960, $22,025, $27,132 and $31,920. Against the 2026 poverty guideline of $15,960, these work out to 100%, 138.0%, 170.0% and 200%, so all four bounds are correct. Slide E pays the full fee.\n\nFee amounts: every amount matches the source:\n- Medical: 15/20/25/30 for office visit, medical procedure and laboratory; 0 for vaccination; 10/15/20/25 for radiology; 0 for supplies; 0 for clinical pharmacy.\n- Dental: 35/45/70/85 for exam; 35/45/65/75 for cleaning; 35/60/105/140 for fillings; 0 for additional services; 35/50/100/160 for oral surgery (limit three extractions).\n- Behavioral health: 10/11/12/13 for a visit; 5/6/7/8 for additional services.\n\nService mismatch flag: the source lists \"Clinical Pharmacy $0\" under Medical Nominal Fees. As the pharmacy headline, \"$0\" could read as free prescriptions, so I set a unit saying drug prices aren't on this schedule. The other choice would be to demote that row.\n\nLab headline: the source says certain labs need down payments and get no sliding discount, so I added that to the lab unit.\n\nOmitted rows: vasectomy, OB services and delivery, root canal and occlusal guard have no printed price. The source says to refer cost questions to Billing at (406) 258-4195, so leaving those rows out is fine.\n\nExpiry: the end date 2027-02-28 appears only in the file name/URL (3.1.26-2.28.27). It isn't printed on the schedule itself, so `expires` is left blank. The schedule should be re-checked after Feb 2027.",
+      "triage": ".cache/pricing/triage_MT/08E01524.md",
+      "cost_usd": 0.1116,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tier bounds match the source. Added units so the $0 clinical pharmacy headline and the lab headline don't overstate what is covered.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "04295a612db968613956476a6c2625c04f16ddf2835334b6d2c088ccb99fdd32"
+    }
+  }
+}

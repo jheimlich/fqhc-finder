@@ -1,0 +1,89 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "C 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "D 101-133%",
+      "max_fpg": 133
+    },
+    {
+      "label": "E 134-167%",
+      "max_fpg": 167
+    },
+    {
+      "label": "F 168-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Lowest tier printed as \"$10 Nominal Fee\""
+    },
+    {
+      "service": "medical",
+      "item": "Family Planning",
+      "type": "flat",
+      "amounts": [
+        0,
+        20,
+        24,
+        25
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "flat",
+      "amounts": [
+        30,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Lowest tier printed as \"$30 Nominal Fee\"; tiers D-F print 40%, 50%, 60% without saying whether that is the share the patient pays or the discount, so they are left null",
+      "unit": "$30 nominal fee at 0–100% FPL; higher levels are printed as 40%/50%/60% without saying whether that is the discount or the patient's share – ask the center"
+    },
+    {
+      "service": "behavioral",
+      "item": "BH",
+      "type": "flat",
+      "amounts": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "primary": true
+    }
+  ],
+  "notes": "Effective April 1, 2026 through March 31, 2027. Homeless patients have a $0 co-pay. All FPLs 0-200% qualify for WWC, Care Coordination and WiseWomen. HPCHC is the H80 Federal Grant up to 200% of poverty.",
+  "oid": "084100",
+  "organization": "HIGH Plains Community Health Center",
+  "status": "verified",
+  "source_url": "https://highplainschc.net/wp-content/uploads/2026/11/04012026-03312027-SFS8-scaled.jpg",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f62c1f8020306eddade4b40e9c0ee135df7bf9a065b7cffdb938c3191e59e266",
+  "found_on": "https://highplainschc.net/contact-us/finance-sliding-fee/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/CO-verify.json"
+}

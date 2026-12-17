@@ -1,0 +1,266 @@
+{
+  "effective": "2026-03-23",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide A (0-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B (101-133%)",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide C (134-167%)",
+      "max_fpg": 167
+    },
+    {
+      "label": "Slide D (168-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Patient Charge Medical & Vision Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "Slide A is the nominal charge; 201% & over pays full charge"
+    },
+    {
+      "service": "vision",
+      "item": "Patient Charge Medical & Vision Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true,
+      "note": "Slide A is the nominal charge; 201% & over pays full charge"
+    },
+    {
+      "service": "medical",
+      "item": "MAT Services Induction Appt",
+      "type": "flat",
+      "amounts": [
+        100,
+        115,
+        130,
+        155
+      ],
+      "note": "Full charge $210.00* (* or more depending on services provided)"
+    },
+    {
+      "service": "behavioral",
+      "item": "Patient Charge Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "primary": true,
+      "note": "Slide A is the nominal charge; 201% & over pays full charge"
+    },
+    {
+      "service": "dental",
+      "item": "Basic Services",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "primary": true,
+      "note": "Slide A is the nominal charge; full charge $150* (or more depending on services provided)"
+    },
+    {
+      "service": "dental",
+      "item": "Prophylaxis",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80
+      ],
+      "note": "Full charge $120* (or more depending on services provided)"
+    },
+    {
+      "service": "dental",
+      "item": "SRP (per quad)",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80
+      ],
+      "unit": "per quad",
+      "note": "Full charge $120* (or more depending on services provided)"
+    },
+    {
+      "service": "dental",
+      "item": "Extractions (up to 3 teeth)",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "note": "3 teeth per sliding fee; each additional tooth $20. Full charge $150"
+    },
+    {
+      "service": "dental",
+      "item": "Fillings (up to 2)",
+      "type": "flat",
+      "amounts": [
+        40,
+        50,
+        60,
+        70
+      ],
+      "note": "2 fillings per sliding fee; each additional filling $20. Full charge $150"
+    },
+    {
+      "service": "dental",
+      "item": "Posterior Crowns",
+      "type": "flat",
+      "amounts": [
+        200,
+        400,
+        600,
+        800
+      ],
+      "note": "Full charge $1,000"
+    },
+    {
+      "service": "dental",
+      "item": "Anterior Crown",
+      "type": "flat",
+      "amounts": [
+        250,
+        450,
+        650,
+        850
+      ],
+      "note": "Full charge $1,050"
+    },
+    {
+      "service": "dental",
+      "item": "Dentures (per unit)",
+      "type": "flat",
+      "amounts": [
+        350,
+        500,
+        650,
+        850
+      ],
+      "unit": "per unit",
+      "note": "Full charge $1,150"
+    },
+    {
+      "service": "dental",
+      "item": "Denture Repair (per unit)",
+      "type": "flat",
+      "amounts": [
+        185,
+        220,
+        250,
+        280
+      ],
+      "unit": "per unit",
+      "note": "Each additional tooth add $90. Full charge $400"
+    },
+    {
+      "service": "dental",
+      "item": "Partials (per unit)",
+      "type": "flat",
+      "amounts": [
+        400,
+        600,
+        800,
+        1000
+      ],
+      "unit": "per unit",
+      "note": "Full charge $1,300"
+    },
+    {
+      "service": "dental",
+      "item": "Permanent Relines (per unit)",
+      "type": "flat",
+      "amounts": [
+        150,
+        200,
+        250,
+        325
+      ],
+      "unit": "per unit",
+      "note": "Full charge $410"
+    },
+    {
+      "service": "dental",
+      "item": "Nitrous Oxide (per visit)",
+      "type": "flat",
+      "amounts": [
+        50,
+        55,
+        60,
+        65
+      ],
+      "unit": "per visit",
+      "note": "Full charge $70"
+    },
+    {
+      "service": "dental",
+      "item": "Night Guard (TMJ Splint)",
+      "type": "flat",
+      "amounts": [
+        125,
+        225,
+        325,
+        425
+      ],
+      "note": "Full charge $525"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Services",
+      "type": "cost_plus",
+      "amounts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "primary": true,
+      "note": "Price + $X; 201% & over pays Price + $5",
+      "unit": "drug price + this fee"
+    }
+  ],
+  "oid": "04E01150",
+  "organization": "Good Samaritan Health & Wellness Center, Inc.",
+  "status": "verified",
+  "source_url": "https://www.goodsamhwc.org/wp/wp-content/uploads/2026/05/2026-SFS-MedicalDental_BH_FP_RX_3_23_2026_FINAL.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "bccfceb003a4424deab10ab3cab36da2179cf36dadfdeea3518ec2241b3b40cb",
+  "found_on": "https://www.goodsamhwc.org/patient-information/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/GA-verify.json"
+}

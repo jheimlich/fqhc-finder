@@ -1,0 +1,646 @@
+{
+  "scope": "KS",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "070090",
+      "organization": "Kansas Department of Health & Environment",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "070150",
+      "organization": "Hunter Health Clinic, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1258,
+      "headline": {}
+    },
+    {
+      "oid": "0712470",
+      "organization": "Salina Health Education Foundation Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0712470",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.5605,
+      "headline": {}
+    },
+    {
+      "oid": "0717410",
+      "organization": "Prairiestar Health Center Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2745,
+      "headline": {}
+    },
+    {
+      "oid": "073430",
+      "organization": "Gracemed Health Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "074010",
+      "organization": "Konza Prairie Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "074010",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Family Planning Services schedule (https://kpchc.org/2026-schedule-of-discounts-family-planning/) left out: separate program with different income limits (101-150% 25% owed, 151-200% 50% owed, 201-250% 75% owed, >250% 100%)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/074010.json",
+      "cost_usd": 0.2683,
+      "headline": {
+        "medical": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          50,
+          75,
+          85,
+          95
+        ]
+      }
+    },
+    {
+      "oid": "074540",
+      "organization": "Carearc Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "074540",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-23 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/074540.json",
+      "cost_usd": 0.614,
+      "headline": {
+        "medical": [
+          20,
+          50,
+          30,
+          20
+        ],
+        "dental": [
+          40,
+          30,
+          20,
+          10
+        ],
+        "behavioral": [
+          30,
+          40,
+          25,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "074630",
+      "organization": "United Methodist Western Kansas Mexican-american Ministries, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "076340",
+      "organization": "Heart of Kansas Family Health Care Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "076340",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "077570",
+      "organization": "Community Health Center of Southeast Kansas Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "077570",
+          "code": "tier_mismatch",
+          "message": "The income tiers (% of poverty level) differ.",
+          "row": null,
+          "values": [
+            [
+              100,
+              134,
+              168,
+              200
+            ],
+            [
+              100,
+              133,
+              167,
+              200
+            ]
+          ]
+        },
+        {
+          "oid": "077570",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Manejo de Cuidado DSMT, y Comunicacion Virtual",
+          "values": [
+            "other",
+            "medical"
+          ]
+        },
+        {
+          "oid": "077570",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Mamografía",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "077570",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-16 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "077570",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Odontología General y Pediátrica: CONSULTA y DOLOR",
+          "values": [
+            75,
+            85,
+            95,
+            105
+          ]
+        },
+        {
+          "oid": "077570",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Tier B upper FPL bound not printed in either document (placeholder 134 used); tier C bound 168 taken from policy text saying Slide D is 168%-200%; Household-size income limits table (Appendix A) not included in provided documents; fpg_year 2026 assumed from document year; not explicitly printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/077570.json",
+      "cost_usd": 0.7625,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          75,
+          85,
+          95,
+          105
+        ],
+        "behavioral": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "vision": [
+          25,
+          35,
+          45,
+          55
+        ]
+      }
+    },
+    {
+      "oid": "07E00016",
+      "organization": "Healthcore Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E00017",
+      "organization": "First Care Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E00017",
+          "code": "tier_mismatch",
+          "message": "The income tiers (% of poverty level) differ.",
+          "row": null,
+          "values": [
+            [
+              100,
+              133,
+              166,
+              200
+            ],
+            [
+              100,
+              125,
+              150,
+              200
+            ]
+          ]
+        },
+        {
+          "oid": "07E00017",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E00017",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-03 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E00017",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide A-D FPG percentage bounds are not printed anywhere, so the tier max_fpg values are placeholders; Discounted Family Planning and Major Dental procedure prices (not printed; 'speak to a staff member')",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E00017.json",
+      "cost_usd": 1.3502,
+      "headline": {
+        "medical": [
+          30,
+          50,
+          60,
+          70
+        ],
+        "behavioral": [
+          15,
+          25,
+          30,
+          35
+        ],
+        "dental": [
+          50,
+          75,
+          85,
+          95
+        ]
+      }
+    },
+    {
+      "oid": "07E00472",
+      "organization": "Health Partnership Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E00472",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Office Visit - Psychiatric NP or MAT Visit",
+          "values": null
+        },
+        {
+          "oid": "07E00472",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Office Visit",
+          "values": null
+        },
+        {
+          "oid": "07E00472",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Birth Control Devices: IUD or Implant",
+          "values": null
+        },
+        {
+          "oid": "07E00472",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Birth Control Devices: Procedure Cost IUD or Implant",
+          "values": null
+        },
+        {
+          "oid": "07E00472",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Preventative Services",
+          "values": [
+            60,
+            75,
+            90,
+            110
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/07E00472.json",
+      "cost_usd": 0.1738,
+      "headline": {
+        "medical": [
+          35,
+          50,
+          70,
+          90
+        ],
+        "behavioral": [
+          25,
+          40,
+          55,
+          70
+        ],
+        "dental": [
+          60,
+          75,
+          90,
+          110
+        ]
+      }
+    },
+    {
+      "oid": "07E00513",
+      "organization": "Health Ministries Clinic Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E00513",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "07E00513",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Fee",
+          "values": null
+        },
+        {
+          "oid": "07E00513",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Invasive Dental Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "07E00513",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Invasive Dental Fee",
+          "values": null
+        },
+        {
+          "oid": "07E00513",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "07E00513",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical Fee",
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E00513.json",
+      "cost_usd": 0.2387,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "dental": [
+          40,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "07E00514",
+      "organization": "Heartland Medical Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E01134",
+      "organization": "Sheridan County Hospital",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3182,
+      "headline": {}
+    },
+    {
+      "oid": "07E01149",
+      "organization": "Community Health Center in Cowley County Inc",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/07E01149.json",
+      "cost_usd": 0.2552,
+      "headline": {
+        "medical": [
+          25,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          25,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "07E01216",
+      "organization": "Atchison Community Health Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01216",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01216.json",
+      "cost_usd": 0.1434,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          40,
+          50,
+          60,
+          70
+        ],
+        "lab": [
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "07E01289",
+      "organization": "Turner House Clinic, Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "07E01289",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E01429",
+      "organization": "Holy Family Medical, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01429",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "% of Charge Patient Pays (pay class A-E)",
+          "values": null
+        },
+        {
+          "oid": "07E01429",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "% of Charge Patient Pays",
+          "values": null
+        },
+        {
+          "oid": "07E01429",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E01429",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-02-10 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01429.json",
+      "cost_usd": 0.1596,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          50,
+          60,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "07E01465",
+      "organization": "Mercy & Truth Medical Missions, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01465",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01465.json",
+      "cost_usd": 0.1717,
+      "headline": {
+        "medical": [
+          30,
+          35,
+          40,
+          45
+        ]
+      }
+    }
+  ]
+}

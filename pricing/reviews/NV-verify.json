@@ -1,0 +1,85 @@
+{
+  "state": "NV",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-NV.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "092280",
+      "09E00345",
+      "09E01169",
+      "09E01368"
+    ]
+  },
+  "results": {
+    "092280": {
+      "oid": "092280",
+      "organization": "Community Health Alliance",
+      "autofixes": [],
+      "fixes": [
+        "fees[7] Pharmacy Services: unit \"dispensing fee per prescription (30-day or less supply), plus the drug's actual acquisition cost\""
+      ],
+      "notes": "I checked the draft against the text of both PDFs. The general schedule runs 01/13/2026 to 1/31/2027, so it has not expired. The income limits use the 2026 poverty guidelines ($15,960 for 1 person, plus $5,680 for each extra person). The tier upper limits $15,960, $19,950, $23,940, $31,920 and $39,900 work out to exactly 100, 125, 150, 200 and 250%, so the draft's bounds are right. The tier_bounds flag only fired because there is an extra 201-250% level (F). It is real: F pays 100% of charges for every service except reproductive health ($50). Above 251% (G) everyone pays 100%, so the draft correctly leaves G out.\n\nAmounts all match: medical/behavioral 40/50/60/70; dental groups 40/60/80/100; reproductive 0/20/30/40/50; dental-insurance discounts 40/35/30/25%; pharmacy $8/$10/$12/$14 plus AAC (actual acquisition cost; one cell prints 'ACC', a typo for AAC). The pharmacy row is fee plus drug cost, so I added that to its unit. The pharmacy row_missing flags are just a difference between the two transcriptions; the row is in the source.\n\nThe reproductive-health PDF repeats the same reproductive row with the same dates. It is not a Title X scale, and the row is not a headline. The footnote '*Services that do not have a Medicaid rate are a 60% discount' is unclear about which rows it covers, so it stays in notes only. It doesn't change any headline price. At the 201-250% level, the headline rows show a 0% discount, which correctly means full charges.",
+      "triage": ".cache/pricing/triage_NV/092280.md",
+      "cost_usd": 0.1335,
+      "checked": "2026-12-16",
+      "reason": "All amounts, tiers and dates match the source. The pharmacy headline's unit now says the drug's acquisition cost is charged on top of the fee.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "f3de1b65a562edac552910e64f1eb70a9a36b7534c67526f5c2e8d2fdadd4c8f"
+    },
+    "09E00345": {
+      "oid": "09E00345",
+      "organization": "Northern Nevada Hiv Outpatient Program, Education and Services",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked page 1 (English) against page 2 (Spanish), and every amount and bound is the same on both. Income levels: up to 100%, 101–150%, 151–175% and 176–200% of the poverty guideline. The dollar limits use the 2025 guidelines (for example, $15,650 for a household of 1). Fees: Medical/Psych visits $10/$50/$60/$70 per visit, RN/CHW visits $5/$40/$45/$50, Therapy/IOP $3/$10/$20/$25 per visit, Procedures $10/$50/$60/$70, Labs $20/$60/$70/$80 per lab order, Ultrasound $30/$65/$70/$75 per study, Xray $10/$50/$60/$70 per study. All match. Each amount goes up by income level, and the headline prices carry no extra conditions. The IOP 'per group session, not per day' note is in the row note; 'per visit' in `unit` is still accurate. The source has a typo that changes nothing here: for households of 7 and 8, the Level 2 lower limit repeats the Level 1 upper limit ($48,650 and $54,150). The schedule is the general sliding fee scale for the whole clinic (medical, behavioral health, labs and imaging), not a Ryan White program scale, so R3 doesn't apply. No effective or end date is printed. 2025-08-01 comes from the upload path, and with 2025 guidelines the schedule is within 3 years, so under R2 the site will show 'may be out of date'. Expires is blank.",
+      "triage": ".cache/pricing/triage_NV/09E00345.md",
+      "cost_usd": 0.0907,
+      "checked": "2026-12-16",
+      "reason": "All tier bounds and all 32 fee amounts match the source. It is the center's general 2025 schedule with no printed end date.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "a9826aa2979af1c19327f47c11be6abc6dd2362eb01249a919bc7ef5df7f3041"
+    },
+    "09E01169": {
+      "oid": "09E01169",
+      "organization": "Hope Christian Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Sliding Fee: unit \"one fee covers medical visit + lab\"",
+        "fees[1] Sliding Fee: unit \"same single fee as medical visit; covers medical + lab together\""
+      ],
+      "notes": "I checked the draft against the source PNG, which is a single-page table called \"Nominal Charge & Medical + Lab Sliding Fee Scale\".\n\nIncome levels: A is 0-100%, B is >100-133%, C is >133-166% and D is >166-200%. The draft's limits of 100, 133, 166 and 200 are correct. The dollar ranges match the 2025 poverty guidelines ($15,650 for 1 person, plus $5,500 for each extra person).\n\nFees: the \"Sliding Fee\" row reads $40, $50, $60 and $70 for A through D, and the draft matches. Slide E (>200%, \"No Discount\") is $200. Leaving it out is correct, because above the last level means full charge.\n\nWhat the source does not print: there is no minimum, \"as low as\", or new versus established patient condition. Slide A is a nominal charge of $40, not $0, so there is no $0 headline problem.\n\nThe source prints one fee for \"Medical + Lab\" together, but the draft files it as two separate headline rows (medical and lab). Patients could add them up and expect $80. I set the unit on both rows to say it is one combined fee. Another option is to demote the lab row, but then the lab service would have no headline.\n\nDates: the footer reads \"Reviewed by HCHC Board 3/24/2025; Revised/Updated 3/24/2025\". So the 2025-03-24 date is printed on the source, not a guess as the check said. There is no printed end date. The schedule uses 2025 guidelines, which is within 3 years of today, so it passes R2. The site will label it \"may be out of date\".\n\nThis is the center's own general schedule, not a Title X, Ryan White or county program scale.\n\nThe source has a footnote saying Slides A and E are \"referenced for eClinical Works purposes only\". This seems to be internal billing wording and doesn't change the prices.",
+      "triage": ".cache/pricing/triage_NV/09E01169.md",
+      "cost_usd": 0.0764,
+      "checked": "2026-12-16",
+      "reason": "Bounds and fees ($40/$50/$60/$70) match the source. Added units so patients see that one fee covers both the medical visit and lab.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "0f217f0c32536f4e47c57e04ef18a0d092755a17ed4e2ba3b03af5454fd523eb"
+    },
+    "09E01368": {
+      "oid": "09E01368",
+      "organization": "Southern Nevada Health DIST",
+      "autofixes": [],
+      "fixes": [
+        "fees[7] Proposed Medications (up to 30-day suppl: blanked levels 1 (printed [9])",
+        "fees[7] Proposed Medications (up to 30-day suppl: unit \"per medication, up to 30-day supply; lowest level was $7, proposed $9 (Apr 2026) - ask the center\"",
+        "fees[9] Epi-Pens: blanked levels 1, 2, 3, 4 (printed [35, 35, 35, 35])",
+        "fees[10] Insulin vials: blanked levels 1, 2, 3, 4 (printed [15, 15, 15, 15])",
+        "fees[15] Lancets (100): blanked levels 1, 2, 3, 4 (printed [10, 10, 10, 10])"
+      ],
+      "notes": "I checked the draft against the text of the PDF (SNHD Board of Health item VI-3, \"Clinical Sliding Fee Schedule\", April 21, 2026).\n\nTiers: the four levels are 100% or below, >100–150%, >150–175% and >175–200%; P4 (>200%) is full charge. All four bounds are correct.\n\nPrimary Care schedule:\n- Provider visit: $20 / $35 / $45 / $55 (P4 $200)\n- Nurse visit: $4 / $7 / $9 / $11 (P4 $40)\n- Sports physical: $20 at every level\n- Discount: Nominal fee / 82.5% / 77.5% / 72.5% / 0%\n\nAll of these match the draft. The headline $20 at the lowest level is a real nominal fee, not $0, so it's fine. The Sexual Health rows also match.\n\nPharmacy: the schedule prints Current medications as $7 / $12 / $17 / $22 and Proposed as $9 / $12 / $17 / $22. The draft used the Proposed row as the headline, but the packet doesn't say whether the board adopted it. So I blanked the lowest-level cell, where the two rows differ (rule 5), and explained this in the unit text. The other three levels are the same in both rows, so they stay.\n\nThe flat-fee items where current and proposed amounts differ are blanked entirely:\n- Epi-Pens: tiered $7/12/17/22/24 vs $35\n- Insulin vials: $10 vs $15\n- Lancets: $5 vs $10\n\nThe flat-fee rows that are the same in both columns match the draft (PREP $12, insulin pens $10, glucose meter $20, test strips $10, syringes $10). DOXY PEP $9 is listed only as proposed and is not blanked.\n\nThe Family Planning (Title X) and Ryan White scales were correctly left out of the draft (R3).\n\nDates: no effective date or poverty-guideline year is printed. 2026-04-21 is the board meeting date. That is within 3 years either way, so R2 is fine, and there is no end date.\n\nFor the reviewer: this source is a board-meeting slide deck asking for approval (\"Motion to Approve… as presented\"), not a published patient schedule. The primary care fees match SNCHC's own figures in the market-study slide ($0–$20 lowest, $55 highest, $200 full price), so they look current. Decide whether a board packet is acceptable, or swap in SNCHC's posted schedule if one exists.",
+      "triage": ".cache/pricing/triage_NV/09E01368.md",
+      "cost_usd": 0.1595,
+      "checked": "2026-12-16",
+      "reason": "Numbers match the board presentation. Blanked cells where current and proposed pharmacy amounts differ. Note: the source is an April 2026 board packet.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "ee25d2d4121421a446c44acdcac8b34c52d0e29d29323a4b311e217b6318a331"
+    }
+  }
+}

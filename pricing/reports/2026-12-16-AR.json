@@ -1,0 +1,472 @@
+{
+  "scope": "AR",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "060060",
+      "organization": "Lee County Cooperative Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "060110",
+      "organization": "Jefferson Comprehensive Care System Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "060140",
+      "organization": "East Arkansas Family Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "060940",
+      "organization": "Arcare",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "060940",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal fee / Pays % of charges",
+          "values": null
+        },
+        {
+          "oid": "060940",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Pay Scale (bill adjustment)",
+          "values": null
+        },
+        {
+          "oid": "060940",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-28 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/060940.json",
+      "cost_usd": 0.1535,
+      "headline": {
+        "medical": [
+          30,
+          80,
+          60,
+          40,
+          20,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "0612020",
+      "organization": "River Valley Primary Care Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0612200",
+      "organization": "Healthy Connections, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0619500",
+      "organization": "St. Francis House NWA, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0619500",
+          "code": "row_missing",
+          "message": "Row appears 2 time(s) in the first transcription and 1 in the second (dental).",
+          "row": "% Discount DENTAL",
+          "values": null
+        },
+        {
+          "oid": "0619500",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0619500",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0619500",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Major restorative dental procedures have varying discount levels (not listed)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0619500.json",
+      "cost_usd": 0.2225,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "dental": [
+          75,
+          49,
+          47,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "062090",
+      "organization": "Mid-delta Health Systems Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "062090",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Sliding Fee for CCM & CM",
+          "values": [
+            "medical",
+            "other"
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Sliding Fee Discount",
+          "values": null
+        },
+        {
+          "oid": "062090",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Sliding Fee Discount",
+          "values": null
+        },
+        {
+          "oid": "062090",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Discount",
+          "values": null
+        },
+        {
+          "oid": "062090",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "Nominal Fee Medical Office and Behavioral Health Visit",
+          "values": [
+            [
+              20,
+              75,
+              50,
+              25
+            ],
+            [
+              20,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "Nominal Fee Medical Office and Behavioral Health Visit",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Nominal Fee Dental Visit",
+          "values": [
+            [
+              35,
+              75,
+              50,
+              25
+            ],
+            [
+              35,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Nominal Fee Dental Visit",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Nominal Fee for Dental Crown/Bridge/Root Canal/Partials",
+          "values": [
+            [
+              400,
+              75,
+              50,
+              25
+            ],
+            [
+              400,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Nominal Fee for Dental Crown/Bridge/Root Canal/Partials",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "amount_mismatch",
+          "message": "Prices differ (lab).",
+          "row": "Additional Services (Labs, X-Rays)",
+          "values": [
+            [
+              10,
+              75,
+              50,
+              25
+            ],
+            [
+              10,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "type_mismatch",
+          "message": "Fee type differs (lab).",
+          "row": "Additional Services (Labs, X-Rays)",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Nominal Fee Medical Office and Behavioral Health Visit",
+          "values": [
+            [
+              20,
+              75,
+              50,
+              25
+            ],
+            [
+              20,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Nominal Fee Medical Office and Behavioral Health Visit",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "oid": "062090",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-09-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "062090",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Nominal fees in Attachment B are not tied to a specific slide on the document; whether they apply only at Slide B or at all slides is ambiguous",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/062090.json",
+      "cost_usd": 0.1982,
+      "headline": {
+        "medical": [
+          20,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          20,
+          75,
+          50,
+          25
+        ],
+        "lab": [
+          10,
+          75,
+          50,
+          25
+        ],
+        "dental": [
+          35,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "062140",
+      "organization": "Cabun Rural Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "062730",
+      "organization": "Mainline Health Systems Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "063720",
+      "organization": "1st Choice Healthcare, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "063720",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "063730",
+      "organization": "Boston Mountain Rural Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

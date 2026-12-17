@@ -1,0 +1,627 @@
+{
+  "scope": "OR",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "100150",
+      "organization": "Siskiyou Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "100700",
+      "organization": "White BIRD Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "100760",
+      "organization": "Northwest Human Services, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "100760",
+          "code": "row_missing",
+          "message": "Row appears 1 time(s) in the first transcription and 2 in the second (behavioral).",
+          "row": "For Mental Health Patient Pays",
+          "values": null
+        },
+        {
+          "oid": "100760",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Mental health group charges ($5/$10/$15/$20 by class A-D) kept only in the row note; $40 minimum payment at time of service for full-pay (Class E) patients, in notes only",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/100760.json",
+      "cost_usd": 0.1695,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          40,
+          45
+        ],
+        "dental": [
+          55,
+          40,
+          35,
+          25
+        ],
+        "behavioral": [
+          25,
+          35,
+          40,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "100790",
+      "organization": "La Clinca del Valle Family Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1010810",
+      "organization": "Benton County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1010860",
+      "organization": "Waterfall Clinic, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "101120",
+      "organization": "Multnomah County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "101230",
+      "organization": "Virginia Garcia Memorial Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "101230",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "101230",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-04-16 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "101230",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental Preventative",
+          "values": [
+            40,
+            50,
+            85,
+            110
+          ]
+        },
+        {
+          "oid": "101230",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Repro Health Visit (Not enrolled in Fund) E Scale (more than 200% FPL) $30 — no upper bound tier, kept in row note only; RH Scale (Reproductive Health Program, up to 250% FPL): no charge for behavioral/telemedicine/medical if enrolled; repro visit full fee if not enrolled",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/101230.json",
+      "cost_usd": 0.2346,
+      "headline": {
+        "behavioral": [
+          5,
+          10,
+          20,
+          30
+        ],
+        "medical": [
+          20,
+          30,
+          65,
+          100
+        ],
+        "pharmacy": [
+          20,
+          30,
+          65,
+          100
+        ],
+        "dental": [
+          40,
+          50,
+          85,
+          110
+        ]
+      }
+    },
+    {
+      "oid": "101310",
+      "organization": "County of Clackamas",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1014200",
+      "organization": "County of Lincoln",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "1018560",
+      "organization": "La Pine Community Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1685,
+      "headline": {}
+    },
+    {
+      "oid": "102080",
+      "organization": "One Community Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "102080",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Full Charge (>200%) column prices on the dental crowns table: Ceramic $1,180, PFM Noble $989, PFM Base $936, Noble $1,040, Base $926",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/102080.json",
+      "cost_usd": 1.1131,
+      "headline": {
+        "medical": [
+          25,
+          28,
+          30,
+          35
+        ],
+        "dental": [
+          25,
+          28,
+          30,
+          35
+        ],
+        "behavioral": [
+          0,
+          10,
+          12,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "102360",
+      "organization": "County of Tillamook",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "102360",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/102360.json",
+      "cost_usd": 0.1793,
+      "headline": {
+        "medical": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          25,
+          40,
+          50,
+          65,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "102400",
+      "organization": "Asher Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "102910",
+      "organization": "Klamath Health Partnership, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1157,
+      "headline": {}
+    },
+    {
+      "oid": "102970",
+      "organization": "Rogue Community Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "102970",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: $5.00 discount for appointments paid in full at time of service (in notes only)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/102970.json",
+      "cost_usd": 0.2561,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ],
+        "behavioral": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ],
+        "lab": [
+          80,
+          70,
+          60,
+          50,
+          40
+        ],
+        "dental": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "103100",
+      "organization": "Umpqua Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "103100",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental visit (Sliding Scale Patient Responsibility)",
+          "values": null
+        },
+        {
+          "oid": "103100",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Sliding Scale Patient Responsibility",
+          "values": null
+        },
+        {
+          "oid": "103100",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/103100.json",
+      "cost_usd": 0.4688,
+      "headline": {
+        "dental": [
+          90,
+          80,
+          60,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "105600",
+      "organization": "Mosaic Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "106290",
+      "organization": "Outside in",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "107200",
+      "organization": "Columbia River Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "107660",
+      "organization": "Central City Concern",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "107880",
+      "organization": "The Native American Rehabilitation Association of the Northwest, Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "107880",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "107880",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-06-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/107880.json",
+      "cost_usd": 0.1963,
+      "headline": {
+        "pharmacy": [
+          0,
+          3,
+          5,
+          7
+        ],
+        "medical": [
+          0,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          0,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          0,
+          30,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "107920",
+      "organization": "Lane County Oregon",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E00062",
+      "organization": "Nehalem Bay Health Center and Pharmacy",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E00467",
+      "organization": "Adapt",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2944,
+      "headline": {}
+    },
+    {
+      "oid": "10E00492",
+      "organization": "The Wallace Medical Concern",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E00506",
+      "organization": "Neighborhood Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "10E00506",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "10E00506",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Reproductive Health Services prices for categories B-D are on a separate Reproductive Health Services Discount Schedule, which was not provided",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/10E00506.json",
+      "cost_usd": 0.2136,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          40,
+          45
+        ],
+        "dental": [
+          25,
+          50,
+          40,
+          30
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "pharmacy": [
+          5,
+          8,
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "oid": "10E00507",
+      "organization": "Oregon Health & Science University",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E01202",
+      "organization": "Winding Waters Medical Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "10E01385",
+      "organization": "Cascade Aids Project",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "10E01385",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "10E01385",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2023-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/10E01385.json",
+      "cost_usd": 0.3446,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          40,
+          45
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "pharmacy": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "lab": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "other": [
+          25,
+          35,
+          40,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "10E01418",
+      "organization": "Cascadia Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

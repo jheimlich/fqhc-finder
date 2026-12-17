@@ -1,0 +1,101 @@
+{
+  "state": "VA",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-VA.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "031230",
+      "0322430",
+      "03E00050",
+      "03E00061",
+      "03E01267"
+    ]
+  },
+  "results": {
+    "031230": {
+      "oid": "031230",
+      "organization": "Clinch River Health Services Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Source is a one-page PDF, the center's own general sliding fee schedule, effective April 1, 2025, using 2025 poverty guidelines ($15,650 for a household of 1). It has no printed end date. The 2025 guideline year is within 3 years of today, so under R2 the site shows it as 'may be out of date' instead of rejecting it.\n\nTier bounds checked against household size 1:\n- Level A: up to $15,650, which is 100%.\n- Level B: up to $23,318.50, exactly 149%, matching the printed '101-149%'.\n- Level C: up to $27,231, exactly 174%.\n- Level D: up to $31,300, which is 200%.\n- Above 200%: full charges.\nThe limits sit exactly at 149% and 174%, not $1 under 150% or 175%, so I left those bounds as they are.\n\nCopays, all 'Per Visit', match the draft:\n- Medical: $25 / $35 / $45 / $55\n- Behavioral: $5 / $10 / $15 / $20\n- Dental: $50 / $60 / $70 / $80\nThe amounts rise in order, no level is $0, and no conditions are printed with them.\n\nSmall error in the source: the 100% limits for household sizes 9 and 10 ($58,100 and $59,650) don't follow the +$5,500 pattern. Patients never see these, so I left them alone.",
+      "triage": ".cache/pricing/triage_VA/031230.md",
+      "cost_usd": 0.0763,
+      "checked": "2026-12-16",
+      "reason": "All tier bounds, the 12 copay amounts, services and units match the source. The 2025 schedule is within 3 years and has no printed end date.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "364cd2205ce22103c217be9ff08473066f79b738799a87266392e27aa3d040b2"
+    },
+    "0322430": {
+      "oid": "0322430",
+      "organization": "Martinsville Henry County Coalition for Health and Wellness",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Source is a 2-page sliding fee application; the table is on page 2 under the heading '2026 Federal Poverty Guidelines', Medical/Primary Care. Slide A 0-100% FPG is a $15.00 nominal fee, B 101-150% is $20.00, C 151-174% is $30.00 and D 175-200% is $40.00. At 201% and above the full fee applies. Checked the tier bounds against the annual limits for a household of 1: 15,960 is 100%, 23,940 is 150%, 27,770 is 174% (175% would be 27,930) and 31,920 is 200%. So 174 is the real printed cut-off, not one under a round number. No printed conditions on the fee (no 'labs extra', no minimum, no new vs. established patient), so no unit is needed. The only service excluded from the discount is DOT physicals, which the notes already cover. No end date is printed. The 2026 guideline year is current, so the 2026-01-01 effective date is a reasonable guess under R2. This is the center's own general schedule; it names Bassett Family Practice and Ridgeway Family Health, not a Title X or Ryan White program. Note for the reviewer: the monthly/annual columns in the PDF's income table are visibly misaligned, but the percentage labels and the 100% annual figures are clear, and the published draft doesn't use those columns anyway.",
+      "triage": ".cache/pricing/triage_VA/0322430.md",
+      "cost_usd": 0.1003,
+      "checked": "2026-12-16",
+      "reason": "Nominal fees $15/$20/$30/$40 and FPG bounds 100/150/174/200 match the 2026 schedule; the center's general medical scale; no expiry date printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "944fb25aaaaf6e271f812df04a400714870fc25d9df47d7e86feba05903b77f2"
+    },
+    "03E00050": {
+      "oid": "03E00050",
+      "organization": "Loudoun Community Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical/Psychiatry Discounted Fee: unit \"per office visit (medical/psychiatry); labs, procedures, supplies, shots extra\"",
+        "fees[2] Dental Discounted Fee: unit \"per office visit; procedures, supplies and other services may cost extra\"",
+        "fees[3] Behavioral Health Discounted Fee: unit \"per office visit; additional services may cost extra\""
+      ],
+      "notes": "I checked the English schedule (175e568553) against the Spanish copy (5593ee18e9). Both print the same numbers.\n\n- **Tiers:** A is 0–100%, B is 100.01–125%, C is 125.01–150% and D is 150.01–200%, so the bounds 100/125/150/200 are correct. The dollar limits match the 2026 HHS guidelines (for example $15,960 for a family of 1 and $33,000 for 4, with 200% = $31,920).\n- **Visit fees:** Medical/Psychiatry is $40/50/60/70, Dental $55/75/85/95 and Behavioral Health $15/20/25/30.\n- **Radiology:** Screening Mammogram is $90/95/100/105, Diagnostic Mammogram $105/110/115/120 and Ultrasounds $90/95/100/105. All are correct and filed as other.\n- **Psychiatry row:** fees[1] repeats the Medical/Psychiatry fees under behavioral and is not a headline, which is fine; the behavioral headline is fees[3].\n- **Slide E:** Over 200% FPL pays in full, with a deposit due at the visit: $130 for medical, dental and psychiatry, $75 for behavioral and $150 for radiology. Our format can't show it and it's above 200%, so leaving it out is right.\n- **Effective date and guideline year:** the page footer says \"Updated on 03/2026\" and the guideline year is 2026, so effective 2026-03-01 is reasonable. There is no printed end date and no expiry.\n- **Program:** this is HealthWorks for Northern Virginia's general sliding fee schedule, not a special program's scale.\n- **Fixes:** the extra-cost condition (\"Additional fees may apply… lab tests, procedures, supplies and equipment, shots or vaccinations\") is printed on the center's Sliding Fee Discount Application (cf1eeaa5dc, updated April 2025), not on the schedule itself. That is why I added it to the headline units.\n- **Duplicate-row flags:** the \"row_missing\" concerns come from the two transcriptions naming the radiology and psychiatry rows differently. They don't point to any wrong amount.",
+      "triage": ".cache/pricing/triage_VA/03E00050.md",
+      "cost_usd": 0.1163,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the English and Spanish copies. Added per-visit units noting that labs, procedures and supplies cost extra, as the center's application says.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "6e15492d29b229af156986399f4d927df59f8915683c4dc7822867088038cd1a"
+    },
+    "03E00061": {
+      "oid": "03E00061",
+      "organization": "Harrisonburg Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Dental Fees per Visit - Basic Services: unit \"per visit, basic services (complex services $500-$800)\""
+      ],
+      "notes": "Checked against the PNG source. Tiers: Slide A at or below 100% FPL, B 101-150%, C 151-175%, D 176-200%. Bounds 100/150/175/200 are correct, and Slide E (over 200%) pays the full fee. Every amount matches: medical 15/25/35/45, dental basic 80/90/100/110, dental complex 500/600/700/800, behavioral 10/15/20/25, OB 300/420/510/600, Title X 0/25/35/45. Amounts rise with income, and there is only one copy of the schedule. The headlines are medical, dental basic and behavioral, which is right. OB and Title X are not headlines, so Title X's $0 is not shown as a headline price. This is the center's general schedule; Title X is just one column in it, so R3 does not apply. No effective date, end date or poverty-guideline year is printed. The 2025-02 date comes from the upload path, which is within 3 years of today, so R2 lets it stand and it shows as 'may be out of date'. The headline_high flag is a true reading: dental basic is $110 at Slide D. I changed the dental headline unit so patients know the price is for basic services. Without that, they could expect $80 for complex dental work, which costs $500-800.",
+      "triage": ".cache/pricing/triage_VA/03E00061.md",
+      "cost_usd": 0.1073,
+      "checked": "2026-12-16",
+      "reason": "All tiers and amounts match the source. Dental headline unit now says it covers basic services only, because complex services cost $500–800.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "419d44698465b1b53e6f658acc6bd19ee52d5e7fa0e1578ae5956acbd518fd31"
+    },
+    "03E01267": {
+      "oid": "03E01267",
+      "organization": "Community Access Network Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Primary care visit: unit \"per visit; free below 100% FPL; 101-200% FPL pay $0-$5 (up to $5), set case by case; must apply for Reduced Fee program\"",
+        "fees[2] Behavioral health: unit \"$0-$10 for 101-200% FPL, set case by case; amount per income level not printed\"",
+        "fees[3] Dental: unit \"$0-$10 for 101-200% FPL, set case by case; amount per income level not printed\"",
+        "fees[4] Prescription: unit \"site lists both '$4 or up to 75% of cost' and '$0-$10'; ask the center\"",
+        "fees[5] Lab work: unit \"$0 or up to 40% of full fee; not tied to income level\""
+      ],
+      "notes": "I read the cached HTML of the /reduced-fee-program/ page. Here is what it says.\n\n- **Intro:** households below 100% FPL \"can apply for free medical visits.\" Households at 101-200% FPL can get a reduced fee \"up to $5 for a primary care visit and $10 for a specialty medical visit.\"\n- **FAQ:** at 101-200% FPL the fees are $0-$5 primary, $0-$10 specialty, $0-$10 behavioral, $0-$10 dental, \"$4 or up to 75% of the prescription cost,\" and \"$0 or up to 40% of full fee for lab work.\"\n- **Copay for Care list:** gives the same ranges, except pharmacy is \"$0 - $10,\" which conflicts with the FAQ.\n\n**Tiers:** 100 and 200 are correct.\n\n**Amounts:**\n- Primary care [0, null] is correct: $0 is printed for below 100%, and 101-200% is printed only as a range.\n- Specialty is correctly not a headline.\n- Behavioral, dental, pharmacy and lab are correctly blank. None of them has a single printed amount per level. Pharmacy conflicts between two places on the page, and labs are not tied to income.\n- No numbers were changed. The fixes only add unit text, so patients see the ranges and the conditions (apply first, decided case by case).\n\n**Dates:** No effective date or end date is printed. The draft uses the page's dateModified, 2026-05-14 (first published 2026-04-10). That is within 3 years, so it is fine under R2. fpg_year 2026 is inferred from that date. `expires` is left empty.\n\n**Program check:** This is the center's general Reduced Fee program, not Title X, Ryan White or a county program.\n\nThe 'row_missing' flags from the two transcriptions were differences in wording or row splits. The final rows all match the source.\n\nIf the reviewer wants pharmacy pinned down, ask the center which pharmacy fee applies at 101-200% FPL: '$4 or up to 75%' or '$0-$10'.",
+      "triage": ".cache/pricing/triage_VA/03E01267.md",
+      "cost_usd": 0.3385,
+      "checked": "2026-12-16",
+      "reason": "Numbers and tiers match the page. Unclear cells are already blank. Added unit text giving the printed ranges and conditions patients would otherwise miss.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "96189bc24f1f5bda67fc196b55069fe2c588e5165f488f6fe8fb31a5675d2d9a"
+    }
+  }
+}

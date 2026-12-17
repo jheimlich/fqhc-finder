@@ -1,0 +1,418 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A 0-100% FPL (nominal fee)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B 101-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "C 151-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "D 176-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit (Physical, Specialty onsite, PsychNP)",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "unit": "per visit; lab fees, medications or contraceptives may be extra",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Problem/Sick visit/Follow up/CDL",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Immigration Physical",
+      "type": "flat",
+      "amounts": [
+        80,
+        105,
+        115,
+        130
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Gyn Annual*",
+      "type": "flat",
+      "amounts": [
+        0,
+        35,
+        40,
+        45
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Gyn Problem*",
+      "type": "flat",
+      "amounts": [
+        0,
+        30,
+        35,
+        40
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "IUD/Nexplanon Insertion/Removal*",
+      "type": "flat",
+      "amounts": [
+        0,
+        40,
+        45,
+        50
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Gyn Procedures (Colpo, Cryo, Endo, Leep, Cervical Polyp",
+      "type": "flat",
+      "amounts": [
+        130,
+        140,
+        145,
+        150
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Initial",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Follow up",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Nutrition Counseling",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Clinical Pharmacy Counseling",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "340B Dispensing Fee",
+      "type": "flat",
+      "amounts": [
+        13.5,
+        14,
+        14.5,
+        15
+      ],
+      "note": "collected by pharmacy",
+      "primary": true,
+      "unit": "dispensing fee, collected by pharmacy"
+    },
+    {
+      "service": "dental",
+      "item": "Consultation - no x-rays",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        20
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostic and Preventive Services",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60
+      ],
+      "unit": "per visit; lab or medication fees extra",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "PANORAMIC X-RAY",
+      "type": "flat",
+      "amounts": [
+        55,
+        60,
+        65,
+        70
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Sealants",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        20
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Space Maintainers",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Restorative Services",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Crown, Bridge, posts & Other Cast Resorations -FIXED",
+      "type": "flat",
+      "amounts": [
+        105,
+        110,
+        115,
+        120
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Endodontics",
+      "type": "flat",
+      "amounts": [
+        65,
+        70,
+        75,
+        80
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Periodontics",
+      "type": "flat",
+      "amounts": [
+        45,
+        50,
+        55,
+        60
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Level 2 Periodontal Services",
+      "type": "flat",
+      "amounts": [
+        65,
+        70,
+        75,
+        80
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Level 3 Surgical Services",
+      "type": "flat",
+      "amounts": [
+        205,
+        215,
+        225,
+        235
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Prosthodontics - REMOVABLE",
+      "type": "flat",
+      "amounts": [
+        65,
+        70,
+        75,
+        80
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Prosthetic Adjustments",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55
+      ],
+      "unit": "per visit",
+      "note": "after visit 6 or 8"
+    },
+    {
+      "service": "dental",
+      "item": "Major Repairs",
+      "type": "flat",
+      "amounts": [
+        65,
+        70,
+        75,
+        80
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Minor Repairs & Adjustments",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "note": "cost per visit + lab costs"
+    },
+    {
+      "service": "dental",
+      "item": "Implants Recementation",
+      "type": "flat",
+      "amounts": [
+        65,
+        70,
+        75,
+        80
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Implant Services",
+      "type": "flat",
+      "amounts": [
+        330,
+        360,
+        385,
+        440
+      ],
+      "unit": "per visit",
+      "note": "visit cost plus lab fee"
+    },
+    {
+      "service": "dental",
+      "item": "Oral Surgery",
+      "type": "flat",
+      "amounts": [
+        65,
+        70,
+        75,
+        80
+      ],
+      "unit": "per visit"
+    }
+  ],
+  "oid": "0213350",
+  "organization": "Zufall Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://www.zufallhealth.org/wp-content/uploads/2026/06/2026-Medical-and-BH-Sliding-Fee-1.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "f4d6e8cd672e386535a20ef75f9c9551140da0fb5c32de0761072222890d5e4c",
+  "found_on": "https://www.zufallhealth.org/patient-resources/fees-insurance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NJ-verify.json"
+}

@@ -1,0 +1,730 @@
+{
+  "scope": "MS",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "040570",
+      "organization": "Family Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040750",
+      "organization": "Central Mississippi Civic Improvement Association Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040760",
+      "organization": "G.a. Carmichael Family Health Center, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040760",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040760",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ryan White-only columns (Ryan White Slide A at or below 100%: no fee / $0 nominal; Slide F 201%-250%; Slide H over 250%: no discount) left out as a separate program; 'Greater of $X or Y%' minimum flat fees for Slides B-E on every medical and dental row; only the percent is in amounts (minimums are in each row's note); Slide G (over 200%): No Discount (full charge)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040760.json",
+      "cost_usd": 0.342,
+      "headline": {
+        "medical": [
+          40,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          50,
+          80,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          5,
+          7,
+          9,
+          11,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "040780",
+      "organization": "Delta Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (behavioral).",
+          "row": "Medical, Mental Health, Substance Use Disorder, Physical Therapy & Physician Hospital General Services",
+          "values": [
+            [
+              25,
+              26,
+              27,
+              28
+            ],
+            [
+              25,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (behavioral).",
+          "row": "Medical, Mental Health, Substance Use Disorder, Physical Therapy & Physician Hospital General Services",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Additional Dental",
+          "values": [
+            [
+              40,
+              41,
+              42,
+              43
+            ],
+            [
+              40,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Additional Dental",
+          "values": [
+            [
+              "cost_plus",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "cost_plus",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Preventative Dental",
+          "values": [
+            [
+              25,
+              26,
+              27,
+              28
+            ],
+            [
+              25,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Preventative Dental",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (lab).",
+          "row": "Lab",
+          "values": [
+            [
+              12,
+              13,
+              14,
+              15
+            ],
+            [
+              12,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (lab).",
+          "row": "Lab",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Medical, Mental Health, Substance Use Disorder, Physical Therapy & Physician Hospital General Services",
+          "values": [
+            [
+              25,
+              26,
+              27,
+              28
+            ],
+            [
+              25,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Medical, Mental Health, Substance Use Disorder, Physical Therapy & Physician Hospital General Services",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Physician Hospital Delivery & Physician Surgery",
+          "values": [
+            [
+              50,
+              51,
+              52,
+              53
+            ],
+            [
+              50,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Physician Hospital Delivery & Physician Surgery",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (medical).",
+          "row": "Procedures in Clinic",
+          "values": [
+            [
+              50,
+              51,
+              52,
+              53
+            ],
+            [
+              50,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (medical).",
+          "row": "Procedures in Clinic",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "amount_mismatch",
+          "message": "Prices differ (other).",
+          "row": "X-Ray",
+          "values": [
+            [
+              45,
+              46,
+              47,
+              48
+            ],
+            [
+              45,
+              85,
+              80,
+              75
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "type_mismatch",
+          "message": "Fee type differs (other).",
+          "row": "X-Ray",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "040780",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "040780",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Tiers B-D on every schedule are 'greater of copay or 15%/20%/25% of charges'; only the copay floor is captured as the amount, the percent-of-charges alternative is in notes; Pharmacy above-200% tier: $5.90 per prescription + acquisition cost (no tier for above 200%); Additional Dental B-D also includes 'or Acquisition Cost of Lab Supplies' as an alternative in the greater-of rule",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/040780.json",
+      "cost_usd": 0.6941,
+      "headline": {
+        "medical": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "behavioral": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "dental": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "lab": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "other": [
+          45,
+          46,
+          47,
+          48
+        ],
+        "pharmacy": [
+          5.5,
+          5.6,
+          5.7,
+          5.8
+        ]
+      }
+    },
+    {
+      "oid": "042070",
+      "organization": "Greater Meridian Health Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042430",
+      "organization": "Coastal Family Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Advanced Dental Fee Per Visit (Note 4)",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Advanced Dental Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental Hygienist Fee Per Visit (Note 3)",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Hygienist Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Family Planning Fee Per Visit (Note 5)",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Family Planning Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy Dispense Fee (Note 2)",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Pharmacy Dispense Fee",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (vision).",
+          "row": "Optometry Fee Per Visit (Note 1)",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (vision).",
+          "row": "Optometry Fee Per Visit",
+          "values": null
+        },
+        {
+          "oid": "042430",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 125, 150, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            125,
+            150,
+            200,
+            250
+          ]
+        },
+        {
+          "oid": "042430",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy Dispense Fee of $15 in the 'Greater than 250% FPG' (no discount) column",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/042430.json",
+      "cost_usd": 0.1874,
+      "headline": {
+        "medical": [
+          40,
+          60,
+          80,
+          100,
+          null
+        ],
+        "vision": [
+          40,
+          60,
+          80,
+          100,
+          null
+        ],
+        "behavioral": [
+          5,
+          7,
+          10,
+          12,
+          null
+        ],
+        "pharmacy": [
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "dental": [
+          55,
+          70,
+          85,
+          100,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "042440",
+      "organization": "Family Health Care Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "042720",
+      "organization": "East Central Mississippi Health Care Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "043060",
+      "organization": "Northeast Mississippi Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "043920",
+      "organization": "Mantachie Rural Health Care Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1387,
+      "headline": {}
+    },
+    {
+      "oid": "045770",
+      "organization": "Southeast Mississippi Rural Health Initiative, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046080",
+      "organization": "Central Mississippi Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046150",
+      "organization": "Aaron E. Henry Community Health Services Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046860",
+      "organization": "Access Family Health Services, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3141,
+      "headline": {}
+    },
+    {
+      "oid": "047980",
+      "organization": "Dr. Arenia C. Mallory Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048420",
+      "organization": "Claiborne County Family Health C",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048800",
+      "organization": "Jefferson Comprehensive Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048870",
+      "organization": "Outreach Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "049100",
+      "organization": "North MS Primary Health Care Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01458",
+      "organization": "Delta Health Alliance, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "04E01458",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

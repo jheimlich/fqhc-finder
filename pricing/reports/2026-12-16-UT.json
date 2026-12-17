@@ -1,0 +1,285 @@
+{
+  "scope": "UT",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "080220",
+      "organization": "Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0818490",
+      "organization": "Southwest Utah Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0818490",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-12-16 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0818490",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide E (over 200% FPL) column: 100% for most services, but Pharmacy $12 fill fee + cost of Rx and Administration of Ketamine $275 (recorded in row notes only, since the tier has no upper FPL bound); Washington County School District students pay a $30 co-pay for medical visits even if insured; HSA holders paying prescriptions in full get reduced prescription pricing (40 to 60% savings)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0818490.json",
+      "cost_usd": 2.005,
+      "headline": {
+        "medical": [
+          30,
+          45,
+          55,
+          60
+        ],
+        "lab": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "behavioral": [
+          30,
+          40,
+          50,
+          55
+        ],
+        "pharmacy": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "dental": [
+          40,
+          40,
+          30,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "082240",
+      "organization": "Wayne Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "082480",
+      "organization": "Enterprise Valley Medical Clinic, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "082480",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "082480",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Tier E (over 200% poverty) column: Mental Health and Sports Physical capped at 'Max is $45'; Medical & Dental and Lab rows show 'E-200%' (meaning unclear)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/082480.json",
+      "cost_usd": 0.1493,
+      "headline": {
+        "medical": [
+          25,
+          40,
+          55,
+          70
+        ],
+        "dental": [
+          25,
+          40,
+          55,
+          70
+        ],
+        "behavioral": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "lab": [
+          25,
+          30,
+          35,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "082490",
+      "organization": "Green River Medical Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "083440",
+      "organization": "Carbon Medical Service Association, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "083800",
+      "organization": "Midtown Community Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "083950",
+      "organization": "Mountainlands Community Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1607,
+      "headline": {}
+    },
+    {
+      "oid": "084980",
+      "organization": "Utah Navajo Health System Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "084980",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/084980.json",
+      "cost_usd": 0.3251,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          30,
+          40
+        ],
+        "pharmacy": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "dental": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "085060",
+      "organization": "Wasatch Homeless Health Care Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "085060",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E01040",
+      "organization": "Paiute Indian Tribe of Utah",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "08E01040",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "08E01040",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-12-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "08E01040",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Level 1 alternative price: 35% of fee schedule (i.e. 65% discount) for dental procedures not covered by the $20 nominal fee (crowns, extractions, root canals, bridges, dentures, etc.)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/08E01040.json",
+      "cost_usd": 0.3829,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "vision": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          20,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "08E01071",
+      "organization": "Utah Partners for Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

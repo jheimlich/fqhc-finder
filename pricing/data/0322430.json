@@ -1,0 +1,51 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "Slide A (0-100% FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B (101%-150% FPG)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Slide C (151%-174% FPG)",
+      "max_fpg": 174
+    },
+    {
+      "label": "Slide D (175%-200% FPG)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical/Primary Care Nominal Fee",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        40
+      ],
+      "primary": true
+    }
+  ],
+  "notes": "201% and above FPG pays full fee. The sliding scale discount does not apply to services requested by employers or other parties: Virginia DOT Physicals. Patients get one visit on self-attested income; after that, anyone without proof of income is billed at 100% of the charge. Proof of income is due within 30 days. Eligibility is valid for 1 year and must be renewed annually. Insured patients who qualify pay no more than their sliding fee amount. Patients can ask for a hardship waiver or a payment plan. No effective date is printed; the 2026 date comes from the table heading ('2026 Federal Poverty Guidelines') and the file name ('New SFS 2026 FPG Medical').",
+  "oid": "0322430",
+  "organization": "Martinsville Henry County Coalition for Health and Wellness",
+  "status": "verified",
+  "source_url": "https://img1.wsimg.com/blobby/go/613c2b6e-f863-420e-a2c5-33cbd4207207/downloads/75a3e30a-5333-4db2-9f35-0e1da8a9da12/New%20SFS%202026%20FPG%20Medical%20(002).pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "8d7e4f3b30f68b796b9e557b3d241fe34a0818a9134cb36b5c49fbb4899d1cf8",
+  "found_on": "https://connecthealthva.org/forms",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/VA-verify.json"
+}

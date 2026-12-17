@@ -1,0 +1,400 @@
+{
+  "scope": "MT",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "0811480",
+      "organization": "Glacier Community Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0811480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding scale fee (A 0%, B 20%, C 40%, D 60%, E 80%, F 100% of charges)",
+          "values": null
+        },
+        {
+          "oid": "0811480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding scale fee (percent of charges paid by patient)",
+          "values": null
+        },
+        {
+          "oid": "0811480",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Alternative nominal charge of 50% for major procedures and non-medically-necessary visits (in note only); Schedule does not state which services (medical/dental/behavioral) it covers; recorded as medical only",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0811480.json",
+      "cost_usd": 0.1616,
+      "headline": {
+        "medical": [
+          25,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "0818560",
+      "organization": "Bullhook Community Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2178,
+      "headline": {}
+    },
+    {
+      "oid": "082160",
+      "organization": "Montana Migrant & Seasonal FARM Workers",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "082160",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "082500",
+      "organization": "Yellowstone City County Health Department",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1204,
+      "headline": {}
+    },
+    {
+      "oid": "083270",
+      "organization": "Butte-silver Bow Primary Health Care Clinic, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "083270",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Behavioral Health flat nominal fee / Flat Fee",
+          "values": null
+        },
+        {
+          "oid": "083270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Medical and Behavioral Health",
+          "values": null
+        },
+        {
+          "oid": "083270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental Clinic",
+          "values": null
+        },
+        {
+          "oid": "083270",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental flat nominal fee / Discount",
+          "values": null
+        },
+        {
+          "oid": "083270",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical and Behavioral Health",
+          "values": null
+        },
+        {
+          "oid": "083270",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical flat nominal fee / Flat Fee",
+          "values": null
+        },
+        {
+          "oid": "083270",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical flat nominal fee / Flat Fee",
+          "values": [
+            10,
+            50,
+            85,
+            120,
+            150
+          ]
+        },
+        {
+          "oid": "083270",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "Behavioral Health flat nominal fee / Flat Fee",
+          "values": [
+            10,
+            50,
+            85,
+            120,
+            150
+          ]
+        },
+        {
+          "oid": "083270",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 'Additional Pharmacy Discounts' columns (201%-299% and 300% and up) list income thresholds only; no discount amounts printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/083270.json",
+      "cost_usd": 0.2141,
+      "headline": {
+        "medical": [
+          10,
+          50,
+          85,
+          120,
+          150
+        ],
+        "behavioral": [
+          10,
+          50,
+          85,
+          120,
+          150
+        ],
+        "dental": [
+          40,
+          80,
+          65,
+          50,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "083930",
+      "organization": "Pureview Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "083930",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Diabetes and Nutrition Services per Visit",
+          "values": [
+            "medical",
+            "other"
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/083930.json",
+      "cost_usd": 0.2724,
+      "headline": {
+        "medical": [
+          10,
+          25,
+          40,
+          55,
+          70
+        ],
+        "lab": [
+          5,
+          15,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "pharmacy": [
+          10,
+          12,
+          15,
+          18,
+          21
+        ],
+        "dental": [
+          35,
+          65,
+          55,
+          45,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "088300",
+      "organization": "Lincoln County Community Health Center, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E00382",
+      "organization": "Sapphire Community Health, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.257,
+      "headline": {}
+    },
+    {
+      "oid": "08E00468",
+      "organization": "Bighorn Valley Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "08E00468",
+          "code": "invalid_record",
+          "message": "transcription 2: fees[2].type must be 'flat', the most common type in types",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.3467,
+      "headline": {}
+    },
+    {
+      "oid": "08E01199",
+      "organization": "Marias Healthcare Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E01322",
+      "organization": "Community Health Care Center, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E01423",
+      "organization": "Flathead Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "08E01423",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "08E01423",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/08E01423.json",
+      "cost_usd": 0.259,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          50,
+          65,
+          80
+        ],
+        "dental": [
+          30,
+          35,
+          50,
+          65,
+          80
+        ],
+        "behavioral": [
+          30,
+          35,
+          50,
+          65,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "08E01524",
+      "organization": "Partnership Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "08E01524",
+          "code": "service_mismatch",
+          "message": "Same prices, but filed under different services.",
+          "row": "Radiology",
+          "values": [
+            "medical",
+            "other"
+          ]
+        },
+        {
+          "oid": "08E01524",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Vasectomy Procedure: no price, 'Refer questions about cost to Billing: (406) 258-4195'; OB Services & Delivery: no price, refer to Billing; Root Canal: no price, refer to Billing; Appliances (occlusal guard): no price, refer to Billing; Unspecified pharmacy prescription discounts for patients not eligible for sliding fee",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/08E01524.json",
+      "cost_usd": 0.2121,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "lab": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "pharmacy": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "dental": [
+          35,
+          45,
+          70,
+          85
+        ],
+        "behavioral": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    }
+  ]
+}

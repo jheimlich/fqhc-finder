@@ -1,0 +1,71 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 150
+    },
+    {
+      "label": "C",
+      "max_fpg": 175
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Adjustments (all services received at this clinic)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        65,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "Tier A costs reduced to $20; other tiers reduced 65%, 50%, 25%. Minimum payment expected at time of service.",
+      "unit": "Level A: all services reduced to $20 (flat fee); Levels B-D: % off charges for all services. Minimum payment due at time of service."
+    },
+    {
+      "service": "dental",
+      "item": "Adjustments (all services received at this clinic)",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        50,
+        40,
+        25
+      ],
+      "primary": true,
+      "note": "Tier A pays a 'Nominal Fee' with no dollar amount printed. **Select services sent to an independent lab get only a 10-30% discount.",
+      "unit": "% off dental charges. Level A pays a nominal fee (amount not printed; ask the center). Services sent to an outside lab get only 10-30% off. Payment due at time of service."
+    }
+  ],
+  "oid": "074020",
+  "organization": "Cross Trails Medical Center",
+  "status": "verified",
+  "source_url": "https://crosstrails.us/wp-content/uploads/2026/02/2026-MEDICAL-SLIDING-FEE-HANDOUT-Remediated.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "70596a5424ade8fc79e75044f741934170c8faed80b2b29f0a89bcd95ceb5f3a",
+  "found_on": "https://crosstrails.us/patient-tools/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MO-verify.json"
+}

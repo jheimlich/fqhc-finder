@@ -1,0 +1,49 @@
+{
+  "state": "ND",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-ND.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0811510"
+    ]
+  },
+  "results": {
+    "0811510": {
+      "oid": "0811510",
+      "organization": "Spectra Health",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Dental: blanked levels 1 (printed [100])",
+        "fees[0] Dental: unit \"% off per visit; a $30 nominal fee may be due at each visit\"",
+        "fees[1] Primary Medical Care - including Chiropr: blanked levels 1 (printed [100])",
+        "fees[1] Primary Medical Care - including Chiropr: unit \"% off per visit (incl. chiropractic); a $20 nominal fee may be due at each visit\"",
+        "fees[2] Behavioral Health: blanked levels 1 (printed [100])",
+        "fees[2] Behavioral Health: unit \"% off per visit; a $3 nominal fee may be due at each visit\""
+      ],
+      "notes": "Checked against the PDF text (3 pages, the SpectraPlan Application, footer \"Updated 2-9-2026\").\n\n- Tiers: Green 100% for 0–100% FPL, Blue 75% for >100–133%, Gray 50% for >133–167%, White 25% for >167–200%. Over 200% is not eligible. The draft's bounds 100/133/167/200 match.\n- Poverty-guideline year: the 1-person 100% limit is $15,960, which fits the 2026 guidelines, so fpg_year 2026 looks right.\n- Effective date: none is printed. The draft uses the \"Updated 2-9-2026\" date, which is within 3 years. There is no printed end date, so expires is blank.\n- Whose schedule: this is the center's own general discount program, not Title X, Ryan White or a county program.\n- Fees: the source prints only the discount percentages (100/75/50/25), shared by all three services. They match the draft. Each row is filed under the right service and all three are correctly headlines.\n- Nominal fees: page 3 says \"there may be a nominal fee for services received due at EACH visit\": $30 Dental, $20 Primary Medical Care including Chiropractic, $3 Behavioral Health. It does not say which levels pay it. Showing \"100% off\" at the 0–100% level would therefore mislead, so I blanked that level for each row (\"ask the center\") and named the fee in each unit. The 75/50/25% levels stay, with the fee caveat in the unit.\n- Other printed conditions are not in the units because of length: services sent to an outside facility are the patient's cost, and the discount can't reduce Medicaid recipient liability. Both are in the draft notes.\n- The row_missing flags only concern differences between the two transcriptions. The source has just these three services, all printed in the nominal-fee list, so no row is missing.\n- Optional: the monthly contact list could ask the center whether the nominal fee applies to the Green (100%) level.",
+      "triage": ".cache/pricing/triage_ND/0811510.md",
+      "cost_usd": 0.1178,
+      "checked": "2026-12-16",
+      "reason": "Tiers and discounts match. The source prints per-visit nominal fees, so the \"100% off\" level is blanked and the fee is named in each unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "53be535c84d1cef9423dd836ce7cb2a2695f2e78e765c58669425704ce8b3670"
+    },
+    "083670": {
+      "oid": "083670",
+      "organization": "Family Healthcare Center",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_ND/083670.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    }
+  }
+}

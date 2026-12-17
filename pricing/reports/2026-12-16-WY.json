@@ -1,0 +1,114 @@
+{
+  "scope": "WY",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "0814640",
+      "organization": "Cheyenne Health and Wellness Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "083970",
+      "organization": "Friends of the Community Action Partnership of Natrona County",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "084620",
+      "organization": "Community Action of Laramie County, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "086120",
+      "organization": "Community Health Center of Central Wyoming, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "086120",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "D6068 Abtmt sup ret for porc/cer FPD",
+          "values": null
+        },
+        {
+          "oid": "086120",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D6068 Abtmt supp ret for porc/cer FPD",
+          "values": null
+        },
+        {
+          "oid": "086120",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "D7511 Incis/drain absc-int soft comp",
+          "values": null
+        },
+        {
+          "oid": "086120",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "D7511 Incis/drain abscs-int soft comp",
+          "values": null
+        },
+        {
+          "oid": "086120",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (dental).",
+          "row": "D0120 Periodic oral evaluation",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "086120",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (dental).",
+          "row": "D0150 Comp oral eval-new/estab pat",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "086120",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-13 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/086120.json",
+      "cost_usd": 1.7673,
+      "headline": {
+        "dental": [
+          20,
+          25,
+          30,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "08E01122",
+      "organization": "University of Wyoming",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

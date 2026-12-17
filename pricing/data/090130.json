@@ -1,0 +1,125 @@
+{
+  "effective": "2026-02-23",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Level 1 (0 - 15,960 for 1 person)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level 2 (15,961 - 20,109 for 1 person)",
+      "max_fpg": 126
+    },
+    {
+      "label": "Level 3 (20,110 - 23,939 for 1 person)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level 4 (23,940 - 27,929 for 1 person)",
+      "max_fpg": 175
+    },
+    {
+      "label": "Level 5 (27,930 - 31,919 for 1 person)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Payment",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        33,
+        38,
+        43
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        33,
+        38,
+        43
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Payment - Level 1 Preventative Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        50,
+        40,
+        30,
+        20
+      ],
+      "note": "Lowest tier: Level 1 - $20 Preventative Services. Other tiers print 50%/60%/70%/80% as patient payment of total charges (flyer text: 'Dental discounts range between 20-50% of the total charges incurred'), converted to discount.",
+      "primary": true,
+      "unit": "$20 nominal fee for Level 1 preventive services at lowest level; higher levels pay 50-80% of total charges; outside lab fees extra"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Payment - Level 2 Additional Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        60,
+        50,
+        40,
+        30,
+        20
+      ],
+      "note": "Lowest tier: Level 2 - $60 Additional Services. Other tiers print 50%/60%/70%/80% as patient payment of total charges, converted to discount."
+    },
+    {
+      "service": "medical",
+      "item": "Obstetrics (Antepartum Care Without Delivery)",
+      "type": "flat",
+      "amounts": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "note": "Only antepartum care without delivery"
+    }
+  ],
+  "oid": "090130",
+  "organization": "Sunset Community Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://mysunsethealth.org/wp-content/uploads/2026/11/Sliding-Fee-Medical-Dental-Discount-Program_Flyer_Eng_Spa_Revised-Date-02-23-2026.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "8ca479b1b37941560f734eeeab08649ac7343d3b410e6f7018a3fccd1eea7c8a",
+  "found_on": "https://mysunsethealth.org/medical-discount-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/AZ-verify.json"
+}

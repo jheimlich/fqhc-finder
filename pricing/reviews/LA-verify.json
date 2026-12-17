@@ -3,7 +3,20 @@
   "date": "2026-12-15",
   "model": "opus",
   "report": "pricing/reports/2026-12-15-LA.json",
-  "published": null,
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "062350",
+      "062480",
+      "063710",
+      "06E00020",
+      "06E00338",
+      "06E00523",
+      "06E01198",
+      "06E01206"
+    ]
+  },
   "results": {
     "060180": {
       "oid": "060180",

@@ -1,0 +1,152 @@
+{
+  "effective": "2026-01-17",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Category 1",
+      "max_fpg": 100
+    },
+    {
+      "label": "Category 2",
+      "max_fpg": 125
+    },
+    {
+      "label": "Category 3",
+      "max_fpg": 150
+    },
+    {
+      "label": "Category 4",
+      "max_fpg": 175
+    },
+    {
+      "label": "Category 5",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Primary Care / Medical / GYN Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        80,
+        70,
+        60,
+        50
+      ],
+      "primary": true,
+      "note": "Category 1 pays nominal fee; Categories 2-5 pay greater of $20 nominal fee or 20%/30%/40%/50% of fee",
+      "unit": "per visit; $20 nominal fee at ≤100%; above that you pay the discounted fee or $20, whichever is greater; supplies/equipment from a vendor are extra"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        80,
+        70,
+        60,
+        50
+      ],
+      "primary": true,
+      "note": "Category 1 pays nominal fee; Categories 2-5 pay greater of $20 nominal fee or 20%/30%/40%/50% of fee",
+      "unit": "per visit; $20 nominal fee at ≤100%; above that you pay the discounted fee or $20, whichever is greater"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        80,
+        70,
+        60,
+        50
+      ],
+      "primary": true,
+      "note": "Category 1 pays nominal fee; Categories 2-5 pay greater of $20 nominal fee or 20%/30%/40%/50% of fee",
+      "unit": "per visit; $20 nominal fee at ≤100%; above that you pay the discounted fee or $20, whichever is greater; supplies/equipment from a vendor are extra"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Basic Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        55,
+        45,
+        35,
+        25
+      ],
+      "primary": true,
+      "note": "Category 1 pays nominal fee; Categories 2-5 pay greater of $50 nominal fee or 45%/55%/65%/75% of fee. Basic = cleanings, exams and x-rays (per application form)",
+      "unit": "per basic visit (cleanings, exams, x-rays); $50 nominal fee at ≤100%; above that you pay the discounted fee or $50, whichever is greater"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Advanced Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        55,
+        45,
+        35,
+        25
+      ],
+      "note": "Category 1 pays nominal fee; Categories 2-5 pay greater of $100 nominal fee or 45%/55%/65%/75% of fee. Advanced = fillings, root canals, dentures (per application form)",
+      "unit": "per advanced visit (fillings, root canals, dentures); $100 nominal fee at ≤100%; above that you pay the discounted fee or $100, whichever is greater"
+    }
+  ],
+  "notes": "Combined Medical Sliding Fee Scale (chosen doc) with Dental Sliding Fee Scale (https://www.westcecilhealth.org/_files/ugd/b63b82_767a550a91484d0fb5358cf2af2df241.pdf); both based on Federal Register 01/17/2026 poverty guidelines, no effective date printed. Patients pay the sliding fee or nominal fee, whichever is greater; fees never less than nominal fee. Exclusions: select supplies and equipment acquired through a third-party vendor are charged to cover reasonable costs and are excluded from the sliding fee scale. Discount valid one year from approval. Hardship Assistance Application available if payment cannot be made. The application form (b63b82_9ca460d0106c46a99acdf7c3812c5f2e.pdf) was used only for dental basic/advanced definitions.",
+  "oid": "0322280",
+  "organization": "West Cecil Health Center Inc",
+  "status": "verified",
+  "source_url": "https://www.westcecilhealth.org/_files/ugd/b63b82_6eb1572fd9f44a85b2a2f789c3d04076.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "9e36b45e268b48272208c834282b32c4f2dc41e0572d3685648d5da6174fb82d",
+  "found_on": "https://www.westcecilhealth.org/patient-resources",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MD-verify.json"
+}

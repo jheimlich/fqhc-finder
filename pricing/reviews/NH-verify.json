@@ -1,0 +1,130 @@
+{
+  "state": "NH",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-NH.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "010850",
+      "011580",
+      "014060",
+      "019980",
+      "01E00025"
+    ]
+  },
+  "results": {
+    "010760": {
+      "oid": "010760",
+      "organization": "Amoskeag Health",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_NH/010760.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "010850": {
+      "oid": "010850",
+      "organization": "Coos County Family Health Services",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Fee: unit \"per office visit; not all procedures qualify; supplies/DME not discounted; no slide above 200% except family planning\"",
+        "fees[1] Dental Fee: unit \"per office visit; fillings charged per tooth, extractions per extraction; crowns, dentures, bridges not discounted\"",
+        "fees[2] Family Planning: unit \"20% off family planning services at 201-250% only\""
+      ],
+      "notes": "I checked the draft against page 6, \"Income Guidelines as of April 1, 2026\". Every amount matches: Medical $10/$20/$30/$40 and Dental $30/$45/$55/$65 at levels A-D, and Level E is a 20% discount that applies to Family Planning only.\n\nTier bounds: for a household of 1 the annual limits are $15,960 (100%), $21,227 (133%), $26,813 (168%), $31,920 (200%) and $39,900 (250%), so the 2026 poverty guideline is $15,960. The tier_bounds flag only fires because there is a family-planning-only Level E at 201-250%. Bounds are correct and need no change.\n\nMedical and dental are correctly null at Level E. The Family Planning row is not a headline. Page 1 says the slide covers family planning office visits but prints no separate amount for A-D, so null is correct there. No dollar amounts are printed for dental fillings or extractions. The source only says they are charged per tooth or per extraction, so I added that to the unit text instead of a price.\n\nDates: effective 2026-04-01 and the form is marked updated 09/11/2026. There is no printed end date. This is the center's general medical and dental sliding fee program, not a Title X or Ryan White scale.\n\nThe fixes only add unit text for conditions printed in the source: the fee applies per office visit, not all procedures qualify, supplies and DME are not discounted, and crowns, dentures and bridges are not discounted. No numbers were changed.",
+      "triage": ".cache/pricing/triage_NH/010850.md",
+      "cost_usd": 0.1441,
+      "checked": "2026-12-16",
+      "reason": "Amounts, tiers, date match page 6. Added units for printed conditions: office-visit fee, supplies/DME excluded, dental crowns/dentures/bridges excluded.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "e30e8e46cc4049a3a5882fa051644a56ce249fb51187abbe9bbf4df5d296e5c0"
+    },
+    "011580": {
+      "oid": "011580",
+      "organization": "Lamprey Health Care Inc",
+      "autofixes": [],
+      "fixes": [
+        {
+          "op": "set_unit",
+          "fee": 2,
+          "unit": "per group session (group services only)",
+          "by": "spot-check 2026-12-17"
+        }
+      ],
+      "notes": "Checked the source PDF ca9ac9e044 (one page, three tables). Main SFS: SFS 1 ≤100%, SFS 2 ≤135%, SFS 3 ≤185%, SFS 4 ≤200%, with nominal fees per visit of $15, $25, $50 and $60. Above 200% is self pay with no discount. All of these match fees[0]. Family Planning only services: $0, $25, $50 and $60, plus SFS 5 (>200% to ≤250%) at $65. The draft has no fifth tier, so the $65 is kept only in that row's note. This is the omitted_content concern; it is harmless because fees[1] is not a headline. The family-planning $0 at SFS 1 is likewise never shown to patients. Behavioral Health Group Services: one $5.00 fee per visit for everyone ≤200% FPL, entered as 5 at every level. That is correct, and the condition \"only those under 200% FPL\" is already met by the tier ceiling. Dates: the schedule is effective 2026-02-01 and uses 2026 poverty guidelines, with no printed end date, so it is current. This is the center's own general SFS, not a Title X, Ryan White or county program scale. The English and Spanish slide application files are application forms only. The medical and behavioral headlines show real nominal fees, not $0, and the source prints no extra conditions such as labs extra or a minimum due.",
+      "triage": ".cache/pricing/triage_NH/011580.md",
+      "cost_usd": 0.093,
+      "checked": "2026-12-16",
+      "reason": "All tiers, amounts and dates match the 2/1/2026 SFS. The omitted family-planning SFS 5 ($65) is on a row patients don't see and is recorded in its note.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "65a1e107aff366ac71b0c837c220caae20d0ac7433e703d44111bb81aaa6f1e6"
+    },
+    "014060": {
+      "oid": "014060",
+      "organization": "Healthfirst Family Care Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Health Center Visit: unit \"per visit; hospital labs and outside services not covered\"",
+        "fees[1] Health Center Visit: unit \"per visit; hospital labs and outside services not covered\""
+      ],
+      "notes": "What I checked in the schedule PDF (0d1903f070): it says \"Effective April 1, 2026\". The upper income limits are 100, 150, 185 and 200% FPG, and 1 person at 100% is $15,960, which matches the 2026 guidelines. Over 200% is \"NOT Eligible\". The only fee column is the nominal fee for a Health Center Visit: $0, $5, $15 and $25 for every family size. These match the draft.\n\nThe $0 at the lowest level is what the source prints, so it does not hide a fee. The application PDF (0efd28cb55) shows the same co-pays, $0/$5/$15/$25. It also says the discount covers HRSA-approved medical and behavioral services, so filing a behavioral row is supported. The two \"row_missing\" flags only mean the two transcriptions split this one visit fee differently; there is no conflict in the source.\n\nThe application excludes hospital labs, DOT exams and outside services. I put the labs and outside-services exclusions into both units (fixes); DOT exams stay in the draft notes only.\n\nThe title says \"Sliding Fee Scale 2025 - 2026\", but there is no printed end or expiry date. The effective date and guideline year are 2026, so the schedule is current and expires is left blank. This is the center's own general schedule, not a special program's scale.\n\nSmall typos in the application's income limits (for example $5,550.00 vs $5,500.00 for a family of 4) do not affect any fee amount.",
+      "triage": ".cache/pricing/triage_NH/014060.md",
+      "cost_usd": 0.1011,
+      "checked": "2026-12-16",
+      "reason": "Tiers and $0/$5/$15/$25 nominal visit fees match the source. Added the printed exclusion of hospital labs and outside services to the units.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "cf0d497df440bd43b1ac7b98f0b29ae8d4fa31695730b3165e7a48ba22c3c995"
+    },
+    "019980": {
+      "oid": "019980",
+      "organization": "Greater Seacoast Community Health",
+      "autofixes": [],
+      "fixes": [
+        "fees[4] Pharmacy dispensing fee: unit \"Dispensing fee only; Category 2-4 pay 40%/60%/80% of the total fee\""
+      ],
+      "notes": "The two images are two halves of one schedule. The 2026 image (Table 1) gives the income categories by household size. The 2025-03 screenshot (Table 2) gives the fees. Both are linked from the sliding-fee page, so the source_mismatch flag doesn't matter here.\n\nTier bounds: the 1-person limits are $15,960, $22,025, $27,132 and $31,920. These equal 100%, 138%, 170% and 200% of the 2026 poverty guideline ($15,960), so fpg_year 2026 is right.\n\nFees, checked one by one: Category 1 is a flat $30 for primary care (visits, labs, procedures), $20 for behavioral health, $10 for substance use disorder, $0 for the pharmacy dispensing fee and $40 for dental. For Categories 2-4 the source prints what the patient pays: 40%/60%/80% of the total fee, and 50%/65%/80% for dental. The draft stores these correctly as 60/40/20 and 50/35/20 percent discounts.\n\nHeadline rows: medical and lab both come from the combined primary care row, and substance use disorder is correctly not a headline. The pharmacy $0 is printed and covers only the dispensing fee, so I named that in its unit.\n\nDates: no effective date or end date is printed. The 2026 date comes from the file name 'updated-April26' and the 2026 guideline amounts. That is within 3 years, so it is fine under R2. This is the center's own general schedule.\n\nMinor typos in Table 1 (they don't affect the tiers):\n- Household 6: Category 2 starts at $43,361, but it should probably be $44,361.\n- Household 7+: Category 4 starts at $85,069, but Category 3 ends at $85,056.",
+      "triage": ".cache/pricing/triage_NH/019980.md",
+      "cost_usd": 0.0973,
+      "checked": "2026-12-16",
+      "reason": "All tiers and fees match both images. Added a unit to the pharmacy headline so the $0 dispensing fee isn't read as free medication.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "cd2ab8230ef87a55a833503d7ed6d0b9dc6c45d4ffa7a1423301f82f7b7ab5eb"
+    },
+    "01E00025": {
+      "oid": "01E00025",
+      "organization": "Harbor Homes, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[4] Category 1 – Preventive Care: unit \"per visit at A; B-D: % off full fee, never less than the Slide A price\""
+      ],
+      "notes": "I checked the draft against ce1080972e.pdf (the HCHWC Sliding-Fee Scale, Calendar Year 2026), one page read in full with pdftotext.\n\nTier bounds: the four levels are printed as 0-100%, 101-138%, 139-185% and 186-200%. The dollar limits match: for 1 person they are $15,960 (100%), $22,025 (about 138%) and $31,920 (200%). So the bounds 100, 138, 185 and 200 are right.\n\nFees:\n- Medical cost per visit is $10, $15, $20 and $25, as transcribed.\n- Pharmacy is acquisition cost plus a $3, $4, $5 or $6 dispensing fee. This is the same for Generics, Brand and Controls, as transcribed.\n- Dental Category A is a flat $50, $65 or $85 per visit. Categories B-D are 40%, 30% and 20% off, with the patient paying 60%, 70% or 80%. This matches.\n- The 'Prices Will Vary & Lab Fees Apply' note is on Category 2 only, and Category 2 is not a headline row, so the headline needs no lab note.\n\nThe one fix: the source prints a floor on dental, 'For Dental Slides B-D, costs will never be lower than the same service provided under Slide A.' That is a condition on the dental headline price, so I put it in that row's unit. This fix resolves the omitted_content concern.\n\nDates: the schedule says 'Calendar Year 2026' and prints no end date. An effective date of 2026-01-01 with poverty-guideline year 2026 is reasonable, and it is current. It is the center's own general medical, pharmacy and dental schedule, not a program-specific scale. The second file, the CY2025 scale, is superseded and was not used.",
+      "triage": ".cache/pricing/triage_NH/01E00025.md",
+      "cost_usd": 0.1021,
+      "checked": "2026-12-16",
+      "reason": "All numbers match the CY2026 source. Added the printed dental rule to the headline unit: Slides B-D never cost less than the Slide A price.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "265154f4f40011f757d61494427326cc7ad76b6fedec30e04ea0dd7f199f5ba1"
+    },
+    "01E01297": {
+      "oid": "01E01297",
+      "organization": "White Mountain Community Health Center",
+      "verdict": "ERROR",
+      "reason": "claude exited -9 without JSON: ",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "",
+      "checked": "2026-12-16"
+    }
+  }
+}

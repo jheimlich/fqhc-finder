@@ -1,0 +1,31 @@
+{
+  "state": "WY",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-WY.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "086120"
+    ]
+  },
+  "results": {
+    "086120": {
+      "oid": "086120",
+      "organization": "Community Health Center of Central Wyoming, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] D0120 Periodic oral evaluation: unit \"periodic exam, established patients (new-patient comprehensive exam D0150 costs more)\""
+      ],
+      "notes": "I compared the dental schedule PDF (5c3d62565e) against the draft line by line. Both have 382 D-code rows in the same order, and every amount matches, including the comma-formatted $1,000–$1,100 prosthetic rows and the non-monotone-looking but printed D2957 (40/50/60/80) and D6950 (300/325/350/400). Rows the draft sets to 0 are printed as '$ -' in every column: D0171, D0190, D0191, D0601-0603 and D9961. The 'Each' notes on the x-ray rows carried over correctly as units. The row_missing concerns don't apply to this draft, because every source row is present once.\n\nTiers: the application (74a7303268, p.3) has a table titled '2026 Federal Poverty Levels Effective: January 21, 2026' with A 0-100%, B 101-133%, C 134-166% and D 167-200%. The dollar figures check out, e.g. a household of 1 tops out at $15,960 at 100% and $31,920 at 200%. So the bounds 100/133/166/200 are correct and fpg_year is 2026.\n\nThe dental schedule prints no date. Its file name says 4.13.26 and the FPL table is 2026, which is within 3 years of today, and there's no printed end date. This is CHCCW's general sliding fee schedule, not a special program's scale.\n\nHeadline: D0120 periodic exam at $20/25/30/35 is a reasonable choice. By its dental code definition it's for established patients; the new-patient comprehensive exam (D0150) is $40/45/50/55. That definition is not printed on the schedule. My fix only adds a unit saying so, and no number changes.\n\nNeither document has a medical or behavioral schedule. I couldn't save page images under triage_WY/pages because writing there was blocked, so I read the PDFs directly instead.",
+      "triage": ".cache/pricing/triage_WY/086120.md",
+      "cost_usd": 0.8002,
+      "checked": "2026-12-16",
+      "reason": "All 382 dental rows and the A–D tier bounds match the source. Added a unit to the headline saying the periodic exam is for existing patients.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "afd09da90943f06c619202c532da1e5f0cfd07d578fcc0fe97387bbb596e51f6"
+    }
+  }
+}

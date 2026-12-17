@@ -1,0 +1,206 @@
+{
+  "effective": "2026-05-29",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "SF0 100% & Below (Nominal)",
+      "max_fpg": 100
+    },
+    {
+      "label": "SF2 101-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "SF4 126-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "SF6 151-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "SF8 176-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Office Visits",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        35,
+        70,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Percents from column headers (70%/60%/40%/20% Discount). Printed price ranges (99202-99215): $37.50-$141.30 with $37.50 time of service payment; $50-$188.40 with $50 TOS payment; $75-$282.60 with $75 TOS payment; $100-$376.80 with $100 TOS payment. 201% & above (no discount): $102-$471 with $125 TOS payment.",
+      "unit": "per office visit (99202-99215); $35 nominal fee at 0-100%; other levels get % off full fee ($102-$471) and pay $37.50/$50/$75/$100 at time of service"
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL EXAM",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        30,
+        50,
+        50,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Percents from column headers. Printed ranges: $36.00-$95.00; $36.00-95.00; $43.00-$114.00; $57.00-$151.00; no discount $71.00-$189.00.",
+      "unit": "per exam; $30 nominal fee at 0-100%; other levels get % off full fee ($71-$189)"
+    },
+    {
+      "service": "dental",
+      "item": "DENTAL X-RAYS",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        50,
+        50,
+        40,
+        20
+      ],
+      "note": "Percents from column headers. Printed ranges: $19.00-$88.00; $19.00-$88.00; $23.00-$105.00; $30.00-$140.00; no discount $38.00-$175.00."
+    },
+    {
+      "service": "dental",
+      "item": "CBCT IMAGE-FOR INPLANTS",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        50,
+        50,
+        40,
+        20
+      ],
+      "note": "Percents from column headers. Printed ranges: $156.00-$218.00; $156.00-$218.00; $187.00-$261.00; $249.00-$348.00; no discount $311.00-$435.00."
+    },
+    {
+      "service": "dental",
+      "item": "ADULT DENTAL CLEANING",
+      "type": "flat",
+      "amounts": [
+        40,
+        61,
+        61,
+        73,
+        97
+      ],
+      "note": "No discount (201%+): $121.00"
+    },
+    {
+      "service": "dental",
+      "item": "CHILD DENTAL CLEANING",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        45,
+        54,
+        72
+      ],
+      "note": "No discount (201%+): $90.00"
+    },
+    {
+      "service": "dental",
+      "item": "SEALANTS & FLUORIDE",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        50,
+        50,
+        40,
+        20
+      ],
+      "note": "Percents from column headers. Printed ranges: $24.00-$36.00; $24.00-$36.00; $29.00-$43.00; $38.00-$58.00; no discount $48.00-$72.00."
+    },
+    {
+      "service": "dental",
+      "item": "SCALING AND ROOT PLANING",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        50,
+        50,
+        40,
+        20
+      ],
+      "note": "Percents from column headers. Printed ranges: $127.00-$167.00; $127.00-$167.00; $152.00-$200.00; $203.00-$266.00; no discount $254.00-$333.00."
+    },
+    {
+      "service": "dental",
+      "item": "PERIO-MAINTENANCE",
+      "type": "flat",
+      "amounts": [
+        50,
+        88,
+        88,
+        106,
+        141
+      ],
+      "note": "No discount (201%+): $176.00"
+    }
+  ],
+  "notes": "Combined medical schedule (2026-Poverty-Guidelines.pdf, 'ANNUAL INCOME 2026 - Medical') with dental schedule (FEDERAL-POVERTY-GUIDELINES-DENTAL-2026.pdf, dated 5/29/2026). 'Payclass refers to maximum discount.' Medical: for families greater than 10, add $5,680 per member; dental: add $5,500 per member. Medical discounts: 70%/60%/40%/20%; dental discounts: 50%/50%/40%/20%. 201% & above: no discount. No effective date printed; date used is the dental document's printed date (medical file uploaded 2026/03).",
+  "source_page": 1,
+  "oid": "060240",
+  "organization": "First Choice Community Healthcare, Inc.",
+  "status": "verified",
+  "source_url": "https://www.fcch.com/wp-content/uploads/2026/03/2026-Poverty-Guidelines.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "8bd57f18326c4b7d3df0549dba27cefd01fa61d2eb922e7cfea96e946af8fca8",
+  "found_on": "https://www.fcch.com/patient-resources/sliding-fee-discount-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NM-verify.json"
+}

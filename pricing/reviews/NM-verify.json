@@ -1,0 +1,91 @@
+{
+  "state": "NM",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-NM.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "060240",
+      "063010",
+      "063450",
+      "067560"
+    ]
+  },
+  "results": {
+    "060240": {
+      "oid": "060240",
+      "organization": "First Choice Community Healthcare, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Office Visits: unit \"per office visit (99202-99215); $35 nominal fee at 0-100%; other levels get % off full fee ($102-$471) and pay $37.50/$50/$75/$100 at time of service\"",
+        "fees[1] DENTAL EXAM: unit \"per exam; $30 nominal fee at 0-100%; other levels get % off full fee ($71-$189)\""
+      ],
+      "notes": "What I checked:\n- **Tier bounds:** For a family of 1, the bounds are $15,960, $19,950, $23,940, $27,930 and $31,920. These are 100%, 125%, 150%, 175% and 200% of the 2026 poverty guideline. Both PDFs print the same bounds.\n- **Medical (row 0):** The 0-100% level pays a $35 nominal fee. The 70/60/40/20% discount headers agree with the printed ranges: $141.30, $188.40, $282.60 and $376.80 are 30%, 40%, 60% and 80% of the $471 full fee.\n- **Dental headers:** 50/50/40/20%.\n- **Dental amounts:** All match the source:\n  - Exam: $30\n  - X-rays: $0\n  - CBCT: $10\n  - Adult cleaning: 40/61/61/73/97\n  - Child cleaning: 40/45/45/54/72\n  - Sealants and fluoride: $0\n  - Scaling and root planing: $50\n  - Perio maintenance: 50/88/88/106/141\n- **Headlines:** Medical office visit and dental exam. Neither one shows a misleading $0. The $0 x-ray and sealant cells are on rows that aren't headlines.\n- **Fixes:** I added units for the two headline rows. The medical unit shows the full-fee base and the time-of-service payments printed on the schedule ($37.50/$50/$75/$100).\n- **Effective date:** The dental PDF prints 5/29/2026. The medical PDF prints no date; its file was uploaded 2026/03. Both use 2026 poverty guidelines. Neither prints an end date, so neither has expired.\n- **Schedule type:** This is the center's own general sliding fee schedule, not a special program's scale.\n- **For the reviewer:** source_url names only the medical PDF, but the dental rows come from FEDERAL-POVERTY-GUIDELINES-DENTAL-2026.pdf.",
+      "triage": ".cache/pricing/triage_NM/060240.md",
+      "cost_usd": 0.1228,
+      "checked": "2026-12-16",
+      "reason": "All numbers match both PDFs. Added units so the headline percent-off prices show the full-fee base and medical's required time-of-service payments.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "07b0093de3dc835789d36189ec944a3c5556c2efac708823a1082069b0301882"
+    },
+    "063010": {
+      "oid": "063010",
+      "organization": "La Clinica de Familia Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against the 1-page poster's text layer. Tiers A–E are 0-100, 101-125, 126-150, 151-175 and 176-200% FPG, so the maxima 100/125/150/175/200 are correct. Slide F (201%+) is full pay and is correctly left out. The dollar table uses the 2025 HHS guidelines ($15,650 base plus $5,500 per extra person), so fpg_year 2025 is right. No effective or end date is printed, so expires is blank. Under R2, 2025 is within 3 years, so the schedule is acceptable and gets the 'may be out of date' label. Every number matches: Medical $25/30/40/50/60, Lab $25/30/35/40/45, Behavioral $5/10/15/20/25, Prenatal Contract $400/600/800/1,000/1,200. Dental Preventative and Restorative are A = $25.00 and $50.00 flat; B–E are printed as 40/50/60/70%. Because those percentages rise with income, they must be the patient's share, so converting them to 60/50/40/30% off is sound. The 'Plus cost of Dental Prosthetics' footnote applies only to Restorative, which is not a headline, and the draft keeps it in that row's note. No headline shows $0 or 100% off, and no conditions or minimums are printed. This is the center's own general schedule, not a Title X, Ryan White or county scale. One source typo doesn't affect the draft: for household size 3, Slide D ends at $46,638 and Slide E starts at $46,638.",
+      "triage": ".cache/pricing/triage_NM/063010.md",
+      "cost_usd": 0.0959,
+      "checked": "2026-12-16",
+      "reason": "All tiers, copays and dental percentages match the 2025 poster. 2025 poverty guidelines are within 3 years and no end date is printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "95f1df72c836cd8a0daf5756efaaae11c0d95e848a7dd82b0da3bf66fe37219e"
+    },
+    "063450": {
+      "oid": "063450",
+      "organization": "Presbyterian Medical Services",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Tier bounds: for 1 person, $15,650, $20,815, $25,979 and $31,300 are 100%, 133%, 166% and 200% of the 2025 poverty guideline. Above 200% the patient pays full charges.\n\nFees: all 9 rows match the English page (p1). The Spanish page (p2) prints the same amounts: medical 20/25/30/35 and 25/35/45/55, pharmacy 10/15/15/20 per medication, dental 20/25/30/35, 25/35/45/55, 50/75/80/100 (twice) and 100/150/200/250. No amounts go down from one level to the next.\n\nBehavioral row: it repeats the medical row because the source labels the section \"Medical and Behavioral Health\". Pharmacy sits in that same section; filing it as its own service is fine.\n\nHeadline conditions: the 'additional lab charges' note applies only to dentures and specialty services, which are not headlines.\n\nDates: the effective date line is blank and the title says only '2025-2026', with no specific end date, so `expires` is empty. Under R2, 2025 is within 3 years of today, so the site labels it \"may be out of date\".\n\nProgram: this is the center's own general 'PMS Discount Program', not a Title X or Ryan White scale.\n\nThings the reviewer should know (none affect the published fees):\n- The Spanish header prints 'Tarifa Nominal $25' for the 0-100% level, which doesn't match the $20 preventive fee shown there.\n- The Spanish income table has a typo for family size 3 (the third level starts at $42,862).\n- The flagged 'row_missing' was only about whether the two transcriptions included the pharmacy row; the row is in the source.",
+      "triage": ".cache/pricing/triage_NM/063450.md",
+      "cost_usd": 0.1159,
+      "checked": "2026-12-16",
+      "reason": "Every tier bound and fee matches the English and Spanish pages. The 2025 guidelines are within 3 years, and no end date is printed.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "3841e99c112a6845816156cb0d7098c68712ad9ff13c8c54098906a2353eca45"
+    },
+    "067560": {
+      "oid": "067560",
+      "organization": "Debaca Family Practice Clinic",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The source is a scanned one-page PDF, so pdftotext returned no text. I read it through the PDF reader. pdftoppm could not write page images to triage_NM/pages (\"Could not write image\"), so no images were saved.\n\nTiers: Plan A 0-100%, B 101-133%, C 134-166%, D 167-200%; above 200% pays full charges. The draft's max_fpg values (100/133/166/200) are correct.\n\nMedical: $20/$30/$40/$50 per visit. Behavioral counseling: $10/$15/$20/$25 per visit. Dental preventive (headline): $20/$30/$40/$50 per visit. Dental diagnostic/extractions/fillings: $40/$50/$60/$70. Dental other specialty: $40/$60/$80/$100 per visit, plus a lab fee if applicable of $50/$75/$100/$125. The draft splits the lab fee into its own non-headline row, which is acceptable. Equipment-based dental: 40/35/30/25% discount. All match.\n\nHeadlines: one per service, and the right one in each case. The row_missing and primary_mismatch flags were disagreements between the two transcriptions. The final draft settles them correctly: the dental preventive row is the headline, and the rest are secondary.\n\nConditions: no minimums or other conditions are printed on the headline prices. A footnote says patients billed for outside reference labs or radiology should bring the bill to the CFO. That isn't a condition on these prices.\n\nDates: printed \"EFFECTIVE 04/01/2024\". The board signed on 01-31-2024. The title reads \"2024-2025 Sliding Fee Scale\", but no end or expiry date is printed, so expires is blank. The fpg_year_behind flag doesn't decide anything here: under R2 a 2024 effective date and guideline year is within 3 years, so the site will show \"may be out of date\". Reviewer: if you treat the \"2024-2025\" title as an implied end date, this would be expired.\n\nThis is the center's own general schedule (DBFPC Sliding Fee Discount Program), not a special program's scale.",
+      "triage": ".cache/pricing/triage_NM/067560.md",
+      "cost_usd": 0.119,
+      "checked": "2026-12-16",
+      "reason": "Every tier, amount, service and headline matches the one-page source. Effective 2024-04-01 with 2024 FPG, within 3 years; no printed end date.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "c7a68a5965941d78c5bd13cb324d8d2eba94aeb0c13d4e6471ca991ad201d10d"
+    },
+    "06E01422": {
+      "oid": "06E01422",
+      "organization": "Sunrise Clinics",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked the source's page image (the fee table is an image; the text layer lacks it). Tiers: A 100% & Below, B 101-125%, C 126-150%, D 151-175%, E 176-200%, F above 200% no discount. Household-of-1 limits 15,960/19,950/23,940/27,930/31,920 match 2026 FPG $15,960 at 100/125/150/175/200%. Fee row: No Fee, $1, $5, $8, $10, matching draft amounts [0,1,5,8,10]. 'Effective 2026', no end date, the center's own general program (all patients regardless of insurance). But the table prints no service name or unit for the fee, and neither FAQ (English 2022 pages 4-5, Spanish effective 2024-10-01) gives prices or says what the nominal fee covers, only that the scale applies to medical, behavioral health, labs, PT/OT and preventive services. Filing these amounts as a medical per-visit headline would be an inference, so R4 applies. The row_missing flags probably come from one transcription filing this unlabeled row under medical and the other not. I couldn't create the triage_NM/pages folder (needed approval); the page images are in /tmp.",
+      "triage": ".cache/pricing/triage_NM/06E01422.md",
+      "cost_usd": 0.2327,
+      "checked": "2026-12-16",
+      "reason": "Fee row (No Fee/$1/$5/$8/$10) has no service or unit printed; tiers and amounts otherwise match the 2026 source.",
+      "ask": "What service the sliding fees (A No Fee, B $1, C $5, D $8, E $10) apply to: per medical visit, per any visit, and whether labs, behavioral health or other services are included or charged separately.",
+      "verdict": "CONTACT",
+      "draft_sha": "c527d3b14608a872dc9cf14d40053e72e7c521cfb14e74183e34ae74a9ac64bb"
+    }
+  }
+}

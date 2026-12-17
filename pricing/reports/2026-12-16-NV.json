@@ -1,0 +1,329 @@
+{
+  "scope": "NV",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "091570",
+      "organization": "Nevada Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092280",
+      "organization": "Community Health Alliance",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "092280",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Pharmacy Services per prescription-per 30 day or less supply",
+          "values": null
+        },
+        {
+          "oid": "092280",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy Services",
+          "values": null
+        },
+        {
+          "oid": "092280",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 125, 150, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            125,
+            150,
+            200,
+            250
+          ]
+        },
+        {
+          "oid": "092280",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Footnote: services that do not have a Medicaid rate are a 60% discount (unclear which tiers/services it applies to)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/092280.json",
+      "cost_usd": 0.2436,
+      "headline": {
+        "medical": [
+          40,
+          50,
+          60,
+          70,
+          0
+        ],
+        "behavioral": [
+          40,
+          50,
+          60,
+          70,
+          0
+        ],
+        "dental": [
+          40,
+          60,
+          80,
+          100,
+          0
+        ],
+        "pharmacy": [
+          8,
+          10,
+          12,
+          14,
+          0
+        ]
+      }
+    },
+    {
+      "oid": "09E00231",
+      "organization": "Firstmed Health and Wellness Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00345",
+      "organization": "Northern Nevada Hiv Outpatient Program, Education and Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00345",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E00345",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-08-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00345.json",
+      "cost_usd": 0.212,
+      "headline": {
+        "medical": [
+          10,
+          50,
+          60,
+          70
+        ],
+        "behavioral": [
+          3,
+          10,
+          20,
+          25
+        ],
+        "lab": [
+          20,
+          60,
+          70,
+          80
+        ],
+        "other": [
+          10,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "09E01169",
+      "organization": "Hope Christian Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01169",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01169",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-03-24 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01169",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide E (>200%, No Discount) fee of $200 not captured as a tier (above last tier = full charge)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01169.json",
+      "cost_usd": 0.115,
+      "headline": {
+        "medical": [
+          40,
+          50,
+          60,
+          70
+        ],
+        "lab": [
+          40,
+          50,
+          60,
+          70
+        ]
+      }
+    },
+    {
+      "oid": "09E01227",
+      "organization": "First Person Care Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01368",
+      "organization": "Southern Nevada Health DIST",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Slide Discount %",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "DOXY PEP",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Epi-Pens",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Glucose meter",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Insulin pens",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Insulin vials",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Lancets (100)",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "PREP Generic",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Proposed Medications (up to 30-day supply)",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Proposed Medications",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Syringes (100)",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Test strips (50)",
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-21 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01368",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Family Planning (Title X) sliding fee schedule with 6 columns up to >250% (P4 >200-250%: 70% discount, Provider $60, Nurse $12; P0 $0); Ryan White sliding fee schedule with 7 columns up to >400%, including annual cap row (% of gross income); Current (pre-proposal) pharmacy medication fees: $7/$12/$17/$22, and current supply flat fees; Full charge (>200%) column: Provider $200, Nurse $40, pharmacy 'Full cost/$22'; FPG year not printed; 2026 assumed from presentation date",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01368.json",
+      "cost_usd": 0.5396,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          45,
+          55
+        ],
+        "pharmacy": [
+          9,
+          12,
+          17,
+          22
+        ]
+      }
+    },
+    {
+      "oid": "09E01496",
+      "organization": "Safe Harbor Medical, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

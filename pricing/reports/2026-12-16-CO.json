@@ -1,0 +1,742 @@
+{
+  "scope": "CO",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "080030",
+      "organization": "Valley-wide Health Systems",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "080060",
+      "organization": "Denver Health and Hospital Authority",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "080060",
+          "code": "invalid_record",
+          "message": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: tiers[4].max_fpg must be a positive number; transcription 1: tiers[5].max_fpg must be a positive number; transcription 1: tiers[6].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2536,
+      "headline": {}
+    },
+    {
+      "oid": "080130",
+      "organization": "Salud Family Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "080140",
+      "organization": "Sunrise Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "080170",
+      "organization": "Pueblo Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "080620",
+      "organization": "The Colorado Coalition for the Homeless",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "080730",
+      "organization": "Metro Community Provider Network Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "080730",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "080730",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Immunizations priced 'Variable' (drug acquisition price) in all tiers",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/080730.json",
+      "cost_usd": 0.1967,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          35
+        ],
+        "lab": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "pharmacy": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "other": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "behavioral": [
+          15,
+          20,
+          25,
+          35
+        ],
+        "dental": [
+          15,
+          20,
+          25,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "081260",
+      "organization": "Mountain Family Health Centers",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "081260",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 159, 200, 250, 400]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            159,
+            200,
+            250,
+            400
+          ]
+        },
+        {
+          "oid": "081260",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Level 1 Telehealth & Preventive",
+          "values": [
+            30,
+            45,
+            60,
+            70,
+            95,
+            115
+          ]
+        },
+        {
+          "oid": "081260",
+          "code": "headline_high",
+          "message": "Headline other price is over $100.",
+          "row": "Radiology (Plain View)**",
+          "values": [
+            150,
+            160,
+            170,
+            180,
+            190,
+            200
+          ]
+        },
+        {
+          "oid": "081260",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Levels 2-5b percentages (60-95%) have no label saying whether they are discounts or the share the patient pays; they were read as the share paid",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/081260.json",
+      "cost_usd": 0.2248,
+      "headline": {
+        "medical": [
+          30,
+          40,
+          50,
+          60,
+          75,
+          90
+        ],
+        "lab": [
+          25,
+          35,
+          40,
+          50,
+          65,
+          75
+        ],
+        "dental": [
+          30,
+          45,
+          60,
+          70,
+          95,
+          115
+        ],
+        "behavioral": [
+          20,
+          25,
+          35,
+          45,
+          55,
+          65
+        ],
+        "pharmacy": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "other": [
+          150,
+          160,
+          170,
+          180,
+          190,
+          200
+        ]
+      }
+    },
+    {
+      "oid": "081460",
+      "organization": "Peak Vista Community Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "081650",
+      "organization": "Clinica Campesina/family Health Services",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.334,
+      "headline": {}
+    },
+    {
+      "oid": "081740",
+      "organization": "Uncompahgre Combined Clinics",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "084100",
+      "organization": "HIGH Plains Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "084100",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Dental",
+          "values": [
+            [
+              30,
+              null,
+              null,
+              null
+            ],
+            [
+              30,
+              60,
+              50,
+              40
+            ]
+          ]
+        },
+        {
+          "oid": "084100",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Dental",
+          "values": [
+            [
+              "flat",
+              "flat",
+              "flat",
+              "flat"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "084100",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental tiers D/E/F printed as 40%, 50%, 60% with no label saying whether this is the discount or the share of charges the patient pays; left null so the center can confirm; WWC row: no price printed, only eligibility (all FPLs 0-200% qualify for WWC, Care Coordination and WiseWomen)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/084100.json",
+      "cost_usd": 0.2409,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          30,
+          null,
+          null,
+          null
+        ],
+        "behavioral": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "08E00068",
+      "organization": "Northwest Colorado Visiting Nurse Association",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "08E00068",
+          "code": "invalid_record",
+          "message": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.5877,
+      "headline": {}
+    },
+    {
+      "oid": "08E00393",
+      "organization": "Southwest Colorado Mental Health Center, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1239,
+      "headline": {}
+    },
+    {
+      "oid": "08E00412",
+      "organization": "Summit Community Care Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E00441",
+      "organization": "The Regents of the University of Colorado",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E00518",
+      "organization": "Olathe Community Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E01132",
+      "organization": "Marillac Clinic, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Adjunct Services",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Adjunct Services",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Diagnostic/Preventative",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Diagnostic/Preventative",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Endodontics",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Endodontics",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Oral Surgery",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Oral Surgery",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Periodontal",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Periodontal",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Prosthodontics",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Prosthodontics",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "amount_mismatch",
+          "message": "Prices differ (dental).",
+          "row": "Restorative",
+          "values": [
+            [
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              60,
+              55,
+              50
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Restorative",
+          "values": [
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "08E01132",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental nominal-tier fees are printed as dollar ranges per category ($5-$95, $20-$300, $5-$35, $20-$175, $20-$400, $20-$1,000, $5-$150), not single amounts; left null; Dental Slide A/B/C percents (40%/45%/50%) don't say whether they are the discount or the patient's share. Because the value goes up with income, they are probably what the patient pays (that would mean 60/55/50% off), but this isn't stated, so they are left null; LARC/IUD 'Cost + Fee': the fee amount is not stated",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/08E01132.json",
+      "cost_usd": 0.2146,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "pharmacy": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "behavioral": [
+          5,
+          8,
+          9,
+          10
+        ],
+        "dental": [
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "08E01215",
+      "organization": "La Clinica Tepeyac, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E01320",
+      "organization": "Inner City Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "08E01510",
+      "organization": "Uptown Community Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

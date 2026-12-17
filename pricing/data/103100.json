@@ -1,0 +1,52 @@
+{
+  "effective": "2025-02-01",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 133
+    },
+    {
+      "label": "C",
+      "max_fpg": 175
+    },
+    {
+      "label": "D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "dental",
+      "item": "Dental visit (Sliding Scale Patient Responsibility)",
+      "type": "percent_discount",
+      "amounts": [
+        90,
+        80,
+        60,
+        30
+      ],
+      "primary": true,
+      "note": "Printed as patient responsibility A = 10%, B = 20%, C = 40%, D = 70% of fees normally charged; Private Pay = Full Fee",
+      "unit": "% off normal dental visit fees; lab fees not discounted"
+    }
+  ],
+  "oid": "103100",
+  "organization": "Umpqua Community Health Center, Inc.",
+  "status": "verified",
+  "source_url": "https://aviva.health/wp-content/uploads/2025/02/dental-sliding-discount-fee-information-application-02.01.2025.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2c1dd433673874e8f755ae22d2b80ecc5099541250279d1ebd81a5f0068ab50e",
+  "found_on": "https://aviva.health/new-patients/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/OR-verify.json"
+}

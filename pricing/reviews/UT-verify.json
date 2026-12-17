@@ -1,0 +1,89 @@
+{
+  "state": "UT",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-UT.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0818490",
+      "082480",
+      "084980",
+      "08E01040"
+    ]
+  },
+  "results": {
+    "0818490": {
+      "oid": "0818490",
+      "organization": "Southwest Utah Community Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical Visit: unit \"per visit; primary care labs included, Pap smears extra\"",
+        "fees[2] Labs, Level I: unit \"per lab; specialty labs extra\"",
+        "fees[6] Dental: unit \"lowest income level: $40 + supply cost; other levels: % discount off full fee\""
+      ],
+      "notes": "Source: the familyhc.org/access-to-care HTML. The income table and fee table appear 7 times on the page, and all 7 copies are identical.\n\nIncome levels: the family-of-1 row is $15,960 at 100% FPL and the family-of-4 row is $33,000, which match the 2026 poverty guidelines, so fpg_year 2026 is correct. Slide D runs \"Up to 200% FPL\" and ends at $31,920.99 for a family of 1 ($66,000.99 for 4), so 200 is correct. The bounds 100/133/150/200 all match.\n\nFees: every amount matches the source. Medical 30/45/55/60, Nurse 19/20/21/22, Labs I $3/5/6/7 per lab, Labs II $5/10/15/20 per lab, Behavioral 30/40/50/55, Pharmacy $8/9/10/11 fill fee + cost of Rx, Dental \"$40 + supply cost\"/40%/30%/20% discount, Procedures 60/40/30/20% discount, Ketamine 105/155/188/215. Slide E (over 200% FPL) pays 100% for most services, with $12 + Rx for pharmacy and $275 for ketamine. Those are correctly kept in the notes. Amounts rise steadily across the levels, and the services and headline rows are filed correctly.\n\nFixes: these are printed conditions that patients would not otherwise see. The Medical footnote says Pap smears are extra. The Labs footnote says specialty labs are extra. The Dental lowest level is \"$40 + supply cost\", not a discount, so the unit has to explain the mixed structure. Please check that the site shows the Dental row's cost_plus/percent_discount types correctly.\n\nNo effective date or end date is printed (expires is blank). The 2026 guideline figures make the schedule current under R2. This is the center's own general schedule, not a special program's scale.\n\nThe flagged items I could check are left out correctly: Slide E only appears in notes. I did not see the school-district $30 co-pay or the HSA prescription pricing in the parts of the page I reviewed. If those texts are on the page, they apply only to specific groups and do not affect the sliding fee rows.",
+      "triage": ".cache/pricing/triage_UT/0818490.md",
+      "cost_usd": 0.565,
+      "checked": "2026-12-16",
+      "reason": "All numbers and bounds match the 2026 FPL schedule. Added unit text for the printed conditions on the Medical, Labs I and Dental headline rows.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "3fecd6598828834845a2f7f2a3262b9ce44e896a3c45ff3b94e6d1c323f35f67"
+    },
+    "082480": {
+      "oid": "082480",
+      "organization": "Enterprise Valley Medical Clinic, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical & Dental Slide: unit \"per visit; labs over $100 charged separately on lab slide; durable medical supplies not discounted; payment due at time of service\"",
+        "fees[1] Medical & Dental Slide: unit \"dental vouchers follow the medical slide; payment due at time of service\"",
+        "fees[2] Mental Health Slide: unit \"per behavioral health visit; payment due at time of service\"",
+        "fees[3] Each Lab over $100: unit \"per lab costing over $100; payment required at time of service\""
+      ],
+      "notes": "The source is a single image-only page, read visually. I couldn't save a page image because I wasn't allowed to create the pages folder.\n\nTiers A–D are printed as 0–100%, 101–133%, 134–150% and 151–200% of poverty, so the bounds 100, 133, 150 and 200 are correct. The dollar limit for a household of 1 at 100% is $15,960, which matches the 2026 poverty guideline, so fpg_year 2026 is right.\n\nEvery amount matches the source:\n- Medical & Dental: 25, 40, 55, 70\n- Mental Health: 25, 30, 35, 40\n- Each Lab over $100: 25, 30, 35, 40\n- Sports Physical: 25, 30, 35, 40 (not a headline row, which is correct)\n\nThe E column (over 200%) isn't in our levels. It reads \"E-200%\" for medical/dental and lab, which is unclear and probably means full charge. It reads \"Max is $45\" for mental health and sports physical. Leaving E out is fine.\n\nNo effective date or end date is printed. The title says 2026, so the guessed 2026-03-01 is reasonable and R2 doesn't apply. It is the center's own general schedule, not a special program's scale.\n\nMy fixes only add units: per-visit wording, labs over $100 and durable medical supplies charged extra, dental by voucher, and payment due at time of service. The source doesn't say what labs costing $100 or less cost.",
+      "triage": ".cache/pricing/triage_UT/082480.md",
+      "cost_usd": 0.125,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tier bounds match the 2026 source. Added units noting that labs over $100 and durable supplies are extra, dental is by voucher, and payment is due at the visit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "ecc7f2146fc4281d6a66db83a6fcff35181395e6aa55f8d856e80f468fccd54e"
+    },
+    "084980": {
+      "oid": "084980",
+      "organization": "Utah Navajo Health System Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Clinical: unit \"per visit fee, or billed charges if less; outside labs/radiology and glasses/lenses not covered\"",
+        "fees[1] Generic Drugs: unit \"per prescription; UNHS formulary drugs only\"",
+        "fees[3] Dental: unit \"per visit fee; lab/supplies for major work (crowns, bridges, dentures) not covered; cosmetic paid in full\""
+      ],
+      "notes": "Checked against 96e3cb8a77.pdf (the 3-section table, effective 01/11/2025) and the policy page 5989da9c5d.pdf.\n\n- **Fee amounts:** all match. Clinical is $15/20/25/30/40. Generic drugs are $5/6/7/8/9. Brand drugs are $10/12/14/16/18. Dental is $30/35/40/45/50. Above 200% pays billed charges.\n- **Tier bounds:** <100, 101-125, 126-150, 151-175 and 176-200% FPL map to bounds 100/125/150/175/200, which are correct.\n- **Income limits:** 1-person 100% = $15,060, which is the 2024 FPG, so fpg_year 2024 is right.\n- **Dates:** there is no printed end date. The effective date (2025) and FPG year (2024) are within 3 years, so R2 allows it. It is the center's general medical/dental/pharmacy schedule, not a special program's scale.\n- **Row setup:** Dental Lab/Supplies is printed \"NOT COVERED\" and is correctly all null and not a headline. The source shows nominal dollar fees, never \"$0\".\n- **Source typos (no effect on the draft):** in the clinical income grid, 1-person 101-125% prints 18,225 where the other tables print 18,825, and 1-person >200% prints 29,161 where the others print 30,121. Neither affects the percentage bounds.\n- **Unit text:**\n  - The clinical and dental units say \"per visit\", which the source does not literally print. The reviewer may want to drop it.\n  - The fixes add the printed conditions: \"whichever is less\" (billed charges), the hardware and outside lab/radiology exclusions from the policy, the formulary-only rule for drugs, and the major-dental supplies exclusion.",
+      "triage": ".cache/pricing/triage_UT/084980.md",
+      "cost_usd": 0.1472,
+      "checked": "2026-12-16",
+      "reason": "All fees and tiers match the source. The headline rows needed their printed conditions added: billed charges if lower, dental lab/supplies not covered, formulary drugs only.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "5dcaf976bd86d0f8f6003f1abfcae80faad154f5dd2effe1a8c5110d3de8ce13"
+    },
+    "08E01040": {
+      "oid": "08E01040",
+      "organization": "Paiute Indian Tribe of Utah",
+      "autofixes": [],
+      "fixes": [
+        "fees[4] Dental Fee: unit \"Level 1: $20 covers preventive & basic care (cleanings, X-rays, fillings); crowns, extractions, root canals, dentures etc. cost 35% of fee schedule. Levels 2-4: % off full fee\""
+      ],
+      "notes": "Checked against Attachment D, which has a monthly table and an annual table with identical fees.\n\nTier bounds, against the 2025 FPG for 1 person ($15,650):\n- 133% gives $20,815.\n- 166% gives $25,979.\n- 200% gives $31,300.\nAll match, so the bounds 100/133/166/200 are correct.\n\nFees:\n- Medical/Mental Health/Vision: $20/$30/$40/$50, correct. It is filed as the headline for medical, behavioral and vision. Mental health counseling and optometry are in scope, so that is right.\n- Behavioral Health Group: $10/$15/$20/$25, correct, and it is not a headline.\n- Dental: the patient pays 40%/60%/80% of the fee schedule, which is 60/40/20% off. That is correct.\n- The dental Level 1 $20 applies only to preventive and basic services (Attachment A). Other procedures cost 35% of usual and customary fees. Without a unit the headline $20 would mislead, so I added one.\n\nDates:\n- No effective date is printed. The policy was signed 12/01/2025, which supports the 2025-12-01 guess.\n- Uses the 2025 FPG, which is within 3 years of today, so R2 is fine. There is no printed end date.\n- This is the center's own general schedule (FourPoints Health), not a special program's scale.\n\nMinor: the draft's notes say the fees also appear in an \"office-use table of the Attachment B application\". I don't see that in this PDF; Attachment B is the application with no fee table. Patients never see the notes.",
+      "triage": ".cache/pricing/triage_UT/08E01040.md",
+      "cost_usd": 0.171,
+      "checked": "2026-12-16",
+      "reason": "All amounts and bounds match the source. The dental Level 1 $20 covers only preventive and basic care, so that condition goes in unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "b77c260a4e0d55b7937191832c1df87e177081907a5e9973e7567050ee9d1999"
+    }
+  }
+}

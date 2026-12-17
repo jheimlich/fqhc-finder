@@ -1,0 +1,114 @@
+{
+  "effective": "2026-08-01",
+  "fpg_year": 2026,
+  "source_page": 2,
+  "tiers": [
+    {
+      "label": "A (100% and under)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101%-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126%-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151%-175%)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176%-200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visits - Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "unit": "per visit; medications, injections, supplies and in-house lab not covered by sliding fee",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Specialty Mental Health - Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "unit": "per visit; medications, injections and supplies not covered by sliding fee",
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Lab Services - Discount Per Service or Item",
+      "type": "percent_discount",
+      "amounts": [
+        80,
+        70,
+        60,
+        50,
+        40
+      ],
+      "unit": "% off per service or item; schedule also lists in-house lab as ineligible, ask the center which labs qualify",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Services: Prevention, Diagnostic, and Emergency Services - Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Prevention and diagnostic services include periodic and comprehensive exams, basic x-rays, cleanings, fluoride, sealants, and oral health education. Emergency services include basic emergency treatment (extractions, stabilization, abscess, temporary relief) and all necessary examinations, x-rays, anesthesia, and related work to manage the dental emergency as determined by the dentist."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Services: Not Categorized as Prevention, Diagnostic, and Emergency Services - Discount Per Service or Item",
+      "type": "percent_discount",
+      "amounts": [
+        65,
+        55,
+        45,
+        35,
+        25
+      ],
+      "unit": "per service or item",
+      "note": "Outside lab work (crowns, dentures, mouthguards, etc.) is charged at cost."
+    }
+  ],
+  "notes": "Column F (201% and over) pays full fee. A $5.00 discount applies for all appointments paid in full at the time of service. Exclusions: outside dental lab work (crowns, dentures, mouthguards, etc.) is charged at cost. Ineligible for the sliding fee discount: medications, injections, supplies not 'incidental to' provider services, in-house lab (the schedule also prints a Lab Services discount row; transcribed as printed). Patients will not be refused service based on inability to pay. Schedule applies to patients served under the homeless grant and in school-based clinics. Income table updated 01/20/2026 for 2026 federal poverty guidelines.",
+  "oid": "102970",
+  "organization": "Rogue Community Health",
+  "status": "verified",
+  "source_url": "https://roguecommunityhealth.org/wp-content/uploads/2026/09/20260801-RCH-PrT-Sliding-FeeDiscountFlyer-Spring-v1-EN-ES-a11y-1.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "4ff617332d2c508d84f1dc18f200e7bef6481fee66c491ae14db6661a1ead82f",
+  "found_on": "https://roguecommunityhealth.org/sliding-fee-discount-program-updates/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/OR-verify.json"
+}

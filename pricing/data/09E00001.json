@@ -1,0 +1,495 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Code 0 (Under 100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Code 1 (101% to 125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "Code 2 (126% to 150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Code 3 (151% to 200%)",
+      "max_fpg": 200
+    },
+    {
+      "label": "Code 4 (201% to 250%)",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Administration fee - Office Visit (including preventive care) Including Telemed Visits",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        55,
+        null
+      ],
+      "primary": true,
+      "note": "Code 4: Full price",
+      "unit": "per office visit (incl. telemed); full price at 201-250% FPG"
+    },
+    {
+      "service": "medical",
+      "item": "Administration fee - Follow up vist (including primary care, nurology)",
+      "type": "flat",
+      "amounts": [
+        10,
+        12,
+        14,
+        null,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "RPM Visit (Glucose and Hypertension) and Nutrition Visit",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        35,
+        40,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "OB Prenatal Plan (59426)",
+      "type": "flat",
+      "amounts": [
+        600,
+        650,
+        700,
+        750,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "GYN PROCEDURES-IN HOUSE (Colposcopy and LEEP)",
+      "type": "flat",
+      "amounts": [
+        350,
+        400,
+        450,
+        500,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Circumcision",
+      "type": "flat",
+      "amounts": [
+        175,
+        225,
+        250,
+        300,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Vasectomy",
+      "type": "flat",
+      "amounts": [
+        350,
+        450,
+        550,
+        650,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Administration fee - Family Planning* Office Visit (includes lab fees & supplies excluding Nexplanon and IUD's)",
+      "type": "flat",
+      "amounts": [
+        0,
+        25,
+        30,
+        40,
+        45
+      ],
+      "note": "Family Planning Services (Title X); Code 5 (over 250%): Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Nexplanon and IUD's (device only)",
+      "type": "flat",
+      "amounts": [
+        0,
+        50,
+        55,
+        60,
+        65
+      ],
+      "note": "Family Planning Services (Title X); Code 5 (over 250%): Full price"
+    },
+    {
+      "service": "lab",
+      "item": "Administration fee - Labs, Procedures and/or Injections (lab only no office visit) (excluding Specialty labs)",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        null
+      ],
+      "primary": true,
+      "note": "Code 4: Full price",
+      "unit": "lab-only visit, specialty labs not included; full price at 201-250% FPG"
+    },
+    {
+      "service": "lab",
+      "item": "Urine Cup with Fentanyl",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "lab",
+      "item": "FOBT (Fecal Occult Blood Test)",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "lab",
+      "item": "Hemoglobin A1C",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "lab",
+      "item": "INR",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "lab",
+      "item": "TB SKIN TEST (86580)",
+      "type": "flat",
+      "amounts": [
+        25,
+        26,
+        27,
+        28,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Administration of Immunizations 1 only",
+      "type": "flat",
+      "amounts": [
+        10,
+        11,
+        12,
+        13,
+        null
+      ],
+      "note": "Immunizations may be covered by Arizona Department of Health Services or may vary by insurance plan. Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Administration of Immunizations 2 or more",
+      "type": "flat",
+      "amounts": [
+        20,
+        21,
+        22,
+        23,
+        null
+      ],
+      "note": "Immunizations may be covered by Arizona Department of Health Services or may vary by insurance plan. Code 4: Full price"
+    },
+    {
+      "service": "medical",
+      "item": "Private Stock Flu Over 65 years of Age",
+      "type": "flat",
+      "amounts": [
+        40,
+        44,
+        48,
+        52,
+        60
+      ],
+      "note": "Code 5 (over 250%) also $60"
+    },
+    {
+      "service": "vision",
+      "item": "Administration fee - Rentina Vue",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        null
+      ],
+      "primary": true,
+      "note": "Wesley Imaging Services; Code 4: Full price",
+      "unit": "retinal imaging (RetinaVue); full price at 201-250% FPG"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Initial Assessment Same day as a Medical Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        6,
+        7,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Initial Assessment",
+      "type": "flat",
+      "amounts": [
+        35,
+        40,
+        45,
+        50,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Re-Assessment Follow-up",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Individual Intervention",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        null
+      ],
+      "primary": true,
+      "note": "Code 4: Full price",
+      "unit": "per individual counseling session; full price at 201-250% FPG"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Group Intervention",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Family Session with Patient",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "behavioral",
+      "item": "Counseling - Family Session without Patient",
+      "type": "flat",
+      "amounts": [
+        30,
+        35,
+        40,
+        45,
+        null
+      ],
+      "note": "Code 4: Full price"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Condoms",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    },
+    {
+      "service": "pharmacy",
+      "item": "OCP",
+      "type": "flat",
+      "amounts": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "primary": true,
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price",
+      "unit": "birth control pill refill only (family planning lab-only visit)"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Patch",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        30,
+        45
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Nuva Ring",
+      "type": "flat",
+      "amounts": [
+        0,
+        15,
+        20,
+        25,
+        30
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Depo",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Emergency Contraceptive",
+      "type": "flat",
+      "amounts": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    },
+    {
+      "service": "lab",
+      "item": "Pregnancy Test",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Chlamydia Treatment",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "Family Planning - Lab Only Encounters; Refills Only; Code 5: Full price"
+    }
+  ],
+  "notes": "Code 5 (over 250% FPG) pays full price for all services except Private Stock Flu Over 65 ($60). 'Full price' cells recorded as null. Family Planning Services (Title X) funded by Arizona Family Health Partnership, effective July 1, 2015. Family planning office visit includes lab fees & supplies excluding Nexplanon and IUDs. Lab-only fee excludes specialty labs. Immunizations may be covered by Arizona Department of Health Services or may vary by insurance plan. Family Planning lab-only encounter prices are for refills only. Spanish version (02.01.2026) is a translation of the same schedule; the 05.01.2024 version is superseded.",
+  "oid": "09E00001",
+  "organization": "Wesley Community Center Inc",
+  "status": "verified",
+  "source_url": "https://wesleychc.org/wp-content/uploads/2026/02/Sliding-fee-Scale-_02.01.2026.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "cf45a50dc9b152bd6a1cc1903e4609cdf4fd6a704bf2298814217991ea360f3d",
+  "found_on": "https://wesleycenterphx.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/AZ-verify.json"
+}

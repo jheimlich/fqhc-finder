@@ -1,0 +1,1122 @@
+{
+  "scope": "MA",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "010030",
+      "organization": "Holyoke Health Center, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010030",
+          "code": "fpg_year_behind",
+          "message": "Uses 2023 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "010030",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2023-09-19 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "010030",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Per-tier minimum dollar floors (e.g. 'or minimum $21') kept only in row notes, not as structured amounts; Restorative and ortho dental: patients pay full cost of appliances, and supply/lab costs are billed at HHC actual cost (kept as notes, not cost_plus amounts)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/010030.json",
+      "cost_usd": 0.6768,
+      "headline": {
+        "medical": [
+          20,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          20,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          20,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "010120",
+      "organization": "Health & Human Services",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010160",
+      "organization": "North End Community Health Committee Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010170",
+      "organization": "Harbor Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010330",
+      "organization": "Hilltown Community Health Centers, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010330",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-20 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "010330",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Second table 'Coverable by State Health Safety Net (HSN)' with income limits up to 300% FPL (separate MA HSN program, no patient charges printed)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/010330.json",
+      "cost_usd": 0.2706,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "vision": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "010600",
+      "organization": "Fenway Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010700",
+      "organization": "Brockton Neighborhood Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010710",
+      "organization": "South Cove Community Health Center, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010710",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical",
+          "values": [
+            0,
+            45,
+            65,
+            85,
+            105
+          ]
+        },
+        {
+          "oid": "010710",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "Behavioral Health",
+          "values": [
+            0,
+            45,
+            65,
+            85,
+            105
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/010710.json",
+      "cost_usd": 0.3845,
+      "headline": {
+        "medical": [
+          0,
+          45,
+          65,
+          85,
+          105
+        ],
+        "behavioral": [
+          0,
+          45,
+          65,
+          85,
+          105
+        ],
+        "vision": [
+          0,
+          35,
+          45,
+          55,
+          65
+        ],
+        "dental": [
+          0,
+          45,
+          55,
+          65,
+          75
+        ],
+        "pharmacy": [
+          0,
+          3,
+          4,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "010720",
+      "organization": "Neighborhealth Corporation",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010720",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "010720",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Health Safety Net Medical Hardship contribution percentages of countable income (10%-40% by FPL band) — state program, not the sliding fee schedule; HSN Partial Deductible formula for 150.1-300% FPL",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/010720.json",
+      "cost_usd": 0.5862,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          100,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "010800",
+      "organization": "Family Health Center of Worcester Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010800",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 201-250% FPL tier for Title X/SRH (family planning and reproductive health) services only: Medical/BH/Lab 80% of full charge, Dental 80% of full charge, Pharmacy $30; Policy text (page 5) lists only the 201-250% SRH tier for Medical (80% of full charge); dental/pharmacy SRH amounts appear only in the attachment tables",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/010800.json",
+      "cost_usd": 0.5576,
+      "headline": {
+        "medical": [
+          10,
+          80,
+          60,
+          40
+        ],
+        "behavioral": [
+          10,
+          80,
+          60,
+          40
+        ],
+        "lab": [
+          10,
+          80,
+          60,
+          40
+        ],
+        "dental": [
+          40,
+          80,
+          60,
+          40
+        ],
+        "pharmacy": [
+          0,
+          10,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "010830",
+      "organization": "Edward M Kennedy Community Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010840",
+      "organization": "Caring Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1536,
+      "headline": {}
+    },
+    {
+      "oid": "010860",
+      "organization": "North Shore Community Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011190",
+      "organization": "Outer Cape Health Services, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "011190",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011210",
+      "organization": "Boston Health Care for the Homeless Program",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011210",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "011210",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Table 2 RWCA-eligible patient schedule (fees $0/$0.50/$0.70/$1.00/$2.50/$10.00 across <100% to >500% FPG, with out-of-pocket caps as AGI x .05/.07/.10). This is a separate Ryan White program, so it was left out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011210.json",
+      "cost_usd": 0.5928,
+      "headline": {
+        "medical": [
+          0,
+          5,
+          10,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "011280",
+      "organization": "Dimock Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011430",
+      "organization": "Lynn Community Health, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011430",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Charge",
+          "values": null
+        },
+        {
+          "oid": "011430",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding Fee Scale 2026 (charge as % of full fee)",
+          "values": null
+        },
+        {
+          "oid": "011430",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011430.json",
+      "cost_usd": 1.6582,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "0114410",
+      "organization": "Community Health Center of Cape Cod, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0114410",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Other prescriptions (average cost plus dispensing fee)",
+          "values": null
+        },
+        {
+          "oid": "0114410",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy (other prescriptions)",
+          "values": null
+        },
+        {
+          "oid": "0114410",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0114410",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Separate dental slide schedule for dentures, crowns, endodontic care (referenced, not provided; 'reasonable cost to purchase and deliver')",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0114410.json",
+      "cost_usd": 0.1936,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "vision": [
+          100,
+          80,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          0,
+          8,
+          10,
+          12,
+          15
+        ]
+      }
+    },
+    {
+      "oid": "011450",
+      "organization": "Massachusetts League of Community Health Centers Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011450",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Nominal fee for medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Nominal fee for medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Nominal fee for medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "011450",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Discount amounts for the 100%-200% FPG level are not printed (brochure says only that discounts are offered)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011450.json",
+      "cost_usd": 0.3328,
+      "headline": {
+        "medical": [
+          20,
+          null
+        ],
+        "behavioral": [
+          20,
+          null
+        ],
+        "dental": [
+          20,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "011460",
+      "organization": "Lowell Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011460",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Outside lab dental visits",
+          "values": null
+        },
+        {
+          "oid": "011460",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "011460",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Outside lab dental visits: full lab fee + 10%/20%/40%/60%/80% of difference between lab fee and full procedure fee (percent-of-difference formula, not a flat add-on; amounts left null); Routine and root canal dental minimums: greater of percent of full fee or $51-$54 / $61-$64 (minimum dollar floors kept only in notes)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011460.json",
+      "cost_usd": 0.176,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          45,
+          50
+        ],
+        "behavioral": [
+          20,
+          30,
+          40,
+          45,
+          50
+        ],
+        "vision": [
+          20,
+          30,
+          40,
+          45,
+          50
+        ],
+        "dental": [
+          25,
+          40,
+          45,
+          50,
+          55
+        ]
+      }
+    },
+    {
+      "oid": "011640",
+      "organization": "Manet Community Health Center, Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "011640",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011720",
+      "organization": "Duffy Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011890",
+      "organization": "Charles River Community Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011930",
+      "organization": "Greater New Bedford Community Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011930",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Fixed Fee Payment (Medical and Behavioral Health)",
+          "values": null
+        },
+        {
+          "oid": "011930",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Medical and Behavioral Health fixed payment",
+          "values": null
+        },
+        {
+          "oid": "011930",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental fixed payment",
+          "values": null
+        },
+        {
+          "oid": "011930",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Fixed Fee Payment (Dental)",
+          "values": null
+        },
+        {
+          "oid": "011930",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Fixed Fee Payment (Medical and Behavioral Health)",
+          "values": null
+        },
+        {
+          "oid": "011930",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical and Behavioral Health fixed payment",
+          "values": null
+        },
+        {
+          "oid": "011930",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ryan White sliding fee schedule (separate program): $0 nominal at 0-100%, $20/$25/$30/$35 at 101-125/126-150/151-175/175-200%, no discount over 200%",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011930.json",
+      "cost_usd": 0.2104,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          25,
+          30,
+          35
+        ],
+        "behavioral": [
+          10,
+          20,
+          25,
+          30,
+          35
+        ],
+        "dental": [
+          35,
+          45,
+          55,
+          65,
+          75
+        ]
+      }
+    },
+    {
+      "oid": "012010",
+      "organization": "Mattapan Community Health Center Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1514,
+      "headline": {}
+    },
+    {
+      "oid": "012070",
+      "organization": "Whittier Street Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "012070",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/012070.json",
+      "cost_usd": 0.1393,
+      "headline": {
+        "dental": [
+          30,
+          80,
+          60,
+          40,
+          20
+        ],
+        "medical": [
+          35,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "012120",
+      "organization": "Healthfirst Family Care Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "012120",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/012120.json",
+      "cost_usd": 0.178,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "dental": [
+          20,
+          80,
+          75,
+          65,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "012160",
+      "organization": "Greater Lawrence Family Health Center, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "012160",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Patient Responsibility (% of GLFHC's standard fee)",
+          "values": null
+        },
+        {
+          "oid": "012160",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Patient Responsibility",
+          "values": null
+        },
+        {
+          "oid": "012160",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/012160.json",
+      "cost_usd": 0.1111,
+      "headline": {
+        "medical": [
+          100,
+          80,
+          60,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "013260",
+      "organization": "Community Health Center of Franklin County Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "013260",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Behavioral health visits",
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Nominal fee for medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental visits",
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Nominal fee for medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical visits",
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Nominal fee for medical, behavioral health and dental visits",
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "013260",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Discount level for 100%-200% FPG not printed (brochure only says discounts are offered)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/013260.json",
+      "cost_usd": 0.3332,
+      "headline": {
+        "medical": [
+          20,
+          null
+        ],
+        "behavioral": [
+          20,
+          null
+        ],
+        "dental": [
+          20,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "013600",
+      "organization": "South Boston Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "013600",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-06-02 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "013600",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy Slide E (>200% FPG): $15.00 + 340B drug cost (above last discount tier); Minimum floors for Slides B-D ($40 medical, $55 dental) captured only in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/013600.json",
+      "cost_usd": 0.3849,
+      "headline": {
+        "medical": [
+          25,
+          50,
+          35,
+          20
+        ],
+        "behavioral": [
+          25,
+          50,
+          35,
+          20
+        ],
+        "lab": [
+          null,
+          50,
+          35,
+          20
+        ],
+        "dental": [
+          50,
+          50,
+          35,
+          20
+        ],
+        "pharmacy": [
+          8,
+          10,
+          12,
+          14
+        ]
+      }
+    },
+    {
+      "oid": "013840",
+      "organization": "Community Health Programs, Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "013840",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/013840.json",
+      "cost_usd": 0.2801,
+      "headline": {
+        "medical": [
+          10,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "013900",
+      "organization": "Community Health Connections Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E00089",
+      "organization": "Dothouse Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E00090",
+      "organization": "Codman Square Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E00272",
+      "organization": "Island Health Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "01E00272",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/01E00272.json",
+      "cost_usd": 0.1366,
+      "headline": {
+        "medical": [
+          5,
+          8,
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "01E01166",
+      "organization": "Uphams Corner Health Committee, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E01168",
+      "organization": "Harvard Street Neighborhood Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "N (Nominal) 0%-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide A 101%-133%",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide B 134%-166%",
+      "max_fpg": 166
+    },
+    {
+      "label": "Slide C 167%-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Visit",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Flu Shot, Hep B & Pneumococcal Vaccine",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "Rx Dispensing Fee",
+      "type": "flat",
+      "amounts": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Nurse-Only Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "note": "$0.00 also at Full Fee (over 200%)"
+    },
+    {
+      "service": "medical",
+      "item": "LARC/IUD",
+      "type": "cost_plus",
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "Printed as 'Cost + Fee' in every column including Full Fee; fee amount not stated"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        8,
+        9,
+        10
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostic/Preventative",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure; 0-100% FPL pays $5-$95 depending on procedure; higher levels pay 40%/45%/50% (unclear if discount or share)",
+      "note": "Nominal printed as range $5-$95; Slides A/B/C printed as 40%/45%/50% without saying whether discount or patient share",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Restorative",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure",
+      "note": "Nominal printed as range $20-$300; Slides A/B/C printed as 40%/45%/50%"
+    },
+    {
+      "service": "dental",
+      "item": "Periodontal",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure",
+      "note": "Nominal printed as range $5-$35; Slides A/B/C printed as 40%/45%/50%"
+    },
+    {
+      "service": "dental",
+      "item": "Endodontics",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure",
+      "note": "Nominal printed as range $20-$175; Slides A/B/C printed as 40%/45%/50%"
+    },
+    {
+      "service": "dental",
+      "item": "Prosthodontics",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure",
+      "note": "Nominal printed as range $20-$400; Slides A/B/C printed as 40%/45%/50%"
+    },
+    {
+      "service": "dental",
+      "item": "Oral Surgery",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure",
+      "note": "Nominal printed as range $20-$1,000; Slides A/B/C printed as 40%/45%/50%"
+    },
+    {
+      "service": "dental",
+      "item": "Adjunct Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "unit": "per procedure",
+      "note": "Nominal printed as range $5-$150; Slides A/B/C printed as 40%/45%/50%"
+    }
+  ],
+  "notes": "PrimeHealth+ schedule, effective 4/1/2026 (revised March 2026). Above 200% FPL is full fee; no section 330 funding subsidizes care above 200% FPL. For families with more than 8 persons, add $5,680 per person. All dental services are billed per procedure (e.g., nominal patient with two $20 restorative procedures pays $40). Nurse-only visits are $0.00 at all levels including full fee. LARC/IUD is cost + fee at all levels.",
+  "oid": "08E01132",
+  "organization": "Marillac Clinic, Inc.",
+  "status": "verified",
+  "source_url": "https://primehealthplus.org/wp-content/uploads/2026/04/PH-Sliding-Fee-Discount-Scale-2026-Revised-April-2026.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "53d1de1482e9f3e7e3114c6ead8ba0be9d8c8123846444e43d7d5bf236a87836",
+  "found_on": "https://primehealthplus.org/for-patients/financial-assistance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/CO-verify.json"
+}

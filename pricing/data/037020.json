@@ -1,0 +1,93 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A: Poverty Level 0 to 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "B: Poverty Level 101 to 125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "C: Poverty Level 126 to 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "D: Poverty Level 151 to 175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "E: Poverty Level 176 to 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "2026 General Sliding Fee Scale (Nominal Charge / Discounted Fee)",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Diagnostic & Preventive",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Restorative, Endodontics, & Oral Surgery",
+      "type": "flat",
+      "amounts": [
+        150,
+        170,
+        190,
+        210,
+        230
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Prosthodontics",
+      "type": "flat",
+      "amounts": [
+        470,
+        490,
+        500,
+        510,
+        520
+      ]
+    }
+  ],
+  "notes": "Unity Health Care Inc Sliding Fee Schedules based on 2026 Federal Poverty Level Guidelines (Federal Register publication date January 15, 2026), effective 03/01/2026; Board approval 2/25/2026. General scale fees printed as 'Nominal Charge $20' (A) and 'Discounted Fee' (B-E). A separate 2026 Title X Sliding Fee Scale (6 tiers up to 250% FPG: $0, $30, $40, $50, $60, $70) on the same page was left out as a different program with different income limits.",
+  "oid": "037020",
+  "organization": "Unity Health Care, Inc.",
+  "status": "verified",
+  "source_url": "https://cdn.prod.website-files.com/6596f215b61f0a2556931ebd/6a0c70d81dd3177c8f1fb92e_Unity%202026%20Sliding%20Fee%20Schedules.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "532875ea4cf9badf7d700469901254b3d09579638870851fcb1b49e996175fd2",
+  "found_on": "https://www.unityhealthcare.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/DC-verify.json"
+}

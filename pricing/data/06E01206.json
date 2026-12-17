@@ -1,0 +1,86 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A",
+      "max_fpg": 100
+    },
+    {
+      "label": "B",
+      "max_fpg": 125
+    },
+    {
+      "label": "C",
+      "max_fpg": 150
+    },
+    {
+      "label": "D",
+      "max_fpg": 175
+    },
+    {
+      "label": "E",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Charge (Primary and Behavioral Health Services)",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        40,
+        60,
+        80
+      ],
+      "primary": true,
+      "note": "Tier A printed as 'Nominal Fee $5'; others printed as '$20 pay', '$40 pay', etc. Above 200% FPG: 100% pay."
+    },
+    {
+      "service": "behavioral",
+      "item": "Charge (Primary and Behavioral Health Services)",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        40,
+        60,
+        80
+      ],
+      "primary": true,
+      "note": "Tier A printed as 'Nominal Fee $5'; others printed as '$20 pay', '$40 pay', etc. Above 200% FPG: 100% pay."
+    },
+    {
+      "service": "dental",
+      "item": "Charge (Dental Services)",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "primary": true,
+      "note": "Tier A printed as 'Nominal Fee $50'; others printed as '$60 pay', '$70 pay', etc. Above 200% FPG: 100% pay.",
+      "unit": ""
+    }
+  ],
+  "notes": "Two tables in one PDF: page 1 Primary and Behavioral Health Services, page 2 Dental Services. Patients above 200% FPG pay 100% of charges. No effective date printed; titled 'Sliding Scale Discount Table 2026', based on 2026 Federal Poverty Guidelines. Amounts are printed with a dollar sign ('$20 pay'), but the steady steps (20/40/60/80, 60/70/80/90) up to a final '100% pay' column could mean percentages of charges. Worth confirming with the center.",
+  "oid": "06E01206",
+  "organization": "Start Corporation",
+  "status": "verified",
+  "source_url": "https://www.startcorp.org/_files/ugd/fbdd28_b5702c6635f54e50be99814e721d5394.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "cd356112fe7eaeba210529d8b1ce166a2c5e3a05bcba5e8b399aa572986e5cf6",
+  "found_on": "https://www.startcorp.org/chc",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/LA-verify.json"
+}

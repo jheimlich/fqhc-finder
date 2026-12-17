@@ -1,0 +1,636 @@
+{
+  "scope": "AZ",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "090030",
+      "organization": "Sun Life Family Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090080",
+      "organization": "Marana Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090090",
+      "organization": "Mariposa Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "090130",
+      "organization": "Sunset Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "090130",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-23 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/090130.json",
+      "cost_usd": 0.1903,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          33,
+          38,
+          43
+        ],
+        "behavioral": [
+          15,
+          20,
+          33,
+          38,
+          43
+        ],
+        "dental": [
+          20,
+          50,
+          40,
+          30,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "090160",
+      "organization": "El Rio Santa Cruz Neighborhood Health Center Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "090160",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (behavioral).",
+          "row": "Laboratory Fees, Retinopathy Screening, Nutrition, Primary Care Behavioral Health/BHC, Wellness",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "090160",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (behavioral).",
+          "row": "Medical, Specialty Behavioral Health, PharmD, Vision, Ultrasound/Specialty Radiology, Physical Therapy, etc.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "090160",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (medical).",
+          "row": "Laboratory Fees, Retinopathy Screening, Nutrition, Primary Care Behavioral Health/BHC, Wellness",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "090160",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (medical).",
+          "row": "Medical, Specialty Behavioral Health, PharmD, Vision, Ultrasound/Specialty Radiology, Physical Therapy, etc.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "090160",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental 0-100% tier adds Lab/Supply Costs to the $25 nominal fee (captured only in note); Birth Control Devices 0-100%: $15 for Depo Provera birth control shot (captured only in note); Over 200% FPL column: No Discount for all rows",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/090160.json",
+      "cost_usd": 0.224,
+      "headline": {
+        "dental": [
+          25,
+          50,
+          40,
+          30,
+          20
+        ],
+        "lab": [
+          1,
+          5,
+          10,
+          15,
+          20
+        ],
+        "pharmacy": [
+          5,
+          10,
+          11,
+          15,
+          16
+        ],
+        "medical": [
+          15,
+          26,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          15,
+          26,
+          30,
+          40,
+          50
+        ],
+        "vision": [
+          15,
+          26,
+          30,
+          40,
+          50
+        ],
+        "other": [
+          15,
+          26,
+          30,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "091300",
+      "organization": "Canyonlands Community Health Care",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "091300",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "091300",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy schedule: tiers labeled Pharmacy SFA–SFD with no printed amounts; price depends on drug pricing, minimum charge $4, discounts may exceed 90% off retail; certain medications excluded; Dental: 20% prompt pay discount for patients at 200% FPL and over if paid in full on date of visit; Dental schedule effective 08-01-2025 (differs from medical/behavioral effective 02-01-2025)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/091300.json",
+      "cost_usd": 0.29,
+      "headline": {
+        "medical": [
+          10,
+          30,
+          40,
+          50
+        ],
+        "behavioral": [
+          10,
+          30,
+          40,
+          50
+        ],
+        "dental": [
+          55,
+          65,
+          75,
+          85
+        ]
+      }
+    },
+    {
+      "oid": "092650",
+      "organization": "Desert Senita Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "092870",
+      "organization": "Chiricahua Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093030",
+      "organization": "Adelante Healthcare Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093070",
+      "organization": "Mountain Park Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "093590",
+      "organization": "United Community Health Center-maria Auxiliadora Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "099420",
+      "organization": "Yavapai County Government Prescott",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "099420",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 166, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            166,
+            200,
+            250
+          ]
+        },
+        {
+          "oid": "099420",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental fee schedule (fee-schedule-dental-1.pdf, 8/1/2025): about 75 CDT-code rows with full fee and dollar amounts at <=100% (nominal $50/$75/$100), 101-133%, 134-166%, 167-200%, plus AHCCCS age-eligibility columns; Self-pay schedule page 2: reproductive health sliding fee bundles (IUD insertion/removal, endometrial biopsy, vulvar lesion destruction) with per-tier totals, e.g. Paragard insertion $0/$130/$210/$270/$330; Self-pay full charges by CPT code (office visits, preventive, psychotherapy, contraceptive devices, OMT, in-house procedures); Truncated row label text on main schedule (Primary Medical Care '(radiology...', In-House Procedure '(per...', Special Reports '(sports physicals,...')",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/099420.json",
+      "cost_usd": 0.7839,
+      "headline": {
+        "medical": [
+          35,
+          45,
+          55,
+          65,
+          null
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25,
+          null
+        ],
+        "pharmacy": [
+          10,
+          12,
+          14,
+          16,
+          null
+        ],
+        "other": [
+          16,
+          18,
+          20,
+          22,
+          null
+        ],
+        "dental": [
+          50,
+          40,
+          30,
+          20,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "09E00001",
+      "organization": "Wesley Community Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00001",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (behavioral).",
+          "row": "Counseling - Individual Intervention",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "oid": "09E00001",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (behavioral).",
+          "row": "Counseling - Initial Assessment",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "09E00001",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 125, 150, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            125,
+            150,
+            200,
+            250
+          ]
+        },
+        {
+          "oid": "09E00001",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Code 5 (over 250% FPG) column: all Full price except Private Stock Flu Over 65 years of Age at $60 (no bounded max_fpg tier for it)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00001.json",
+      "cost_usd": 0.4319,
+      "headline": {
+        "medical": [
+          40,
+          45,
+          50,
+          55,
+          null
+        ],
+        "lab": [
+          30,
+          35,
+          40,
+          45,
+          null
+        ],
+        "vision": [
+          20,
+          25,
+          30,
+          35,
+          null
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          35,
+          null
+        ],
+        "pharmacy": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "oid": "09E00002",
+      "organization": "Native Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00421",
+      "organization": "Terros Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00421",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Office Visit - Behavioral Health/Psychiatry",
+          "values": null
+        },
+        {
+          "oid": "09E00421",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Office Visit (Medical, Behavioral Health/Psychiatry, Assessment)",
+          "values": null
+        },
+        {
+          "oid": "09E00421",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Office Visit (Medical, Behavioral Health/Psychiatry, Assessment)",
+          "values": null
+        },
+        {
+          "oid": "09E00421",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Office Visit - Medical",
+          "values": null
+        },
+        {
+          "oid": "09E00421",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Office Visit - Assessment",
+          "values": null
+        },
+        {
+          "oid": "09E00421",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-26 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00421.json",
+      "cost_usd": 0.1606,
+      "headline": {
+        "medical": [
+          0,
+          5,
+          6,
+          8,
+          10
+        ],
+        "behavioral": [
+          0,
+          5,
+          6,
+          8,
+          10
+        ]
+      }
+    },
+    {
+      "oid": "09E00436",
+      "organization": "Tuba City Regional Health Care Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E00448",
+      "organization": "Valle del Sol, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E00448",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E00448.json",
+      "cost_usd": 0.1154,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          35,
+          45
+        ]
+      }
+    },
+    {
+      "oid": "09E00911",
+      "organization": "Maricopa County Special Health Care District",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "09E00911",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01014",
+      "organization": "Horizon Health and Wellness, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01078",
+      "organization": "Neighborhood Outreach Access To Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01133",
+      "organization": "Circle the City",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01367",
+      "organization": "Creek Valley Health Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "09E01456",
+      "organization": "Black Canyon Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "09E01456",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "09E01456",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Lab and radiology tiers B–E: \"$10 + 20%/40%/60%/80%\" (flat plus percentage, unclear basis) not representable; OB/GYN (by referral) tiers B–E: \"$20 + 20%/40%/60%/80%\" (flat plus percentage, unclear basis) not representable",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/09E01456.json",
+      "cost_usd": 0.2207,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "lab": [
+          10,
+          null,
+          null,
+          null,
+          null
+        ],
+        "dental": [
+          30,
+          45,
+          60,
+          75,
+          90
+        ]
+      }
+    },
+    {
+      "oid": "09E01529",
+      "organization": "El Rio Santa Cruz Neighborhood Health Center Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

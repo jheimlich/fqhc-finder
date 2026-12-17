@@ -1,0 +1,58 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "At or < 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "other",
+      "item": "Nominal Fee for Services per visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        30,
+        40,
+        50
+      ],
+      "unit": "nominal fee per visit",
+      "primary": true,
+      "note": "Schedule does not name a service line; applies to services generally."
+    }
+  ],
+  "notes": "2026 LifeSpring Sliding Fee Schedule, based on 2026 Federal Poverty Guidelines. A single nominal fee per visit by poverty level; no exclusions or waivers printed. No effective date printed; the date comes from the upload path (2026/03).",
+  "oid": "05E01139",
+  "organization": "Lifespring Inc",
+  "status": "verified",
+  "source_url": "https://www.lifespringhealthsystems.org/wp-content/uploads/2026/03/2026-Sliding-Fee-Scale-1.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "ff44553bc66f7d32c95d6d495c8c196a025e776209228adebca012745a532e32",
+  "found_on": "https://www.lifespringhealthsystems.org/about-us/programs-and-services/client-forms/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/IN-verify.json"
+}

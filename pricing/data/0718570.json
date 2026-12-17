@@ -1,0 +1,103 @@
+{
+  "effective": "2024-08-01",
+  "fpg_year": 2024,
+  "tiers": [
+    {
+      "label": "A - At or below 100% FPL",
+      "max_fpg": 100
+    },
+    {
+      "label": "B - >100 to 133% FPL",
+      "max_fpg": 133
+    },
+    {
+      "label": "C - >133 to 175% FPL",
+      "max_fpg": 175
+    },
+    {
+      "label": "D - >175 to 200% FPL",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Slide",
+      "type": "flat",
+      "amounts": [
+        25,
+        30,
+        40,
+        50
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Surgical Hospital Slide",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        60,
+        50,
+        40
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "Dental Tier 1 Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        30,
+        60,
+        50,
+        40
+      ],
+      "primary": true,
+      "unit": "Tier 1 dental services; Tier 2 services cost more (e.g. $150 at lowest level)"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Tier 2 Services",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        150,
+        60,
+        50,
+        40
+      ]
+    }
+  ],
+  "notes": "Level A is called the \"Nominal Fee\". Level E (above 200% FPL) is full pay. Combined with the Sliding Flat Fee Level table (https://easterniowahealthcenter.com/wp-content/uploads/2024/08/Sliding-Flat-Fee-Level.webp), which repeats the A-D flat amounts $25/$30/$40/$50 and E = Full Pay. No effective date or poverty-guideline year is printed. The effective date and FPG year are taken from the 2024/08 upload path.",
+  "oid": "0718570",
+  "organization": "Eastern Iowa Health Center",
+  "status": "verified",
+  "source_url": "https://easterniowahealthcenter.com/wp-content/uploads/2024/08/Subheading-3.webp",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5f58536a38203e15ea6c015c37058362e982909ffb408ec99ac8478aab404aad",
+  "found_on": "https://easterniowahealthcenter.com/sliding-fee/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/IA-verify.json"
+}

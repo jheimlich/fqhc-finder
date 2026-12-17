@@ -1,0 +1,280 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Plan A (Nominal Fee) 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "Plan B 101-138%",
+      "max_fpg": 138
+    },
+    {
+      "label": "Plan C 139-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "Plan D 176-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Primary Care, Mental Health/SUD, Podiatry, Optometry, and Chiropractic Charge per Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        30,
+        40
+      ],
+      "unit": "per visit; lab & imaging charges extra",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Primary Care, Mental Health/SUD, Podiatry, Optometry, and Chiropractic Charge per Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        30,
+        40
+      ],
+      "unit": "per visit at Eskenazi Health Center; Sandra Eskenazi Mental Health Center rates differ",
+      "primary": true
+    },
+    {
+      "service": "vision",
+      "item": "Primary Care, Mental Health/SUD, Podiatry, Optometry, and Chiropractic Charge per Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        20,
+        30,
+        40
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Diagnostic and Preventive (exam, regular cleanings, X-rays, sealants)",
+      "type": "flat",
+      "amounts": [
+        35,
+        45,
+        50,
+        60
+      ],
+      "primary": true,
+      "unit": "exam, cleanings, X-rays, sealants"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Restorative/Other Dental (excluded prostetics/Labs)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        35,
+        75,
+        50,
+        25
+      ],
+      "note": "Plans B-D printed as 'X% Discount + Lab Charges'. Restorative includes fillings, simple extractions, surgical extractions and deep cleaning (SRP); labs (dentures, crowns, partials) not included."
+    },
+    {
+      "service": "medical",
+      "item": "Prenatal Charge per Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        20
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "Nurse Charge per Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        10,
+        15,
+        20
+      ],
+      "unit": "per visit",
+      "note": "Self-administered medication observation nurse visits are exempt from any patient responsibility charges."
+    },
+    {
+      "service": "lab",
+      "item": "Laboratory & Imaging Services total lab charges",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        40,
+        40
+      ],
+      "note": "Plans B-D: patient responsibility but not at time of visit. Imaging eligible: plain medical films, basic gynecological ultrasounds, basic obstetrical ultrasounds, screening mammography. Labs sent to outside lab/Eskenazi Hospital billed separately.",
+      "unit": "total lab charges; billed after visit; outside-lab tests billed separately"
+    },
+    {
+      "service": "behavioral",
+      "item": "Mental Health and Substance",
+      "type": "flat",
+      "amounts": [
+        5,
+        15,
+        25,
+        35
+      ],
+      "note": "Sandra Eskenazi Mental Health Center schedule"
+    },
+    {
+      "service": "behavioral",
+      "item": "Nurse Charge per Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        10,
+        15
+      ],
+      "unit": "per visit",
+      "note": "Sandra Eskenazi Mental Health Center schedule"
+    },
+    {
+      "service": "lab",
+      "item": "Laboratory",
+      "type": "flat",
+      "amounts": [
+        0,
+        35,
+        35,
+        35
+      ],
+      "note": "Sandra Eskenazi Mental Health Center schedule; Plans B-D patient responsibility but not at time of visit"
+    },
+    {
+      "service": "vision",
+      "item": "Frame A",
+      "type": "flat",
+      "amounts": [
+        15,
+        20,
+        30,
+        35
+      ],
+      "note": "Optical Shop; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Frame B",
+      "type": "flat",
+      "amounts": [
+        40,
+        45,
+        50,
+        65
+      ],
+      "note": "Optical Shop; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Frame C",
+      "type": "flat",
+      "amounts": [
+        70,
+        75,
+        80,
+        90
+      ],
+      "note": "Optical Shop; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Frame D",
+      "type": "flat",
+      "amounts": [
+        100,
+        105,
+        110,
+        130
+      ],
+      "note": "Optical Shop; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Single",
+      "type": "flat",
+      "amounts": [
+        30,
+        40,
+        45,
+        50
+      ],
+      "note": "Optical Shop lenses; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Bifocal",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        65,
+        70
+      ],
+      "note": "Optical Shop lenses; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Trifocal",
+      "type": "flat",
+      "amounts": [
+        60,
+        80,
+        85,
+        100
+      ],
+      "note": "Optical Shop lenses; order placed upon full payment"
+    },
+    {
+      "service": "vision",
+      "item": "Polycarb",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        40
+      ],
+      "note": "Optical Shop; order placed upon full payment"
+    }
+  ],
+  "notes": "Combined: EHC main SFDS (chosen), Sandra Eskenazi Mental Health Center SFDS (semhc-sliding-fee-scale.pdf) and EHC Optical Shop SFDS (ehc-2025-sfds-optical-final.pdf), all based on 2026 FPG. No one turned away for inability to pay. Above 200% FPL is full pay with deposits ($50 primary care/MH/SUD/podiatry/optometry/dental, $30 prenatal, $20 nurse; SEMHC lab $35); optical not eligible above 200%. Insured patients below 200% pay the lesser of insurance copay or SFDS pay class. Hospital outpatient-department services (outside labs, rehab, advanced imaging) may generate two bills. SFDS-eligible patients also get a medication discount at Eskenazi Health pharmacies. Dental restorative excludes prosthetics/labs.",
+  "oid": "052360",
+  "organization": "The Health & Hospital Corporation of Marion County",
+  "status": "verified",
+  "source_url": "https://www.eskenazihealth.edu/docs/default-source/pricing/sliding-fee-scale.pdf?sfvrsn=d4ffbe9d_10",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "582c7a319a0119b6594ae70dbc061395f499483b03c8a680bbab0344f83a1bfd",
+  "found_on": "https://www.eskenazihealth.edu/programs/financial-counseling",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/IN-verify.json"
+}

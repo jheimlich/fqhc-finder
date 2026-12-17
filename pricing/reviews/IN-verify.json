@@ -3,7 +3,27 @@
   "date": "2026-12-15",
   "model": "opus",
   "report": "pricing/reports/2026-12-15-IN.json",
-  "published": null,
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0514720",
+      "0518290",
+      "052360",
+      "0530920",
+      "053200",
+      "0537610",
+      "05E00015",
+      "05E01139",
+      "05E01186",
+      "05E01276",
+      "05E01374",
+      "05E01394",
+      "05E01424",
+      "05E01494",
+      "05E01495"
+    ]
+  },
   "results": {
     "0514720": {
       "oid": "0514720",
@@ -151,9 +171,9 @@
       "triage": ".cache/pricing/triage_IN/058490.md",
       "cost_usd": 0.2946,
       "checked": "2026-12-15",
-      "reason": "All numbers and bounds match the source. The pharmacy headline lacked a unit; without one, a $5 drug markup would look like the full price. Added units.",
-      "ask": "",
-      "verdict": "FIXED",
+      "reason": "Built on 2023 poverty guidelines; the 2025-08-12 date is the web page's last-modified stamp, not a printed effective date. Ask the center for its current schedule.",
+      "ask": "Could you share your current sliding fee discount schedule? The one on your website uses the 2023 poverty guidelines.",
+      "verdict": "CONTACT",
       "draft_sha": "94b218118d0b5cbe2fdb160140f7e9dc721006e7b1244b22c68667a0609e6512"
     },
     "058660": {
@@ -355,15 +375,28 @@
       "oid": "05E01424",
       "organization": "Bowen Health, INC.",
       "autofixes": [],
-      "fixes": [],
+      "fixes": [
+        {
+          "op": "set_unit",
+          "fee": 0,
+          "unit": "per individual session",
+          "by": "spot-check 2026-12-17"
+        },
+        {
+          "op": "set_unit",
+          "fee": 3,
+          "unit": "pharmacy fee; the schedule doesn't say whether the drug's cost is extra",
+          "by": "spot-check 2026-12-17"
+        }
+      ],
       "notes": "I read the PDF directly because it has no text layer. I couldn't save page images: creating the pages directory needed approval. Page 1 is Bowen Health's general sliding fee scale, effective Feb. 1, 2025, using the 2025 poverty guidelines (household of 1 = $15,650). Tier checks: Level A tops out at 100% ($15,650). Level B tops out at $21,910 = 140%. Level C tops out at $26,610, which is about 170% (exact 170% is $26,605; all household sizes are rounded up the same way). Level D tops out at $31,300 = 200%. Level E (above 200%) pays full fee, except Injection at $25, which is kept in that row's note. Amounts: Individual is 10/20/30/40. Group is 10/10/10/10. Injection is 0/0/0/0. Pharmacy is 10/20/30/40. All match. The two headline rows are behavioral 'Individual' and pharmacy 'Pharmacy'. Both have nominal fees, not $0, so a patient sees no misleading $0. Injection's $0 is not a headline row. The service_mismatch flag only reflects that Individual and Pharmacy print identical prices; the source really does show the same amounts, so nothing is misfiled. The schedule prints no conditions, minimums or end date. The 2025 guideline year is within 3 years, so R2 allows it; the site will show 'may be out of date'. Pages 2 (Psychiatric Hospital) and 3 (Recovery Center) are separate facility scales with different income limits. They were correctly left out, and the draft's notes say so.",
       "triage": ".cache/pricing/triage_IN/05E01424.md",
       "cost_usd": 0.1617,
       "checked": "2026-12-15",
       "reason": "Page 1 tiers, amounts, effective date and services match the source. The other pages are separate hospital and recovery programs that were rightly left out.",
       "ask": "",
-      "verdict": "APPROVE",
-      "draft_sha": "80d8faed05f7183f3972e21ad0b25f5d8fe1fdfbee0833a0ebfb9a8f3f0195d2"
+      "verdict": "FIXED",
+      "draft_sha": "054c73761ffc444b7e707ddf3c735dc57755fa6c4131d572b5ae801593605d93"
     },
     "05E01494": {
       "oid": "05E01494",

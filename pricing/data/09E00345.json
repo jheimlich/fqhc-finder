@@ -1,0 +1,140 @@
+{
+  "effective": "2025-08-01",
+  "fpg_year": 2025,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Level 1",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level 2",
+      "max_fpg": 150
+    },
+    {
+      "label": "Level 3",
+      "max_fpg": 175
+    },
+    {
+      "label": "Level 4",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Provider & Psychiatric Visits",
+      "type": "flat",
+      "amounts": [
+        10,
+        50,
+        60,
+        70
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical Provider & Psychiatric Visits",
+      "type": "flat",
+      "amounts": [
+        10,
+        50,
+        60,
+        70
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "medical",
+      "item": "RN / CHW Visits",
+      "type": "flat",
+      "amounts": [
+        5,
+        40,
+        45,
+        50
+      ],
+      "unit": "per visit"
+    },
+    {
+      "service": "behavioral",
+      "item": "Therapy Visits / Therapy Groups / Wellness Groups / Intensive Outpatient Program (IOP)",
+      "type": "flat",
+      "amounts": [
+        3,
+        10,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "note": "Charges for Intensive Outpatient Program (IOP) services apply per group session, not per day.",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Procedures",
+      "type": "flat",
+      "amounts": [
+        10,
+        50,
+        60,
+        70
+      ],
+      "unit": "per procedure"
+    },
+    {
+      "service": "lab",
+      "item": "Labs",
+      "type": "flat",
+      "amounts": [
+        20,
+        60,
+        70,
+        80
+      ],
+      "unit": "per lab order",
+      "primary": true
+    },
+    {
+      "service": "other",
+      "item": "Ultrasound per study",
+      "type": "flat",
+      "amounts": [
+        30,
+        65,
+        70,
+        75
+      ],
+      "unit": "per study"
+    },
+    {
+      "service": "other",
+      "item": "Xray per study",
+      "type": "flat",
+      "amounts": [
+        10,
+        50,
+        60,
+        70
+      ],
+      "unit": "per study",
+      "primary": true
+    }
+  ],
+  "notes": "Patient is responsible for the lesser amount of actual charges from insurance or sliding fee scale. Page 2 is a Spanish translation of the same schedule. No effective date printed; date taken from the upload path (2025/08) and the '2025' title.",
+  "oid": "09E00345",
+  "organization": "Northern Nevada Hiv Outpatient Program, Education and Services",
+  "status": "verified",
+  "source_url": "https://www.nnhopes.org/wp-content/uploads/2025/08/2025-Sliding-scale-fee-EN-SP_F-002.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "3ceee697a8262130ea6ac3bda7b0acd2ab026e8ffa92a5c02ac6197ba867dc0a",
+  "found_on": "https://www.nnhopes.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NV-verify.json"
+}

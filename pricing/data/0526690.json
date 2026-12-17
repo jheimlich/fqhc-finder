@@ -1,0 +1,193 @@
+{
+  "effective": "2026-08-27",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Nominal Fee (100% FPL and below)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Sliding Fee Tier 1 (101-133% FPL)",
+      "max_fpg": 133
+    },
+    {
+      "label": "Sliding Fee Tier 2 (134-166% FPL)",
+      "max_fpg": 166
+    },
+    {
+      "label": "Sliding Fee Tier 3 (167-200% FPL)",
+      "max_fpg": 200
+    },
+    {
+      "label": "Sliding Fee Tier 4 (201-250% FPL, Charitable Extension Program)",
+      "max_fpg": 250
+    },
+    {
+      "label": "Sliding Fee Tier 5 (251-300% FPL, Charitable Extension Program)",
+      "max_fpg": 300
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "FLAT EXAM FEE",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        50,
+        80,
+        100,
+        120
+      ],
+      "primary": true,
+      "note": "Nominal $20*: *No more than $20 will be requested"
+    },
+    {
+      "service": "behavioral",
+      "item": "FLAT EXAM FEE",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        50,
+        80,
+        100,
+        120
+      ],
+      "primary": true,
+      "note": "Nominal $20*: *No more than $20 will be requested"
+    },
+    {
+      "service": "medical",
+      "item": "FEE FOR NON-EXAM SERVICES**",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        70,
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Printed as the percent of charges the patient pays (30%, 40%, 50%, 60%, 70%). Nominal cell reads '*No more than $20 will be requested'. **Charges and calculated sliding fee for non-exam services vary based on procedure and/or additional services on date of service."
+    },
+    {
+      "service": "behavioral",
+      "item": "FEE FOR NON-EXAM SERVICES**",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        70,
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Printed as the percent of charges the patient pays (30%, 40%, 50%, 60%, 70%). Nominal cell reads '*No more than $20 will be requested'. **Charges and calculated sliding fee for non-exam services vary based on procedure and/or additional services on date of service."
+    },
+    {
+      "service": "other",
+      "item": "CARE MANAGEMENT: FLAT FEE FOR SERVICES",
+      "type": "flat",
+      "amounts": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "LEVEL 1: Dental Exams and X-Ray Imaging (Flat Fee), Sealants, SDF",
+      "type": "flat",
+      "amounts": [
+        35,
+        50,
+        75,
+        100,
+        120,
+        140
+      ],
+      "unit": "exams & X-rays, per date of service; sealants/SDF extra per tooth",
+      "primary": true,
+      "note": "Nominal cell: *Per date of service"
+    },
+    {
+      "service": "dental",
+      "item": "Sealants/SDF",
+      "type": "flat",
+      "amounts": [
+        null,
+        50,
+        69.35,
+        69.35,
+        69.35,
+        69.35
+      ],
+      "unit": "per tooth",
+      "note": "Printed under Level 1; no separate sealant/SDF amount in nominal column (Level 1 nominal $35 per date of service)"
+    },
+    {
+      "service": "dental",
+      "item": "LEVEL 2: Scaling & Root Planing, Full Mouth Debridement, Restorative, Extraction, Occlusal Guards, Routine Cleaning (Prophy), Assessment of Patient, Dental Fluoride Application, Periodontal Maintenance",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        70,
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Nominal $50 per date of service. Tiers 1-5 printed as percent patient pays (30%-70%)."
+    },
+    {
+      "service": "dental",
+      "item": "LEVEL 3: Endodontics, Crowns, Prosthodontics",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        80,
+        70,
+        60,
+        50,
+        40,
+        30
+      ],
+      "note": "Nominal $80 per date of service. Tiers 1-5 printed as percent patient pays (30%-70%). Fees include PCHC service fees only; patients are responsible for non-discount-eligible laboratory fees."
+    }
+  ],
+  "notes": "Sliding fee discount applies only to medical, dental, behavioral health and care management services provided at PCHC. Certain medical services (e.g. Mirena and Nexplanon insertion) and dental services (e.g. lab fees for dentures) are not eligible for the sliding fee discount. Tiers 4-5 (201-300% FPL) are labeled 'Charitable Extension Program'. Payment is due at time of appointment; PCHC provides an estimated cost before the appointment. Proof of income required yearly (30 days after last visit; within 5 days if a specialist referral is needed). Income table printed as monthly income by household size. Page also has an identical Spanish version of the schedule. No effective date printed; date used is the page modified date (2026-08-27).",
+  "oid": "0526690",
+  "organization": "Partnership Community Health Center Inc",
+  "status": "verified",
+  "source_url": "https://www.partnershipchc.org/for-patients/fee-schedule/",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "e3fe3917ebf00fff01c76b537d9baa8014ae79740a1b3bd1bf0705dafcb42eef",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WI-verify.json"
+}

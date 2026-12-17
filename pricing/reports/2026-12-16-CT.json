@@ -1,0 +1,266 @@
+{
+  "scope": "CT",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "010060",
+      "organization": "Fair Haven Community Health Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010070",
+      "organization": "Cornell Scott Hill Health Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010220",
+      "organization": "Generations Family Health Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010810",
+      "organization": "Southwest Community Health Center Inc",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "010810",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011260",
+      "organization": "Community Health Services, Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011260",
+          "code": "fpg_year_behind",
+          "message": "Uses 2022 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "011260",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2022-01-31 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011260.json",
+      "cost_usd": 0.2016,
+      "headline": {
+        "medical": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "dental": [
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "011270",
+      "organization": "Optimus Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011830",
+      "organization": "Charter Oak Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "012080",
+      "organization": "Community Health Center, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "012410",
+      "organization": "Staywell Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "013370",
+      "organization": "First Choice Health Centers, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "013370",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "013370",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-08-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/013370.json",
+      "cost_usd": 0.1452,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          15,
+          25,
+          35,
+          45
+        ],
+        "dental": [
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "01E00009",
+      "organization": "Community Health and Wellness Center of Greater Torrington, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E00010",
+      "organization": "Connecticut Institute for Communities, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E00011",
+      "organization": "Norwalk Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E00228",
+      "organization": "Family Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E01129",
+      "organization": "Intercommunity Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "01E01129",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Health Center services (sliding fee)",
+          "values": null
+        },
+        {
+          "oid": "01E01129",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Sliding Fee Discount (Health Center services)",
+          "values": null
+        },
+        {
+          "oid": "01E01129",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "01E01129",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: '$18 Nominal Fee*' header has an asterisk with no matching single-asterisk footnote printed; Schedule does not say which service lines (medical, dental, behavioral) the discounts cover; recorded as a single medical row",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/01E01129.json",
+      "cost_usd": 0.2717,
+      "headline": {
+        "medical": [
+          18,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "01E01210",
+      "organization": "Wheeler Clinic Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "01E01212",
+      "organization": "United Community and Family Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

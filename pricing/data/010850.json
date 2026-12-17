@@ -1,0 +1,86 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 6,
+  "tiers": [
+    {
+      "label": "A 0-100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "B 101-133%",
+      "max_fpg": 133
+    },
+    {
+      "label": "C 134-168%",
+      "max_fpg": 168
+    },
+    {
+      "label": "D 169-200%",
+      "max_fpg": 200
+    },
+    {
+      "label": "E 201-250%",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Fee",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40,
+        null
+      ],
+      "primary": true,
+      "note": "Level E does not apply to medical visits generally; Level E (20% discount) applies to Family Planning Services only.",
+      "unit": "per office visit; not all procedures qualify; supplies/DME not discounted; no slide above 200% except family planning"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Fee",
+      "type": "flat",
+      "amounts": [
+        30,
+        45,
+        55,
+        65,
+        null
+      ],
+      "primary": true,
+      "note": "Fillings charged per tooth; extractions charged per extraction. Sliding fee not applicable to crowns, dentures or bridges.",
+      "unit": "per office visit; fillings charged per tooth, extractions per extraction; crowns, dentures, bridges not discounted"
+    },
+    {
+      "service": "medical",
+      "item": "Family Planning",
+      "type": "percent_discount",
+      "amounts": [
+        null,
+        null,
+        null,
+        null,
+        20
+      ],
+      "note": "*Level E (20% Discount) applies to Family Planning Services only.",
+      "unit": "20% off family planning services at 201-250% only"
+    }
+  ],
+  "oid": "010850",
+  "organization": "Coos County Family Health Services",
+  "status": "verified",
+  "source_url": "https://coosfamilyhealth.org/sliding-fee-application-09-2026/",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "4339c425c90ec83ecc49e8ae5e345e979c4bcd84ad47b4e7f4ed407bb896f6af",
+  "found_on": "https://coosfamilyhealth.org/patient-family-resources/financial-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NH-verify.json"
+}

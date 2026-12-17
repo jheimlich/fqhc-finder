@@ -1,0 +1,129 @@
+{
+  "state": "MN",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-MN.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "0510280",
+      "051810",
+      "052700",
+      "052730"
+    ]
+  },
+  "results": {
+    "050080": {
+      "oid": "050080",
+      "organization": "Hennepin County",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: tiers[4].max_fpg must be a positive number; transcription 1: tiers[5].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_MN/050080.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "050320": {
+      "oid": "050320",
+      "organization": "Community Health Service Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I checked the one-page PDF against the draft, number by number. All five tier bounds match the source (at or below 100/125/150/175/200% FPG; at or above 201% pays full charge). Every amount matches:\n- Medical $30–50\n- Medical procedure and lab: 80/60/40/20/10% off\n- Medications: 60/50/40/30/20% off\n- Mental health $20–40\n- Preventive dental $30/41/53/64/83\n- Restorative dental $45/60/75/90/115\n- Surgical extraction $50/150/225/300/350 per tooth\nThe major-dental ranges and the denture lab-cost structure are correctly left blank with notes. Headline rows and services are right, and no headline shows $0.\n\nThe source prints no effective date, end date or poverty-guideline year. The only date is in the file URL (2023 Update, uploaded 2023-09-25), which is more than 3 years before today (2026-12-16), so R2 makes it stale. The poverty-guideline year (2023) is only assumed and is right at the 3-year edge, so it doesn't save the schedule. If the reviewer counts the guideline year as within 3 years, the draft would be an APPROVE as transcribed. It is the center's own general schedule, not a special program's scale. Check the forms page (chsiclinics.org/patient-resources/forms/) for a newer schedule next sweep.",
+      "triage": ".cache/pricing/triage_MN/050320.md",
+      "cost_usd": 0.0874,
+      "checked": "2026-12-16",
+      "reason": "Stale; re-check next sweep. Undated 2023 schedule, uploaded 2023-09-25, over 3 years before today. Transcription otherwise matches the source.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "e4ee51fd57e6b1ddbb421ec3f075cb6723288aae845fa4986dc9b9855247c1da"
+    },
+    "0510280": {
+      "oid": "0510280",
+      "organization": "Lake Superior Community Health Center",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Nominal/Minimum Fee (Medical $10): unit \"$10 nominal fee at 0-100% FPL; at other levels, % off charges with $10 minimum due at visit, balance billed\"",
+        "fees[1] Nominal/Minimum Fee (Dental $25): unit \"$25 nominal fee at 0-100% FPL; at other levels, % off charges with $25 minimum due at visit, balance billed\""
+      ],
+      "notes": "I checked the draft against the single-page table in the source PDF (\"2026 Annual Income Thresholds\").\n\n**Tiers:** The source prints five levels: 100% or below, 101-125%, 126-150%, 151-175% and 176-200%. They match the draft, and over 200% gets a 0% discount. The 1-person amount at 100% is $15,960, which is the 2026 poverty guideline, so the year is right (fpg_year 2026).\n\n**Amounts:** The header prints \"Nominal/Minimum Fee (Medical $10) (Dental $25)\" and discounts of 100/80/60/40/20/0%. That matches $10 or $25 flat at the lowest level, then 80/60/40/20% off.\n\n**Condition added:** The source says \"Minimum fee (0% to 80% SF) is requested at the time of service, remaining balance billed to patient.\" This applies to every percent-discount level, so I added it to `unit` for both headline rows.\n\n**Rows and dates:**\n- Behavioral health and chiropractic appear only as office-use checkboxes, with no price, so no row is needed.\n- No effective date or end date is printed. 2026-02-01 comes from the upload path, which is reasonable. The schedule is current (R2 is fine).\n- This is the center's own general schedule, not a special program's scale.\n- The row_missing flags came from the two transcriptions disagreeing. They are settled by the two rows above.",
+      "triage": ".cache/pricing/triage_MN/0510280.md",
+      "cost_usd": 0.098,
+      "checked": "2026-12-16",
+      "reason": "Tiers and amounts match the source. Added units saying the $10/$25 minimum is due at every level and the balance after the discount is billed.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "0ae6181fe1bfb1ed46ea882518ba84e4e8bdc656894d671d410f75eb394239bc"
+    },
+    "0513810": {
+      "oid": "0513810",
+      "organization": "Regents of the University of Minnesota",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 1: tiers[0].max_fpg must be a positive number; transcription 1: tiers[1].max_fpg must be a positive number; transcription 1: tiers[2].max_fpg must be a positive number; transcription 1: tiers[3].max_fpg must be a positive number; transcription 1: tiers[4].max_fpg must be a positive number; transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: tiers[4].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_MN/0513810.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-16",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "051810": {
+      "oid": "051810",
+      "organization": "Hennepin County",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Clinical Services: unit \"per visit; Healthcare for the Homeless patients' discounts stop at 200% FPG; full price above 400% FPG\""
+      ],
+      "notes": "Source is the 2026-2027 Clinical Services Sliding Fee Discount Scale. It is effective April 1, 2026 to March 31, 2027, so it has not expired and the 2026 poverty guidelines are current. Checked the 1-person limits against the 2026 guideline ($15,960): A ends at $15,960 (100%), B $19,950 (125%), C $23,940 (150%), D $27,930 (175%), E $31,920 (200%), F $39,900 (250%), G $47,880 (300%), H $63,840 (400%). Column H is headed \"350%\", but its dollar limits run to 400%, so max_fpg 400 is correct. Column I (400+%) is \"Full price\" and is correctly left out. Fees match the source: A No Fee ($0, and no nominal fee is printed), then $10, $20, $30, $40, $80, $100, $150. The flagged headline over $100 is just the printed $150 at level H. The source does not say \"per visit\" outright; it only says payments are due at the time of visit. This is the county's Mental Health Center schedule. It names the Healthcare for the Homeless program, so I treated it as the health center's own behavioral schedule, not a separate county indigent-care program. A reviewer may want to confirm that. Typos in the source for other family sizes (size 4 B upper limit $42,250; size 6/7 H lower limits) don't affect the percentage tiers.",
+      "triage": ".cache/pricing/triage_MN/051810.md",
+      "cost_usd": 0.0872,
+      "checked": "2026-12-16",
+      "reason": "All amounts and tier bounds match the source. I added the printed Healthcare for the Homeless limit (discounts stop at 200% FPG) to the unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "e39b336783797ac643af1cb417532b4e31c1d2701eceb3264be3d94580d9637a"
+    },
+    "052700": {
+      "oid": "052700",
+      "organization": "Sawtooth Mountain Clinic, Inc.",
+      "autofixes": [
+        "fees[2] All Clinic Charges: no longer a headline (would read \"Other: 100% off\")"
+      ],
+      "fixes": [
+        "fees[0] All Clinic Charges: blanked levels 1 (printed [100])",
+        "fees[0] All Clinic Charges: unit \"% off clinic charges; $5 minimum per visit at lowest level, higher minimum (amount not printed) at other levels\"",
+        "fees[1] All Clinic Charges: blanked levels 1 (printed [100])",
+        "fees[1] All Clinic Charges: unit \"% off charges; needs SMC provider referral; $5 minimum per visit at lowest level, higher minimum (not printed) at others\"",
+        "fees[6] Exams, basic dental screenings and recom: blanked levels 1 (printed [100])",
+        "fees[6] Exams, basic dental screenings and recom: unit \"% off charges; $5 minimum per visit at lowest level, higher minimum (not printed) at others; at Grand Marais Family Dentistry\"",
+        "fees[3] 30 day supply: unit \"drug acquisition cost + this $ amount per 30-day supply (uninsured)\""
+      ],
+      "notes": "Checked against page 5 of the source (Service Chart 2026/2027) and page 1 (income chart). The tier bounds 100 / 133.3 / 166.7 / 200 match. The 1-person bound of $15,960 at 100% fits the 2026 poverty guideline. Every percentage was checked: medical/BH/other pay 0/10/15/20, dental Category 1 pays 0/10/15/20, Category 2 pays 10/20/30/40, Category 3 pays 40/50/60/70 and Category 4 pays 50/60/70/80. The draft's discounts are the correct complements of these. Pharmacy cost-plus is $5/$10/$15/$20 for a 30-day supply and $8/$15/$20/$25 for a 90-day supply. The insured row is 5–20% of the charge above $30. The source says a minimum fee applies at every level: a nominal $5 at Level A and an unprinted, higher amount at B–D. So the Level A '100% off' headlines for medical, behavioral and dental were misleading. Those cells are now blank, and the unit text names the $5 fee and the unprinted minimums. Levels B–D are kept as percentages, with the minimum noted in the unit text. No end date or effective date is printed. Enrollment runs June 1–May 31 (2026/2027), and the source is current. This is the center's own general sliding fee program, not a special program's scale. Behavioral services are provided through a referral to Steps of Change. The non-headline rows were left unchanged.",
+      "triage": ".cache/pricing/triage_MN/052700.md",
+      "cost_usd": 0.1511,
+      "checked": "2026-12-16",
+      "reason": "Numbers and bounds match the source. The medical, behavioral and dental headlines showed 100% off at Level A despite a $5 nominal fee; those cells are now blank and the fee is explained.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "49ba2749e8b752ca7fe32cab9b41de346e085cc248cbe2285d8b54ec1106082d"
+    },
+    "052730": {
+      "oid": "052730",
+      "organization": "Open Cities Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against 33a9204c32.pdf (pdftotext). Tiers: Plan A 0–100%, B 100–125%, C 125–150%, D 150–175%, E 175–200%. These match the column headers, and the family-of-1 dollar ranges ($15,650 / $19,561.50 / $23,474 / $27,386.50 / $31,299) match the 2025 poverty guidelines. Above 200% (Self-Pay) is Full Fee.\n\nFees, all labeled 'Flat Fee':\n- MEDICAL/EYE CARE: $35/45/55/65/75\n- BEHAVIORAL HEALTH: $20/30/40/50/60\n- DENTAL: $50/60/70/80/90\nAll amounts go up with income, and no conditions are printed on any fee. Filing the 'MEDICAL/ EYE CARE' row under both medical and vision is correct, since the page also lists Optometry as a covered service.\n\nIt is the center's own general schedule (it says 'HRSA Section 330 Program'), not Title X, Ryan White or a county program. Effective 2025-07-03 with 2025 poverty guidelines and no printed end date, so it is within 3 years under R2; the fpg_year_behind flag only gets the 'may be out of date' label.\n\nThe explanatory text says patients at or below 100% pay a nominal fee '(e.g., $15–$25)'. This is a generic example in boilerplate text, not a second copy of the table, so the table's explicit amounts stand.\n\nThe application form (5e53311843.pdf) has no prices.",
+      "triage": ".cache/pricing/triage_MN/052730.md",
+      "cost_usd": 0.0879,
+      "checked": "2026-12-16",
+      "reason": "All 5 tier bounds and 20 flat fees match the 2025 table (effective 07/03/2025). There is no printed end date, and the schedule is under 3 years old.",
+      "ask": "",
+      "verdict": "APPROVE",
+      "draft_sha": "1fa672a0da578e764ddc707dceca38402897188e7e96653ca136f5242ff3f2ef"
+    }
+  }
+}

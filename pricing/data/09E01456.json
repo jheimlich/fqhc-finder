@@ -1,0 +1,100 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A · 0–100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "B · 101–125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "C · 126–150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "D · 151–175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "E · 176–200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Primary care",
+      "type": "flat",
+      "amounts": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "primary": true
+    },
+    {
+      "service": "lab",
+      "item": "Lab and radiology",
+      "type": "flat",
+      "amounts": [
+        10,
+        null,
+        null,
+        null,
+        null
+      ],
+      "primary": true,
+      "note": "Tiers B–E printed as \"$10 + 20%\", \"$10 + 40%\", \"$10 + 60%\", \"$10 + 80%\" (flat fee plus a percentage, basis not stated); not representable, left null. LabCorp bills the center and the patient is charged the sliding fee amount.",
+      "unit": "$10 at level A; levels B–E are $10 plus 20%/40%/60%/80% (percentage basis not stated): ask the center"
+    },
+    {
+      "service": "dental",
+      "item": "Dental (by referral)",
+      "type": "flat",
+      "amounts": [
+        30,
+        45,
+        60,
+        75,
+        90
+      ],
+      "primary": true,
+      "note": "By referral; patient pays the discounted amount at the front desk and the center pays the outside provider.",
+      "unit": "per visit, by referral to an outside dentist; pay at our front desk"
+    },
+    {
+      "service": "medical",
+      "item": "OB/GYN (by referral)",
+      "type": "flat",
+      "amounts": [
+        20,
+        null,
+        null,
+        null,
+        null
+      ],
+      "note": "By referral. Tiers B–E printed as \"$20 + 20%\", \"$20 + 40%\", \"$20 + 60%\", \"$20 + 80%\" (flat fee plus a percentage, basis not stated); not representable, left null.",
+      "unit": "by referral; $20 at level A, levels B–E $20 plus 20%/40%/60%/80% (basis not stated): ask the center"
+    }
+  ],
+  "notes": "Sliding fee for households at or below 200% FPG, based only on household size and income, regardless of insurance. Patient pays the nominal fee or the full charge, whichever is less. Fees due at time of visit. Insured patients who qualify never pay more than the sliding fee amount for their visit. For dental, OB/GYN and radiology referrals, patient pays the discounted amount at the front desk and the center pays the outside provider. Above 200% FPG: full charge. No effective date printed; page titled \"2026 sliding fee scale\" based on the 2026 Federal Poverty Guidelines.",
+  "source_page": 1,
+  "oid": "09E01456",
+  "organization": "Black Canyon Community Health Center",
+  "status": "verified",
+  "source_url": "https://www.blackcanyonhealth.com/sliding-fee-discount-program",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "046db73b592dd29c59a17d91c4f091caa770dc982526ebde1589ee0458292c95",
+  "found_on": "https://blackcanyonhealth.com",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/AZ-verify.json"
+}

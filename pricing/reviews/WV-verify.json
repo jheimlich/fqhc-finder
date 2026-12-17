@@ -1,0 +1,147 @@
+{
+  "state": "WV",
+  "date": "2026-12-15",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-15-WV.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "030880",
+      "030900",
+      "034210",
+      "03E01378"
+    ]
+  },
+  "results": {
+    "030800": {
+      "oid": "030800",
+      "organization": "Clay-battelle Health Services Association",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read the source table on cbhealthwv.org (Assistance Programs page, \"Sliding Fee Discounts\" section).\n\nTier bounds: For a household of 1, Plan 1 is \"less than $15,961\", Plan 2 tops out at $22,025, Plan 3 at $23,940 and Plan 4 at $31,920. Those are 100%, 138%, 150% and 200% of a $15,960 poverty guideline. The +$5,680 step per extra person matches the 2026 guidelines. So the bounds 100/138/150/200 and fpg_year 2026 are correct.\n\nMedical: $10/$15/$20/$40 matches the source.\n\nVaccines/medicine/x-rays and referral labs: the source prints \"Included\" for Plan 1 and \"at Cost\" for Plans 2-4. The draft stores these as 0. The lab row is a headline, so patients would see $0 for Plans 2-4 where they actually pay cost. I blanked those three cells and explained in `unit`. The vaccine row is not a headline. I added the at-cost extras to the medical headline's `unit`.\n\nDental: under \"What you'll pay\" the source prints $45, 40%, 60%, 80%. The draft stores these as a $45 flat fee and 60/40/20% discounts. That conversion is correct (the patient pays 40% = 60% off, and so on), and the order makes sense. \"For Dental Services*\" has an asterisk, but the page has no footnote for it. I noted this in `unit`.\n\nEffective date: none is printed. 2026-11-01 is a guess, probably based on the application link sitting under uploads/2026/11. The thresholds are 2026 poverty guidelines, so R2 is fine. No end date is printed, so nothing has expired. This is the center's own general schedule, not a program scale.\n\nOther: the \"Self-Pay Discount\" for medical and behavioral health gives no amounts and is not part of the sliding scale, so nothing was dropped. The page also mentions a Reproductive Health program (Adagio), but this table is not tied to it.",
+      "triage": ".cache/pricing/triage_WV/030800.md",
+      "cost_usd": 0.6697,
+      "checked": "2026-12-15",
+      "reason": "A proposed fix could not be applied safely: fees[2].type must be 'flat', the most common type in types",
+      "ask": "",
+      "rejected_fixes": [
+        "{\"op\": \"set_unit\", \"row\": 0, \"item_prefix\": \"For Medical Services\", \"unit\": \"per visit; Plans 2-4 also pay for vaccines, medicine, x-rays and referral labs at cost (included for Plan 1)\"}",
+        "{\"op\": \"null_cells\", \"row\": 2, \"item_prefix\": \"Medical: Referral Laboratory\", \"tiers\": [1, 2, 3]}",
+        "{\"op\": \"set_unit\", \"row\": 2, \"item_prefix\": \"Medical: Referral Laboratory\", \"unit\": \"Plan 1: included in the visit fee; Plans 2-4: billed at cost (ask the center)\"}",
+        "{\"op\": \"set_unit\", \"row\": 3, \"item_prefix\": \"For Dental Services\", \"unit\": \"Plan 1: $45; Plans 2-4 pay 40%, 60%, 80% of charges. A printed asterisk is not explained, so ask the center.\"}"
+      ],
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": "246d333a2d9742ae51836d658dc85cb153c746254f8415400f6844cfac2b006c"
+    },
+    "030850": {
+      "oid": "030850",
+      "organization": "Lincoln County Primary Care Center Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+      "triage": ".cache/pricing/triage_WV/030850.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "030880": {
+      "oid": "030880",
+      "organization": "Valley Health Systems Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[12] VH Patient: unit \"% off prescriptions for Valley Health patients; $4 minimum at the lowest income level\""
+      ],
+      "notes": "I checked all 18 rows against the policy PDF (page 5 schedule) and the April 2026 brochure. Every amount matches in both copies, and each row is filed under the right service. The tier bounds of 100/133/166/200% match the 2026 poverty guideline: one person is $15,960, $21,227 is 133%, $26,494 is 166% and $31,920 is 200%.\n\nHeadlines: Behavioral $2, Medical $10, Basic dental $20, Vision $20, Lab $10 and Diagnostic Radiology $10. These are nominal fees and none of them reads $0.\n\nThe pharmacy headline (VH Patient) is a percent discount. At Slide A the source prints a $4 minimum, and the rate applies only to Valley Health patients (the general public gets a lower discount). I put both conditions in its unit. The supplies rows also have minimums, but they aren't headlines, and their notes already record them.\n\nThe policy prints no effective date. The brochure says APRIL 2026 and the schedule says FPL 2026, so the 2026-04-01 date is reasonable. No end date is printed, and the schedule is current (R2 is fine). It is the center's own general HRSA sliding fee schedule, not a special program's scale.\n\nThere is one small difference between the copies: the Slide C lower bound for a family of 2 is $28,788 in the brochure and $28,782 in the policy. It is an income range, not a stored fee or percent bound, so it has no effect on the draft.",
+      "triage": ".cache/pricing/triage_WV/030880.md",
+      "cost_usd": 0.1504,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tiers match both copies. The pharmacy headline was missing its Valley Health–patient-only condition and its $4 minimum at Slide A, so I added a unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "d76b3ea6a882a2f9c6aedd383ecd2aba1d11ef944a409595b130f3e31186e17f"
+    },
+    "030900": {
+      "oid": "030900",
+      "organization": "Shenandoah Valley Medical System Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Nominal Payment Medical: unit \"nominal payment due at visit; approved sliding-fee application required\"",
+        "fees[1] Nominal Payment Dental: unit \"nominal payment due at visit; approved sliding-fee application required\"",
+        "fees[3] Nominal Payment Laboratory: unit \"nominal payment for lab services; approved sliding-fee application required\""
+      ],
+      "notes": "Page 2 of the packet ('Sliding Fee Discount Program Survey') prints the same tier headers as the draft: up to 100%, 101-125%, 126-150%, 151-175%, 176-200%, and n/a for 201% and above. All 20 amounts match the draft. Medical: 20/35/65/95/115. Dental: 25/40/70/100/120. OB Delivery: 250/400/600/800/1,000. Lab: 15/20/25/30/35. Every amount goes up from level to level.\n\nBoth brochures (English and Spanish) also say the minimum is $20 for medical and $25 for dental, only for patients below 100% of poverty. That agrees with level 0.\n\nThe headline-over-$100 flags are real printed amounts ($115 medical and $120 dental at 176-200%), not transcription errors.\n\nThis is the center's general schedule for medical, dental, behavioral health, x-ray and lab. It is not a Title X, Ryan White or county program scale.\n\nThere is no printed effective date or end date. The 'Expiration Date' on page 4 is an office-use field for each patient's enrollment, not an end date for the schedule. Page 4 says 'Revised 06/16/2025', which is within 3 years of today, so R2 allows it (the site will label it 'may be out of date'). No FPG year is printed, so 2025 is inferred from the revision date.\n\nThe rendered page images were not saved to triage_WV/pages: creating that directory needed approval. I read the PDF pages directly instead.",
+      "triage": ".cache/pricing/triage_WV/030900.md",
+      "cost_usd": 0.1939,
+      "checked": "2026-12-15",
+      "reason": "All tiers and amounts match packet p.2. Added units saying an approved sliding-fee application is required and the nominal payment is due at the visit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "39be0d9078151ffb9ab3535fea85c20683247d527889589651a980773b43c99c"
+    },
+    "033130": {
+      "oid": "033130",
+      "organization": "E. A. Hawse Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "transcription 2: fees[2].type must be 'cost_plus', the most common type in types; transcription 2: fees[3].type must be 'flat', the most common type in types",
+      "triage": ".cache/pricing/triage_WV/033130.md",
+      "cost_usd": 0.0,
+      "checked": "2026-12-15",
+      "verdict": "NEEDS_HUMAN",
+      "draft_sha": null,
+      "reason": "No draft: the transcription failed its checks; a person must transcribe it."
+    },
+    "033690": {
+      "oid": "033690",
+      "organization": "St George Medical Clinic Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Source: the center's own dental sliding fee web page, not a special program's scale. The income limits are the 2020 HHS poverty guidelines: $12,760 for 1 person, plus $4,480 for each extra family member. The page prints no effective date and no end date (expires is blank). Its WordPress last-modified date is 2020-08-10. Today is 2026-12-15, so both the 2020 guideline year and the date are more than 3 years old. Under rule R2 that means reject as stale.\n\nTier bounds were checked against the page and are right:\n- 100%: $12,760.\n- 133%: $16,971.\n- 150%: $19,140.\n- 200%: $25,520. The last table is labeled 151-199%, but its limits run to 200%, so 200 is right.\n- Above 200%: no discount.\n\nFees as printed:\n- Lowest tier: $40 nominal charge, 'Not to exceed Plan 2 (40% of normal charge) + lab fee'.\n- Tiers 2-4: '40% / 60% / 80% nominal charge + lab fee'.\n\nThe draft reads these as 60/40/20 percent off. That reading is plausible, but the wording is ambiguous. If the page is updated, store the lab-fee condition in `unit`, and decide whether the lowest tier's $40 flat fee belongs in the same row as percentage discounts.",
+      "triage": ".cache/pricing/triage_WV/033690.md",
+      "cost_usd": 0.3404,
+      "checked": "2026-12-15",
+      "reason": "Stale; re-check next sweep. Uses 2020 poverty guidelines, last updated 2020-08-10, with no printed end date. That is more than 3 years old.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "002d4649774c3f87665b68ed30de6a6bcd1f4d2c8244f874e1cba8b2ce8700df"
+    },
+    "034210": {
+      "oid": "034210",
+      "organization": "Community Care of West Virginia, Inc.",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental: blanked levels 2, 3, 4 (printed [40, 30, 20])",
+        "fees[2] Dental: unit \"Schedule lists a nominal fee (amount not printed) at the lowest level, then 60%, 70%, 80% at the next levels; it does not say whether that is the share you pay. Ask the center.\"",
+        "fees[0] General Services: unit \"General services fee; lowest level is a $15 nominal fee\""
+      ],
+      "notes": "I checked this against the code-block table under \"Sliding Fee Scale 2026\" (around line 3363 of the cached HTML).\n\n- **Tier bounds:** Tier 1 is up to $15,960 for 1 person, which is 100% of the 2026 poverty guideline. Tier 2 tops out at $22,024 (138%), Tier 3 at $23,940 (150%) and Tier 4 at $31,920 (200%). Family sizes 2 to 8 follow the same pattern. All four bounds are correct.\n- **General Services (medical, headline):** $15 nominal / $30 / $45 / $60 matches the page. The $15 is a real nominal fee, not a misleading $0.\n- **Special Services (other):** $0 nominal / $2 / $4 / $6 matches. It's not a headline row, so patients never see it, and it's correctly filed as \"other\".\n- **Dental (headline):** the page prints \"Nominal Fee\" with no amount, then 60%, 70%, 80%. Nothing says whether these are discounts or the share the patient pays. The draft stored 40/30/20 as discounts, numbers that don't appear on the page. The reading is logical, because the percentages rise with income, but it's still an inference. Under the ambiguous-price rule I blanked all dental levels and put the printed wording in the unit. If the reviewer accepts the \"share the patient pays\" reading, they could restore 40/30/20.\n- **Dates:** the page title says 2026 and the income limits use the 2026 guideline. There is no printed end date, so the 2026-01-01 effective date is a reasonable guess.\n- **Whose schedule:** this is the center's own general sliding fee scale, not a special program's.\n- **Other table:** the \"Medicaid and Tax Credit Guidelines\" table elsewhere on the page is for information only and is correctly left out.",
+      "triage": ".cache/pricing/triage_WV/034210.md",
+      "cost_usd": 0.1829,
+      "checked": "2026-12-15",
+      "reason": "Medical amounts and tiers match. Dental 60/70/80% isn't labelled and was turned into unprinted discounts, so dental cells are blanked and the printed text goes in unit.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "c29f3278b131667a7858cb9617eb18028da0cf77fc26bdd4f2bd94d5efee29ff"
+    },
+    "03E01378": {
+      "oid": "03E01378",
+      "organization": "Logan-mingo Area Mental Health, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[3] Pharmacy: unit \"prescription cost + amount shown\"",
+        "fees[2] Dental: unit \"Plan 1: $50 nominal charge; Plans 2–4: % off each service\""
+      ],
+      "notes": "I checked the draft against both screenshots. Image 1 has the plan and fee table. Image 2 has the income ranges by household size.\n\nWhat matches:\n- Tier bounds: 100, 138, 150 and 200% FPG match the printed plan headers. Image 2's dollar limits agree: 1 person is $15,960 at 100%, $22,024.80 at 138%, $23,940 at 150% and $31,920 at 200%.\n- Medical / Behavioral Health is $10, $15, $20 and $25 per visit. That shared line is correctly filed under both the medical and behavioral services.\n- Dental is $50 nominal charge, then 40%, 30% and 20% off each service, with the per-level types set correctly.\n- Pharmacy is prescription cost + $5, $7, $8 and $9.\n- Plan 5 (over 200%) gives no discount and correctly has no level.\n\nFixes:\n- Pharmacy: the draft had no unit, so patients would have seen a bare \"$5\". The unit now says it is the prescription cost plus that amount (check 4).\n- Dental: the unit now names the Plan 1 nominal charge and the % structure. The draft only had these in a note, which patients never see.\n\nDates:\n- No effective or end date is printed, so `expires` is blank. The 2026-10-26 effective date comes from the screenshot file name.\n- The header says \"2026 FPG\", and the income dollars match a 2026-style guideline ($15,960 for 1 person). That is current, so R2 is fine.\n- This is the center's own general schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_WV/03E01378.md",
+      "cost_usd": 0.0999,
+      "checked": "2026-12-15",
+      "reason": "All amounts and tier bounds match the source. Added a unit to the pharmacy and dental rows so patients see how each price is built.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "4450f81e17dc91b7007987396b10fdc298983b3f2086d280e1126f1a51359891"
+    }
+  }
+}

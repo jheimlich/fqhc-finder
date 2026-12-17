@@ -1,0 +1,574 @@
+{
+  "scope": "WV",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "030790",
+      "organization": "Community Health Systems Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030800",
+      "organization": "Clay-battelle Health Services Association",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "030800",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "030800",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental row asterisk (*) has no corresponding footnote on the page; Self-Pay discount on medical and behavioral services mentioned without amounts (call billing office)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/030800.json",
+      "cost_usd": 1.2021,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          40
+        ],
+        "lab": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "dental": [
+          45,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "030820",
+      "organization": "Monongahela Valley Association of Health Centers, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030850",
+      "organization": "Lincoln County Primary Care Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "030850",
+          "code": "invalid_record",
+          "message": "transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2384,
+      "headline": {}
+    },
+    {
+      "oid": "030880",
+      "organization": "Valley Health Systems Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "030880",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/030880.json",
+      "cost_usd": 0.4867,
+      "headline": {
+        "behavioral": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "medical": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "dental": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "vision": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "lab": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "other": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "pharmacy": [
+          50,
+          40,
+          30,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "030890",
+      "organization": "Preston Taylor Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030900",
+      "organization": "Shenandoah Valley Medical System Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "030900",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "030900",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-06-16 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "030900",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Nominal Payment Medical",
+          "values": [
+            20,
+            35,
+            65,
+            95,
+            115
+          ]
+        },
+        {
+          "oid": "030900",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Nominal Payment Dental",
+          "values": [
+            25,
+            40,
+            70,
+            100,
+            120
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/030900.json",
+      "cost_usd": 0.379,
+      "headline": {
+        "medical": [
+          20,
+          35,
+          65,
+          95,
+          115
+        ],
+        "dental": [
+          25,
+          40,
+          70,
+          100,
+          120
+        ],
+        "lab": [
+          15,
+          20,
+          25,
+          30,
+          35
+        ]
+      }
+    },
+    {
+      "oid": "030990",
+      "organization": "Monroe County Health Department",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031000",
+      "organization": "Tug River Health Association Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031040",
+      "organization": "Pendleton Community Care, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031250",
+      "organization": "Bluestone Health Association Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031820",
+      "organization": "Cabin Creek Health Systems, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1225,
+      "headline": {}
+    },
+    {
+      "oid": "0321030",
+      "organization": "Change Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "032600",
+      "organization": "New River Health Association Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "033080",
+      "organization": "Rainelle Medical Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "033100",
+      "organization": "Camden-on-gauley Medical Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2902,
+      "headline": {}
+    },
+    {
+      "oid": "033130",
+      "organization": "E. A. Hawse Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "033130",
+          "code": "invalid_record",
+          "message": "transcription 2: fees[2].type must be 'cost_plus', the most common type in types; transcription 2: fees[3].type must be 'flat', the most common type in types",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.3383,
+      "headline": {}
+    },
+    {
+      "oid": "033690",
+      "organization": "St George Medical Clinic Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "033690",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Dental nominal charge",
+          "values": null
+        },
+        {
+          "oid": "033690",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Nominal charge",
+          "values": null
+        },
+        {
+          "oid": "033690",
+          "code": "fpg_year_behind",
+          "message": "Uses 2020 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "033690",
+          "code": "fpg_income_mismatch",
+          "message": "No 2020 poverty guidelines in pricing/fpg.json to check against.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "033690",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2020-08-10 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/033690.json",
+      "cost_usd": 0.6128,
+      "headline": {
+        "dental": [
+          40,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "034120",
+      "organization": "ROANE COUNTY FAMILY HEALTH CARE, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "034190",
+      "organization": "Minnie Hamilton Health Care Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "034210",
+      "organization": "Community Care of West Virginia, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "034210",
+          "code": "type_mismatch",
+          "message": "Fee type differs (dental).",
+          "row": "Dental",
+          "values": [
+            [
+              "percent_discount",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ],
+            [
+              "flat",
+              "percent_discount",
+              "percent_discount",
+              "percent_discount"
+            ]
+          ]
+        },
+        {
+          "oid": "034210",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Special Services",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "034210",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "034210",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Tier 1 'Nominal Fee' amount not printed; Dental percentages (60/70/80%) are not labelled as discount or amount paid; read as amount paid because they rise with income",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/034210.json",
+      "cost_usd": 0.9153,
+      "headline": {
+        "medical": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "dental": [
+          null,
+          40,
+          30,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "037460",
+      "organization": "Valley Health Care Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "037920",
+      "organization": "Ritchie County Primary Care Association",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "038440",
+      "organization": "Womencare, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "038800",
+      "organization": "WIRT County Health Service Association, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1598,
+      "headline": {}
+    },
+    {
+      "oid": "03E00052",
+      "organization": "Belington Community Medical Services Association",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00583",
+      "organization": "Rural Health Access Corporation",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00927",
+      "organization": "Mountaineer Community Health Center Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1417,
+      "headline": {}
+    },
+    {
+      "oid": "03E01054",
+      "organization": "Williamson Health & Wellness Center, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01378",
+      "organization": "Logan-mingo Area Mental Health, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01378",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-10-26 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01378.json",
+      "cost_usd": 0.1604,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          50,
+          40,
+          30,
+          20
+        ],
+        "pharmacy": [
+          5,
+          7,
+          8,
+          9
+        ]
+      }
+    }
+  ]
+}

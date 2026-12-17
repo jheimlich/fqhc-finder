@@ -1,0 +1,99 @@
+{
+  "effective": "2026-11-23",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Equal to or below 100% of the federal poverty line",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-133% of the federal poverty line",
+      "max_fpg": 133
+    },
+    {
+      "label": "134-166% of the federal poverty line",
+      "max_fpg": 166
+    },
+    {
+      "label": "167-200% of the federal poverty line",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Service Discount",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        50,
+        30,
+        20
+      ],
+      "note": "Lowest tier printed as '100% plus $20 nominal fee'",
+      "primary": true,
+      "unit": "per office visit: $ nominal fee at ≤100% FPL, else % off full charge; excludes immunizations"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Service Discount",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        30,
+        20,
+        10
+      ],
+      "note": "Lowest tier printed as '100% plus $40 nominal fee'",
+      "primary": true,
+      "unit": "per office visit: $ nominal fee at ≤100% FPL, else % off full charge; excludes immunizations"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Service Discount",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        30,
+        40,
+        25,
+        15
+      ],
+      "note": "Lowest tier printed as '100% plus $30 nominal fee'",
+      "primary": true,
+      "unit": "per office visit: $ nominal fee at ≤100% FPL, else % off full charge; excludes immunizations"
+    }
+  ],
+  "notes": "Sliding fee applies to all office visits, excluding immunizations. Above 200% FPL: full fee. Applies only to services provided directly by or controlled by CareArc; referral services not covered. Available regardless of insurance status. Discount with proof of income is good for one year; Zero Income Sliding Fee Discount expires 30 days after approval. No effective date or poverty-guideline year printed; effective date taken from the page's 'Last Published' timestamp (2026-11-23), and fpg_year is assumed to be the current year.",
+  "oid": "074540",
+  "organization": "Carearc Inc",
+  "status": "verified",
+  "source_url": "https://www.carearc.org/sliding-scale",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "83cff8d8774b80cd3c44271e1f72f0b43121def4bebbd1bb23505b8da1dddbdb",
+  "found_on": "https://carearc.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/KS-verify.json"
+}

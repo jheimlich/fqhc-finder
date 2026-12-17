@@ -1,0 +1,187 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Category A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Category B",
+      "max_fpg": 125
+    },
+    {
+      "label": "Category C",
+      "max_fpg": 150
+    },
+    {
+      "label": "Category D",
+      "max_fpg": 200
+    },
+    {
+      "label": "Category E",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        40,
+        60,
+        80,
+        100,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Category E: NO DISCOUNT"
+    },
+    {
+      "service": "medical",
+      "item": "OB Services Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        60,
+        80,
+        100,
+        120,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Category E: NO DISCOUNT"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry Fee Per Visit (Note 1)",
+      "type": "flat",
+      "amounts": [
+        40,
+        60,
+        80,
+        100,
+        null
+      ],
+      "unit": "per visit; frames and lenses cost extra",
+      "primary": true,
+      "note": "Frames and lenses are available for an additional charge. Category E: NO DISCOUNT"
+    },
+    {
+      "service": "behavioral",
+      "item": "Psychiatry Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        40,
+        60,
+        80,
+        100,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Category E: NO DISCOUNT"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        5,
+        7,
+        10,
+        12,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Category E: NO DISCOUNT"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Dispense Fee (Note 2)",
+      "type": "cost_plus",
+      "amounts": [
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "unit": "dispensing fee per prescription, plus the cost of the medication",
+      "primary": true,
+      "note": "This fee is in addition to the cost of the medication. The >250% FPG (no discount) column also shows $15."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Fee Per Visit",
+      "type": "flat",
+      "amounts": [
+        55,
+        70,
+        85,
+        100,
+        null
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Category E: NO DISCOUNT"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Hygienist Fee Per Visit (Note 3)",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        45,
+        55,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Applies only to dental hygiene visits without a dental visit on the same day. Category E: NO DISCOUNT"
+    },
+    {
+      "service": "dental",
+      "item": "Advanced Dental Fee Per Visit (Note 4)",
+      "type": "flat",
+      "amounts": [
+        100,
+        200,
+        300,
+        400,
+        null
+      ],
+      "unit": "per visit",
+      "note": "Advanced dental services include root canals, crowns and dentures. Fee covers services only, not the cost of materials; total cost estimates provided at time of service and collected before treatment plan begins. Category E: NO DISCOUNT"
+    },
+    {
+      "service": "medical",
+      "item": "Family Planning Fee Per Visit (Note 5)",
+      "type": "flat",
+      "amounts": [
+        0,
+        40,
+        60,
+        80,
+        100
+      ],
+      "unit": "per visit",
+      "note": "Applies to patients only receiving family planning services; patients receiving integrated services are billed based on medical SFDS."
+    }
+  ],
+  "oid": "042430",
+  "organization": "Coastal Family Health Center Inc",
+  "status": "verified",
+  "source_url": "https://coastalfamilyhealth.org/wp-content/uploads/2026/12/2026-April-CFHC-Sliding-Fee-Schedule.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "492471e56cdfc33c32daa835807c1f6dd7d149daa9dcfd2cb2b0c25b2bc95a8a",
+  "found_on": "https://coastalfamilyhealth.org/faq/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MS-verify.json"
+}

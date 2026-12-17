@@ -1,0 +1,355 @@
+{
+  "scope": "NH",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "010130",
+      "organization": "City of Manchester",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "010760",
+      "organization": "Amoskeag Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010760",
+          "code": "invalid_record",
+          "message": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.4968,
+      "headline": {}
+    },
+    {
+      "oid": "010850",
+      "organization": "Coos County Family Health Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "010850",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 168, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            168,
+            200,
+            250
+          ]
+        },
+        {
+          "oid": "010850",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Family Planning at levels A-D: page 1 says the slide applies to family planning office visits, but no separate family planning amount is printed for those levels; Dental fillings (per tooth) and extractions (per extraction) are covered by the slide, but no amounts are printed",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/010850.json",
+      "cost_usd": 0.4003,
+      "headline": {
+        "medical": [
+          10,
+          20,
+          30,
+          40,
+          null
+        ],
+        "dental": [
+          30,
+          45,
+          55,
+          65,
+          null
+        ]
+      }
+    },
+    {
+      "oid": "010980",
+      "organization": "Ammonoosuc Community Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "011580",
+      "organization": "Lamprey Health Care Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "011580",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Family Planning only services SFS 5 tier (>200% to ≤250% FPL): $65 per visit",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/011580.json",
+      "cost_usd": 0.3376,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          50,
+          60
+        ],
+        "behavioral": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "014060",
+      "organization": "Healthfirst Family Care Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "014060",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Health Center Visit",
+          "values": null
+        },
+        {
+          "oid": "014060",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Nominal Fee - Health Center Visit",
+          "values": null
+        },
+        {
+          "oid": "014060",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Health Center Visit",
+          "values": null
+        },
+        {
+          "oid": "014060",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Nominal Fee - Health Center Visit",
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/014060.json",
+      "cost_usd": 0.2691,
+      "headline": {
+        "medical": [
+          0,
+          5,
+          15,
+          25
+        ],
+        "behavioral": [
+          0,
+          5,
+          15,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "019980",
+      "organization": "Greater Seacoast Community Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "019980",
+          "code": "source_mismatch",
+          "message": "The two transcriptions picked different documents.",
+          "row": null,
+          "values": [
+            "https://greaterseacoasthealth.org/wp-content/uploads/2025/03/Screenshot-2025-03-31-140941.png",
+            "https://greaterseacoasthealth.org/wp-content/uploads/2026/05/SFS-table-updated-April26.webp"
+          ]
+        },
+        {
+          "oid": "019980",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-04-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/019980.json",
+      "cost_usd": 0.1645,
+      "headline": {
+        "medical": [
+          30,
+          60,
+          40,
+          20
+        ],
+        "lab": [
+          30,
+          60,
+          40,
+          20
+        ],
+        "behavioral": [
+          20,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          0,
+          60,
+          40,
+          20
+        ],
+        "dental": [
+          40,
+          50,
+          35,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "01E00025",
+      "organization": "Harbor Homes, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "01E00025",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "01E00025",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Slides B-D floor: cost never lower than the same service under Slide A flat fee",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/01E00025.json",
+      "cost_usd": 0.2612,
+      "headline": {
+        "medical": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "pharmacy": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "dental": [
+          50,
+          40,
+          30,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "01E01077",
+      "organization": "Mid-state Health Center",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.4323,
+      "headline": {}
+    },
+    {
+      "oid": "01E01297",
+      "organization": "White Mountain Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "01E01297",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Medical, Behavioral & Nutrition Visits",
+          "values": null
+        },
+        {
+          "oid": "01E01297",
+          "code": "primary_mismatch",
+          "message": "Disagree on whether this is the headline price (other).",
+          "row": "Non-provider Visits",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "oid": "01E01297",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-22 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "01E01297",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Level 5 (201%+) column: Medications Through 340b at $10 + cost (all other rows 'None' at that level)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/01E01297.json",
+      "cost_usd": 0.4068,
+      "headline": {
+        "medical": [
+          10,
+          25,
+          35,
+          50
+        ],
+        "behavioral": [
+          10,
+          25,
+          35,
+          50
+        ],
+        "other": [
+          10,
+          25,
+          35,
+          50
+        ],
+        "lab": [
+          80,
+          70,
+          60,
+          50
+        ],
+        "dental": [
+          80,
+          70,
+          60,
+          50
+        ],
+        "pharmacy": [
+          2,
+          4,
+          6,
+          8
+        ]
+      }
+    }
+  ]
+}

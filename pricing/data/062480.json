@@ -1,0 +1,52 @@
+{
+  "effective": "2026-03-09",
+  "fpg_year": 2026,
+  "tiers": [
+    {
+      "label": "A (100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (138%)",
+      "max_fpg": 138
+    },
+    {
+      "label": "C (150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "dental",
+      "item": "Flat Fee",
+      "type": "flat",
+      "amounts": [
+        40,
+        60,
+        80,
+        100
+      ],
+      "primary": true,
+      "note": "Above 200% FPL (Category E) patient pays 100% of fee",
+      "unit": "Flat fee; outside dental lab work (crowns, dentures) costs extra"
+    }
+  ],
+  "notes": "2026 Dental sliding fee scale, revised 03/02/26, effective 03/09/2026; board approval March 3, 2026. At or below 100% FPL, services from an outside dental laboratory such as base metal crowns and dentures are provided at cost in addition to the charge for office services. From 101% to 200% FPL, outside dental lab services (base metal crowns, dentures) are provided according to the Lab Services Sliding Fee Scale (not included in this document). Under HRSA guidelines there are no discounts above 200% FPL. Insured patients with out-of-pocket costs (co-insurance, deductibles) may be eligible for discounts. No one is denied services based on ability to pay. A pregnant woman counts as 2 family members, or more if a multiple pregnancy. Add $5,680 for each additional person. The >200% column prints 13,921 for a family of 1, which looks like a typo for 31,921.",
+  "oid": "062480",
+  "organization": "Catahoula Parish Hospital District #2",
+  "status": "verified",
+  "source_url": "https://cdn.prod.website-files.com/69c0d78ec48d97740b757af8/6a22ff76df6295af0ce022e0_SFD%20FY%202026%20DENTAL.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2502b1034bbbd5d869e23e717b999e44bf7b392182e90b89a6b326d5e758f094",
+  "found_on": "https://www.cphd2.org",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/LA-verify.json"
+}

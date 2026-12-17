@@ -1,0 +1,115 @@
+{
+  "effective": "2026-06-23",
+  "fpg_year": 2026,
+  "source_page": 5,
+  "tiers": [
+    {
+      "label": "Level 1",
+      "max_fpg": 100
+    },
+    {
+      "label": "Level 2",
+      "max_fpg": 135
+    },
+    {
+      "label": "Level 3",
+      "max_fpg": 166
+    },
+    {
+      "label": "Level 4",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Sliding Fee Discount Schedule",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "primary": true,
+      "note": "Fee includes eligible immunizations, injectable drugs, and DME if provided during the office visit; eligible lab services ordered on the date of service are included; eligible radiological services completed within five business days of a face-to-face visit initiating the order are included.",
+      "unit": "per visit; includes eligible labs, immunizations and injections that day"
+    },
+    {
+      "service": "vision",
+      "item": "Optometry Sliding Fee Discount Schedule",
+      "type": "flat",
+      "amounts": [
+        20,
+        30,
+        40,
+        50
+      ],
+      "primary": true,
+      "note": "Sliding fee discount does not cover glasses and contact lenses, which are separately billed to the patient.",
+      "unit": "per visit; glasses and contact lenses billed separately"
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health Sliding Fee Discount Schedule",
+      "type": "flat",
+      "amounts": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "primary": true,
+      "note": "Level 1: $0 No Charge.",
+      "unit": "per visit"
+    },
+    {
+      "service": "dental",
+      "item": "Dental Sliding Fee Discount Schedule",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        75,
+        50,
+        25
+      ],
+      "primary": true,
+      "note": "Patients under Level 2, 3, and 4 pay the dental charge reduced by the discount or the nominal amount ($40), whichever is greater. Level 2 cell is printed as \"$75% Discount\".",
+      "unit": "$40 flat at lowest level; other levels get % off the charge, minimum $40; dentures, crowns etc. priced separately"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Sliding Fee Discount Schedule - Medication Fee",
+      "type": "cost_plus",
+      "amounts": [
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "primary": true,
+      "note": "Medication fee is AAC (Actual Acquisition Cost) + Nominal Fee.",
+      "unit": "nominal fee per prescription plus the drug's actual acquisition cost"
+    }
+  ],
+  "notes": "Page 5-6 of CBHA Sliding Fee Discount Policy (Affordable Care Plan, ACP Levels 1-4); above 200% FPL no discount. Income limits by household size taken from the combined document Annual-Income-2026.2).pdf (https://www.cbha.org/documents/Annual-Income-2026.2).pdf). All fees are eligible for CBHA's prompt pay discount of 20% if paid at the time of the visit. All levels are subject to the lesser of the Full Fee Schedule Charge or the qualifying Sliding Fee Discount. Supplies and equipment (e.g. dentures, crowns, bleach kits, medication) may be charged on a different schedule of discounts, discussed with the patient and agreed in a signed treatment plan. No effective date printed; date used is the policy Approval Date (June 23, 2026); next review February 2027.",
+  "oid": "100460",
+  "organization": "Columbia Basin Health Association",
+  "status": "verified",
+  "source_url": "https://www.cbha.org/documents/Affordable-Care-Plan.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "7b62defdbebdb7b6eedb5a89b4d190e11a40d400f770df6a890d60e8534d3daf",
+  "found_on": "https://www.cbha.org/for-patients-visitors/benefits/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WA-verify.json"
+}

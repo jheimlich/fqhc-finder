@@ -1,0 +1,67 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "000 - 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101 - 150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151 - 185%",
+      "max_fpg": 185
+    },
+    {
+      "label": "186 - 200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Health Center Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        15,
+        25
+      ],
+      "unit": "per visit; hospital labs and outside services not covered",
+      "primary": true,
+      "note": "Nominal fee"
+    },
+    {
+      "service": "behavioral",
+      "item": "Health Center Visit",
+      "type": "flat",
+      "amounts": [
+        0,
+        5,
+        15,
+        25
+      ],
+      "unit": "per visit; hospital labs and outside services not covered",
+      "primary": true,
+      "note": "Nominal fee; application states the discount applies to HRSA-approved medical and behavioral services"
+    }
+  ],
+  "notes": "Schedule titled 'Federal Government Assistance - Sliding Fee Scale 2025 - 2026' but income limits match 2026 poverty guidelines ($15,960 for 1 person). Over 200% FPG: NOT Eligible. Per the Sliding Fee Discount Program Application (combined, https://healthfirstfamily.org/wp-content/uploads/2026/06/Application-for-Sliding-Fee-Discount-with-contact.pdf): the discount provides adjusted fees on HRSA-approved medical and behavioral services at HealthFirst facilities; it does not cover outside services, and excludes hospital labs and DOT exams. The discount can be approved for 90 days retroactive.",
+  "oid": "014060",
+  "organization": "Healthfirst Family Care Center, Inc.",
+  "status": "verified",
+  "source_url": "https://healthfirstfamily.org/wp-content/uploads/2026/06/2026-2027-Sliding-Fee-Schedule.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5636d0b0a357a69203da4afb531d1e0e0a7c9c2727747d136d77d08e9366fc5b",
+  "found_on": "https://healthfirstfamily.org/for-patients/financial-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NH-verify.json"
+}

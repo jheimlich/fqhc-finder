@@ -1,0 +1,60 @@
+{
+  "state": "MS",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-MS.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "042430"
+    ]
+  },
+  "results": {
+    "040760": {
+      "oid": "040760",
+      "organization": "G.a. Carmichael Family Health Center, Inc",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "The medical, dental and pharmacy PDFs all carry the same printed validity period: \"03/01/2024 to 02-29-2025 Annual Income Thresholds\". All three use the 2024 HHS Poverty Guidelines. February 29, 2025 doesn't exist (2025 isn't a leap year), so I've recorded the end date as 2025-02-28, the last real day of that month. Either way it passed long before today (2026-12-16), so standing rule R1 applies: expired, re-check next sweep.\n\nFor the next draft, I checked the numbers against the source:\n- **Tier bounds:** The limits for 100%, 125%, 150%, 175% and 200% match the 2024 guidelines (e.g. $15,060, $18,825, $22,590, $26,355 and $30,120 for a household of 1).\n- **Medical:** Slide A is $40 nominal. Slides B–E are \"Greater of $41/$42/$43/$44 or 20/40/60/80%\". The draft treats those percents as what the patient pays (stored as 80/60/40/20% discounts), which is plausible but the sheet doesn't say so.\n- **Dental headline:** Slide A is $50 nominal, then $51–$54 minimums.\n- **Pharmacy:** Dispensing fee of $5/$7/$9/$11/$15, plus the cost of the medication.\n- **Problems a re-extraction should fix:**\n  - The Title X row is a family-planning program row.\n  - The headline rows have no `unit` text, even though every level from B to E has a dollar minimum (\"greater of\") that patients need to see.\n  - The pharmacy `unit` should say the cost of the medication is extra.\n  - The Ryan White columns are program-only and were correctly left out.\n\nThe center's site (gacfhc.org, financial-programs page) may already have a 2025-26 or 2026 schedule.",
+      "triage": ".cache/pricing/triage_MS/040760.md",
+      "cost_usd": 0.1294,
+      "checked": "2026-12-16",
+      "reason": "Expired: all three schedules print \"03/01/2024 to 02-29-2025\", and that end date has passed. Re-check next sweep.",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "ed5cb710b91b2b8df492133b321df7f6c5a677de2c232bff0507515784631447"
+    },
+    "040780": {
+      "oid": "040780",
+      "organization": "Delta Health Center, Inc.",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "I read all 10 pages of the PDF (pdftotext). It is a board-approved update (approved Jan 26, 2023) to Delta Health Center's general sliding fee scale. It is effective 03/01/2023, uses the 2023 HHS poverty guidelines, and prints no end date. Today is 2026-12-16, so the effective date is about 3 years 9 months old, which is past the 3-year limit in R2. The document is also framed as a board report, not a patient-facing schedule.\n\nThe transcription itself matches the source:\n- Income levels are A ≤100%, B 100.01–138%, C 138.01–175%, D 175.01–200%. The family-size-4 dollar limits are $30,000, $41,400, $52,500 and $60,000.\n- The amounts all match: medical/behavioral 25/26/27/28, preventive dental 25/26/27/28, lab 12/13/14/15 per test, X-ray 45/46/47/48 per x-ray, additional dental 40/41/42/43, procedures in clinic 50/51/52/53, physician hospital delivery and surgery 50/51/52/53, pharmacy 5.50/5.60/5.70/5.80 + acquisition cost, and 5.90 above 200%.\n\nIf a newer version is ever published under the same layout, the units would need fixing, because notes are never shown to patients:\n- Levels B–D are 'greater of copay or 15/20/25% of charges', so the dollar amounts are minimums.\n- Additional dental adds the acquisition cost of lab supplies.\n- Pharmacy adds the acquisition cost.\nOn this draft those units just say 'per visit' or similar, without these conditions.\n\nNext sweep: check deltahealthcenter.org/patient-payment/ for a newer schedule.",
+      "triage": ".cache/pricing/triage_MS/040780.md",
+      "cost_usd": 0.2168,
+      "checked": "2026-12-16",
+      "reason": "Stale; re-check next sweep. Effective 2023-03-01 on 2023 poverty guidelines, more than 3 years old with no printed end date (R2).",
+      "ask": "",
+      "verdict": "REJECT",
+      "draft_sha": "91cd978849d837083e5daa80c146513adb0f3b08afdf0b36289ea0977a9c0163"
+    },
+    "042430": {
+      "oid": "042430",
+      "organization": "Coastal Family Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[5] Pharmacy Dispense Fee (Note 2): unit \"dispensing fee per prescription, plus the cost of the medication\"",
+        "fees[2] Optometry Fee Per Visit (Note 1): unit \"per visit; frames and lenses cost extra\""
+      ],
+      "notes": "Source is a one-page PDF: Coastal Family Health Center's general sliding fee scale (Appendix D), effective 04/01/2026, based on the 2026 FPG. No end date is printed, so it is current. Tiers A–E (≤100, 125, 150, 200, 250%) match. The household dollar limits fit those percentages (for example, 1 person: $15,960 / $19,950 / $23,940 / $31,920 / $39,900). The tier_bounds flag is a false alarm: the schedule really does have a Category E for 200–250%. All 10 rows match the source cell by cell. Category E is printed as NO DISCOUNT for every service except two: pharmacy ($15, the same as the full fee) and family planning ($100). So E is correctly left blank elsewhere. Family planning's $0 at Category A is printed as $0, and the row is not a headline. The 'omitted' $15 in the >250% column is the no-discount column and needs no row. The row_missing flags are differences between the two transcriptions; the final draft has every row. Fixes: Note 2 (the dispense fee is in addition to the medication cost) and Note 1 (frames and lenses cost extra) are now in the headline units. Not added to any unit: a general line, 'For visits with total charges of $40 or less, no discounts will be applied.' It does not raise what a patient pays above the listed fees, so it was left out of the units.",
+      "triage": ".cache/pricing/triage_MS/042430.md",
+      "cost_usd": 0.1092,
+      "checked": "2026-12-16",
+      "reason": "All amounts, tiers and dates match the source. Added the printed extra-cost conditions to the units of the pharmacy and optometry headline rows.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "8ff5e9d3ee6a2617089d286603df1a2665107b03140d7d75babd1f1eb120e563"
+    }
+  }
+}

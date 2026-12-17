@@ -1,0 +1,667 @@
+{
+  "scope": "GA",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "oid": "040390",
+      "organization": "Medlink Georgia, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040400",
+      "organization": "Southside Medical Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "040410",
+      "organization": "Family Health Centers of Georgia, Inc., the",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.3941,
+      "headline": {}
+    },
+    {
+      "oid": "040490",
+      "organization": "Curtis V Cooper Primary Health Care Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.8988,
+      "headline": {}
+    },
+    {
+      "oid": "042010",
+      "organization": "Saint Joseph's Mercy Care Services, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "042010",
+          "code": "tier_mismatch",
+          "message": "The income tiers (% of poverty level) differ.",
+          "row": null,
+          "values": [
+            [
+              100,
+              133,
+              166,
+              200,
+              249,
+              300
+            ],
+            [
+              100,
+              133,
+              166,
+              200,
+              250,
+              300
+            ]
+          ]
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "BEHAVIORAL HEALTH Payment Amount: Office Visit & \"Other\" Charges",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Office Visit & \"Other\" Charges",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "DENTAL Restorative (Fillings, Exactions, etc) Payment Amount: Office Visit & \"Other\" Charges",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Office Visit & \"Other\" Charges (Dental Restorative: Fillings, Extractions, etc)",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Office Visit & \"Other\" Charges (Preventative Dental: Cleanings, X-Ray, Visits)",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Preventative Dental (Cleanings, X-Ray, Visits) Payment Amount: Office Visit & \"Other\" Charges",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Office Visit & \"Other\" Charges",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Primary Care Payment Amount: Office Visit & \"Other\" Charges",
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "fpg_year_behind",
+          "message": "Uses 2022 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "fpg_income_mismatch",
+          "message": "No 2022 poverty guidelines in pricing/fpg.json to check against.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "042010",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 166, 200, 249, 300]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            166,
+            200,
+            249,
+            300
+          ]
+        },
+        {
+          "oid": "042010",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Per-visit minimum fees ('or $X/Visit, whichever is more') for Levels II-III are kept only in row notes, not as structured amounts; Ryan White annual payment limitation table (Level I 0, Level II 5%, Level III 7%, Level IV 10% of income) and eligible counties list; Medication price list referenced but not provided",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/042010.json",
+      "cost_usd": 0.3468,
+      "headline": {
+        "medical": [
+          35,
+          80,
+          75,
+          70,
+          50,
+          25
+        ],
+        "dental": [
+          35,
+          80,
+          75,
+          70,
+          50,
+          25
+        ],
+        "behavioral": [
+          95,
+          90,
+          85,
+          80,
+          70,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "042110",
+      "organization": "Georgia Mountains Health Services Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1849,
+      "headline": {}
+    },
+    {
+      "oid": "0421720",
+      "organization": "Oconee Valley Healthcare, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.5344,
+      "headline": {}
+    },
+    {
+      "oid": "043340",
+      "organization": "Careconnect Health, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0438590",
+      "organization": "Neighborhood Improvement Project, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044150",
+      "organization": "Albany Area Primary Health Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0443690",
+      "organization": "Primary Care of Southwest Georgia, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "044790",
+      "organization": "Primary Health Care Center of Dade, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045180",
+      "organization": "Community Health Care Systems, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0452110",
+      "organization": "First Choice Primary Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "045260",
+      "organization": "Palmetto Health Council Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.248,
+      "headline": {}
+    },
+    {
+      "oid": "0452920",
+      "organization": "Diversity Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "046900",
+      "organization": "Medcura Health Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "047430",
+      "organization": "Georgia Highlands Medical Service Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "047990",
+      "organization": "South Central Primary Care Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048080",
+      "organization": "Mckinney Medical Center Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1261,
+      "headline": {}
+    },
+    {
+      "oid": "048130",
+      "organization": "Valley Healthcare System Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "048270",
+      "organization": "Department of Community Health Georgia",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "049010",
+      "organization": "East Ga Healthcare Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00341",
+      "organization": "Tri-med Family Care, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E00480",
+      "organization": "Athens Model Neighborhood Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "Medical and Behavioral Health Services visit",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Sliding Fee Scale for Medical and Behavioral Health Services",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Crowns, Flippers, Partials, Dentures (Plus Lab Fee)",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Extractions, Fillings, Sealants",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Extractions (per tooth), Fillings (per tooth), Sealents (per tooth)",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Oral Evaluation and Evaluation with Prohys/Other Services not Listed in a Separate Table",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Oral Evaluation and Evaluation with Prophy/Other Services not Listed in a Separate Table",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Root Canals (per canal)",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "Scaling & Root Planing (per Quad)/Root Canals (per canal)/Crowns, Flippers, Partials, Dentures (Plus Lab Fee)",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Scaling & Root Planing (per Quad)",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "X-Rays (per x-ray) & Nitrous, Silver Diamine Flouride",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "X-Rays (per x-ray) & Nitrous, Silver Diamine Fluoride",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical and Behavioral Health Services visit",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Sliding Fee Scale for Medical and Behavioral Health Services",
+          "values": null
+        },
+        {
+          "oid": "04E00480",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Oral Evaluation and Evaluation with Prohys/Other Services not Listed in a Separate Table",
+          "values": [
+            50,
+            65,
+            80,
+            95,
+            125
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/04E00480.json",
+      "cost_usd": 0.2281,
+      "headline": {
+        "medical": [
+          25,
+          40,
+          55,
+          70,
+          85
+        ],
+        "behavioral": [
+          25,
+          40,
+          55,
+          70,
+          85
+        ],
+        "dental": [
+          50,
+          65,
+          80,
+          95,
+          125
+        ]
+      }
+    },
+    {
+      "oid": "04E00516",
+      "organization": "Christ Community Health Services Augusta, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01031",
+      "organization": "J.C. Lewis Primary Healthcare Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01034",
+      "organization": "Four Corners Primary Care Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01055",
+      "organization": "Good Samaritan Health Center of Cobb, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01061",
+      "organization": "Health Education, Assessment and Leadership, Inc. (\"h.e.a.l.,inc.\")",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01070",
+      "organization": "Center for Pan Asian Community Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01082",
+      "organization": "Coastal Community Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "04E01150",
+      "organization": "Good Samaritan Health & Wellness Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01150",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-23 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "04E01150",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Page 3 Family Planning Services - Title X schedule (separate program with 6 columns up to 250% FPL): $0 nominal, $30, $35, $40, $45 (201-250%), full charge 251%+; Pharmacy full charge tier (201% & over) Price + $5 recorded only in note; Full-charge (201%+) dollar amounts for dental and MAT rows recorded only in notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01150.json",
+      "cost_usd": 0.3225,
+      "headline": {
+        "medical": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "vision": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ],
+        "dental": [
+          40,
+          50,
+          60,
+          70
+        ],
+        "pharmacy": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "oid": "04E01171",
+      "organization": "Recovery Consultants of Atlanta, Incorporated",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "04E01171",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/04E01171.json",
+      "cost_usd": 0.1487,
+      "headline": {
+        "medical": [
+          10,
+          80,
+          60,
+          40,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "04E01321",
+      "organization": "Southwest Georgia Healthcare Clinics Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2432,
+      "headline": {}
+    },
+    {
+      "oid": "04E01501",
+      "organization": "Ethne Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

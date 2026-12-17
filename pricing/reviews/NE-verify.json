@@ -1,0 +1,63 @@
+{
+  "state": "NE",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-NE.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "076290",
+      "07E01086"
+    ]
+  },
+  "results": {
+    "076290": {
+      "oid": "076290",
+      "organization": "Oneworld Community Health Centers Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[0] Medical: unit \"copay per visit; tests, treatment and other services may cost extra\"",
+        "fees[3] Adult: unit \"% off charges; 0–100% FPG pays a nominal fee per procedure ($25–$110); tests and other services may cost extra\""
+      ],
+      "notes": "I checked the draft against the cached HTML page. The schedule is printed as HTML tables, and every number matches.\n\n- **Medical and Quick Sick:** Medical is $40/50/55/60/65 and Quick Sick Clinic is $60/70/75/80/85, which matches.\n- **Dental percentages:** Child is 70/65/60, Adult 40/30/20 and Adult Periodontal 60/55/50. The page prints them under \"Copay Amounts\". They get smaller as income goes up, so they must be discounts, which fits the draft's percent_discount type. The page prints one 151–200% dental band, and the draft repeats it in both the 151–175% and 176–200% levels. That is correct.\n- **Dental nominal fees (per procedure, 0–100% FPG only):** Diagnostic $55, Preventive $25, Hygiene $55, Advanced Periodontal $85, Restorative $90, Oral Surgery $75, Emergency $110. All match.\n- **Income limits:** 100/125/150/175/200% are printed directly, with monthly income limits for a family of 4 ($2,750 at 100% up to $5,500 at 200%).\n- **Dates:** No effective or end date is printed, so `expires` is blank. The page was last modified on 2026-12-15, which supports the effective date and the 2026 poverty-guideline year. It is current, so R2 does not apply.\n- **Whose schedule:** This is the center's general schedule. A footnote says Title X/reproductive health and Region 6 patients use a different scale, so R3 does not apply.\n\nFixes:\n- **Medical headline (row 0):** I added the printed footnote that tests and treatment may cost extra to the unit.\n- **Adult dental headline (row 3):** The draft already leaves 0–100% blank. I named the per-procedure nominal fee in the unit so patients aren't left with only \"ask the center\".\n\nFor the reviewer: the medical table is titled \"Medical & Behavioral Services\", but it has no separate behavioral health price. The FAQ says dental and behavioral health costs depend on the visit, so patients must see a financial advocate. Households larger than 4 also need an advocate appointment.",
+      "triage": ".cache/pricing/triage_NE/076290.md",
+      "cost_usd": 0.4726,
+      "checked": "2026-12-16",
+      "reason": "All amounts and bounds match the source. Added units for the extra-fee footnotes and for the dental nominal fee at 0–100%.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "0418b42964ddfcdd14328c1b04af84b94f9d503be0a1cd173eec31bb04acb64d"
+    },
+    "078170": {
+      "oid": "078170",
+      "organization": "Bluestem Health",
+      "autofixes": [],
+      "fixes": [],
+      "notes": "Checked against the cached HTML (lines 507-529). Medical table: E&M 50/100/140/150/160, BH 25/40/50/60/70, Depo 30/60/70/80/90, Kyleena 700/1000/1050/1100/1200, Liletta 100/150/200/300/400, Mirena 700/1000/1050/1100/1200, Nexplanon 450/700/800/900/1000, Surgical 150/300/400/500/600. Dental: all 11 rows match exactly. Service categories and the three headline rows (E&M, BH, Adult Preventative Bundle) are reasonable. No nominal/$0 problems, all rows go up in order, and there's only one copy of each table. The high headline prices are real printed fees. Date: both tables say 'Updated July 2026', and a linked post says 'updated fee schedules effective July 2026', so 2026-07-01 is reasonable. No end date is printed. This is the center's own general schedule, not a special program's scale. The only blocker is R4: the levels have no printed income ranges. Only the overall 200% FPL ceiling is stated, so tier max_fpg 100/125/150/175 are made up and must not be published. Once the center gives the ranges, the draft can be approved as is.",
+      "triage": ".cache/pricing/triage_NE/078170.md",
+      "cost_usd": 0.5072,
+      "checked": "2026-12-16",
+      "reason": "All 19 fee rows match the source, but the page never gives the FPL range for Levels 0-3; the draft's bounds are placeholders.",
+      "ask": "The income (FPL %) range for each sliding fee Level 0, 1, 2, 3 and 4. The page only says patients at or below 200% FPL qualify. Also ask which year's poverty guidelines the July 2026 schedule uses.",
+      "verdict": "CONTACT",
+      "draft_sha": "be4210cc48af68620fd035936587128179e1f56d0ccc3b44cd5053d978bf7c85"
+    },
+    "07E01086": {
+      "oid": "07E01086",
+      "organization": "Heartland Health Center Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Dental Fee (Based on Procedure): unit \"% off the dental fee. The page prints what you pay: 40%, 55%, 70%, 85% of the fee. At or below 100% FPG the fee is 'based on procedure' (ask the center).\""
+      ],
+      "notes": "I checked the draft against the Finance page table (Sliding Fee Program Chart, family of four).\n\n**Income levels**\n- Slide 1: 1–100% FPG, $0–$33,000.\n- Slide 2: 101–125%.\n- Slide 3: 126–150%.\n- Slide 4: 151–175%.\n- Slide 5: 176–200%, up to $66,000.\n- Full fee: 201% and above.\n- All tier bounds in the draft match.\n\n**Medical and behavioral fees**\n- The page has a single \"Medical and Behavioral Nominal Fee\" column: $35 / $50 / $55 / $60 / $65.\n- Filing it under both medical and behavioral is right, and both rows match.\n- No minimums, lab or supply extras, or new-vs-established conditions are printed.\n\n**Dental fees**\n- The column is \"Dental Fee (Based on Procedure)\". It prints \"Based on Procedure\" for Slide 1, then 40% / 55% / 70% / 85% for Slides 2–5.\n- These percentages rise with income, so they must be the share of the fee the patient pays, not the discount.\n- The draft's percent-off values (60 / 45 / 30 / 15) are those numbers subtracted from 100, which is correct. Slide 1 is correctly left blank.\n- I added a unit so patients see the printed pay-percentages and know to ask the center about Slide 1.\n\n**Date and year**\n- No effective or end date is printed, so `expires` is \"\".\n- The draft's 2026-03-23 date is the page's article:modified_time.\n- $33,000 for a family of four at 100% matches the 2026 poverty guideline, so fpg_year 2026 is fine. Both are within 3 years, so the schedule is current under R2.\n\n**Whose schedule this is**\n- This is the center's own general sliding fee schedule, open to insured and uninsured patients. It is not a Title X, Ryan White or county program scale.",
+      "triage": ".cache/pricing/triage_NE/07E01086.md",
+      "cost_usd": 0.5086,
+      "checked": "2026-12-16",
+      "reason": "Tiers and medical/behavioral fees match. Dental percentages converted correctly; added a unit explaining them and the blank Slide 1.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "8441d2c9b3a83e4c910f00878aea371e8c1b011f24d5a870bb138ca925cc19f8"
+    }
+  }
+}

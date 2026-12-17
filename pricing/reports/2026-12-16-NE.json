@@ -1,0 +1,199 @@
+{
+  "scope": "NE",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "072110",
+      "organization": "Charles DREW Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "073080",
+      "organization": "Community Action Partnership of Western Nebraska",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "076290",
+      "organization": "Oneworld Community Health Centers Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "076290",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-12-15 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "076290",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Medical table is titled 'Medical & Behavioral Services' but only a 'Medical' copay column is printed; no separate behavioral health amount captured; Dental table uses a single 151–200% band; its values were repeated in the 151–175% and 176–200% tiers",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/076290.json",
+      "cost_usd": 1.0668,
+      "headline": {
+        "medical": [
+          40,
+          50,
+          55,
+          60,
+          65
+        ],
+        "dental": [
+          null,
+          40,
+          30,
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "oid": "078030",
+      "organization": "East Central District Health Department",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "078170",
+      "organization": "Bluestem Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "078170",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-07-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "078170",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical E&M Visit",
+          "values": [
+            50,
+            100,
+            140,
+            150,
+            160
+          ]
+        },
+        {
+          "oid": "078170",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Adult Preventative Bundle",
+          "values": [
+            90,
+            138,
+            161,
+            184,
+            230
+          ]
+        },
+        {
+          "oid": "078170",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: FPG percentage bounds for Levels 0-3 not printed (only overall 200% FPL limit stated); tier max_fpg values 100/125/150/175 are placeholders, not from the document; FPG year not printed; 2026 assumed from 'Updated July 2026'",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/078170.json",
+      "cost_usd": 1.6925,
+      "headline": {
+        "medical": [
+          50,
+          100,
+          140,
+          150,
+          160
+        ],
+        "behavioral": [
+          25,
+          40,
+          50,
+          60,
+          70
+        ],
+        "dental": [
+          90,
+          138,
+          161,
+          184,
+          230
+        ]
+      }
+    },
+    {
+      "oid": "07E00059",
+      "organization": "Midtown Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "07E01086",
+      "organization": "Heartland Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "07E01086",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-23 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "07E01086",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental Slide 1 (0-100% FPG) is printed as 'Based on Procedure' with no amount or percent",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/07E01086.json",
+      "cost_usd": 0.98,
+      "headline": {
+        "medical": [
+          35,
+          50,
+          55,
+          60,
+          65
+        ],
+        "behavioral": [
+          35,
+          50,
+          55,
+          60,
+          65
+        ],
+        "dental": [
+          null,
+          60,
+          45,
+          30,
+          15
+        ]
+      }
+    }
+  ]
+}

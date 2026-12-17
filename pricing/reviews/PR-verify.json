@@ -1,0 +1,50 @@
+{
+  "state": "PR",
+  "date": "2026-12-16",
+  "model": "opus",
+  "report": "pricing/reports/2026-12-16-PR.json",
+  "published": {
+    "date": "2026-12-17",
+    "by": "jheimlich",
+    "approved": [
+      "020700",
+      "020910"
+    ]
+  },
+  "results": {
+    "020700": {
+      "oid": "020700",
+      "organization": "HPM Foundation, Inc",
+      "autofixes": [],
+      "fixes": [
+        "fees[1] Farmacia: unit \"340B drug cost plus this fee, per prescription\""
+      ],
+      "notes": "The PDF's text layer holds only the intro paragraph; the table is an image. I read it from a 130 dpi render saved at /tmp/020700p-1.png. I couldn't save it under .cache/pricing/triage_PR/pages because creating that folder needs approval.\n\nTiers: 100%, 101-125%, 126-150%, 151-175% and 176-200%, plus 201%+, which pays 100%. The dollar limits match 2024 FPG: $15,060 for 1 person is 100%, and $30,120 is 200%. Bounds 100/125/150/175/200 are correct.\n\nMedical row: the 100% level prints a nominal fee of $2.00, so the flat $2 is correct. The other levels print 'Paga (Paid)' 20%, 40%, 60% and 80%. Those are the patient's share, so as percent_discount the draft's 80/60/40/20 is right. No conditions are printed.\n\nPharmacy row: 'Costo Medicamento (340B) + $1.00 / $2.00 / $3.00 / $4.00 / $5.00 (por receta)', which matches amounts 1–5 as cost_plus. The old unit read only 'per prescription', so patients could take the dollar amount as the whole price; the new unit says the drug cost is added. The 201%+ level (ACP $7.50 + actual cost) is above the schedule and stays in the note only.\n\nThe two transcriptions only disagreed on whether to include the pharmacy row, and the row is plainly in the source.\n\nDates: the schedule is based on the 2024 poverty guidelines, citing an HHS notice dated 01/27/2024. No effective date or end date is printed, so expires is blank. The draft uses 2024-01-27 as its date. The 2024 FPG year is within 3 years, so under R2 it is publishable with the 'may be out of date' label.\n\nThis is HealthProMed's own general sliding fee schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_PR/020700.md",
+      "cost_usd": 0.1511,
+      "checked": "2026-12-16",
+      "reason": "All numbers match the 2024 schedule. The pharmacy unit now says the $1–$5 fee is added to the 340B drug cost.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "ad14e88262d688f715c56305158b0556e9e957085fcc38912397cbf469bef037"
+    },
+    "020910": {
+      "oid": "020910",
+      "organization": "Camuy Health Services",
+      "autofixes": [],
+      "fixes": [
+        "fees[2] Nominal Charge for every Dental services: unit \"at 100% and below: $10 nominal charge plus $3 for every dental service\"",
+        "fees[3] Nominal Charge for every drug prescribed: unit \"per drug prescribed; above 100% FPG, minimum $1 if the discounted charge is under $1\"",
+        "fees[4] Nominal Charge for every laboratory, X r: unit \"per lab, X-ray or immunization service; above 100% FPG, minimum $1 if the discounted charge is under $1\""
+      ],
+      "notes": "I read the source image, the 2026 Sliding Fee Discount Schedule from Camuy Health Services.\n\n**Tier bounds:** These are 100% and below, 101–150%, 151–175%, 176–200%, and 201% and over (which pays 100%). For one person the dollar limits are $15,960 / $23,940 / $27,930 / $31,920, which match the 2026 poverty guideline. The draft's tier maxes of 100/150/175/200 are correct.\n\n**Amounts:** In the 101–200% levels, patients pay 30%, 50% and 75% of the charge. That equals the draft's 70%, 50% and 25% off, which is correct. The nominal charges at 100% and below come from Note 2 and match the draft: medical $10, emergency room $20, dental $10, each drug $1, and each lab, X-ray or immunization service $1. The service each row is filed under and the headline rows are right.\n\n**Fixes:**\n- **Dental:** The source says \"$10.00 Nominal Charge and 3.00 for every Dental services\". Showing only $10 understates the cost, so I added a unit that explains the extra $3 per service.\n- **Pharmacy and lab:** Note 3 sets a $1 minimum above 100% when the discounted charge would be under $1. I added that to their units.\n\n**Other checks:**\n- Immunizations are included in the lab row, so no separate row is needed.\n- Note 1 says $5,500 per additional family member, but the table prints $5,680. This only affects household-size income limits, not any price shown, so no fix is needed.\n- The only date printed is the approval date, 2/23/2026, which the draft uses as its effective date. Poverty-guideline year is 2026.\n- There's no printed end date, so the schedule isn't expired.\n- This is the center's general schedule, not a special program's scale.",
+      "triage": ".cache/pricing/triage_PR/020910.md",
+      "cost_usd": 0.0927,
+      "checked": "2026-12-16",
+      "reason": "Numbers and bounds match the source. Added units for the dental $3-per-service add-on and the $1 minimum on pharmacy and lab above 100%.",
+      "ask": "",
+      "verdict": "FIXED",
+      "draft_sha": "1d6405fc9bf3ac3f5330b2ae9587e68c74f497151585225c7fa175c547f6f7f5"
+    }
+  }
+}

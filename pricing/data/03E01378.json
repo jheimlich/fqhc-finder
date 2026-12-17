@@ -1,0 +1,99 @@
+{
+  "effective": "2026-10-26",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Plan 1 (0–100% FPG)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Plan 2 (101–138% FPG)",
+      "max_fpg": 138
+    },
+    {
+      "label": "Plan 3 (139–150% FPG)",
+      "max_fpg": 150
+    },
+    {
+      "label": "Plan 4 (151–200% FPG)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical / Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical / Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        40,
+        30,
+        20
+      ],
+      "note": "Plan 1: $50 nominal charge; Plans 2–4: % off each service",
+      "primary": true,
+      "unit": "Plan 1: $50 nominal charge; Plans 2–4: % off each service"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "cost_plus",
+      "amounts": [
+        5,
+        7,
+        8,
+        9
+      ],
+      "note": "Prescription cost + $X",
+      "primary": true,
+      "unit": "prescription cost + amount shown"
+    }
+  ],
+  "notes": "No one will be denied services because of inability to pay. Discounts depend on household size and income; all patients may apply. Plan 5 (over 200% FPG): no discount. Combined with second image (https://le-cdn.hibuwebsites.com/3055645655094d51870ebf87bf1b618c/dms3rep/multi/opt/Screenshot+2026-10-26+155823-1920w.png), the annual household income ranges table by household size (1–8 persons; larger households ask staff). No effective date printed; date taken from the screenshot file name.",
+  "oid": "03E01378",
+  "organization": "Logan-mingo Area Mental Health, Inc",
+  "status": "verified",
+  "source_url": "https://le-cdn.hibuwebsites.com/3055645655094d51870ebf87bf1b618c/dms3rep/multi/opt/Screenshot+2026-10-26+155658-1920w.png",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "9cc395450ce9cde84588bb68a8a92b9396ae304db06e5ed96966712c76532142",
+  "found_on": "https://www.mlih.org/insurance-and-payment",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WV-verify.json"
+}

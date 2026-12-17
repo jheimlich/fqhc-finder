@@ -1,0 +1,507 @@
+{
+  "scope": "VA",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "030700",
+      "organization": "Central Virginia Health Services, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2257,
+      "headline": {}
+    },
+    {
+      "oid": "030720",
+      "organization": "Eastern Shore Rural Health System, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "030740",
+      "organization": "St. Charles Health Council, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0310560",
+      "organization": "Johnson Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0310600",
+      "organization": "Neighborhood Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031230",
+      "organization": "Clinch River Health Services Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "031230",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/031230.json",
+      "cost_usd": 0.1415,
+      "headline": {
+        "medical": [
+          25,
+          35,
+          45,
+          55
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          50,
+          60,
+          70,
+          80
+        ]
+      }
+    },
+    {
+      "oid": "0315250",
+      "organization": "Piedmont Access To Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031720",
+      "organization": "Daily Planet, Incorporated",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "031720",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031760",
+      "organization": "Stony Creek Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "031810",
+      "organization": "Southwest Virginia Community Health",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2264,
+      "headline": {}
+    },
+    {
+      "oid": "032240",
+      "organization": "Peninsula Institute for Community Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0322430",
+      "organization": "Martinsville Henry County Coalition for Health and Wellness",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0322430",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0322430.json",
+      "cost_usd": 0.2545,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          30,
+          40
+        ]
+      }
+    },
+    {
+      "oid": "032650",
+      "organization": "Bland County Medical Clinic, Inc.",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "032650",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "032840",
+      "organization": "Horizon Health Services Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "033230",
+      "organization": "Tri-area Community Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "034050",
+      "organization": "Blue Ridge Health Center Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2879,
+      "headline": {}
+    },
+    {
+      "oid": "034100",
+      "organization": "Portsmouth Community Health Center, Inc.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1201,
+      "headline": {}
+    },
+    {
+      "oid": "034180",
+      "organization": "Southern Dominion Health",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "037150",
+      "organization": "Capital Area Health Network",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "037480",
+      "organization": "Kuumba Community Health & Wellness Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "038580",
+      "organization": "Highland Medical Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00049",
+      "organization": "Greater Prince William Area Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00050",
+      "organization": "Loudoun Community Health Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E00050",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Diagnostic Mammogram",
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Radiology: Diagnostic Mammogram",
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Radiology: Screening Mammogram",
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (other).",
+          "row": "Radiology: Ultrasounds",
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Screening Mammogram",
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (other).",
+          "row": "Ultrasounds",
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00050",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Slide E (over 200% FPL) pays in full; amounts due at date of service: $130 office visit for medical, dental and psychiatry, $75 for behavioral, $150 per imaging procedure for radiology, with the rest billed under agency financial policies",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E00050.json",
+      "cost_usd": 0.2821,
+      "headline": {
+        "medical": [
+          40,
+          50,
+          60,
+          70
+        ],
+        "dental": [
+          55,
+          75,
+          85,
+          95
+        ],
+        "behavioral": [
+          15,
+          20,
+          25,
+          30
+        ]
+      }
+    },
+    {
+      "oid": "03E00061",
+      "organization": "Harrisonburg Community Health Center, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E00061",
+          "code": "fpg_year_behind",
+          "message": "Uses 2025 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00061",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2025-02-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E00061",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Dental Fees per Visit - Basic Services",
+          "values": [
+            80,
+            90,
+            100,
+            110
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/03E00061.json",
+      "cost_usd": 0.1807,
+      "headline": {
+        "medical": [
+          15,
+          25,
+          35,
+          45
+        ],
+        "dental": [
+          80,
+          90,
+          100,
+          110
+        ],
+        "behavioral": [
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "03E00378",
+      "organization": "Rockbridge Area Free Clinic",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01039",
+      "organization": "Free Clinic of New River Valley Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01267",
+      "organization": "Community Access Network Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01267",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (lab).",
+          "row": "Lab work",
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (lab).",
+          "row": "Labs",
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Specialty medical visit",
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Specialty visit",
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Pharmacy / prescription",
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Prescription",
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-05-14 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "03E01267",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 101-200% FPL fees are printed only as ranges: primary care $0-$5, specialty $0-$10, behavioral $0-$10, dental $0-$10; Pharmacy: the FAQ says '$4 or up to 75% of the prescription cost', but the copay list says '$0 - $10' (conflicting); Labs: '$0 or up to 40% full fee', not tied to income levels; Fees for behavioral, dental, pharmacy and lab below 100% FPL are not stated explicitly",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01267.json",
+      "cost_usd": 0.5921,
+      "headline": {
+        "medical": [
+          0,
+          null
+        ],
+        "behavioral": [
+          null,
+          null
+        ],
+        "dental": [
+          null,
+          null
+        ],
+        "pharmacy": [
+          null,
+          null
+        ],
+        "lab": [
+          null,
+          null
+        ]
+      }
+    }
+  ]
+}

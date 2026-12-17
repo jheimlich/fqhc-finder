@@ -1,0 +1,304 @@
+{
+  "scope": "DC",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "0318420",
+      "organization": "Community of Hope Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0318420",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-11-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0318420",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 150, 175, 200, 250]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            150,
+            175,
+            200,
+            250
+          ]
+        }
+      ],
+      "draft_path": "pricing/drafts/0318420.json",
+      "cost_usd": 0.5779,
+      "headline": {
+        "medical": [
+          10,
+          25,
+          30,
+          35,
+          50
+        ],
+        "behavioral": [
+          10,
+          25,
+          30,
+          35,
+          50
+        ],
+        "pharmacy": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dental": [
+          25,
+          30,
+          35,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "036820",
+      "organization": "La Clinica del Pueblo, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "036820",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Medical Services, Including Psychiatry - General",
+          "values": null
+        },
+        {
+          "oid": "036820",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "Medical Services, Including Psychiatry",
+          "values": null
+        },
+        {
+          "oid": "036820",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Pharmacy - General",
+          "values": null
+        },
+        {
+          "oid": "036820",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Pharmacy",
+          "values": null
+        },
+        {
+          "oid": "036820",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Ryan White rows (medical $50-$90 A-E, $90 at F 201-250%; mental health $20-$40 A-E, $40 at F; pharmacy ACQ+$4-$8 A-E, ACQ+$9 at F and G) and RW threshold column up to 500% FPG - separate program; Title X rows (medical $0,$60,$70,$80,$90 A-E, $90 at F 201-250%; pharmacy $0, ACQ+$5-$8 A-E, ACQ+$9 at F) - separate program; Full fee deposit amounts: $140 medical, $90 individual BH/SUD, $40 group sessions collected at time of service (levels F-H general)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/036820.json",
+      "cost_usd": 0.2108,
+      "headline": {
+        "medical": [
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "pharmacy": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "oid": "037020",
+      "organization": "Unity Health Care, Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "037020",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: 2026 Title X Sliding Fee Scale (separate family planning program, 6 tiers to 250% FPG: $0, $30, $40, $50, $60, $70)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/037020.json",
+      "cost_usd": 0.1715,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "dental": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      }
+    },
+    {
+      "oid": "037030",
+      "organization": "Mary's Center for Maternal and Child Care Inc.",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "037030",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-03-01 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "037030",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "Medical - Patient Payment",
+          "values": [
+            30,
+            60,
+            110,
+            160
+          ]
+        },
+        {
+          "oid": "037030",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "Diagnostic & Preventive",
+          "values": [
+            30,
+            60,
+            110,
+            160
+          ]
+        },
+        {
+          "oid": "037030",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: No Discount (>200% FPL / no income info) initial fees collected at time of service, then balance billed for full charges: Medical $175, Prenatal $3,800.00, Sonography $220, Behavioral Health $70, Dental Diagnostic & Preventive $175; Title X Visit schedule (Levels up to 250% FPL): $0, $60, $110, $160 — different program/income limits; Family Planning Prices (Title X): Liletta, Mirena, Paraguard, Oral Contraceptives (per unit), Depo Provera, Rings (3-pack), Patch (3-pack), Nexplanon, Plan B with Level I-IV and No Discount columns — Title X program with different income limits",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/037030.json",
+      "cost_usd": 0.4028,
+      "headline": {
+        "medical": [
+          30,
+          60,
+          110,
+          160
+        ],
+        "behavioral": [
+          5,
+          10,
+          30,
+          50
+        ],
+        "dental": [
+          30,
+          60,
+          110,
+          160
+        ]
+      }
+    },
+    {
+      "oid": "03E00099",
+      "organization": "Elaine Ellis Center of Health, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00144",
+      "organization": "Bread for the City Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E00227",
+      "organization": "Family and Medical Counseling Service Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "03E01064",
+      "organization": "Whitman-walker Clinic Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "03E01064",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-09-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/03E01064.json",
+      "cost_usd": 0.3704,
+      "headline": {
+        "medical": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ],
+        "pharmacy": [
+          100,
+          80,
+          70,
+          60,
+          50
+        ],
+        "behavioral": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ]
+      }
+    }
+  ]
+}

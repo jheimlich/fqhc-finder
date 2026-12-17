@@ -1,0 +1,196 @@
+{
+  "effective": "2026-01-13",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "B (0-100%)",
+      "max_fpg": 100
+    },
+    {
+      "label": "C (101-125%)",
+      "max_fpg": 125
+    },
+    {
+      "label": "D (126-150%)",
+      "max_fpg": 150
+    },
+    {
+      "label": "E (151-200%)",
+      "max_fpg": 200
+    },
+    {
+      "label": "F (201-250%)",
+      "max_fpg": 250
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical and Behavioral Health Services",
+      "type": "flat",
+      "types": [
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        50,
+        60,
+        70,
+        0
+      ],
+      "note": "Each visit charged separately; F tier pays 100% of Charges",
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical and Behavioral Health Services",
+      "type": "flat",
+      "types": [
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        50,
+        60,
+        70,
+        0
+      ],
+      "note": "Each visit charged separately; F tier pays 100% of Charges",
+      "unit": "per visit",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Screenings for Children, Preventative Services, Emergency Services",
+      "type": "flat",
+      "types": [
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        60,
+        80,
+        100,
+        0
+      ],
+      "note": "F tier pays 100% of Charges",
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "Sexual and Reproductive Health Services",
+      "type": "flat",
+      "amounts": [
+        0,
+        20,
+        30,
+        40,
+        50
+      ],
+      "note": "Above 251% FPG (G): 100% of Charges. Available only to individuals based on their reproductive health status as determined by their health care provider."
+    },
+    {
+      "service": "dental",
+      "item": "Restorative Treatment, Basic Endodontic Services, Non-surgical periodontal care, basic oral surgery, space maintenance. This includes the night/athletic guard",
+      "type": "flat",
+      "types": [
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        60,
+        80,
+        100,
+        0
+      ],
+      "note": "Lab fee charged separately; F tier pays 100% of Charges (lab fee included in charge)"
+    },
+    {
+      "service": "dental",
+      "item": "Crowns, Full and Partial Dentures",
+      "type": "flat",
+      "types": [
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        60,
+        80,
+        100,
+        0
+      ],
+      "note": "Lab fees charged separately; F tier pays 100% of Charges (lab fee included in charge)"
+    },
+    {
+      "service": "dental",
+      "item": "*Dental Insurance Patient",
+      "type": "percent_discount",
+      "amounts": [
+        40,
+        35,
+        30,
+        25,
+        0
+      ],
+      "note": "Printed as 'X% Discount on Patient' (patient portion); F tier: No Discount"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Services",
+      "type": "cost_plus",
+      "types": [
+        "cost_plus",
+        "cost_plus",
+        "cost_plus",
+        "cost_plus",
+        "percent_discount"
+      ],
+      "amounts": [
+        8,
+        10,
+        12,
+        14,
+        0
+      ],
+      "unit": "dispensing fee per prescription (30-day or less supply), plus the drug's actual acquisition cost",
+      "note": "Actual Acquisition Cost (AAC) charged separately per prescription; F tier pays 100% (U&C)",
+      "primary": true
+    }
+  ],
+  "notes": "Schedule effective 01/13/2026 - 1/31/2027; above 251% FPG patients pay 100% of charges. Patient is responsible for the lesser of actual total charges or sliding fee scale. *Services that do not have a Medicaid rate are a 60% discount. Reproductive health services are available only to individuals based on their reproductive health status as determined by their health care provider. Combined with the separate Reproductive Health sliding fee schedule (https://www.chanevada.org/wp-content/uploads/2026/08/2026-Sliding-Fee-Schedule_Reproductive-Health.pdf), which repeats the same Sexual and Reproductive Health Services row.",
+  "oid": "092280",
+  "organization": "Community Health Alliance",
+  "status": "verified",
+  "source_url": "https://www.chanevada.org/wp-content/uploads/2026/08/2026-2027-Sliding-Fee-Schedule.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "054006cc6b41dc8223f49a5d9d4830ea536ad3be78983e90413c5a10fcb5b195",
+  "found_on": "https://www.chanevada.org/faqs",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/NV-verify.json"
+}

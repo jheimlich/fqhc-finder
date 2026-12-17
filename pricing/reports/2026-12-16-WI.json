@@ -1,0 +1,324 @@
+{
+  "scope": "WI",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "050840",
+      "organization": "Family Health Center of Marshfield, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "050900",
+      "organization": "La Clinica de Los Campesinos, Inc.",
+      "status": "clean",
+      "concerns": [],
+      "draft_path": "pricing/drafts/050900.json",
+      "cost_usd": 0.2326,
+      "headline": {
+        "medical": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "behavioral": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "dental": [
+          15,
+          20,
+          40,
+          70
+        ],
+        "other": [
+          15,
+          18,
+          20,
+          30
+        ],
+        "pharmacy": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "oid": "0511020",
+      "organization": "Progressive Community Health Centers, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0511020",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-01-01 is a best guess.",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0511020.json",
+      "cost_usd": 0.1698,
+      "headline": {
+        "medical": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "behavioral": [
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "dental": [
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    },
+    {
+      "oid": "0515200",
+      "organization": "Access Community Health Centers, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "051920",
+      "organization": "Outreach Community Health Centers, Incorporated",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "052090",
+      "organization": "Milwaukee Health Services, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0526690",
+      "organization": "Partnership Community Health Center Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0526690",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-08-27 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0526690",
+          "code": "tier_bounds",
+          "message": "Tiers [100, 133, 166, 200, 250, 300]: expected the first to end at or below 100% and the last at 200%.",
+          "row": null,
+          "values": [
+            100,
+            133,
+            166,
+            200,
+            250,
+            300
+          ]
+        },
+        {
+          "oid": "0526690",
+          "code": "headline_high",
+          "message": "Headline medical price is over $100.",
+          "row": "FLAT EXAM FEE",
+          "values": [
+            20,
+            30,
+            50,
+            80,
+            100,
+            120
+          ]
+        },
+        {
+          "oid": "0526690",
+          "code": "headline_high",
+          "message": "Headline behavioral price is over $100.",
+          "row": "FLAT EXAM FEE",
+          "values": [
+            20,
+            30,
+            50,
+            80,
+            100,
+            120
+          ]
+        },
+        {
+          "oid": "0526690",
+          "code": "headline_high",
+          "message": "Headline dental price is over $100.",
+          "row": "LEVEL 1: Dental Exams and X-Ray Imaging (Flat Fee), Sealants, SDF",
+          "values": [
+            35,
+            50,
+            75,
+            100,
+            120,
+            140
+          ]
+        },
+        {
+          "oid": "0526690",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Nominal-tier non-exam services cap: '*No more than $20 will be requested' (recorded as null with note)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0526690.json",
+      "cost_usd": 0.7169,
+      "headline": {
+        "medical": [
+          20,
+          30,
+          50,
+          80,
+          100,
+          120
+        ],
+        "behavioral": [
+          20,
+          30,
+          50,
+          80,
+          100,
+          120
+        ],
+        "other": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "dental": [
+          35,
+          50,
+          75,
+          100,
+          120,
+          140
+        ]
+      }
+    },
+    {
+      "oid": "053060",
+      "organization": "Sixteenth Street Community Health Center",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0537600",
+      "organization": "Lakes Community Health Center, Inc the",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1282,
+      "headline": {}
+    },
+    {
+      "oid": "056360",
+      "organization": "N.e.w. Community Clinic, LTD.",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1564,
+      "headline": {}
+    },
+    {
+      "oid": "056730",
+      "organization": "Scenic Bluffs Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "057250",
+      "organization": "Primary Connection Healthcare, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "057260",
+      "organization": "Kenosha Community Health Center, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "059030",
+      "organization": "Community Health Systems Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01167",
+      "organization": "Gerald L Ignace Indian Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01457",
+      "organization": "Muslim Community and Health Center of Wisconsin Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "05E01464",
+      "organization": "ROCK River Community Clinic, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

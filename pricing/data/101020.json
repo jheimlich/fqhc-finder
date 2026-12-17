@@ -1,0 +1,87 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "A (≤100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "B (101-125% FPL)",
+      "max_fpg": 125
+    },
+    {
+      "label": "C (126-150% FPL)",
+      "max_fpg": 150
+    },
+    {
+      "label": "D (151-175% FPL)",
+      "max_fpg": 175
+    },
+    {
+      "label": "E (176-200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Total Fees",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        40,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Status A: $40 nominal fee (100% discount on total charges). Status B-E pay 20%/40%/60%/80% of total charges and pay a $50 down payment at time of visit, billed for remainder with discount applied. Down payments only collected for office visits, not lab-only or nurse-only visits.",
+      "unit": "Level A: $40 nominal fee per visit. Levels B–E: you pay 20/40/60/80% of charges, with $50 due at office visits and the rest billed."
+    },
+    {
+      "service": "dental",
+      "item": "Total Fees",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        50,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Status A: $50 nominal fee (100% discount on total charges). Status B-E pay 20%/40%/60%/80% of total charges and pay a $60 down payment at time of visit, billed for remainder with discount applied. Down payments only collected for office visits, not lab-only or nurse-only visits.",
+      "unit": "Level A: $50 nominal fee per visit. Levels B–E: you pay 20/40/60/80% of charges, with $60 due at office visits and the rest billed."
+    }
+  ],
+  "notes": "Combined the 2026 Medical Sliding Fee Scale (English) with the 2026 Dental Sliding Fee Scale (https://www.seamar.org/seamar-downloads/sliding-fee/2026/2026DentalSlidingFeeScaleENG.pdf); the Spanish medical PDF is a translation of the same medical schedule. Status F (>200% FPL) not eligible for discounts; pays down payment at time of service and is billed for remaining charges. Scale applies to uninsured or underinsured patients; insured patients pay their co-pay, and the sliding discount is applied to charges not covered by insurance. No one is refused for inability to pay; patients unable to pay the nominal fee or down payment are asked to pay what they can. No effective date printed; date taken from the '2026' in the title and file name.",
+  "oid": "101020",
+  "organization": "Sea Mar Community Health Centers",
+  "status": "verified",
+  "source_url": "https://www.seamar.org/seamar-downloads/sliding-fee/2026/2026MedicalSlidingFeeScaleENG.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "468b0b06ba685186ad6b7ef5ffa58af9feb24aaf75a18686ddcc75e057832f98",
+  "found_on": "https://www.seamar.org/sliding-fee.html",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WA-verify.json"
+}

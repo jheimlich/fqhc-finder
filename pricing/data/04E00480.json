@@ -1,0 +1,152 @@
+{
+  "effective": "2026-01-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "At or Below 100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101%-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126%-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151%-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "175%-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding Fee Scale for Medical and Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        55,
+        70,
+        85
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee of $25.00 for new and established patients"
+    },
+    {
+      "service": "behavioral",
+      "item": "Sliding Fee Scale for Medical and Behavioral Health Services",
+      "type": "flat",
+      "amounts": [
+        25,
+        40,
+        55,
+        70,
+        85
+      ],
+      "unit": "per visit",
+      "primary": true,
+      "note": "Nominal fee of $25.00 for new and established patients"
+    },
+    {
+      "service": "dental",
+      "item": "Oral Evaluation and Evaluation with Prohys/Other Services not Listed in a Separate Table",
+      "type": "flat",
+      "amounts": [
+        50,
+        65,
+        80,
+        95,
+        125
+      ],
+      "primary": true,
+      "note": "Dental nominal fee of $50.00 for new and established patients"
+    },
+    {
+      "service": "dental",
+      "item": "Extractions (per tooth), Fillings (per tooth), Sealents (per tooth)",
+      "type": "flat",
+      "amounts": [
+        50,
+        65,
+        80,
+        95,
+        125
+      ],
+      "unit": "per tooth"
+    },
+    {
+      "service": "dental",
+      "item": "Scaling & Root Planing (per Quad)",
+      "type": "flat",
+      "amounts": [
+        100,
+        150,
+        175,
+        200,
+        225
+      ],
+      "unit": "per quad"
+    },
+    {
+      "service": "dental",
+      "item": "Root Canals (per canal)",
+      "type": "flat",
+      "amounts": [
+        100,
+        150,
+        175,
+        200,
+        225
+      ],
+      "unit": "per canal"
+    },
+    {
+      "service": "dental",
+      "item": "Crowns, Flippers, Partials, Dentures (Plus Lab Fee)",
+      "type": "cost_plus",
+      "amounts": [
+        100,
+        150,
+        175,
+        200,
+        225
+      ],
+      "note": "At scheduled appointment for molds/impressions, patient pays full lab costs plus patient fee for visit. At time of delivery, patient pays visit fee. Adjustments within six months of delivery are included at no charge.",
+      "unit": "per visit, plus full lab costs"
+    },
+    {
+      "service": "dental",
+      "item": "X-Rays (per x-ray) & Nitrous, Silver Diamine Flouride",
+      "type": "flat",
+      "amounts": [
+        5,
+        7.5,
+        10,
+        12.5,
+        15
+      ],
+      "unit": "per x-ray"
+    }
+  ],
+  "oid": "04E00480",
+  "organization": "Athens Model Neighborhood Health Center Inc",
+  "status": "verified",
+  "source_url": "https://anhc.clinic/wp-content/uploads/2026/02/Sliding-Fee-Scale-2026-Medical.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "5736509abb1cb23cf7ed415b3b137f256359f3dc5a1f665a0a4474828a4627fd",
+  "found_on": "https://www.anhc.clinic/services/family-practice/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/GA-verify.json"
+}

@@ -1,0 +1,96 @@
+{
+  "effective": "2026-01-13",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Financial Class A (0-100% FPL)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Financial Class B (101%-133% FPL)",
+      "max_fpg": 133
+    },
+    {
+      "label": "Financial Class C (134%-166% FPL)",
+      "max_fpg": 166
+    },
+    {
+      "label": "Financial Class D (167%-200% FPL)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "For Medical Patient Pays",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        40,
+        45
+      ],
+      "primary": true
+    },
+    {
+      "service": "medical",
+      "item": "For Nurse Patients",
+      "type": "flat",
+      "amounts": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "service": "dental",
+      "item": "For Dental Patient Pays",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        55,
+        40,
+        35,
+        25
+      ],
+      "primary": true,
+      "note": "Printed as patient payment of 60%, 65%, 75% of services in Classes B-D",
+      "unit": "$55 nominal fee at 0-100%; above that you pay 60% / 65% / 75% of the charges"
+    },
+    {
+      "service": "behavioral",
+      "item": "For Mental Health Patient Pays",
+      "type": "flat",
+      "amounts": [
+        25,
+        35,
+        40,
+        45
+      ],
+      "primary": true,
+      "note": "Group: $5 / $10 / $15 / $20 by class A-D",
+      "unit": "per individual visit; group visits $5 / $10 / $15 / $20"
+    }
+  ],
+  "notes": "Financial Class E (greater than 200% FPL): full payment for services rendered. *$40.00 minimum payment at time of service if no slide and balance will be billed (can be waived in hardship cases). Revised 1/15/2026. Over 8 add $5,680 for each additional person.",
+  "oid": "100760",
+  "organization": "Northwest Human Services, Inc.",
+  "status": "verified",
+  "source_url": "https://northwesthumanservices.org/wp-content/uploads/2026/01/2026-Sliding-Fee-Schedule.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "2bc948a4c7e72e70dbd8c4f604fb8ae847185b1507ef8c1bd3ac9e963c28722b",
+  "found_on": "https://northwesthumanservices.org/good-faith-estimate/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/OR-verify.json"
+}

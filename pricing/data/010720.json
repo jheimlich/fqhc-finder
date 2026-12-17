@@ -1,0 +1,80 @@
+{
+  "effective": "2024-01-17",
+  "fpg_year": 2024,
+  "source_page": 19,
+  "tiers": [
+    {
+      "label": "< 100% (Tier 1)",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-125% (Tier 2)",
+      "max_fpg": 125
+    },
+    {
+      "label": "126-150% (Tier 3)",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-175% (Tier 4)",
+      "max_fpg": 175
+    },
+    {
+      "label": "176-200% (Tier 5)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Health Center Services",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Discount applied to gross charges; > 200% FPL receives 0% discount",
+      "unit": "discount off gross charges; third-party supplies (e.g., dentures, eyeglass frames) charged at cost"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy Services",
+      "type": "cost_plus",
+      "types": [
+        "percent_discount",
+        "cost_plus",
+        "cost_plus",
+        "cost_plus",
+        "cost_plus"
+      ],
+      "amounts": [
+        100,
+        10,
+        10,
+        10,
+        10
+      ],
+      "primary": true,
+      "note": "< 100%: 100% discount; 101-200%: \"Discount to acquisition cost + $10 dispensing fee\"; > 200%: 0% discount",
+      "unit": "101-200% FPL: pay drug acquisition cost + $10 dispensing fee"
+    }
+  ],
+  "notes": "Sliding Fee Discount Program applies to emergent, urgent, primary care and other medically necessary services at NeighborHealth locations. Third party supplies related to a visit (e.g., dentures, eye glass frames) are included in the nominal fee charged to patients at cost to NeighborHealth. Excluded from discount: services by independent-contractor physicians billing privately, motor vehicle / third party liability claims, fixed fee services, contracted rates, non-medically necessary services, services already discounted. FAP does not apply to external providers (e.g., Quest Diagnostics laboratory). Patients must first be screened for MassHealth/QHP/Health Safety Net. Income guidelines table dated 'As of January 17, 2024'; policy last revised 10/21/2024, last approved 1/8/2025.",
+  "oid": "010720",
+  "organization": "Neighborhealth Corporation",
+  "status": "verified",
+  "source_url": "https://www.neighborhealth.com/wp-content/uploads/2025/01/NeighborHealth-Financial-Assistance-Policy-English.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "0094d9a3966678e7787c747c5ca2eec0df6e0931fc2b683597589103902ef395",
+  "found_on": "https://www.neighborhealth.com/en/patients-and-visitors/patient-financial-assistance-program/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MA-verify.json"
+}

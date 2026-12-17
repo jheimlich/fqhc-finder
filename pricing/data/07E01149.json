@@ -1,0 +1,92 @@
+{
+  "effective": "2026-03-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "Slide A (100% or less)",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B (101% to 133%)",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide C (134% to 166%)",
+      "max_fpg": 166
+    },
+    {
+      "label": "Slide D (167% to 200%)",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical & Behavioral Health Visits",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        75,
+        50,
+        25
+      ],
+      "unit": "per visit; at 101-200% FPL you pay at least $26",
+      "note": "Slide A Nominal Fee ($25); Slides B-D printed as Pay 25% / Pay 50% / Pay 75%; fees may not be below $26 in Slides B-D",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Medical & Behavioral Health Visits",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        75,
+        50,
+        25
+      ],
+      "unit": "per visit; at 101-200% FPL you pay at least $26",
+      "note": "Slide A Nominal Fee ($25); Slides B-D printed as Pay 25% / Pay 50% / Pay 75%; fees may not be below $26 in Slides B-D",
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Visits",
+      "type": "flat",
+      "amounts": [
+        50,
+        60,
+        70,
+        80
+      ],
+      "unit": "per visit",
+      "note": "Slide A Nominal Fee ($50); fees may not be below $51 in Slides B-D",
+      "primary": true
+    }
+  ],
+  "oid": "07E01149",
+  "organization": "Community Health Center in Cowley County Inc",
+  "status": "verified",
+  "source_url": "https://www.cowleyhealthcenter.org/s/2026-SFD-Income-Guidelines.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "3dcfd66643fc0b471cb27657e5bd721d77f608e0214654b0cf34206bc7907cab",
+  "found_on": "https://www.cowleyhealthcenter.org/financial-assistance",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/KS-verify.json"
+}

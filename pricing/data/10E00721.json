@@ -1,0 +1,189 @@
+{
+  "effective": "2026-02-01",
+  "fpg_year": 2026,
+  "source_page": 1,
+  "tiers": [
+    {
+      "label": "At or Below 100% FPG (Nominal Charge)",
+      "max_fpg": 100
+    },
+    {
+      "label": "101-150% FPG",
+      "max_fpg": 150
+    },
+    {
+      "label": "151-175% FPG",
+      "max_fpg": 175
+    },
+    {
+      "label": "176-200% FPG",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Medical Services",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        45
+      ],
+      "primary": true
+    },
+    {
+      "service": "pharmacy",
+      "item": "Pharmacy",
+      "type": "cost_plus",
+      "amounts": [
+        2.5,
+        5,
+        5,
+        5
+      ],
+      "unit": "up to 90 day supply",
+      "primary": true
+    },
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "primary": true
+    },
+    {
+      "service": "dental",
+      "item": "Dental Referrals",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        25,
+        60,
+        40,
+        20
+      ],
+      "note": "*see Terry Reilly agreement",
+      "primary": true,
+      "unit": "referral to Terry Reilly; % off their charges"
+    },
+    {
+      "service": "lab",
+      "item": "Diagnostic Laboratory",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        50,
+        30,
+        25
+      ],
+      "note": "*see Interpath Lab agreement",
+      "primary": true,
+      "unit": "via Interpath Lab; % off lab's charges"
+    },
+    {
+      "service": "lab",
+      "item": "Diagnostic Laboratory",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "note": "*see Treasure Valley Lab agreement; above 200% FPG: 30%-70% Discount"
+    },
+    {
+      "service": "other",
+      "item": "Diagnostic Radiology",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        0,
+        25,
+        25,
+        25
+      ],
+      "note": "*see Gem State agreement",
+      "primary": true,
+      "unit": "via Gem State; % off their charges"
+    },
+    {
+      "service": "lab",
+      "item": "Pathology",
+      "type": "flat",
+      "amounts": [
+        0,
+        50,
+        50,
+        50
+      ],
+      "note": "*see Boston Scientific agreement"
+    },
+    {
+      "service": "lab",
+      "item": "Gynecologic Pathology",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        10,
+        50,
+        30,
+        25
+      ],
+      "note": "*see Interpath Lab agreement"
+    },
+    {
+      "service": "medical",
+      "item": "Screenings & Gyn Care",
+      "type": "percent_discount",
+      "amounts": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "note": "*see St. Luke's agreement"
+    }
+  ],
+  "oid": "10E00721",
+  "organization": "FULL Circle Health, Inc.",
+  "status": "verified",
+  "source_url": "https://www.fullcircleidaho.org/wp-content/uploads/2026/02/02.2026_SlidingFeeInsertCard_ENGLISH.pdf",
+  "retrieved": "2026-12-16",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "345388afd9a33b32a5b76d61a92f04cfb575ade397d3e0a4d49872669550af2e",
+  "found_on": "https://www.fullcircleidaho.org/sliding-fee/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/ID-verify.json"
+}

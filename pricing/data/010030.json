@@ -1,0 +1,172 @@
+{
+  "effective": "2023-09-19",
+  "fpg_year": 2023,
+  "source_page": 1,
+  "notes": "The schedule is four tables in one document, combined here: Medical, Behavioral Health & Dental (Required); Dental (Restorative); Dental - Ortho Ancillary; and Dental Ortho Treatment. The same four tables are attached to the Sliding Fee Discount Policy PDF. Over 200% FPG pays the full fee. For Title X Family Planning clients only, the minimum fee is waived. Discounts do not apply to outside services such as reference lab testing, drugs and consulting radiologist x-ray reads (per the application form). Charges may be waived in special circumstances with approval from the CEO or CFO. Insured patients pay the lesser of the sliding fee or their co-pay or deductible. The schedule itself shows no date; the effective date used is the last policy revision, 9/19/2023.",
+  "tiers": [
+    {
+      "label": "100%",
+      "max_fpg": 100
+    },
+    {
+      "label": "101%-125%",
+      "max_fpg": 125
+    },
+    {
+      "label": "126%-150%",
+      "max_fpg": 150
+    },
+    {
+      "label": "151%-175%",
+      "max_fpg": 175
+    },
+    {
+      "label": "176%-200%",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "medical",
+      "item": "Sliding Discount Fee Schedule for Medical, Behavioral Health & Dental (Required)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Nominal fee $20 at 100%; above that printed as patient pays 20%/40%/60%/80% or minimum $21/$22/$23/$24 respectively",
+      "unit": "per visit; $20 nominal fee at 100% FPL; above that you pay 20%/40%/60%/80% of the full fee, minimum $21/$22/$23/$24; outside lab, drug and radiology reads not discounted"
+    },
+    {
+      "service": "behavioral",
+      "item": "Sliding Discount Fee Schedule for Medical, Behavioral Health & Dental (Required)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Nominal fee $20 at 100%; above that printed as patient pays 20%/40%/60%/80% or minimum $21/$22/$23/$24 respectively",
+      "unit": "per visit; $20 nominal fee at 100% FPL; above that you pay 20%/40%/60%/80% of the full fee, minimum $21/$22/$23/$24"
+    },
+    {
+      "service": "dental",
+      "item": "Sliding Discount Fee Schedule for Medical, Behavioral Health & Dental (Required)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        20,
+        80,
+        60,
+        40,
+        20
+      ],
+      "primary": true,
+      "note": "Nominal fee $20 at 100%; above that printed as patient pays 20%/40%/60%/80% or minimum $21/$22/$23/$24 respectively",
+      "unit": "per visit, required dental; $20 nominal fee at 100% FPL; above that you pay 20%/40%/60%/80% of the full fee, minimum $21/$22/$23/$24; restorative and ortho priced separately"
+    },
+    {
+      "service": "dental",
+      "item": "Sliding Discount Fee Schedule for Dental (Restorative)",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        50,
+        35,
+        20,
+        5
+      ],
+      "note": "Nominal fee $100 at 100%; above that printed as patient pays 50%/65%/80%/95% or minimum $101/$102/$103/$104 respectively. Patients pay full cost of appliances; supply/lab costs for dentures, crowns, bridges, etc. billed at HHC actual cost",
+      "unit": "$100 nominal fee at 100% FPL; above that you pay 50%/65%/80%/95%, minimum $101/$102/$103/$104; appliances and lab/supply costs billed at HHC cost"
+    },
+    {
+      "service": "dental",
+      "item": "Sliding Discount Fee Schedule for Dental - Ortho Ancillary",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        100,
+        50,
+        35,
+        20,
+        5
+      ],
+      "note": "Nominal fee $100 at 100%; above that printed as patient pays 50%/65%/80%/95% or minimum $101/$102/$103/$104 respectively. Patients pay full cost of appliances; supply/lab costs incident to ortho service billed at HHC actual cost",
+      "unit": "$100 nominal fee at 100% FPL; above that you pay 50%/65%/80%/95%, minimum $101/$102/$103/$104; appliances and lab/supply costs billed at HHC cost"
+    },
+    {
+      "service": "dental",
+      "item": "Sliding Discount Fee Schedule for Dental Ortho Treatment",
+      "type": "percent_discount",
+      "types": [
+        "flat",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount",
+        "percent_discount"
+      ],
+      "amounts": [
+        1500,
+        50,
+        35,
+        20,
+        5
+      ],
+      "note": "Nominal fee $1,500 at 100%; above that printed as patient pays 50%/65%/80%/95% or minimum $1,501/$1,502/$1,503/$1,504 respectively. Patients pay full cost of appliances; supply/lab costs incident to ortho service billed at HHC actual cost",
+      "unit": "$1,500 nominal fee at 100% FPL; above that you pay 50%/65%/80%/95%, minimum $1,501/$1,502/$1,503/$1,504; appliances and lab/supply costs billed at HHC cost"
+    }
+  ],
+  "oid": "010030",
+  "organization": "Holyoke Health Center, Inc",
+  "status": "verified",
+  "source_url": "https://hhcinc.org/wp-content/uploads/2024/09/Sliding-Scale-Fee-Schedule.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "7e30e2f2515a1ee55f71b1dc11f27234520429d3819b88a7f9de16d03684eba6",
+  "found_on": "https://hhcinc.org/insurance-enrollment-financial-assistance/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/MA-verify.json"
+}

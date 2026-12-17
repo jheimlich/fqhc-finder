@@ -1,0 +1,300 @@
+{
+  "scope": "PR",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "020150",
+      "organization": "Centro de Salud Familiar Dr. Julio Palmieri Ferri, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020650",
+      "organization": "Salud Integral En la Montana Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020660",
+      "organization": "Hospital General de Castaner Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020670",
+      "organization": "Concilio de Salud Integral de Loiza Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020680",
+      "organization": "Med Centro, Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020690",
+      "organization": "Municipio de San Juan",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020700",
+      "organization": "HPM Foundation, Inc",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "020700",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (pharmacy).",
+          "row": "Farmacia - Costo Medicamento (340B)",
+          "values": null
+        },
+        {
+          "oid": "020700",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (pharmacy).",
+          "row": "Farmacia",
+          "values": null
+        },
+        {
+          "oid": "020700",
+          "code": "fpg_year_behind",
+          "message": "Uses 2024 poverty guidelines; 2026 guidelines are out.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "020700",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2024-01-27 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "020700",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Pharmacy price for 201%+ (above schedule): Aplicar ACP ($7.50 + Actual Cost Price)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/020700.json",
+      "cost_usd": 0.1466,
+      "headline": {
+        "medical": [
+          2,
+          80,
+          60,
+          40,
+          20
+        ],
+        "pharmacy": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "oid": "020730",
+      "organization": "Cossma, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0997,
+      "headline": {}
+    },
+    {
+      "oid": "020890",
+      "organization": "Centro de Servicios Primarios de Salud de Patillas Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "020910",
+      "organization": "Camuy Health Services",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "020910",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "$10.00 Nominal Charge and 3.00 for every Dental services / Cargo nominal por cada servicio dental",
+          "values": null
+        },
+        {
+          "oid": "020910",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Nominal Charge for every Dental services / Cargo nominal por cada servicio dental",
+          "values": null
+        },
+        {
+          "oid": "020910",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-23 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "020910",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Dental nominal charge additional \"3.00 for every Dental services\" at 100%-and-below level; Immunization services (included in the lab/X-ray nominal row) not split out as a medical row; Conflict: Note 1 says $5,500 per additional member vs table $5,680",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/020910.json",
+      "cost_usd": 0.2085,
+      "headline": {
+        "medical": [
+          10,
+          70,
+          50,
+          25
+        ],
+        "dental": [
+          10,
+          70,
+          50,
+          25
+        ],
+        "pharmacy": [
+          1,
+          70,
+          50,
+          25
+        ],
+        "lab": [
+          1,
+          70,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "021030",
+      "organization": "Costa Salud Community Health Centers Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021040",
+      "organization": "Migrant Health Center Western Region Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1412,
+      "headline": {}
+    },
+    {
+      "oid": "021250",
+      "organization": "Prymed Medical Care Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021260",
+      "organization": "Corporacion de Servicios Medicos y Prevencion",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021400",
+      "organization": "Centro de Servicios Primarios de Salud, Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "021870",
+      "organization": "Servicios de Salud Primarios de Barceloneta Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "022090",
+      "organization": "Centro de Salud de Lares, Inc",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.1426,
+      "headline": {}
+    },
+    {
+      "oid": "022230",
+      "organization": "Morovis Community Health Center Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E00103",
+      "organization": "Sanos CORP",
+      "status": "not_schedule",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.2085,
+      "headline": {}
+    },
+    {
+      "oid": "02E01268",
+      "organization": "Community Health Foundation of Puerto Rico Inc",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "02E01525",
+      "organization": "CDT G.M.S.P Inc.",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

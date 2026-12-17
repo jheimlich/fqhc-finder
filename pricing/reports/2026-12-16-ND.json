@@ -1,0 +1,134 @@
+{
+  "scope": "ND",
+  "date": "2026-12-16",
+  "results": [
+    {
+      "oid": "0810710",
+      "organization": "Northland Health Centers",
+      "status": "no_document",
+      "concerns": [],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    },
+    {
+      "oid": "0811510",
+      "organization": "Spectra Health",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "0811510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (behavioral).",
+          "row": "Behavioral Health",
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (behavioral).",
+          "row": "SpectraPlan Discount - Behavioral Health",
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (dental).",
+          "row": "Dental",
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (dental).",
+          "row": "SpectraPlan Discount - Dental",
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "row_missing",
+          "message": "Row only in the first transcription (medical).",
+          "row": "Primary Medical Care - including Chiropractic Care",
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "row_missing",
+          "message": "Row only in the second transcription (medical).",
+          "row": "SpectraPlan Discount - Primary Medical Care (including Chiropractic Care)",
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "no_effective_date",
+          "message": "No effective date printed; 2026-02-09 is a best guess.",
+          "row": null,
+          "values": null
+        },
+        {
+          "oid": "0811510",
+          "code": "omitted_content",
+          "message": "Parts of the schedule were not captured: Nominal per-visit fees ($30 Dental, $20 Primary Medical/Chiropractic, $3 Behavioral Health) are printed without saying which income tiers they apply to, so they are not in tier amounts; they are only in the notes",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": "pricing/drafts/0811510.json",
+      "cost_usd": 0.2584,
+      "headline": {
+        "dental": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "medical": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "behavioral": [
+          100,
+          75,
+          50,
+          25
+        ]
+      }
+    },
+    {
+      "oid": "083670",
+      "organization": "Family Healthcare Center",
+      "status": "concerns",
+      "concerns": [
+        {
+          "oid": "083670",
+          "code": "invalid_record",
+          "message": "transcription 1: first tier must cover incomes up to at least 100% FPG (HRSA requirement); transcription 2: tiers[0].max_fpg must be a positive number; transcription 2: tiers[1].max_fpg must be a positive number; transcription 2: tiers[2].max_fpg must be a positive number; transcription 2: tiers[3].max_fpg must be a positive number; transcription 2: first tier must cover incomes up to at least 100% FPG (HRSA requirement)",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.2266,
+      "headline": {}
+    },
+    {
+      "oid": "08E00054",
+      "organization": "Coal Country Community Health Center",
+      "status": "error",
+      "concerns": [
+        {
+          "oid": "08E00054",
+          "code": "error",
+          "message": "claude exited -9 without JSON: ",
+          "row": null,
+          "values": null
+        }
+      ],
+      "draft_path": null,
+      "cost_usd": 0.0,
+      "headline": {}
+    }
+  ]
+}

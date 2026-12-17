@@ -1,0 +1,262 @@
+{
+  "effective": "2026-04-01",
+  "fpg_year": 2026,
+  "source_page": 5,
+  "tiers": [
+    {
+      "label": "Slide A",
+      "max_fpg": 100
+    },
+    {
+      "label": "Slide B",
+      "max_fpg": 133
+    },
+    {
+      "label": "Slide C",
+      "max_fpg": 166
+    },
+    {
+      "label": "Slide D",
+      "max_fpg": 200
+    }
+  ],
+  "fees": [
+    {
+      "service": "behavioral",
+      "item": "Behavioral Health",
+      "type": "flat",
+      "amounts": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "primary": true,
+      "note": "Office Visits"
+    },
+    {
+      "service": "medical",
+      "item": "Medical",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "Office Visits"
+    },
+    {
+      "service": "dental",
+      "item": "Basic & Preventive Dental",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        80
+      ],
+      "primary": true,
+      "note": "Office Visits"
+    },
+    {
+      "service": "behavioral",
+      "item": "Psychological Testing",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        80
+      ],
+      "note": "Office Visits"
+    },
+    {
+      "service": "vision",
+      "item": "Vision (non-medical)",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        80
+      ],
+      "primary": true,
+      "note": "Office Visits"
+    },
+    {
+      "service": "medical",
+      "item": "Cardiology",
+      "type": "flat",
+      "amounts": [
+        20,
+        40,
+        60,
+        80
+      ],
+      "note": "Office Visits"
+    },
+    {
+      "service": "dental",
+      "item": "Additional Dental (i.e. fillings, crowns, extractions, bridges, dentures)",
+      "type": "flat",
+      "amounts": [
+        50,
+        70,
+        90,
+        110
+      ],
+      "note": "Other Visit Types"
+    },
+    {
+      "service": "lab",
+      "item": "Diagnostic Laboratory",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "Other Visit Types"
+    },
+    {
+      "service": "other",
+      "item": "Diagnostic Radiology",
+      "type": "flat",
+      "amounts": [
+        10,
+        20,
+        30,
+        40
+      ],
+      "primary": true,
+      "note": "Other Visit Types"
+    },
+    {
+      "service": "other",
+      "item": "Advanced Diagnostic Radiology (i.e. advanced imaging, advanced ultrasound, nuclear medicine)",
+      "type": "flat",
+      "amounts": [
+        50,
+        70,
+        90,
+        110
+      ],
+      "note": "Other Visit Types"
+    },
+    {
+      "service": "medical",
+      "item": "Surgical Procedures",
+      "type": "flat",
+      "amounts": [
+        150,
+        250,
+        350,
+        450
+      ],
+      "note": "Other Visit Types"
+    },
+    {
+      "service": "other",
+      "item": "Care management",
+      "type": "flat",
+      "amounts": [
+        1,
+        1.25,
+        1.5,
+        1.75
+      ]
+    },
+    {
+      "service": "pharmacy",
+      "item": "VH Patient",
+      "type": "percent_discount",
+      "amounts": [
+        50,
+        40,
+        30,
+        20
+      ],
+      "primary": true,
+      "note": "Prescriptions; Slide A: $4 min.",
+      "unit": "% off prescriptions for Valley Health patients; $4 minimum at the lowest income level"
+    },
+    {
+      "service": "pharmacy",
+      "item": "Public",
+      "type": "percent_discount",
+      "amounts": [
+        30,
+        25,
+        20,
+        15
+      ],
+      "note": "Prescriptions; Slide A: $4 min."
+    },
+    {
+      "service": "dental",
+      "item": "Dental",
+      "type": "percent_discount",
+      "amounts": [
+        30,
+        25,
+        20,
+        15
+      ],
+      "note": "Supplies; Slide A: $15 min."
+    },
+    {
+      "service": "dental",
+      "item": "Dental Appliances",
+      "type": "percent_discount",
+      "amounts": [
+        30,
+        25,
+        20,
+        15
+      ],
+      "note": "Supplies; Slide A: $500 min."
+    },
+    {
+      "service": "vision",
+      "item": "Glasses (excludes contacts)",
+      "type": "percent_discount",
+      "amounts": [
+        50,
+        40,
+        30,
+        20
+      ],
+      "note": "Supplies; Slide A: $30 min."
+    },
+    {
+      "service": "other",
+      "item": "Hearing Aids (excludes batteries)",
+      "type": "percent_discount",
+      "amounts": [
+        30,
+        25,
+        20,
+        15
+      ],
+      "note": "Supplies; Slide A: $500 min."
+    }
+  ],
+  "notes": "Nominal fees apply at or below 100% FPG; incomes above 200% FPG not eligible for sliding fee discounts. Non-covered items (patient financially responsible) include contact lenses and batteries for hearing aids. Insured patients who qualify are charged the lesser of the sliding fee amount or their co-pay/deductible. Patients refusing assessment are charged full charge. Patients expected to pay the nominal fee at time of visit; payment arrangements offered. Same schedule also printed in the brochure https://valleyhealth.org/wp-content/uploads/2026/06/Sliding-Fee-Brochure-6-29-26-compressed.pdf (dated APRIL 2026), whose amounts match; brochure shows Slide C family size 2 lower bound as $28,788 vs $28,782 in the policy. Policy document prints no effective date; date taken from brochure 'APRIL 2026'.",
+  "oid": "030880",
+  "organization": "Valley Health Systems Inc",
+  "status": "verified",
+  "source_url": "https://valleyhealth.org/wp-content/uploads/2026/06/Sliding-Fee-Policy-and-Schedule-2026.pdf",
+  "retrieved": "2026-12-15",
+  "extracted_by": "claude-code:opus x2",
+  "source_kind": "center_site",
+  "source_sha256": "0970c1419afc4df8cc896b0c7b208b942ba880ff4c396f2226981a09b1912430",
+  "found_on": "https://valleyhealth.org/patient-info/patient-discounts/",
+  "verified_by": "jheimlich",
+  "verified_on": "2026-12-17",
+  "review_method": "verify",
+  "review_verify": "pricing/reviews/WV-verify.json"
+}
