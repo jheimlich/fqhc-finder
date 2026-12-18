@@ -60,7 +60,8 @@ const STRINGS = {
     notFound: "We couldn't find that place. Try a 5-digit ZIP code, or a city like “Memphis, TN”.",
     geoFail: "We couldn't get your location. Type a ZIP code instead.",
     didYouMean: "Did you mean…",
-    none: (r) => `No health centers within ${r} miles. Try a larger distance.`,
+    none: (r) => `No health centers within ${r} miles.`,
+    nearestNote: (r) => `No health centers within ${r} miles. These are the closest — call to ask whether they offer phone or video visits.`,
     count: (n, place) => `${n} health center${n === 1 ? "" : "s"} near ${place}`,
     yourLocation: "your location", mi: (d) => `${d < 10 ? d.toFixed(1) : Math.round(d)} mi away`,
     b_school: "School-based — may serve students only", b_mobile: "Mobile unit", b_seasonal: "Seasonal",
@@ -110,7 +111,8 @@ const STRINGS = {
     notFound: "No encontramos ese lugar. Pruebe un código postal de 5 dígitos o una ciudad como “Memphis, TN”.",
     geoFail: "No pudimos obtener su ubicación. Escriba un código postal.",
     didYouMean: "¿Quiso decir…?",
-    none: (r) => `No hay centros de salud a menos de ${r} millas. Pruebe una distancia mayor.`,
+    none: (r) => `No hay centros de salud a menos de ${r} millas.`,
+    nearestNote: (r) => `No hay centros de salud a menos de ${r} millas. Estos son los más cercanos; llame para preguntar si ofrecen citas por teléfono o video.`,
     count: (n, place) => `${n} centro${n === 1 ? "" : "s"} de salud cerca de ${place}`,
     yourLocation: "su ubicación", mi: (d) => `a ${d < 10 ? d.toFixed(1) : Math.round(d)} millas`,
     b_school: "En una escuela — puede ser solo para estudiantes", b_mobile: "Unidad móvil", b_seasonal: "De temporada",
@@ -466,7 +468,13 @@ async function run(origin, isNewSearch = false) {
   const radius = +$("#radius").value;
   $("#choices").hidden = true;
   setStatus(t("searching"));
-  const all = await sitesNear(origin.lat, origin.lon, radius);
+  let all = await sitesNear(origin.lat, origin.lon, radius);
+  state.nearest = false;
+  if (!all.length) {
+    // Nothing within the largest distance (rural Nevada): show the closest centers, however far, never a dead end.
+    all = await nearestSites(origin.lat, origin.lon);
+    state.nearest = all.length > 0;
+  }
   state.origin = origin;
   state.all = all;
   state.radius = radius;
@@ -476,12 +484,22 @@ async function run(origin, isNewSearch = false) {
   if (fpg) showCalcResult(); // the poverty line depends on the state (Alaska and Hawaii differ)
   if (isNewSearch) {
     // Always measured within 25 miles, whatever radius the visitor picked, so areas compare fairly.
-    const near = radius >= COUNT_RADIUS ? all : await sitesNear(origin.lat, origin.lon, COUNT_RADIUS).catch(() => null);
+    const near = state.nearest ? [] : radius >= COUNT_RADIUS ? all : await sitesNear(origin.lat, origin.lon, COUNT_RADIUS).catch(() => null);
     if (near) countEvent("search", searchCountFields(origin, near, pricing));
   }
 }
 
 const COUNT_RADIUS = 25;
+
+// The 3 closest sites when none are within the chosen distance: widen to 100, 250, then 500 miles.
+async function nearestSites(lat, lon) {
+  let got = [];
+  for (const r of [100, 250, 500]) {
+    got = await sitesNear(lat, lon, r);
+    if (got.length >= 3) break;
+  }
+  return got.slice(0, 3);
+}
 // The searched city's state, else (ZIP or near-me) the nearest center's state.
 function searchState(origin, sites) {
   return origin?.label?.match(/,\s*([A-Z]{2})$/)?.[1] ?? sites?.[0]?.s ?? "";
@@ -526,7 +544,7 @@ function render(focus) {
     updateMap();
     return;
   }
-  setStatus("");
+  setStatus(state.nearest ? t("nearestNote", state.radius) : "");
   head.hidden = false;
   $("#map").hidden = !mapShown(state.view, results);
   const place = origin.label === "__me__" ? t("yourLocation") : origin.label;
