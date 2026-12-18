@@ -68,7 +68,7 @@ const STRINGS = {
     b_hospital: "Inside a hospital", b_shelter: "At a shelter — usually for residents only", b_colocated: "Shared location",
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} hrs/week`,
     b_hoursFew: (h) => `Open only ${h} hrs/week — call first`,
-    langSwitch: "Español", langSwitchLang: "es",
+    langSwitch: "Español", langSwitchLang: "es", reportLink: "Report a problem or send a fee schedule",
     radiusOpt: (n) => `${n} mi`, zoomIn: "Zoom in", zoomOut: "Zoom out", mapLabel: "Map of the health centers found",
     calcTitle: "What would I pay? (optional)",
     calcHelp: "Fees at community health centers depend on your household size and income. This stays on your device; it is never sent anywhere.",
@@ -125,7 +125,7 @@ const STRINGS = {
     b_hospital: "Dentro de un hospital", b_shelter: "En un refugio — normalmente solo para residentes", b_colocated: "Ubicación compartida",
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} h/semana`,
     b_hoursFew: (h) => `Abierto solo ${h} h/semana — llame antes`,
-    langSwitch: "English", langSwitchLang: "en",
+    langSwitch: "English", langSwitchLang: "en", reportLink: "Reportar un error o enviar una escala de tarifas",
     radiusOpt: (n) => `${n} millas`, zoomIn: "Acercar", zoomOut: "Alejar", mapLabel: "Mapa de los centros de salud encontrados",
     calcTitle: "¿Cuánto pagaría? (opcional)",
     calcHelp: "El costo en los centros de salud comunitarios depende del tamaño de su hogar y sus ingresos. Esto se queda en su dispositivo; nunca se envía.",
@@ -629,6 +629,9 @@ function card(tpl, s) {
   const name = el.querySelector(".name a");
   name.textContent = s.n;
   name.href = centerHref(s.oid, lang);
+  const rl = el.querySelector(".report-link a");
+  rl.textContent = t("reportLink");
+  rl.href = `${centerHref(s.oid, lang)}#report`;
   const org = el.querySelector(".org");
   if (s.o && s.o.toLowerCase() !== s.n.toLowerCase()) org.textContent = s.o; else org.remove();
   el.querySelector(".addr").textContent = addrText(s);

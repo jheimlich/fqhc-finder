@@ -642,3 +642,39 @@ class SpanishMedicineLink(unittest.TestCase):
 
     def test_english_note_is_unchanged(self):
         self.assertNotIn("inglés", bp.rx_note("en", {}, "1"))
+
+
+class ReportForms(unittest.TestCase):
+    """Center pages: 'Report a wrong price' and 'Is this your center? Send us your schedule' (functions/api/report.js)."""
+
+    def pages(self, pricing=PRICING):
+        return dict(bp.render_pages(SITES, pricing, CITIES, langs=("en", "es")))
+
+    def test_center_page_has_both_forms_posting_to_the_report_api(self):
+        html = __import__("html").unescape(self.pages()["center/040600/index.html"])
+        self.assertIn('id="report"', html)
+        self.assertEqual(html.count('action="/api/report" method="post"'), 2)
+        self.assertIn('name="oid" value="040600"', html)
+        self.assertIn("See a wrong price or detail? Tell us", html)
+        self.assertIn("Is this your center? Send us your sliding-fee schedule", html)
+        for kind in ("price", "info", "closed", "other"):
+            self.assertIn(f'<option value="{kind}"', html)
+        self.assertIn('name="kind" value="schedule"', html)
+        self.assertIn('type="email" name="email"', html)
+        self.assertIn('name="website"', html, "honeypot")
+        self.assertIn("Don't include health information", html)
+
+    def test_spanish_forms(self):
+        html = __import__("html").unescape(self.pages()["es/center/040600/index.html"])
+        self.assertIn('name="lang" value="es"', html)
+        self.assertIn("¿Ve un precio o dato equivocado? Avísenos", html)
+        self.assertIn("¿Trabaja en este centro? Envíenos su escala de tarifas móvil", html)
+
+    def test_unpriced_center_puts_the_schedule_form_first_and_open(self):
+        html = self.pages(pricing={})["center/040600/index.html"]
+        sched, wrong = html.index("Send us your sliding-fee schedule"), html.index("Tell us</summary>")
+        self.assertLess(sched, wrong)
+        self.assertIn('<details class="report" open>', html)
+
+    def test_priced_center_keeps_both_closed(self):
+        self.assertNotIn('<details class="report" open>', self.pages()["center/040600/index.html"])

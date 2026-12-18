@@ -64,6 +64,14 @@ The page sends a few anonymous events to `/api/count` (`functions/api/count.js`)
 - Tests: `node --test tests/functions/*.test.mjs` and `python3 -m unittest discover -s tests -t .`
 - Local check: `npx wrangler@4 d1 migrations apply fqhc-counts --local`, then `npx wrangler@4 pages dev`. In a git worktree, add `--d1 DB=<database_id>`, because wrangler doesn't find the config file there.
 
+## Reports from visitors
+
+Each center page ends with two plain forms (no JavaScript): "See a wrong price or detail? Tell us" and "Is this your center? Send us your sliding-fee schedule". Both post to `/api/report` (`functions/api/report.js`), which stores the center, the kind of report, what was typed and the day in the `reports` table of the same D1 database. No IP, cookie or user agent is stored. A reply email is accepted only on the schedule form, and is erased when the report is resolved. Spam (a hidden honeypot field, other-site posts, more than 5 a center or 200 in all per day) gets the same thank-you page and is not stored.
+
+Nothing on the site changes from a report. `python3 scripts/reports.py` lists open reports (the pricing digest prints the same list); `--show <id>` shows one with its email; `--resolve <id> ...` marks it handled. A schedule link goes through the normal pricing pipeline.
+
+- Schema: `migrations/0002_reports.sql`. Apply to production once: `npx wrangler@4 d1 migrations apply fqhc-counts --remote`.
+
 ## Services offered (UDS)
 
 Center pages, city pages and search cards show the kinds of care each organization reported in HRSA's

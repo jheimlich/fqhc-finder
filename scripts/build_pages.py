@@ -118,6 +118,15 @@ T = {
         "rx_own": "This center reports an on-site pharmacy; ask them about low-cost prescriptions first.",
         "rx_ask": "Need prescriptions?", "rx_link": "Compare cash prices at Mark Cuban Cost Plus Drugs",
         "rx_na": "(not affiliated)",
+        "rep_h": "Help keep this page right",
+        "rep_wrong": "See a wrong price or detail? Tell us", "rep_what": "What's wrong?",
+        "rep_k_price": "A price", "rep_k_info": "Phone, address or hours", "rep_k_closed": "This location closed",
+        "rep_k_other": "Something else", "rep_note": "What did you find?",
+        "rep_sched": "Is this your center? Send us your sliding-fee schedule",
+        "rep_url": "Link to your fee schedule (web page or PDF)", "rep_snote": "Anything we should know (optional)",
+        "rep_email": "Your work email, if you'd like a reply (optional)",
+        "rep_send": "Send", "rep_fine": "Don't include health information. A person reads every report before "
+        "anything on this page changes. An email is deleted once we've answered.",
         "sv_note": "Offered somewhere in this organization; call to ask which locations.",
         "sv_source": "From the center's {year} report to HRSA.",
         "sv_unknown": "Services: not reported — call to ask.",
@@ -192,6 +201,15 @@ T = {
         "rx_own": "Este centro informa que tiene farmacia propia; pregunte primero por medicamentos de bajo costo.",
         "rx_ask": "¿Necesita medicamentos?", "rx_link": "Compare precios en efectivo en Mark Cuban Cost Plus Drugs",
         "rx_na": "(sin afiliación; sitio en inglés)",
+        "rep_h": "Ayúdenos a mantener esta página correcta",
+        "rep_wrong": "¿Ve un precio o dato equivocado? Avísenos", "rep_what": "¿Qué está mal?",
+        "rep_k_price": "Un precio", "rep_k_info": "Teléfono, dirección u horario", "rep_k_closed": "Este lugar cerró",
+        "rep_k_other": "Otra cosa", "rep_note": "¿Qué encontró?",
+        "rep_sched": "¿Trabaja en este centro? Envíenos su escala de tarifas móvil",
+        "rep_url": "Enlace a su escala de tarifas (página web o PDF)", "rep_snote": "Algo que debamos saber (opcional)",
+        "rep_email": "Su correo de trabajo, si desea respuesta (opcional)",
+        "rep_send": "Enviar", "rep_fine": "No incluya información de salud. Una persona lee cada reporte antes de "
+        "cambiar algo en esta página. El correo se borra cuando le respondemos.",
         "sv_note": "Se ofrecen en alguna clínica de esta organización; llame para preguntar en cuáles.",
         "sv_source": "Según el informe de {year} del centro a HRSA.",
         "sv_unknown": "Servicios: no informados — llame para preguntar.",
@@ -563,6 +581,32 @@ def rx_note(lang, services, oid):
             f'{esc(t["rx_link"])}</a> {esc(t["rx_na"])}</p>')
 
 
+def report_forms(lang, oid, priced):
+    """Two plain forms posting to functions/api/report.js; no JavaScript. A center with no prices gets the
+    'send us your schedule' form first and open. `website` is a honeypot: hidden from people, filled by bots."""
+    t = T[lang]
+    common = (f'<input type="hidden" name="oid" value="{esc(oid)}"><input type="hidden" name="lang" value="{lang}">'
+              '<p class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off">'
+              '</label></p>')
+    opts = "".join(f'<option value="{k}">{esc(t["rep_k_" + k])}</option>' for k in ("price", "info", "closed", "other"))
+    send = f'<p><button class="btn primary" type="submit">{esc(t["rep_send"])}</button></p>'
+    wrong = (f'<details class="report"><summary>{esc(t["rep_wrong"])}</summary>'
+             f'<form action="/api/report" method="post">{common}'
+             f'<p><label>{esc(t["rep_what"])} <select name="kind">{opts}</select></label></p>'
+             f'<p><label>{esc(t["rep_note"])} <textarea name="note" maxlength="1000" rows="3" required></textarea>'
+             f'</label></p>{send}</form></details>')
+    sched = (f'<details class="report"{"" if priced else " open"}><summary>{esc(t["rep_sched"])}</summary>'
+             f'<form action="/api/report" method="post">{common}<input type="hidden" name="kind" value="schedule">'
+             f'<p><label>{esc(t["rep_url"])} <input type="url" name="url" maxlength="500" required></label></p>'
+             f'<p><label>{esc(t["rep_snote"])} <textarea name="note" maxlength="1000" rows="2"></textarea></label></p>'
+             f'<p><label>{esc(t["rep_email"])} <input type="email" name="email" maxlength="200" autocomplete="email">'
+             f'</label></p>{send}</form></details>')
+    first, second = (wrong, sched) if priced else (sched, wrong)
+    return (f'    <section id="report" class="reports" aria-labelledby="report-h">\n'
+            f'      <h2 id="report-h" class="section-title">{esc(t["rep_h"])}</h2>\n'
+            f'      {first}\n      {second}\n      <p class="fine">{esc(t["rep_fine"])}</p>\n    </section>')
+
+
 def addr_text(s) -> str:
     """'1 Main St, Kolonia, FM 96941', with blank parts left out (never ', , FM')."""
     return ", ".join(p for p in (s["a"].strip(), s["c"].strip().title(), f'{s["s"]} {s["z"]}'.strip()) if p)
@@ -737,6 +781,7 @@ def center_page(lang, langs, plan, oid, pricing, built):
 {cards}
       </ol>
     </section>
+{report_forms(lang, oid, bool(sched))}
 {explainer(lang)}"""
     org = {"@type": "MedicalOrganization", "name": name, "url": BASE + "/" + center_path(oid)}
     graph = [org] + [clinic_ld(s, name) for s in sites]

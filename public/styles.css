@@ -254,3 +254,17 @@ a.lang { text-decoration: none; }
 /* ---------- services offered (UDS) ---------- */
 .services { margin: .4rem 0; font-size: .95rem; color: var(--ink); }
 .services .fine { display: block; color: var(--ink-soft); font-size: .85rem; }
+
+/* Center pages: report a wrong price / send us your schedule (scripts/build_pages.py report_forms) */
+.reports details { border: 1px solid var(--line); border-radius: 10px; background: var(--card); padding: .6rem .9rem; margin: .5rem 0; }
+.reports summary { cursor: pointer; font-weight: 600; color: var(--teal-2); }
+.reports form { margin-top: .5rem; }
+.reports label { display: block; font-weight: 600; }
+.reports select, .reports textarea, .reports input[type="url"], .reports input[type="email"] {
+  display: block; width: 100%; max-width: 32rem; margin-top: .25rem; padding: .45rem .55rem; font: inherit;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink);
+}
+.reports .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.card > .report-link { grid-column: 1 / -1; }
+.report-link { margin: 0; font-size: .85rem; }
+.report-link a { color: #5b5b5b; }

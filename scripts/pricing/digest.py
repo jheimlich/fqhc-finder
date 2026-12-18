@@ -16,12 +16,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import verify  # noqa: E402
 from publish import plan  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import reports  # noqa: E402  visitor reports from the center-page forms (D1)
+
 ROOT = Path(__file__).resolve().parents[2]
 LABELS = {"CONTACT": "contact the center", "SCHEMA_GAP": "schema gap", "NEEDS_HUMAN": "needs a person",
           "REJECT": "rejected", "ERROR": "error (verify.py --state again)"}
 
 
-def main(argv=None, root=ROOT) -> int:
+def main(argv=None, root=ROOT, report_lines=None) -> int:
     steps = {s["state"]: s for s in plan(root)}
     total = sum(len(s["approve"]) for s in steps.values())
     print(f"Pricing digest: ready to publish: {total}")
@@ -48,6 +51,8 @@ def main(argv=None, root=ROOT) -> int:
     if total:
         print(f"\nTo publish all {total}: python3 scripts/pricing/publish.py --by <github-name>")
     print(f"Open items: {verify.write_queue(root).relative_to(root)}")
+    print()
+    print("\n".join(reports.digest_lines() if report_lines is None else report_lines))
     return 0
 
 
