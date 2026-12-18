@@ -75,7 +75,7 @@ const STRINGS = {
     pctLine: (p) => `Your income is about ${p}% of the federal poverty guideline.`,
     g_nominal: "You likely qualify for the lowest fee: a small set fee, or free.",
     g_slide: "You likely qualify for a sliding-fee discount.",
-    g_full: "You may pay the full fee, but you can't be turned away. Ask about payment plans.",
+    g_full: "You may pay the full fee, but you can't be turned away. Ask for the self-pay price before your visit, and about payment plans. If you recently lost insurance, you may qualify for lower-cost coverage; the center can help you sign up for free.",
     yourCost: "Your estimated cost here", fullCharge: "full charge", na: "ask the center",
     svc_medical: "Doctor visit", svc_dental: "Dental", svc_behavioral: "Mental health", svc_vision: "Eye care",
     svc_pharmacy: "Pharmacy", svc_lab: "Lab", svc_other: "Other",
@@ -127,7 +127,7 @@ const STRINGS = {
     pctLine: (p) => `Sus ingresos son aproximadamente el ${p}% de la guía federal de pobreza.`,
     g_nominal: "Probablemente califica para la tarifa más baja: una tarifa pequeña fija, o gratis.",
     g_slide: "Probablemente califica para un descuento según la escala móvil.",
-    g_full: "Puede que pague la tarifa completa, pero no lo pueden rechazar. Pregunte por planes de pago.",
+    g_full: "Puede que pague la tarifa completa, pero no lo pueden rechazar. Pregunte el precio sin seguro antes de su cita y por planes de pago. Si perdió su seguro hace poco, puede que califique para una cobertura de menor costo; el centro le puede ayudar a inscribirse gratis.",
     yourCost: "Su costo estimado aquí", fullCharge: "tarifa completa", na: "pregunte al centro",
     svc_medical: "Consulta médica", svc_dental: "Dental", svc_behavioral: "Salud mental", svc_vision: "Cuidado de la vista",
     svc_pharmacy: "Farmacia", svc_lab: "Laboratorio", svc_other: "Otro",
@@ -212,7 +212,7 @@ const guidanceKey = (p) => (p <= 100 ? "g_nominal" : p <= 200 ? "g_slide" : "g_f
 
 function fmtFee(type, a) {
   if (a === null || a === undefined) return t("na");
-  if (type === "percent_discount") return t("pctOff", a);
+  if (type === "percent_discount") return a === 0 ? t("fullCharge") : t("pctOff", a);
   if (type === "cost_plus") return t("costPlus", a);
   return `$${Number.isInteger(a) ? a : a.toFixed(2)}`;
 }
@@ -267,6 +267,10 @@ function priceBlock(el, s) {
   a.setAttribute("aria-label", t("sourceFor", s.n));
   fine.append(`${t("fromSchedule", sched.fpg_year)}${sched.stale ? ` (${t("stale")})` : ""} · `, a, `. ${t("confirm")}`);
   box.replaceChildren(title, ul, fine);
+  if (tier === -1) {
+    // Above the last level: the card says "full charge", so it also says what to do about it.
+    box.insertBefore(Object.assign(document.createElement("p"), { className: "over", textContent: t("g_full") }), fine);
+  }
 }
 
 // "Clear my info" shows only when there is something to clear: a saved household or a typed income.

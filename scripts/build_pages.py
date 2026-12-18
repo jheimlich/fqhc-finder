@@ -102,6 +102,9 @@ T = {
         "fees_h": "Sliding fee ({y} schedule)",
         "fees_range": "Percentages are household income compared with the federal poverty level. "
                       "Above {hi}%, you may pay the full charge.",
+        "over_help": "Above {hi}%: you can't be turned away. Ask for the self-pay price before your visit, and about "
+                     "payment plans. If you recently lost insurance, you may qualify for lower-cost coverage; the "
+                     "center can help you sign up for free.",
         "range": "{a} to {b}", "then": "{a}, then {b}",
         "fees_caption": "Cost by household income, as a percent of the federal poverty level ({y} schedule)",
         "service": "Service", "upto": "Up to {p}%", "above": "Above {p}%", "fullCharge": "full charge",
@@ -171,6 +174,9 @@ T = {
         "fees_h": "Escala de tarifas móvil ({y})",
         "fees_range": "Los porcentajes son los ingresos del hogar comparados con el nivel federal de pobreza. "
                       "Por encima del {hi}%, puede que pague la tarifa completa.",
+        "over_help": "Más del {hi}%: no lo pueden rechazar. Pregunte el precio sin seguro antes de su cita y por "
+                     "planes de pago. Si perdió su seguro hace poco, puede que califique para una cobertura de menor "
+                     "costo; el centro le puede ayudar a inscribirse gratis.",
         "range": "{a} a {b}", "then": "{a}, luego {b}",
         "fees_caption": "Costo según los ingresos del hogar, como porcentaje del nivel federal de pobreza "
                         "(escala {y})",
@@ -401,7 +407,7 @@ def fmt_fee(lang, ftype, a):
     if a is None:
         return tr(lang, "na")
     if ftype == "percent_discount":
-        return tr(lang, "pctOff", a=a)
+        return tr(lang, "fullCharge") if a == 0 else tr(lang, "pctOff", a=a)
     amt = str(a) if float(a).is_integer() else f"{a:.2f}"
     if ftype == "cost_plus":
         return tr(lang, "costPlus", a=amt)
@@ -479,7 +485,7 @@ def price_summary(lang, sched, site_name=""):
         return ""
     return (f'<div class="price known"><strong>{esc(tr(lang, "fees_h", y=sched["fpg_year"]))}</strong>'
             f'<ul>{"".join(lis)}</ul><p class="fine">{esc(tr(lang, "fees_range", hi=tiers[-1]))}'
-            f' {source_note(lang, sched)}</p></div>')
+            f' {source_note(lang, sched)}</p><p class="over">{esc(tr(lang, "over_help", hi=tiers[-1]))}</p></div>')
 
 
 def fee_table(lang, sched, dental_site=False):
@@ -504,6 +510,7 @@ def fee_table(lang, sched, dental_site=False):
         <thead><tr><th scope="col">{esc(tr(lang, "service"))}</th>{head}</tr></thead>
         <tbody>{rows}</tbody>
       </table></div>
+      <p class="over">{esc(tr(lang, "over_help", hi=tiers[-1]))}</p>
       <p class="fine">{source_note(lang, sched)}</p>
     </section>"""
 

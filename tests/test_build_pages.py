@@ -594,3 +594,21 @@ class PolishStatic(unittest.TestCase):
         li = page[page.index('<li class="card">'):]
         li = li[:li.index("</li>\n") if "</li>\n" in li else len(li)]
         self.assertLess(li.index('class="actions"'), li.index('class="price'))
+
+
+class AboveCutoff(unittest.TestCase):
+    """Walkthrough (Boston, 250% FPG): "full charge" with no reassurance scared him off the centers that have prices."""
+    SCHED = NullTiers.SCHED
+
+    def test_fee_table_says_you_cant_be_turned_away_above_the_last_level(self):
+        for lang, want in (("en", "can't be turned away"), ("es", "no lo pueden rechazar")):
+            html = __import__("html").unescape(bp.fee_table(lang, self.SCHED))
+            self.assertIn(want, html)
+            self.assertIn("self-pay" if lang == "en" else "sin seguro", html)
+
+    def test_city_summary_says_it_too(self):
+        self.assertIn("can't be turned away", __import__("html").unescape(bp.price_summary("en", self.SCHED)))
+
+    def test_zero_percent_off_reads_full_charge(self):
+        self.assertEqual(bp.fmt_fee("en", "percent_discount", 0), "full charge")
+        self.assertEqual(bp.fmt_fee("es", "percent_discount", 0), "tarifa completa")
