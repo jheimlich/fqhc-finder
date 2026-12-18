@@ -7,6 +7,7 @@
   --teal: #0d4f4a;
   --teal-2: #136b63;
   --accent: #d9622b;
+  --accent-text: #b04a1c; /* --accent darkened for small text: 5.4:1 on --card (WCAG AA) */
   --focus: #f2b630;
   --radius: 14px;
   --shadow: 0 1px 2px rgb(23 34 31 / .06), 0 6px 20px rgb(23 34 31 / .06);
@@ -123,7 +124,7 @@ h1 {
   animation: rise .25s ease-out both;
 }
 @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
-.dist { margin: 0; font-size: .85rem; font-weight: 700; color: var(--accent); letter-spacing: .02em; text-transform: uppercase; }
+.dist { margin: 0; font-size: .85rem; font-weight: 700; color: var(--accent-text); letter-spacing: .02em; text-transform: uppercase; }
 .name { margin: .15rem 0 .1rem; font-size: 1.2rem; line-height: 1.25; }
 .name a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .org { margin: 0 0 .35rem; color: var(--ink-soft); font-size: .95rem; }
@@ -196,7 +197,7 @@ h1 {
 .money-input:focus-within { border-color: var(--teal-2); }
 .calc-result { margin: .9rem 0 0; font-weight: 600; }
 .calc-result:empty { display: none; }
-.calc-result .pct { color: var(--accent); }
+.calc-result .pct { color: var(--accent-text); }
 
 .price {
   margin-top: .7rem; padding: .65rem .8rem; border-radius: 10px;
