@@ -4,12 +4,13 @@ Build the static data files that power the FQHC finder.
 
 Sources (both public domain / open data, no API key needed):
   * HRSA "Health Center Service Delivery and Look-Alike Sites" CSV (refreshed daily by HRSA)
-  * U.S. Census Bureau ZCTA Gazetteer (ZIP code centroids)
+  * U.S. Census Bureau ZCTA Gazetteer (ZIP code centroids) and Place Gazetteer (towns without a health center)
 
 Output (all under public/data/):
   meta.json               build date, counts, source URLs
   cells/<lat>_<lon>.json  sites bucketed into 1-degree grid cells (client loads only nearby cells)
   zips/<3-digit>.json     ZIP -> [lat, lon], sharded by ZIP prefix
+  places/<letter>.json    "Place, ST" -> [lat, lon] for Census places that aren't health-center cities (search only)
   cities.json             "City, ST" -> [lat, lon] (centroid of health center sites in that city)
 Then scripts/build_pages.py writes the state, city and center pages and sitemap.xml under public/.
 
@@ -21,9 +22,11 @@ import csv
 import io
 import json
 import math
+import re
 import shutil
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 import zipfile
@@ -37,6 +40,7 @@ CACHE = ROOT / ".cache"
 
 HRSA_URL = "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv"
 ZCTA_URL = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip"
+PLACE_URL = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip"
 
 SETTING_CODES = {
     "Freestanding": "",
@@ -82,6 +86,42 @@ def load_zips(raw_zip: bytes) -> dict:
         parts = [p.strip() for p in line.split("\t")]
         zips[parts[0]] = [round(float(parts[5]), 4), round(float(parts[6]), 4)]
     return zips
+
+
+PLACE_SUFFIX = re.compile(
+    r"\s+(?:city and borough|zona urbana|comunidad|CDP|city|town|village|borough|municipality|township|"
+    r"(?:metropolitan |metro |consolidated |unified |urban county )?government(?: \(balance\))?|\(balance\))$")
+
+
+def fold_place(s: str) -> str:
+    """Same as normPlace in public/app.js: accents folded, lowercase, letters, commas and single spaces."""
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).lower()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z, ]", "", s)).strip()
+
+
+def place_shards(text: str, existing: set) -> dict:
+    """Census place gazetteer -> {first letter: {"Name, ST": [lat, lon]}}. Places whose name already is a
+    health-center city (compared folded, so HRSA's "Mcallen" matches "McAllen") are left to cities.json."""
+    taken = {fold_place(k) for k in existing}
+    shards = defaultdict(dict)
+    for i, line in enumerate(text.splitlines()):
+        parts = [p.strip() for p in line.split("\t")]
+        if i == 0 or len(parts) < 12:
+            continue
+        name = PLACE_SUFFIX.sub("", parts[3]).strip()
+        key = f"{name}, {parts[0]}"
+        folded = fold_place(key)
+        if not folded[:1].isalpha() or folded in taken:
+            continue
+        taken.add(folded)
+        shards[folded[0]][key] = [round(float(parts[10]), 4), round(float(parts[11]), 4)]
+    return {k: dict(sorted(v.items())) for k, v in sorted(shards.items())}
+
+
+def load_places(raw_zip: bytes, existing: set) -> dict:
+    with zipfile.ZipFile(io.BytesIO(raw_zip)) as zf:
+        name = next(n for n in zf.namelist() if n.endswith(".txt"))
+        return place_shards(zf.read(name).decode("utf-8"), existing)
 
 
 def clean_url(u: str) -> str:
@@ -208,6 +248,7 @@ def main():
         shutil.rmtree(OUT)
     (OUT / "cells").mkdir(parents=True)
     (OUT / "zips").mkdir(parents=True)
+    (OUT / "places").mkdir(parents=True)
 
     def dump(path: Path, obj):
         path.write_text(json.dumps(obj, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
@@ -223,6 +264,8 @@ def main():
 
     cities = city_index(city_pts)
     dump(OUT / "cities.json", cities)
+    for letter, shard in load_places(fetch(PLACE_URL, "place.zip", use_cache), set(cities)).items():
+        dump(OUT / "places" / f"{letter}.json", shard)
 
     pricing = build_pricing({s["oid"] for v in cells.values() for s in v})
     dump(OUT / "pricing.json", pricing)
@@ -238,7 +281,7 @@ def main():
         "pricing_orgs": len(pricing),
         "services_orgs": sum(1 for v in services["orgs"].values() if v),
         "cells": sorted(cells.keys()),
-        "sources": {"hrsa": HRSA_URL, "zcta": ZCTA_URL},
+        "sources": {"hrsa": HRSA_URL, "zcta": ZCTA_URL, "places": PLACE_URL},
     })
     import build_pages  # noqa: E402  (scripts/ is on sys.path when run as a script)
     # No build date on the pages: unchanged pages keep the same bytes, so nightly deploys upload only changes.

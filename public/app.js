@@ -305,15 +305,27 @@ async function geocode(q) {
     const pt = shard?.[zip];
     return pt ? { lat: pt[0], lon: pt[1], label: zip } : null;
   }
-  cities ??= await getJSON("cities.json");
-  const keys = Object.keys(cities);
+  const { all, keys } = await placeIndex(q);
   const m = matchCity(keys, q);
   if (!m) {
     const near = typoCities(keys, q);
     return near.length ? { choices: near } : null;
   }
   if (m.choices) return { choices: m.choices };
-  return { lat: cities[m.hit][0], lon: cities[m.hit][1], label: placeLabel(m.hit, q) };
+  return { lat: all[m.hit][0], lon: all[m.hit][1], label: placeLabel(m.hit, q) };
+}
+
+// Census places for the query's first letter: towns with no health center (McAllen, TX). {} when none or offline.
+async function placesFor(q) {
+  const c = normPlace(q)[0];
+  return c && /[a-z]/.test(c) ? (await getJSON(`places/${c}.json`)) || {} : {};
+}
+
+// Health-center cities plus the query's Census places, as one sorted index; a center city wins a shared key.
+async function placeIndex(q) {
+  cities ??= await getJSON("cities.json");
+  const all = { ...(await placesFor(q)), ...(cities || {}) };
+  return { all, keys: Object.keys(all).sort() };
 }
 
 // The "City, ST" key, with the accents the user typed when HRSA's spelling has none ("Cañon City" → "Cañon City, CO",
@@ -773,14 +785,14 @@ async function init() {
   $("#q").addEventListener("input", async (e) => {
     const v = e.target.value;
     if (normPlace(v).length < 2 || /^\d/.test(v.trim())) { $("#city-list").replaceChildren(); return; }
-    cities ??= await getJSON("cities.json");
-    if (!cities) return;
-    if (cities[v] && (e.inputType === "insertReplacementText" || e.inputType === undefined)) {
+    const { all, keys } = await placeIndex(v);
+    if (!keys.length) return;
+    if (all[v] && (e.inputType === "insertReplacementText" || e.inputType === undefined)) {
       $("#city-list").replaceChildren();
       searchText(v);
       return;
     }
-    const opts = citySuggest(Object.keys(cities), v);
+    const opts = citySuggest(keys, v);
     $("#city-list").replaceChildren(...opts.map((o) => Object.assign(document.createElement("option"), { value: o })));
   }, { passive: true });
 

@@ -39,3 +39,33 @@ class Phones(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+GAZ = "\n".join([
+    "USPS\tGEOID\tANSICODE\tNAME\tLSAD\tFUNCSTAT\tALAND\tAWATER\tALAND_SQMI\tAWATER_SQMI\tINTPTLAT\tINTPTLONG       ",
+    "TX\t4845384\t02411057\tMcAllen city\t25\tA\t1\t1\t1\t1\t26.224966\t-98.246083   ",
+    "NV\t3223500\t02410435\tEly city\t25\tA\t1\t1\t1\t1\t39.264928\t-114.870868",
+    "NV\t3273600\t02409333\tTonopah CDP\t57\tS\t1\t1\t1\t1\t38.08216\t-117.224586",
+    "TN\t4752006\t02405092\tNashville-Davidson metropolitan government (balance)\t00\tF\t1\t1\t1\t1\t36.17\t-86.78",
+    "NV\t3209700\t02409977\tCarson City\t25\tA\t1\t1\t1\t1\t39.15\t-119.74",
+    "PR\t7273325\t02414052\tPeñuelas zona urbana\t62\tS\t1\t1\t1\t1\t18.05\t-66.72",
+    "TN\t4752000\t00000000\tMemphis city\t25\tA\t1\t1\t1\t1\t35.1\t-89.9",
+])
+
+
+class PlacesTest(unittest.TestCase):
+    """Towns with no health center (McAllen, TX; Ely, NV) must still be searchable: the Census place list fills in
+    behind the health-center cities, sharded by first letter so a phone loads one small file."""
+
+    def test_place_names_lose_their_census_suffix_and_shard_by_first_letter(self):
+        shards = bd.place_shards(GAZ, existing={"Memphis, TN"})
+        self.assertEqual(shards["m"], {"McAllen, TX": [26.225, -98.2461]})
+        self.assertEqual(shards["e"], {"Ely, NV": [39.2649, -114.8709]})
+        self.assertEqual(shards["t"], {"Tonopah, NV": [38.0822, -117.2246]})
+        self.assertIn("Nashville-Davidson, TN", shards["n"])
+        self.assertIn("Carson City, NV", shards["c"])  # a name that ends in "City" keeps it
+        self.assertIn("Peñuelas, PR", shards["p"])      # sharded by the folded letter
+
+    def test_health_center_cities_win_over_places_of_the_same_name(self):
+        shards = bd.place_shards(GAZ, existing={"Mcallen, TX"})  # HRSA spelling, case differs
+        self.assertNotIn("McAllen, TX", shards.get("m", {}))

@@ -44,7 +44,7 @@ test("heading_keeps_the_accents_the_user_typed", () => {
 });
 
 test("geocode_label_uses_typed_accents", async () => {
-  const fns = ["normPlace", "matchCity", "editDistance", "typoCities", "placeLabel", "geocode"].map(grab).join("");
+  const fns = ["normPlace", "matchCity", "editDistance", "typoCities", "placeLabel", "placesFor", "placeIndex", "geocode"].map(grab).join("");
   const geocode = new Function("data", `let cities = null; const getJSON = async () => data; ${fns}; return geocode;`)(
     { "Canon City, CO": [38.4, -105.2] });
   assert.equal((await geocode("Cañon City")).label, "Cañon City, CO");
