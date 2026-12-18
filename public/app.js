@@ -80,6 +80,7 @@ const STRINGS = {
     svc_medical: "Doctor visit", svc_dental: "Dental", svc_behavioral: "Mental health", svc_vision: "Eye care",
     svc_pharmacy: "Pharmacy", svc_lab: "Lab", svc_other: "Other",
     fromSchedule: (y) => `From the center's ${y} sliding fee schedule`, source: "Source", stale: "may be out of date",
+    sourceFor: (n) => `Fee schedule source for ${n}`,
     confirm: "Confirm with the center; this is an estimate.",
     noSchedule: "We don't have this center's fee schedule yet. Ask about the “sliding fee scale.”",
     sv_label: "Services", sv_medical: "Medical", sv_dental: "Dental", sv_mental_health: "Mental health",
@@ -131,6 +132,7 @@ const STRINGS = {
     svc_medical: "Consulta médica", svc_dental: "Dental", svc_behavioral: "Salud mental", svc_vision: "Cuidado de la vista",
     svc_pharmacy: "Farmacia", svc_lab: "Laboratorio", svc_other: "Otro",
     fromSchedule: (y) => `Según la escala de tarifas ${y} del centro`, source: "Fuente", stale: "puede estar desactualizada",
+    sourceFor: (n) => `Fuente de la escala de tarifas de ${n}`,
     confirm: "Confirme con el centro; esto es un estimado.",
     noSchedule: "Aún no tenemos la escala de tarifas de este centro. Pregunte por la “escala de tarifas móvil.”",
     sv_label: "Servicios", sv_medical: "Atención médica", sv_dental: "Dental", sv_mental_health: "Salud mental",
@@ -262,6 +264,7 @@ function priceBlock(el, s) {
   const fine = document.createElement("p");
   fine.className = "fine";
   const a = Object.assign(document.createElement("a"), { href: sched.source, target: "_blank", rel: "noopener", textContent: t("source") });
+  a.setAttribute("aria-label", t("sourceFor", s.n));
   fine.append(`${t("fromSchedule", sched.fpg_year)}${sched.stale ? ` (${t("stale")})` : ""} · `, a, `. ${t("confirm")}`);
   box.replaceChildren(title, ul, fine);
 }
@@ -571,10 +574,19 @@ function dirURL(s) {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addrText(s))}`;
 }
 
+// The organization's page (all its sites and the full fee table), as scripts/build_pages.py names it:
+// center/<slugified oid>/, under /es/ in Spanish.
+function centerHref(oid, lang) {
+  const slug = String(oid).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  return `${lang === "es" ? "/es/" : "/"}center/${slug}/`;
+}
+
 function card(tpl, s) {
   const el = tpl.content.firstElementChild.cloneNode(true);
   el.querySelector(".dist").textContent = t("mi", s.d);
-  el.querySelector(".name").textContent = s.n;
+  const name = el.querySelector(".name a");
+  name.textContent = s.n;
+  name.href = centerHref(s.oid, lang);
   const org = el.querySelector(".org");
   if (s.o && s.o.toLowerCase() !== s.n.toLowerCase()) org.textContent = s.o; else org.remove();
   el.querySelector(".addr").textContent = addrText(s);
