@@ -69,6 +69,7 @@ const STRINGS = {
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} hrs/week`,
     b_hoursFew: (h) => `Open only ${h} hrs/week — call first`,
     langSwitch: "Español", langSwitchLang: "es",
+    radiusOpt: (n) => `${n} mi`, zoomIn: "Zoom in", zoomOut: "Zoom out", mapLabel: "Map of the health centers found",
     calcTitle: "What would I pay? (optional)",
     calcHelp: "Fees at community health centers depend on your household size and income. This stays on your device; it is never sent anywhere.",
     hhSize: "People in household", income: "Household income before taxes", per: "Per", month: "month", year: "year",
@@ -125,6 +126,7 @@ const STRINGS = {
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} h/semana`,
     b_hoursFew: (h) => `Abierto solo ${h} h/semana — llame antes`,
     langSwitch: "English", langSwitchLang: "en",
+    radiusOpt: (n) => `${n} millas`, zoomIn: "Acercar", zoomOut: "Alejar", mapLabel: "Mapa de los centros de salud encontrados",
     calcTitle: "¿Cuánto pagaría? (opcional)",
     calcHelp: "El costo en los centros de salud comunitarios depende del tamaño de su hogar y sus ingresos. Esto se queda en su dispositivo; nunca se envía.",
     hhSize: "Personas en el hogar", income: "Ingresos del hogar antes de impuestos", per: "Por", month: "mes", year: "año",
@@ -168,6 +170,11 @@ let lang = localStorage.getItem("lang") || (navigator.language || "en").slice(0,
 if (!STRINGS[lang]) lang = "en";
 const t = (k, ...a) => { const v = STRINGS[lang][k] ?? STRINGS.en[k]; return typeof v === "function" ? v(...a) : v; };
 
+// Spanish keeps ?lang=es in the address, so a link someone copies opens in Spanish; English needs no parameter.
+function langURL(href, lang) {
+  return setParam(href, "lang", lang === "es" ? "es" : null);
+}
+
 function browseHref(lang) {
   return lang === "es" ? "/es/state/" : "/state/";
 }
@@ -179,6 +186,9 @@ function applyLang() {
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
   const b = $("#lang"); b.textContent = t("langSwitch"); b.lang = t("langSwitchLang");
   $("#browse").href = browseHref(lang);
+  document.querySelectorAll("#radius option").forEach((o) => { o.textContent = t("radiusOpt", o.value); });
+  history.replaceState(null, "", langURL(location.href, lang));
+  mapLang();
   if (fpg) showCalcResult();
   if (state.results) render(false);
 }
@@ -656,7 +666,15 @@ function card(tpl, s) {
 }
 
 /* ------------------------------------------------------------------ map (lazy-loaded Leaflet) */
-let L, map, layer;
+let L, map, layer, zoomCtl;
+
+// Leaflet's zoom buttons are English unless given titles; redo them (and the map's label) when the language changes.
+function mapLang() {
+  $("#map").setAttribute("aria-label", t("mapLabel"));
+  if (!map) return;
+  zoomCtl?.remove();
+  zoomCtl = L.control.zoom({ zoomInTitle: t("zoomIn"), zoomOutTitle: t("zoomOut") }).addTo(map);
+}
 async function ensureLeaflet() {
   if (L) return;
   const css = document.createElement("link");
@@ -688,11 +706,12 @@ async function updateMap() {
   if (state.view !== "map" || !state.results?.length) return;
   await ensureLeaflet();
   if (!map) {
-    map = L.map("map", { scrollWheelZoom: false });
+    map = L.map("map", { scrollWheelZoom: false, zoomControl: false });
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     }).addTo(map);
   }
+  mapLang();
   layer?.remove();
   layer = L.layerGroup().addTo(map);
   const pts = [];

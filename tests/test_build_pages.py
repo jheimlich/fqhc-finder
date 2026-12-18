@@ -371,7 +371,7 @@ class CostPlus(unittest.TestCase):
         en, es = pages["center/040600/index.html"], pages["es/center/040600/index.html"]
         link = '<a href="https://costplusdrugs.com/" target="_blank" rel="noopener">'
         self.assertIn(f"Need prescriptions? {link}Compare cash prices at Mark Cuban Cost Plus Drugs</a> (not affiliated)", en)
-        self.assertIn(f"¿Necesita medicamentos? {link}Compare precios en efectivo en Mark Cuban Cost Plus Drugs</a> (sin afiliación)", es)
+        self.assertIn(f"¿Necesita medicamentos? {link}Compare precios en efectivo en Mark Cuban Cost Plus Drugs</a> (sin afiliación; sitio en inglés)", es)
         self.assertNotIn("on-site pharmacy; ask them", en)
         # After the fee section, before the locations.
         self.assertLess(en.index('id="fees"'), en.index("costplusdrugs.com"))
@@ -632,3 +632,13 @@ class LimitedSites(unittest.TestCase):
 
     def test_full_hours_badge_stays_plain(self):
         self.assertIn("<li>40 hrs/week</li>", self.page("en", h=40))
+
+
+class SpanishMedicineLink(unittest.TestCase):
+    """Walkthrough (Spanish): the Cost Plus Drugs link opens an English-only site and didn't say so."""
+
+    def test_spanish_note_says_the_site_is_in_english(self):
+        self.assertIn("sitio en inglés", __import__("html").unescape(bp.rx_note("es", {}, "1")))
+
+    def test_english_note_is_unchanged(self):
+        self.assertNotIn("inglés", bp.rx_note("en", {}, "1"))

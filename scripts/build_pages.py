@@ -191,7 +191,7 @@ T = {
         "sv_substance_use": "Tratamiento por uso de sustancias", "sv_vision": "Visión", "sv_pharmacy": "Farmacia en el centro",
         "rx_own": "Este centro informa que tiene farmacia propia; pregunte primero por medicamentos de bajo costo.",
         "rx_ask": "¿Necesita medicamentos?", "rx_link": "Compare precios en efectivo en Mark Cuban Cost Plus Drugs",
-        "rx_na": "(sin afiliación)",
+        "rx_na": "(sin afiliación; sitio en inglés)",
         "sv_note": "Se ofrecen en alguna clínica de esta organización; llame para preguntar en cuáles.",
         "sv_source": "Según el informe de {year} del centro a HRSA.",
         "sv_unknown": "Servicios: no informados — llame para preguntar.",
