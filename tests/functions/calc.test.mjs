@@ -19,9 +19,9 @@ function summary(household, st) {
   const document = { createElement: () => ({}) };
   const state = { origin: st.origin ?? null, results: st.results ?? null };
   const t = (k, ...a) => (k === "pctLine" ? `pct=${a[0]}` : k);
-  new Function("household", "fpg", "state", "$", "document", "t",
-    `${grab("povertyLine")}${fpgPctSrc}${guidanceSrc}${grab("calcState")}${grab("showCalcResult")}; showCalcResult();`)(
-    household, fpg, state, () => out, document, t);
+  new Function("household", "fpg", "state", "$", "document", "t", "pricing",
+    `${grab("povertyLine")}${fpgPctSrc}${guidanceSrc}${grab("calcState")}${grab("calcNext")}${grab("showCalcResult")}; showCalcResult();`)(
+    household, fpg, state, () => out, document, t, {});
   return out.parts.map((p) => (typeof p === "string" ? p : p.textContent)).join("");
 }
 

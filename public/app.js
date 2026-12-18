@@ -73,6 +73,9 @@ const STRINGS = {
     hhSize: "People in household", income: "Household income before taxes", per: "Per", month: "month", year: "year",
     calcGo: "See my costs", calcClear: "Clear my info", calcBad: "Enter your income as a number, like 24000.",
     pctLine: (p) => `Your income is about ${p}% of the federal poverty guideline.`,
+    calcSearch: "Search for a ZIP code or city to see what you'd pay at each center.",
+    calcPriced: (n, m) => `Your estimated prices are on ${n} of the ${m} centers below. For the others, ask about the sliding fee.`,
+    calcNoneHere: (m) => `None of the ${m} centers below have posted prices yet. Ask each one about its sliding fee.`,
     g_nominal: "You likely qualify for the lowest fee: a small set fee, or free.",
     g_slide: "You likely qualify for a sliding-fee discount.",
     g_full: "You may pay the full fee, but you can't be turned away. Ask for the self-pay price before your visit, and about payment plans. If you recently lost insurance, you may qualify for lower-cost coverage; the center can help you sign up for free.",
@@ -125,6 +128,9 @@ const STRINGS = {
     hhSize: "Personas en el hogar", income: "Ingresos del hogar antes de impuestos", per: "Por", month: "mes", year: "año",
     calcGo: "Ver mis costos", calcClear: "Borrar mis datos", calcBad: "Escriba sus ingresos como número, por ejemplo 24000.",
     pctLine: (p) => `Sus ingresos son aproximadamente el ${p}% de la guía federal de pobreza.`,
+    calcSearch: "Busque un código postal o una ciudad para ver cuánto pagaría en cada centro.",
+    calcPriced: (n, m) => `Sus precios estimados aparecen en ${n} de los ${m} centros de abajo. En los demás, pregunte por la escala móvil.`,
+    calcNoneHere: (m) => `Ninguno de los ${m} centros de abajo ha publicado sus precios todavía. Pregunte en cada uno por la escala móvil.`,
     g_nominal: "Probablemente califica para la tarifa más baja: una tarifa pequeña fija, o gratis.",
     g_slide: "Probablemente califica para un descuento según la escala móvil.",
     g_full: "Puede que pague la tarifa completa, pero no lo pueden rechazar. Pregunte el precio sin seguro antes de su cita y por planes de pago. Si perdió su seguro hace poco, puede que califique para una cobertura de menor costo; el centro le puede ayudar a inscribirse gratis.",
@@ -297,13 +303,20 @@ function calcState(origin, results) {
   return results?.[0]?.s || origin?.label?.match(/,\s*([A-Z]{2})$/)?.[1] || "";
 }
 
+// What the calculator answer says next: search first, or where the prices are. [string key, ...args] for t().
+function calcNext(results, pricing) {
+  if (!results) return ["calcSearch"];
+  const n = results.filter((s) => pricing[s.oid]).length;
+  return n ? ["calcPriced", n, results.length] : ["calcNoneHere", results.length];
+}
+
 function showCalcResult() {
   const out = $("#calc-result");
   if (!household) { out.textContent = ""; return; }
   const p = fpgPct(calcState(state.origin, state.results));
   out.innerHTML = "";
   const span = Object.assign(document.createElement("span"), { className: "pct", textContent: t("pctLine", p) });
-  out.append(span, " ", t(guidanceKey(p)));
+  out.append(span, " ", t(guidanceKey(p)), " ", t(...calcNext(state.results, pricing)));
 }
 
 async function geocode(q) {
@@ -788,10 +801,12 @@ async function init() {
     showCalcResult();
     updateClear();
     if (state.results) render(false);
+    if (!state.results && $("#q").value.trim()) searchText($("#q").value);
+    $("#calc-result").scrollIntoView({ block: "nearest" });
   });
 
   $("#calc-clear").addEventListener("click", clearHousehold);
-  $("#income").addEventListener("input", updateClear);
+  $("#income").addEventListener("input", () => { updateClear(); $("#calc-result").textContent = ""; });
   updateClear();
   $("#search").addEventListener("submit", (e) => { e.preventDefault(); searchText($("#q").value); });
   $("#radius").addEventListener("change", () => { history.replaceState(null, "", setParam(location.href, "r", $("#radius").value)); if (state.origin) run(state.origin); });
