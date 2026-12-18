@@ -97,8 +97,9 @@ T = {
                "of income and household size).",
         "call": "Call", "directions": "Directions", "website": "Website",
         "b_school": "School-based — may serve students only", "b_mobile": "Mobile unit", "b_seasonal": "Seasonal",
-        "b_hospital": "Inside a hospital", "b_shelter": "At a shelter", "b_colocated": "Shared location",
+        "b_hospital": "Inside a hospital", "b_shelter": "At a shelter — usually for residents only", "b_colocated": "Shared location",
         "b_lookalike": "FQHC Look-Alike", "b_hours": "{h} hrs/week",
+        "b_hoursFew": "Open only {h} hrs/week — call first",
         "fees_h": "Sliding fee ({y} schedule)",
         "fees_range": "Percentages are household income compared with the federal poverty level. "
                       "Above {hi}%, you may pay the full charge.",
@@ -169,8 +170,9 @@ T = {
                "(normalmente comprobante de ingresos y tamaño del hogar).",
         "call": "Llamar", "directions": "Cómo llegar", "website": "Sitio web",
         "b_school": "En una escuela — puede ser solo para estudiantes", "b_mobile": "Unidad móvil",
-        "b_seasonal": "De temporada", "b_hospital": "Dentro de un hospital", "b_shelter": "En un refugio",
+        "b_seasonal": "De temporada", "b_hospital": "Dentro de un hospital", "b_shelter": "En un refugio — normalmente solo para residentes",
         "b_colocated": "Ubicación compartida", "b_lookalike": "FQHC Look-Alike", "b_hours": "{h} h/semana",
+        "b_hoursFew": "Abierto solo {h} h/semana — llame antes",
         "fees_h": "Escala de tarifas móvil ({y})",
         "fees_range": "Los porcentajes son los ingresos del hogar comparados con el nivel federal de pobreza. "
                       "Por encima del {hi}%, puede que pague la tarifa completa.",
@@ -566,6 +568,11 @@ def addr_text(s) -> str:
     return ", ".join(p for p in (s["a"].strip(), s["c"].strip().title(), f'{s["s"]} {s["z"]}'.strip()) if p)
 
 
+# Same rule as app.js: shelter clinics usually serve residents only; under 20 hrs/week is easy to miss.
+WARN_FLAGS = {"school", "mobile", "seasonal", "shelter"}
+LIMITED_HOURS = 20
+
+
 def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
     t = T[lang]
     addr = addr_text(s)
@@ -579,10 +586,12 @@ def card(lang, s, plan, pricing, show_org=True, show_city_link=False):
     if show_city_link and s["c"].strip():
         key = (s["s"], slugify(s["c"]))
         place = f'<p class="dist"><a href="{href(lang, city_path(key))}">{esc(plan.city_name[key])}, {esc(s["s"])}</a></p>'
-    badges = [esc(t["b_" + f]) for f in s.get("f", []) if "b_" + f in t]
+    badges = [(esc(t["b_" + f]), f in WARN_FLAGS) for f in s.get("f", []) if "b_" + f in t]
     if s.get("h"):
-        badges.append(esc(tr(lang, "b_hours", h=s["h"])))
-    badge_html = f'<ul class="badges">{"".join(f"<li>{b}</li>" for b in badges)}</ul>' if badges else ""
+        few = s["h"] < LIMITED_HOURS
+        badges.append((esc(tr(lang, "b_hoursFew" if few else "b_hours", h=s["h"])), few))
+    badge_html = ('<ul class="badges">' + "".join(f'<li class="warn">{b}</li>' if w else f"<li>{b}</li>"
+                                                  for b, w in badges) + "</ul>") if badges else ""
     sched = pricing.get(s["oid"])
     price = price_summary(lang, sched, s["n"]) if sched else ""
     actions = []

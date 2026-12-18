@@ -65,8 +65,9 @@ const STRINGS = {
     count: (n, place) => `${n} health center${n === 1 ? "" : "s"} near ${place}`,
     yourLocation: "your location", mi: (d) => `${d < 10 ? d.toFixed(1) : Math.round(d)} mi away`,
     b_school: "School-based — may serve students only", b_mobile: "Mobile unit", b_seasonal: "Seasonal",
-    b_hospital: "Inside a hospital", b_shelter: "At a shelter", b_colocated: "Shared location",
+    b_hospital: "Inside a hospital", b_shelter: "At a shelter — usually for residents only", b_colocated: "Shared location",
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} hrs/week`,
+    b_hoursFew: (h) => `Open only ${h} hrs/week — call first`,
     langSwitch: "Español", langSwitchLang: "es",
     calcTitle: "What would I pay? (optional)",
     calcHelp: "Fees at community health centers depend on your household size and income. This stays on your device; it is never sent anywhere.",
@@ -120,8 +121,9 @@ const STRINGS = {
     count: (n, place) => `${n} centro${n === 1 ? "" : "s"} de salud cerca de ${place}`,
     yourLocation: "su ubicación", mi: (d) => `a ${d < 10 ? d.toFixed(1) : Math.round(d)} millas`,
     b_school: "En una escuela — puede ser solo para estudiantes", b_mobile: "Unidad móvil", b_seasonal: "De temporada",
-    b_hospital: "Dentro de un hospital", b_shelter: "En un refugio", b_colocated: "Ubicación compartida",
+    b_hospital: "Dentro de un hospital", b_shelter: "En un refugio — normalmente solo para residentes", b_colocated: "Ubicación compartida",
     b_lookalike: "FQHC Look-Alike", b_hours: (h) => `${h} h/semana`,
+    b_hoursFew: (h) => `Abierto solo ${h} h/semana — llame antes`,
     langSwitch: "English", langSwitchLang: "en",
     calcTitle: "¿Cuánto pagaría? (opcional)",
     calcHelp: "El costo en los centros de salud comunitarios depende del tamaño de su hogar y sus ingresos. Esto se queda en su dispositivo; nunca se envía.",
@@ -536,9 +538,22 @@ function searchCountFields(origin, sites, pricing) {
 }
 
 
+// Shelter clinics usually serve residents only, and a site open a few hours a week is easy to miss: both get a warning
+// badge and rank as if this many miles farther. The distance shown stays the real one.
+const LIMITED_HOURS = 20, LIMITED_PENALTY_MI = 5;
+
+function isLimited(s) {
+  return Boolean(s.f?.includes("shelter") || (s.h > 0 && s.h < LIMITED_HOURS));
+}
+
+function rankSites(sites) {
+  const key = (s) => s.d + (isLimited(s) ? LIMITED_PENALTY_MI : 0);
+  return [...sites].sort((a, b) => key(a) - key(b));
+}
+
 function filter() {
   const hideSchool = $("#hideSchool").checked;
-  state.results = state.all.filter((s) => !(hideSchool && s.f?.includes("school")));
+  state.results = rankSites(state.all.filter((s) => !(hideSchool && s.f?.includes("school"))));
 }
 
 function setStatus(msg, error = false) {
@@ -613,10 +628,15 @@ function card(tpl, s) {
     if (f === "approx") continue;
     const li = document.createElement("li");
     li.textContent = t(`b_${f}`);
-    if (f === "school" || f === "mobile" || f === "seasonal") li.className = "warn";
+    if (f === "school" || f === "mobile" || f === "seasonal" || f === "shelter") li.className = "warn";
     badges.append(li);
   }
-  if (s.h) { const li = document.createElement("li"); li.textContent = t("b_hours", s.h); badges.append(li); }
+  if (s.h) {
+    const li = document.createElement("li"), few = isLimited(s) && s.h < LIMITED_HOURS;
+    li.textContent = t(few ? "b_hoursFew" : "b_hours", s.h);
+    if (few) li.className = "warn";
+    badges.append(li);
+  }
   if (!badges.children.length) badges.remove();
   const sv = el.querySelector(".services"), svText = servicesText(services, s.oid);
   if (svText === null) sv.remove(); else { sv.textContent = svText; sv.hidden = false; }

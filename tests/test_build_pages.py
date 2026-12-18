@@ -612,3 +612,23 @@ class AboveCutoff(unittest.TestCase):
     def test_zero_percent_off_reads_full_charge(self):
         self.assertEqual(bp.fmt_fee("en", "percent_discount", 0), "full charge")
         self.assertEqual(bp.fmt_fee("es", "percent_discount", 0), "tarifa completa")
+
+
+class LimitedSites(unittest.TestCase):
+    """Walkthrough: a 4 hr/week domestic-violence shelter clinic showed a plain "At a shelter" badge."""
+
+    def page(self, lang, **kw):
+        pages = dict(bp.render_pages([site(**kw)], {}, {}, langs=(lang,)))
+        key = "city/tn/memphis/index.html" if lang == "en" else "es/city/tn/memphis/index.html"
+        return __import__("html").unescape(pages[key])
+
+    def test_shelter_badge_warns_residents_only(self):
+        self.assertIn('<li class="warn">At a shelter — usually for residents only</li>', self.page("en", f=["shelter"]))
+        self.assertIn('<li class="warn">En un refugio — normalmente solo para residentes</li>', self.page("es", f=["shelter"]))
+
+    def test_few_hours_badge_says_call_first(self):
+        self.assertIn('<li class="warn">Open only 4 hrs/week — call first</li>', self.page("en", h=4))
+        self.assertIn('<li class="warn">Abierto solo 4 h/semana — llame antes</li>', self.page("es", h=4))
+
+    def test_full_hours_badge_stays_plain(self):
+        self.assertIn("<li>40 hrs/week</li>", self.page("en", h=40))
